@@ -23,7 +23,7 @@
       "key": "game-goods-retail-goods-seller-count",
       "title": "ゲーム機・ゲームソフト類を売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/game-goods-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:game-goods-retail-item-sales",
@@ -31,7 +31,7 @@
       "key": "game-goods-retail-item-sales",
       "title": "ゲーム機・ゲームソフト類の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/game-goods-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:garbage-collection-population",
@@ -63,7 +63,7 @@
       "key": "gas-cartridge-price",
       "title": "カセットガスボンベの価格の市区町村ランキング",
       "href": "/municipalities/ranking/gas-cartridge-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gas-supply-employee-count",
@@ -71,7 +71,7 @@
       "key": "gas-supply-employee-count",
       "title": "都市ガス業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/gas-supply-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gas-supply-establishment-count",
@@ -85,9 +85,9 @@
       "id": "municipality-ranking:gasoline-full-service-price",
       "kind": "municipality-ranking",
       "key": "gasoline-full-service-price",
-      "title": "ガソリンの価格の市区町村ランキング",
+      "title": "ガソリンの価格（スタッフ給油）の市区町村ランキング",
       "href": "/municipalities/ranking/gasoline-full-service-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gasoline-retail-goods-seller-count",
@@ -95,7 +95,7 @@
       "key": "gasoline-retail-goods-seller-count",
       "title": "ガソリンを売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/gasoline-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gasoline-retail-item-sales",
@@ -103,15 +103,15 @@
       "key": "gasoline-retail-item-sales",
       "title": "ガソリンの小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/gasoline-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gasoline-self-service-price",
       "kind": "municipality-ranking",
       "key": "gasoline-self-service-price",
-      "title": "ガソリンの価格の市区町村ランキング",
+      "title": "ガソリンの価格（セルフ給油）の市区町村ランキング",
       "href": "/municipalities/ranking/gasoline-self-service-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gasoline-wholesale-goods-sales",
@@ -119,7 +119,7 @@
       "key": "gasoline-wholesale-goods-sales",
       "title": "ガソリンの卸売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/gasoline-wholesale-goods-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:gasoline-wholesale-goods-seller-count",
@@ -127,7 +127,7 @@
       "key": "gasoline-wholesale-goods-seller-count",
       "title": "ガソリンを扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/gasoline-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-affairs-expense-municipal",
@@ -175,7 +175,7 @@
       "key": "general-construction-employee-count",
       "title": "土木・建築などの総合工事業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/general-construction-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-construction-establishment-count",
@@ -183,7 +183,7 @@
       "key": "general-construction-establishment-count",
       "title": "土木・建築などの総合工事業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-construction-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-engine-wholesale-goods-seller-count",
@@ -311,7 +311,7 @@
       "key": "general-industrial-machinery-manufacturing-employee-count",
       "title": "エレベータ・運搬設備・冷凍機などの製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/general-industrial-machinery-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-industrial-machinery-manufacturing-establishment-count",
@@ -319,7 +319,7 @@
       "key": "general-industrial-machinery-manufacturing-establishment-count",
       "title": "エレベータ・運搬設備・冷凍機などの製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-industrial-machinery-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-machinery-repair-employee-count",
@@ -327,7 +327,7 @@
       "key": "general-machinery-repair-employee-count",
       "title": "機械の修理業（電気機器を除く）の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/general-machinery-repair-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-machinery-repair-establishment-count",
@@ -335,7 +335,7 @@
       "key": "general-machinery-repair-establishment-count",
       "title": "機械の修理業（電気機器を除く）の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-machinery-repair-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-merchandise-retail-employee-count",
@@ -343,7 +343,7 @@
       "key": "general-merchandise-retail-employee-count",
       "title": "百貨店・スーパー・コンビニなど総合小売店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/general-merchandise-retail-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-merchandise-retail-floor-area",
@@ -391,7 +391,7 @@
       "key": "general-rental-leasing-employee-count",
       "title": "いろいろな品をまとめて貸すレンタル・リース業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/general-rental-leasing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-rental-leasing-establishment-count",
@@ -399,7 +399,7 @@
       "key": "general-rental-leasing-establishment-count",
       "title": "いろいろな品をまとめて貸すレンタル・リース業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-rental-leasing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-restaurant-establishments",
@@ -407,7 +407,7 @@
       "key": "general-restaurant-establishments",
       "title": "食堂・レストラン（専門料理店を除く）の数の市区町村ランキング",
       "href": "/municipalities/ranking/general-restaurant-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-restaurant-workers",
@@ -415,7 +415,7 @@
       "key": "general-restaurant-workers",
       "title": "食堂・レストラン（専門料理店を除く）で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/general-restaurant-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-revenue-municipal",
@@ -431,7 +431,7 @@
       "key": "general-supermarket-employee-count",
       "title": "総合スーパーの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/general-supermarket-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:general-trucking-establishment-count",
@@ -439,7 +439,7 @@
       "key": "general-trucking-establishment-count",
       "title": "トラック運送業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-trucking-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:geriatric-health-facility-capacity",
@@ -463,7 +463,7 @@
       "key": "glass-manufacturing-employee-count",
       "title": "ガラス・ガラス製品製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/glass-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:glass-manufacturing-establishment-count",
@@ -503,7 +503,7 @@
       "key": "goods-rental-leasing-employee-count",
       "title": "物品のレンタル・リース業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/goods-rental-leasing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:goods-rental-leasing-establishment-count",
@@ -511,7 +511,7 @@
       "key": "goods-rental-leasing-establishment-count",
       "title": "物品のレンタル・リース業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/goods-rental-leasing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:goods-services-expense-municipal",
@@ -535,7 +535,7 @@
       "key": "grain-milling-employee-count",
       "title": "精米・製粉業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/grain-milling-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:grain-milling-establishment-count",

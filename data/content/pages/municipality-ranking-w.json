@@ -5,17 +5,17 @@
       "id": "municipality-ranking:warehousing-employee-count",
       "kind": "municipality-ranking",
       "key": "warehousing-employee-count",
-      "title": "倉庫業の従業者数の市区町村ランキング",
+      "title": "倉庫業の従業者数（冷蔵倉庫を含む）の市区町村ランキング",
       "href": "/municipalities/ranking/warehousing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:warehousing-establishment-count",
       "kind": "municipality-ranking",
       "key": "warehousing-establishment-count",
-      "title": "倉庫業の事業所数の市区町村ランキング",
+      "title": "倉庫業の事業所数（冷蔵倉庫を含む）の市区町村ランキング",
       "href": "/municipalities/ranking/warehousing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:warm-water-bidet-toilet-seat-household-ownership-rate",
@@ -63,7 +63,7 @@
       "key": "waste-management-employee-count",
       "title": "廃棄物処理業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/waste-management-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:waste-management-establishment-count",
@@ -71,7 +71,7 @@
       "key": "waste-management-establishment-count",
       "title": "廃棄物処理業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/waste-management-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:waste-per-capita-per-day",
@@ -111,7 +111,7 @@
       "key": "watches-glasses-retail-item-sales",
       "title": "時計・眼鏡の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/watches-glasses-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:water-heater-ownership-all-households",
@@ -127,7 +127,7 @@
       "key": "water-supply-employee-count",
       "title": "民間が営む上水道業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/water-supply-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:water-supply-establishment-count",
@@ -143,7 +143,7 @@
       "key": "water-supply-sewerage-employee-count",
       "title": "民間が営む上下水道・工業用水道業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/water-supply-sewerage-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:water-supply-sewerage-establishment-count",
@@ -159,7 +159,7 @@
       "key": "water-transport-employee-count",
       "title": "船の運送業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/water-transport-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:water-transport-establishment-count",
@@ -167,7 +167,7 @@
       "key": "water-transport-establishment-count",
       "title": "船の運送業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/water-transport-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:watermelon-growing-farm-entity-count",
@@ -183,7 +183,7 @@
       "key": "weaving-mill-establishments",
       "title": "織物の製造所の数の市区町村ランキング",
       "href": "/municipalities/ranking/weaving-mill-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:weaving-mill-workers",
@@ -191,7 +191,7 @@
       "key": "weaving-mill-workers",
       "title": "織物の製造所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/weaving-mill-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wedding-hall-business-establishments",
@@ -215,7 +215,7 @@
       "key": "wedgwood-coffee-cup-price",
       "title": "ブランドのコーヒーカップと皿の価格の市区町村ランキング",
       "href": "/municipalities/ranking/wedgwood-coffee-cup-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:welfare-expense-municipal",
@@ -287,7 +287,7 @@
       "key": "wheelchair-accessible-entrance-dwelling-rate",
       "title": "道路から玄関まで車いすで行ける住宅の割合の市区町村ランキング",
       "href": "/municipalities/ranking/wheelchair-accessible-entrance-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wheelchair-width-corridor-dwelling-rate",
@@ -295,7 +295,7 @@
       "key": "wheelchair-width-corridor-dwelling-rate",
       "title": "車いすで通れる廊下のある住宅の割合の市区町村ランキング",
       "href": "/municipalities/ranking/wheelchair-width-corridor-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:white-goods-retail-goods-seller-count",
@@ -303,7 +303,7 @@
       "key": "white-goods-retail-goods-seller-count",
       "title": "洗濯機や冷蔵庫などの家電を売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/white-goods-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:white-goods-retail-item-sales",
@@ -311,7 +311,7 @@
       "key": "white-goods-retail-item-sales",
       "title": "白物家電の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/white-goods-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:white-rice-5kg-price",
@@ -319,7 +319,7 @@
       "key": "white-rice-5kg-price",
       "title": "米の価格の市区町村ランキング",
       "href": "/municipalities/ranking/white-rice-5kg-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wholesale-annual-sales-amount",
@@ -367,7 +367,7 @@
       "key": "wholesale-retail-employed-ratio",
       "title": "卸売業・小売業で働く人の割合の市区町村ランキング",
       "href": "/municipalities/ranking/wholesale-retail-employed-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wholesale-retail-private-employees",
@@ -407,7 +407,7 @@
       "key": "wide-road-6m-or-more-dwelling-rate",
       "title": "幅6m以上の道路に面した住宅の割合の市区町村ランキング",
       "href": "/municipalities/ranking/wide-road-6m-or-more-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:widowed-population-female",
@@ -671,7 +671,7 @@
       "key": "wife-side-parent-coresidence-ratio",
       "title": "妻の親と同居する割合の市区町村ランキング",
       "href": "/municipalities/ranking/wife-side-parent-coresidence-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:winter-cabbage-harvest-volume",
@@ -839,7 +839,7 @@
       "key": "wire-cable-manufacturing-employee-count",
       "title": "電線・ケーブル製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/wire-cable-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wire-cable-manufacturing-establishment-count",
@@ -855,7 +855,7 @@
       "key": "wire-product-manufacturing-employee-count",
       "title": "針金・金網など金属線製品の製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/wire-product-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wire-product-manufacturing-establishment-count",
@@ -903,7 +903,7 @@
       "key": "womens-clothing-retail-item-sales",
       "title": "婦人服の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/womens-clothing-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:womens-jacket-price",
@@ -911,7 +911,7 @@
       "key": "womens-jacket-price",
       "title": "婦人上着の価格の市区町村ランキング",
       "href": "/municipalities/ranking/womens-jacket-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:womens-kimono-price-national-survey",
@@ -919,7 +919,7 @@
       "key": "womens-kimono-price-national-survey",
       "title": "婦人着物の価格の市区町村ランキング",
       "href": "/municipalities/ranking/womens-kimono-price-national-survey",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:womens-sweater-price",
@@ -927,7 +927,7 @@
       "key": "womens-sweater-price",
       "title": "婦人セーターの価格の市区町村ランキング",
       "href": "/municipalities/ranking/womens-sweater-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:womens-wool-kimono-price",
@@ -935,7 +935,7 @@
       "key": "womens-wool-kimono-price",
       "title": "婦人ウール着物の価格の市区町村ランキング",
       "href": "/municipalities/ranking/womens-wool-kimono-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:womenswear-retail-goods-seller-count",
@@ -943,7 +943,7 @@
       "key": "womenswear-retail-goods-seller-count",
       "title": "婦人服を売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/womenswear-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wooden-container-manufacturing-employee-count",
@@ -951,7 +951,7 @@
       "key": "wooden-container-manufacturing-employee-count",
       "title": "木製容器製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/wooden-container-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wooden-container-manufacturing-establishment-count",
@@ -983,7 +983,7 @@
       "key": "wooden-house-builder-establishments",
       "title": "木造住宅を建てる工務店の数の市区町村ランキング",
       "href": "/municipalities/ranking/wooden-house-builder-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wooden-house-builder-workers",
@@ -991,7 +991,7 @@
       "key": "wooden-house-builder-workers",
       "title": "木造住宅を建てる工務店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/wooden-house-builder-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wooden-housing-starts",
@@ -1007,7 +1007,7 @@
       "key": "wooden-share-of-apartment-dwellings",
       "title": "共同住宅のうち木造の割合の市区町村ランキング",
       "href": "/municipalities/ranking/wooden-share-of-apartment-dwellings",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:woodland-area",
@@ -1023,7 +1023,7 @@
       "key": "word-processing-software-price",
       "title": "ワープロソフト（一太郎）の価格の市区町村ランキング",
       "href": "/municipalities/ranking/word-processing-software-price",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:worker-average-age-accommodation-food",
@@ -1191,7 +1191,7 @@
       "key": "worker-dispatch-employee-count",
       "title": "労働者派遣業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/worker-dispatch-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:worker-dispatch-establishment-count",
@@ -1199,7 +1199,7 @@
       "key": "worker-dispatch-establishment-count",
       "title": "労働者派遣業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/worker-dispatch-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-agriculture-forestry-fishery",
@@ -1223,7 +1223,7 @@
       "key": "workers-from-other-prefecture-share",
       "title": "他の都道府県から通う就業者の割合の市区町村ランキング",
       "href": "/municipalities/ranking/workers-from-other-prefecture-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-in-other-municipality-same-prefecture",
@@ -1311,7 +1311,7 @@
       "key": "workers-per-establishment-accommodation-food",
       "title": "宿泊業・飲食サービス業の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-accommodation-food",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-per-establishment-all-industries",
@@ -1319,7 +1319,7 @@
       "key": "workers-per-establishment-all-industries",
       "title": "1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-all-industries",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-per-establishment-construction",
@@ -1327,7 +1327,7 @@
       "key": "workers-per-establishment-construction",
       "title": "建設業の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-construction",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-per-establishment-manufacturing",
@@ -1335,7 +1335,7 @@
       "key": "workers-per-establishment-manufacturing",
       "title": "製造業の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-manufacturing",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-per-establishment-medical-welfare",
@@ -1343,7 +1343,7 @@
       "key": "workers-per-establishment-medical-welfare",
       "title": "医療・福祉の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-medical-welfare",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-per-establishment-transport-postal",
@@ -1351,7 +1351,7 @@
       "key": "workers-per-establishment-transport-postal",
       "title": "運輸業・郵便業の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-transport-postal",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:workers-per-establishment-wholesale-retail",
@@ -1359,7 +1359,7 @@
       "key": "workers-per-establishment-wholesale-retail",
       "title": "卸売業・小売業の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-wholesale-retail",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:writer-artist-business-employee-count",

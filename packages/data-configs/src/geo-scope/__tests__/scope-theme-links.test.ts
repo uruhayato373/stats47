@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { THEME_CATALOGS } from '../../theme-catalog';
 import { JAPAN_CATALOGS } from '../japan-catalog';
 import { KNOWN_MUNICIPALITY_RANKING_KEYS, KNOWN_MUNICIPALITY_THEME_SLUGS } from '../municipality-catalog';
+import { MUNICIPALITY_SURVEY_EXPANSION } from '../municipality-survey-expansion';
 import {
   MUNICIPALITY_THEME_FOR_PREFECTURE_THEME,
   MUNICIPALITY_THEME_PAGE_SLUGS,
@@ -77,7 +78,12 @@ describe('全国・県内・市別に共通の市区町村テーマ', () => {
       expect(keys.length).toBeGreaterThan(0);
       expect(new Set(keys).size).toBe(keys.length);
     }
-    expect(new Set(lists.flat())).toEqual(KNOWN_MUNICIPALITY_RANKING_KEYS);
+    const inThemes = new Set(lists.flat());
+    expect([...inThemes].filter(key => !KNOWN_MUNICIPALITY_RANKING_KEYS.has(key))).toEqual([]);
+    // 調査から足した指標は 1 テーマ 60 件の上限に収まらないので、県のランキングの地域の切り替え・調査ページ・検索から届ける
+    // (data/municipalities/catalog/survey-expansion.json の Schema に書いた決まり)。ほかの公開指標はテーマに必ず載る
+    const fromSurveys = new Set(Object.values(MUNICIPALITY_SURVEY_EXPANSION.batches).flatMap(({ metricKeys }) => metricKeys));
+    expect([...KNOWN_MUNICIPALITY_RANKING_KEYS].filter(key => !inThemes.has(key) && !fromSurveys.has(key))).toEqual([]);
     expect(new Set(lists.map(keys => [...keys].sort().join(','))).size).toBe(lists.length);
   });
 
