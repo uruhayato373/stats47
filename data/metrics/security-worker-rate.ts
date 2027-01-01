@@ -19,13 +19,52 @@ export const securityWorkerRate: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003410411"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003450714",
+    "cdCat01": "0",
+    "cdCat02": "F",
+    "cdTab": "2020_45",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003450714"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        1980,
+        1985,
+        1990,
+        1995,
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410412",
+        "cdTab": "2020_45",
+        "cdCat01": "160",
+        "cdCat02": "100",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410412"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
       2005,
       2010,
       2015,

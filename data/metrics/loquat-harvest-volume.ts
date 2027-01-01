@@ -5,7 +5,7 @@ export const loquatHarvestVolume: MetricConfig = {
   "key": "loquat-harvest-volume",
   "title": "びわの収穫量",
   "description": "1年間に収穫されたびわの重さ。",
-  "note": "農林水産省「作物統計調査」の果樹の値。主な産地だけを調べた年は除き、全県を調べた年だけを載せる。2020年産では、収穫がない北海道・青森・岩手・秋田・山形・福島・茨城・群馬・富山・山梨・長野・岐阜と、調査対象が少なく公表されない滋賀は、順位に含まない。0は1tに満たない量。",
+  "note": "農林水産省「作物統計調査」の果樹の値。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。2020年産では、収穫がない北海道・青森・岩手・秋田・山形・福島・茨城・群馬・富山・山梨・長野・岐阜と、調査対象が少なく公表されない滋賀は、順位に含まない。0は1tに満たない量。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -45,6 +45,18 @@ export const loquatHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003048630"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2003, 2004],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313861",
+        "cdCat01": "140",
+        "cdCat02": "0690",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313861"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -52,13 +64,7 @@ export const loquatHarvestVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2009,
-      2014,
-      2020
-    ]
-  },
+  "years": {"years": [2003, 2004, 2009, 2014, 2020]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -15,6 +15,14 @@ export const retailSalesAreaByClass: MetricConfig = {
     "displayName": "小売業売場面積（経済センサス活動調査2021・小売計）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004003261",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004003263",
+    "cdCat01": "I2",
+    "cdTab": "704-2021",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004003263"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -38,7 +46,10 @@ export const retailSalesAreaByClass: MetricConfig = {
         "displayName": "経済センサス-活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389441"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -53,14 +64,71 @@ export const retailSalesAreaByClass: MetricConfig = {
         "displayName": "経済センサス-活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389828"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1982
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014348",
+        "cdCat01": "010020000",
+        "cdCat02": "060000000",
+        "cdCat03": "010000000",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014348"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389449",
+        "cdCat01": "11970",
+        "cdTab": "10080",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389449"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389836",
+        "cdCat01": "13835",
+        "cdTab": "10080",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389836"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      1982,
       1985,
       1988,
       1991,

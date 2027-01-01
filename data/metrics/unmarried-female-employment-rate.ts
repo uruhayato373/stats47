@@ -103,6 +103,54 @@ export const unmarriedFemaleEmploymentRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003004490"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000140554",
+        "cdCat01": "002",
+        "cdCat04": "001",
+        "cdCat02": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000140554"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141032",
+        "cdCat01": "002",
+        "cdCat04": "001",
+        "cdCat02": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141032"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -110,6 +158,8 @@ export const unmarriedFemaleEmploymentRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1992,
+      1997,
       2007,
       2012,
       2017,

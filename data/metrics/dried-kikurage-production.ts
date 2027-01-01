@@ -37,14 +37,34 @@ export const driedKikurageProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003446942"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290639",
+        "cdCat01": "014",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2021
+    "years": [
+      2017,
+      2020,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

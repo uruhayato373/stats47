@@ -11,6 +11,7 @@ export const ruralSettlementNationalParkCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279514",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0080",
     "cdCat01": "110",
     "displayName": "農林業センサス",

@@ -22,6 +22,7 @@ export const complainantRatePer1000: MetricConfig = {
     "years": [
       1989,
       1992,
+      1995,
       1998,
       2001,
       2004,
@@ -30,8 +31,8 @@ export const complainantRatePer1000: MetricConfig = {
       2013,
       2016,
       2019,
-      2022,
-    ],
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

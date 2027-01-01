@@ -77,13 +77,95 @@ export const detachedHouseLivingRateElderlySingle: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003100901"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009984",
+        "cdCat02": "05",
+        "cdTab": "36",
+        "cdCat01": "00",
+        "cdCat04": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "02"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009984"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000084072",
+        "cdCat01": "001",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000084072"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081843",
+        "cdCat01": "00700",
+        "cdCat02": "001",
+        "cdCat04": "001",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081843"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1998,
+      2003,
+      2008,
       2013,
       2018,
       2023

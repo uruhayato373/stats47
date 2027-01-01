@@ -15,12 +15,42 @@ export const beautySalonCount: MetricConfig = {
     "displayName": "衛生行政報告例",
     "url": "https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/20/",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004066840",
+        "cdCat01": "120",
+        "cdTab": "1030",
+        "displayName": "衛生行政報告例",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004066840"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048186",
+        "cdCat01": "120",
+        "cdTab": "1030",
+        "displayName": "衛生行政報告例",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048186"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
     "from": 2020,
-    "to": 2020,
+    "to": 2022
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const broilerCount: MetricConfig = {
   "key": "broiler-count",
   "title": "ブロイラーの飼養羽数",
+  "subtitle": "畜産統計の調べ",
   "description": "肉用に育てる若鶏（ブロイラー）の飼養羽数。",
   "note": "調査年の2月1日現在。年間の出荷羽数が3,000羽以上の飼養者を対象にした調査。2024年の値では、飼養のない秋田・東京・神奈川・富山・石川・大阪と、値が公表されない栃木・埼玉・滋賀・奈良は、順位に含まない。",
   "unit": "千羽",
@@ -113,6 +114,45 @@ export const broilerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003218135"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003177769",
+        "cdCat01": "002",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003177769"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238271",
+        "cdCat01": "110",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238271"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238271",
+        "cdCat01": "110",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238271"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -122,6 +162,9 @@ export const broilerCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2013,
+      2014,
+      2016,
       2017,
       2018,
       2019,

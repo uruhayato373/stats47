@@ -26,7 +26,7 @@ export const patentRegistrationCount: MetricConfig = {
   },
   "years": {
     "from": 2013,
-    "to": 2024
+    "to": 2025
   },
   "yearFormat": "calendar",
   "display": {

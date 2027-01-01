@@ -89,6 +89,41 @@ export const highSchoolSchoolCustodians: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003044284"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003083821",
+        "cdTab": "0000000210",
+        "cdCat01": "011",
+        "cdCat03": "219",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003083821"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003035972",
+        "cdTab": "00000000150",
+        "cdCat02": "010",
+        "cdCat03": "250",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003035972"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -99,14 +134,8 @@ export const highSchoolSchoolCustodians: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2008,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2008,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

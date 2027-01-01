@@ -79,9 +79,7 @@ export const seismicDiagnosisOwnerHomeRate: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2013,

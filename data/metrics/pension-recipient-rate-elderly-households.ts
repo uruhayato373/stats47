@@ -5,7 +5,7 @@ export const pensionRecipientRateElderlyHouseholds: MetricConfig = {
   "key": "pension-recipient-rate-elderly-households",
   "title": "高齢者世帯のうち年金を受け取っている割合",
   "description": "高齢者世帯のうち、公的年金や恩給を受け取っている世帯の割合。",
-  "note": "2019年の大規模調査の値。抽出調査で、世帯数は千世帯単位の推計値。",
+  "note": "3年ごとの大規模調査の値。抽出調査で、世帯数は千世帯単位の推計値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -32,11 +32,25 @@ export const pensionRecipientRateElderlyHouseholds: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003200302"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002041633",
+        "cdTab": "1240",
+        "cdCat01": "120",
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002041633"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の県別の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Stat のデータベースに2022年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
@@ -44,7 +58,8 @@ export const pensionRecipientRateElderlyHouseholds: MetricConfig = {
   "years": {
     "years": [
       2016,
-      2019
+      2019,
+      2022
     ]
   },
   "yearFormat": "calendar",

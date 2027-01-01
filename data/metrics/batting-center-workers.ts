@@ -5,17 +5,26 @@ export const battingCenterWorkers: MetricConfig = {
   "key": "batting-center-workers",
   "title": "バッティングセンター・テニス練習場で働く人の数",
   "description": "経済センサス‐活動調査で、主な事業が「バッティング・テニス練習場」の民営事業所で働く人の数。",
-  "note": "サービスの事業収入を調べた民営事業所が対象で、主な事業がこの業種の事業所を数える。全産業の集計より事業所数は少し少ない。",
+  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
   "unit": "人",
   "category": "educationsports",
   "source": {
     "kind": "estat",
-    "statsDataId": "0004003270",
-    "cdTab": "302-2021",
+    "statsDataId": "0004005689",
+    "cdTab": "113-2021",
     "cdCat01": "80G",
-    "cdCat02": "0",
+    "cdCat02": "1",
     "displayName": "経済センサス-活動調査",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0004003270"
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003353932",
+    "cdCat01": "6050",
+    "cdCat02": "000",
+    "cdTab": "189",
+    "displayName": "経済センサス-基礎調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
   },
   "denominator": "none",
   "surveyId": "economic-census-activity",
@@ -26,21 +35,145 @@ export const battingCenterWorkers: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003215421",
-        "cdTab": "812",
-        "cdCat01": "0000",
-        "cdCat02": "16600",
+        "statsDataId": "0003218645",
+        "cdTab": "833",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "16600",
         "displayName": "経済センサス-活動調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003215421"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218645"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdTab": "189",
+        "cdCat01": "6050",
+        "cdCat02": "001",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085572",
+        "cdTab": "005",
+        "cdCat01": "18920",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085572"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353919",
+        "cdTab": "189",
+        "cdCat01": "609",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353919"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "010",
+        "cdCat02": "606",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "013",
+        "cdCat02": "606",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -2
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "016",
+        "cdCat02": "606",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      2001,
+      2004,
+      2006,
+      2009,
+      2012,
+      2014,
       2016,
       2021
     ]

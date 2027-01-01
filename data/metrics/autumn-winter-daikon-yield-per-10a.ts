@@ -100,6 +100,8 @@ export const autumnWinterDaikonYieldPer10a: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -127,6 +129,71 @@ export const autumnWinterDaikonYieldPer10a: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003011929"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003092948",
+        "cdCat01": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003092948"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003103615",
+        "cdCat01": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003103615"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003127338",
+        "cdCat01": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003127338"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003171601",
+        "cdCat01": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003171601"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216476",
+        "cdCat01": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216476"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -143,6 +210,11 @@ export const autumnWinterDaikonYieldPer10a: MetricConfig = {
       2009,
       2010,
       2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
       2022
     ]
   },

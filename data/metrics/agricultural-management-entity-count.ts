@@ -34,6 +34,14 @@ export const agriculturalManagementEntityCount: MetricConfig = {
     "displayName": "農林水産省「2025年農林業センサス」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072843",
+    "cdCat02": "1005",
+    "areaTables": "agri-census-2020-03",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072843"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -72,11 +80,16 @@ export const agriculturalManagementEntityCount: MetricConfig = {
         "displayName": "農林業センサス",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003278785"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ],
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

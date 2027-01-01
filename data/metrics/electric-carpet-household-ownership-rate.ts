@@ -36,6 +36,20 @@ export const electricCarpetHouseholdOwnershipRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000110298"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1984
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000110150",
+        "cdCat01": "1",
+        "cdCat02": "041",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000110150"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -47,6 +61,7 @@ export const electricCarpetHouseholdOwnershipRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1984,
       1989,
       1994
     ]

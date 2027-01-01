@@ -5,7 +5,7 @@ export const kiwifruitHarvestVolume: MetricConfig = {
   "key": "kiwifruit-harvest-volume",
   "title": "キウイフルーツの収穫量",
   "description": "1年間に収穫されたキウイフルーツの重さ。",
-  "note": "農林水産省「作物統計調査」の果樹の値。主な産地だけを調べた年は除き、全県を調べた年だけを載せる。2020年産では、収穫がない沖縄と、調査対象が少なく公表されない北海道は、順位に含まない。",
+  "note": "農林水産省「作物統計調査」の果樹の値。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。2020年産では、収穫がない沖縄と、調査対象が少なく公表されない北海道は、順位に含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -45,18 +45,24 @@ export const kiwifruitHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003048638"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2003, 2004],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313861",
+        "cdCat01": "140",
+        "cdCat02": "1050",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313861"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2009,
-      2014,
-      2020
-    ]
-  },
+  "years": {"years": [2003, 2004, 2009, 2014, 2020]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

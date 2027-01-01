@@ -5,7 +5,7 @@ export const greenOnionShipmentVolume: MetricConfig = {
   "key": "green-onion-shipment-volume",
   "title": "ねぎの出荷量",
   "description": "作物統計調査で調べたねぎの出荷量。収穫した量のうち、市場などへ出荷した分。",
-  "note": "自家消費した分などは含まない。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "自家消費した分などは含まない。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -139,10 +139,7 @@ export const greenOnionShipmentVolume: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2003,
-        2004
-      ],
+      "years": [2003],
       "source": {
         "kind": "estat",
         "statsDataId": "0003316720",
@@ -277,34 +274,58 @@ export const greenOnionShipmentVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003423836"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003127400",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003127400"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001922257",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001922257"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2004],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003316718",
+        "cdCat01": "170",
+        "cdCat02": "0600",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2003,
-      2004,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2021,
-      2022,
-      2023,
-      2024
-    ]
-  },
+  "years": {"years": [2003, 2004, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -81,6 +81,104 @@ export const sixStoryOrHigherApartmentShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003101014"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083322",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "015",
+            "016",
+            "017",
+            "018"
+          ],
+          "denominatorCodes": [
+            "009"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083322"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081667",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "012"
+          ],
+          "denominatorCodes": [
+            "008"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081667"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080606",
+        "cdCat01": "00700",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "012"
+          ],
+          "denominatorCodes": [
+            "008"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080606"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080252",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "011"
+          ],
+          "denominatorCodes": [
+            "007"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080252"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -88,6 +186,10 @@ export const sixStoryOrHigherApartmentShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      1988,
+      1993,
+      1998,
+      2003,
       2013,
       2018,
       2023

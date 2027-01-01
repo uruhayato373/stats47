@@ -6,6 +6,7 @@ import {
   resolveBureauAxis,
   resolveCompoundAreaAxis,
   resolveSequentialMunicipalityAxis,
+  selectRowGroup,
   surveyYearFromTable,
   type AreaAxisMember,
 } from "../area-axis.js";
@@ -86,18 +87,18 @@ export async function fetchEstatAreaAxis(
   areaAxis: NonNullable<Extract<SourceConfig, { kind: "estat" }>["areaAxis"]>,
 ): Promise<EstatFetchResult> {
   // 対象軸は pin せずに取得する (pin すると 1 県分しか返らない)。写しがあれば写しから読む
-  const fetched = await fetchEstatData(appId, { ...config, areaAxis: undefined });
+  const fetched = await fetchEstatData(appId, { ...config, areaAxis: undefined }, false, areaAxis.axis !== "area");
   const snapshotSource = fetched.sources.find((source) => source.kind === "estat-table-snapshot");
   const { members, surveyYear, hasTimeAxis } = snapshotSource?.catalogVersion
     ? await catalogAxisMembers(config.statsDataId, areaAxis.axis, snapshotSource.catalogVersion)
     : await fetchAxisMembers(appId, config.statsDataId, areaAxis.axis);
   if (areaAxis.scheme === "bureau") return applyBureauAxis(config.statsDataId, areaAxis.axis, members, fetched, surveyYear);
   if (areaAxis.scheme === "compound-name") {
-    return applyCompoundAreaAxis(config.statsDataId, areaAxis, members, fetched);
+    return applyCompoundAreaAxis(config.statsDataId, areaAxis, members, fetched, undefined, surveyYear);
   }
   const mapping = areaAxis.scheme === "seq-municipality"
     ? { byCode: resolveSequentialMunicipalityAxis(members, fetchCities()), unresolved: [], missingPrefectures: [] }
-    : resolveAreaAxis(members, areaAxis.scheme);
+    : resolveAreaAxis("rowGroup" in areaAxis && areaAxis.rowGroup ? selectRowGroup(members, areaAxis.rowGroup) : members, areaAxis.scheme);
 
   // time 軸が無い表は値に @time が付かないので、調査年をメタから補う。
   // 推測はしない — 取り出せなければ fail する (年が違えば別の統計になってしまう)。
@@ -117,6 +118,11 @@ export async function fetchEstatAreaAxis(
     );
   }
 
+  const yearOffset = "yearOffset" in areaAxis ? (areaAxis.yearOffset ?? 0) : 0;
+  // 時間軸が 1 時点だけの表 (過去の年を分類軸に並べ、時間軸には調査年だけを持つ) は、時間軸の無い表と同じく年が一つに決まる
+  if (yearOffset && hasTimeAxis && new Set(fetched.values.map((v) => v["@time"])).size > 1) {
+    throw new Error(`areaAxis.yearOffset は時間軸が 2 時点以上ある表には書けない (statsDataId=${config.statsDataId})`);
+  }
   const attr = `@${areaAxis.axis}` as const;
 
   const values: EstatValue[] = [];
@@ -128,7 +134,7 @@ export async function fetchEstatAreaAxis(
     values.push({
       ...v,
       "@area": areaCode,
-      "@time": v["@time"] ?? `${surveyYear}000000`,
+      "@time": yearOffset ? `${Number((v["@time"] ?? surveyYear)!.slice(0, 4)) + yearOffset}000000` : (v["@time"] ?? `${surveyYear}000000`),
     });
   }
 
@@ -178,8 +184,9 @@ export function applyCompoundAreaAxis(
   members: readonly AreaAxisMember[],
   fetched: EstatFetchResult,
   currentCityCodes: ReadonlySet<string> = new Set(fetchCities().map((c) => c.cityCode)),
+  surveyYear: string | null = null,
 ): EstatFetchResult {
-  const mapping = resolveCompoundAreaAxis(members, areaAxis, currentCityCodes);
+  const mapping = resolveCompoundAreaAxis(members, areaAxis, currentCityCodes, surveyYear);
   if (mapping.missingPrefectures.length > 0) {
     throw new Error(
       `areaAxis (${areaAxis.axis}/compound-name) の軸に県の行が欠ける (statsDataId=${statsDataId}): ` +

@@ -5,7 +5,7 @@ export const cymbidiumPottedShipment: MetricConfig = {
   "key": "cymbidium-potted-shipment",
   "title": "鉢植えのシンビジウムの出荷量",
   "description": "作物統計調査の花きの調査で調べた鉢植えのシンビジウムの出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千鉢",
   "category": "agriculture",
   "source": {
@@ -16,19 +16,35 @@ export const cymbidiumPottedShipment: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313732"
   },
+  "supplementalSources": [
+    {
+      "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896230",
+        "cdCat02": "001",
+        "cdCat03": "003",
+        "cdCat04": "009",
+        "areaTables": "potted-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896230"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2004
-  },
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

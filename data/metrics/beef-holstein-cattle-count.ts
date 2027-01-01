@@ -53,6 +53,42 @@ export const beefHolsteinCattleCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002115655"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001884152",
+        "cdCat02": "040",
+        "areaTables": "beef-cattle",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001884152"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "denominator": "none",
@@ -61,8 +97,31 @@ export const beefHolsteinCattleCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2025
+    "years": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2023,
+      2024,
+      2025
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

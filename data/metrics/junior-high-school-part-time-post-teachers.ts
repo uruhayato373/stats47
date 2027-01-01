@@ -108,6 +108,41 @@ export const juniorHighSchoolPartTimePostTeachers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003017995"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065538",
+        "cdTab": "0000000200",
+        "cdCat03": "02000",
+        "cdCat02": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065538"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013515",
+        "cdCat03": "0000000010",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "0000000020",
+            "0000000030"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013515"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -121,8 +156,10 @@ export const juniorHighSchoolPartTimePostTeachers: MetricConfig = {
     "years": [
       2006,
       2007,
+      2008,
       2009,
       2010,
+      2011,
       2012,
       2014,
       2015,

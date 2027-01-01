@@ -46,6 +46,20 @@ export const publicHallCivicClassParticipants: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079809"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003103052",
+        "cdCat01": "020",
+        "cdCat02": "280",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003103052"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -57,6 +71,7 @@ export const publicHallCivicClassParticipants: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
       2008,
       2010,
       2014

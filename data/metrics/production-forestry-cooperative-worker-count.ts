@@ -89,13 +89,73 @@ export const productionForestryCooperativeWorkerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001924461"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003408518",
+        "cdTab": "0140",
+        "cdCat01": "180",
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003408518"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003408518",
+        "cdTab": "0140",
+        "cdCat01": "180",
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003408518"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003408518",
+        "cdTab": "0140",
+        "cdCat01": "180",
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003408518"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001873191",
+        "cdCat02": "002",
+        "cdCat03": "003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001873191"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2019,
+    "from": 2015,
     "to": 2023
   },
   "yearFormat": "fiscal",

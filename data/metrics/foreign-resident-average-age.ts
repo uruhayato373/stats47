@@ -17,6 +17,17 @@ export const foreignResidentAverageAge: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004066050"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003153680",
+    "cdCat01": "00710",
+    "cdCat02": "1500",
+    "cdCat03": "0000",
+    "cdCat04": "0000",
+    "cdTab": "204",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003153680"
+  },
   "denominator": "none",
   "surveyId": "census",
   "supplementalSources": [
@@ -33,7 +44,10 @@ export const foreignResidentAverageAge: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003445247"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -49,11 +63,15 @@ export const foreignResidentAverageAge: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003153680"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

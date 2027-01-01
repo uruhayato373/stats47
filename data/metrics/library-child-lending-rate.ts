@@ -23,6 +23,55 @@ export const libraryChildLendingRate: MetricConfig = {
     "displayName": "社会教育調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003348634"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079848",
+        "cdTab": "160",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "100"
+          ],
+          "denominatorCodes": [
+            "090"
+          ]
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079848"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021416",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "100"
+          ],
+          "denominatorCodes": [
+            "090"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021416"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-education-survey",
   "seriesEnd": {
@@ -33,8 +82,11 @@ export const libraryChildLendingRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2008,
+      2010,
+      2014
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

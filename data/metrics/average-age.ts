@@ -52,7 +52,6 @@ export const averageAge: MetricConfig = {
         1990,
         1995,
         2000,
-        2010,
         2015
       ],
       "source": {
@@ -67,6 +66,23 @@ export const averageAge: MetricConfig = {
     },
     {
       "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411295",
+        "cdTab": "510",
+        "cdCat01": "0000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411295"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
         2005
       ],
       "source": {
@@ -78,11 +94,29 @@ export const averageAge: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000033789"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003041389",
+        "cdCat01": "00710",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "800",
+        "cdTab": "020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003041389"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       1920,

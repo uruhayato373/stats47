@@ -48,9 +48,7 @@ export const correspondenceHighSchoolGraduatesEmploymentRate: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2013
-      ],
+      "years": [2011, 2012, 2013],
       "source": {
         "kind": "estat",
         "statsDataId": "0003066155",
@@ -84,13 +82,8 @@ export const correspondenceHighSchoolGraduatesEmploymentRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2010,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

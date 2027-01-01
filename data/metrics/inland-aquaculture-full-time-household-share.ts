@@ -51,6 +51,50 @@ export const inlandAquacultureFullTimeHouseholdShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003118327"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003118589",
+        "cdTab": "150",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "21"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003118589"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003267968",
+        "cdTab": "150",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "21"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003267968"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -62,6 +106,8 @@ export const inlandAquacultureFullTimeHouseholdShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2008,
       2013,
       2018
     ]

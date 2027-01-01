@@ -15,6 +15,40 @@ export const fisherySpeciesCatchPikeConger: MetricConfig = {
     "displayName": "漁業・養殖業生産統計年報",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003238633"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238633",
+        "cdCat01": "0610",
+        "cdTab": "130",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238633"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-aquaculture-production",
   "seriesEnd": {
@@ -25,7 +59,7 @@ export const fisherySpeciesCatchPikeConger: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1975,
+    "from": 1956,
     "to": 2006
   },
   "yearFormat": "calendar",

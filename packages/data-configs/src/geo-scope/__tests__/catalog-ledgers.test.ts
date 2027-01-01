@@ -6,6 +6,7 @@ import availability from '../../../../../data/municipalities/catalog/metric-avai
 import housing from '../../../../../data/municipalities/catalog/housing-survey-expansion.json';
 import municipalityThemes from '../../../../../data/municipalities/catalog/themes.json';
 import ssds from '../../../../../data/municipalities/catalog/ssds-expansion.json';
+import surveys from '../../../../../data/municipalities/catalog/survey-expansion.json';
 import { JAPAN_CATALOGS, listJapanCatalogThemes } from '../japan-catalog';
 import { KAKEI_JAPAN_CATALOGS } from '../kakei-japan-catalog';
 import {
@@ -43,12 +44,13 @@ describe('全国のテーマの台帳と結合', () => {
 });
 
 describe('市区町村の台帳と結合', () => {
-  it('公開判断は手書きの後ろに社会・人口統計体系、住宅・土地統計調査の順で並び、重ならない', () => {
+  it('公開判断は手書きの後ろに社会・人口統計体系、住宅・土地統計調査、そのほかの調査の順で並び、重ならない', () => {
     const recorded = Object.keys(availability.metrics);
     const ssdsKeys = Object.values(ssds.themeMetrics).flat();
     expect(recorded).toHaveLength(575);
-    expect(new Set([...recorded, ...ssdsKeys, ...housing.keys]).size).toBe(recorded.length + ssdsKeys.length + housing.keys.length);
-    expect(Object.keys(MUNICIPALITY_METRIC_AVAILABILITY)).toEqual([...recorded, ...ssdsKeys, ...housing.keys]);
+    const all = [...recorded, ...ssdsKeys, ...housing.keys, ...Object.values(surveys.batches).flatMap((batch) => batch.metricKeys)];
+    expect(new Set(all).size).toBe(all.length);
+    expect(Object.keys(MUNICIPALITY_METRIC_AVAILABILITY)).toEqual(all);
   });
 
   it('batches は連続する範囲で、batches と notes は手書きの判断だけを指す', () => {

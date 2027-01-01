@@ -95,13 +95,37 @@ export const motherChildHouseholdRatioIncludingCohabitants: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003038599"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003032309",
+        "cdTab": "6",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "0010"
+          ],
+          "numeratorCodes": [
+            "0350"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003032309"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2005,
       2010,
       2015,
       2020,

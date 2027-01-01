@@ -5,7 +5,7 @@ export const softwareIndustryAnnualSales: MetricConfig = {
   "key": "software-industry-annual-sales",
   "title": "ソフトウェア業の年間売上高",
   "description": "特定サービス産業実態調査で、ソフトウェア業を主な業務とする事業所の年間売上高（主な業務以外の売上も含む）の合計。",
-  "note": "対象はソフトウェア業を主な業務にしている事業所。ほかの業種の事業所が副業として行う分は含まない。事業所の所在地で集計した。",
+  "note": "対象はソフトウェア業を主な業務にしている事業所。ほかの業種の事業所が副業として行う分は含まない。事業所の所在地で集計した。2012年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "ict",
   "source": {
@@ -102,6 +102,20 @@ export const softwareIndustryAnnualSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003101638"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094837",
+        "cdTab": "813",
+        "cdCat01": "11570",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094837"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -114,6 +128,7 @@ export const softwareIndustryAnnualSales: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2012,
       2013,
       2014,
       2015,

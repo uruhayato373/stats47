@@ -38,16 +38,82 @@ export const productionForestryCooperativeThinningVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002065892"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002006719",
+        "cdCat02": "1009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002006719"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111315",
+        "cdCat02": "1009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111315"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001873204",
+        "cdCat02": "009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001873204"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001924473",
+        "cdCat02": "009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001924473"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2021,
-      2023
-    ]
+    "from": 2018,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

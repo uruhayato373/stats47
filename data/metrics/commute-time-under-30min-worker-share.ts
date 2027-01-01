@@ -33,9 +33,7 @@ export const commuteTimeUnder30minWorkerShare: MetricConfig = {
     "lastYear": 1990,
     "reason": "国勢調査で通勤・通学時間を調べた県別の表は、e-Stat のデータベースに1990年より後のものが無い"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 1990,
     "to": 1990

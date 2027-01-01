@@ -27,10 +27,27 @@ export const femaleFarmManagerShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926043"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072863",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1033"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-23",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072863"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

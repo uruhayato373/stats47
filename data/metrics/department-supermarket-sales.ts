@@ -67,13 +67,127 @@ export const departmentSupermarketSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003458039"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017,
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419359",
+        "cdCat01": "010",
+        "cdCat02": "520000",
+        "areaTables": "commercial-dynamics-2019",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419359"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた、県ごとに分かれた年報の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2015,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003199628",
+        "cdCat01": "010",
+        "cdCat02": "520000",
+        "areaTables": "commercial-dynamics-2016",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003199628"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた、県ごとに分かれた年報の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2012,
+        2013,
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139795",
+        "cdCat01": "010",
+        "cdCat02": "030010",
+        "areaTables": "commercial-dynamics-2014",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた、県ごとに分かれた年報の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003140794",
+        "cdCat01": "010",
+        "cdCat02": "000010",
+        "areaTables": "commercial-dynamics-2011",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003140794"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた、県ごとに分かれた年報の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008,
+        2009,
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003141415",
+        "cdCat01": "010",
+        "cdCat02": "000010",
+        "areaTables": "commercial-dynamics-2010",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003141415"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた、県ごとに分かれた年報の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003142414",
+        "cdCat01": "010",
+        "cdCat02": "000010",
+        "areaTables": "commercial-dynamics-2009",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003142414"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた、県ごとに分かれた年報の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2019,
+    "from": 2007,
     "to": 2024
   },
   "yearFormat": "calendar",

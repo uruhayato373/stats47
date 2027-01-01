@@ -26,8 +26,12 @@ export const cohabitingHouseholdMembers: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2018,
-    "to": 2018,
+    "years": [
+      2003,
+      2008,
+      2013,
+      2018
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

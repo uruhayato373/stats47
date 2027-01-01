@@ -15,8 +15,18 @@ export const currentSavingsBalanceMultiPersonHouseholds: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003121771",
+    "cdCat01": "07001",
+    "cdCat02": "00130",
+    "cdTab": "003",
+    "displayName": "全国家計構造調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003121771"
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [

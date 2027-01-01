@@ -14,6 +14,27 @@ export const employedPersons65plus: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003063756",
+        "cdCat01": "000",
+        "cdCat02": "565",
+        "cdCat03": "009",
+        "cdTab": "020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003063756"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "citySource": {
     "kind": "estat",
     "statsDataId": "0000020206",
@@ -26,8 +47,17 @@ export const employedPersons65plus: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2015,
-    "to": 2020,
+    "years": [
+      2000,
+      2005,
+      2010,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

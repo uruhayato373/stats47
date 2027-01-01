@@ -131,6 +131,160 @@ export const femaleWorkerIncomeUnder2mYenRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090150"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141864",
+        "cdCat02": "002",
+        "cdCat01": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "003",
+            "004"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141864"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000140621",
+        "cdCat01": "002",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "003",
+            "004"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000140621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141128",
+        "cdCat01": "002",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "003",
+            "004"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141128"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005005",
+        "cdCat03": "002",
+        "cdCat02": "000",
+        "cdTab": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "004",
+            "005"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "012",
+            "013",
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "020"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005005"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -138,6 +292,10 @@ export const femaleWorkerIncomeUnder2mYenRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1992,
+      1997,
+      2002,
+      2007,
       2012,
       2017,
       2022

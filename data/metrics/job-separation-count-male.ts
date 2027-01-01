@@ -17,18 +17,54 @@ export const jobSeparationCountMale: MetricConfig = {
     "displayName": "雇用動向調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003376376"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003377215",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "110",
+        "cdCat04": "100",
+        "cdTab": "170",
+        "displayName": "雇用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003377215"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003377215",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "110",
+        "cdCat04": "100",
+        "cdTab": "170",
+        "displayName": "雇用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003377215"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "employment-trends-survey",
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の県別の表が無い"
+    "lastYear": 2021,
+    "reason": "e-Stat のデータベースに2021年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
     "from": 2014,
-    "to": 2019
+    "to": 2021
   },
   "yearFormat": "calendar",
   "visualization": {

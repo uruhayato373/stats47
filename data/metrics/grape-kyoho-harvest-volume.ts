@@ -5,12 +5,13 @@ export const grapeKyohoHarvestVolume: MetricConfig = {
   "key": "grape-kyoho-harvest-volume",
   "title": "巨峰の収穫量",
   "description": "作物統計調査で調べた巨峰の収穫量。",
-  "note": "品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "140",
     "cdCat02": "0940",
     "displayName": "作物統計調査",
@@ -25,10 +26,7 @@ export const grapeKyohoHarvestVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

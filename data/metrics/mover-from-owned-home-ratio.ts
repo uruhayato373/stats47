@@ -4,8 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const moverFromOwnedHomeRatio: MetricConfig = {
   "key": "mover-from-owned-home-ratio",
   "title": "引っ越し世帯のうち持ち家から移った割合",
-  "description": "住宅・土地統計調査の2019年1月以降に今の住宅へ入居した主世帯のうち、直前に持ち家に住んでいた世帯の割合。",
-  "note": "標本調査の推計値。2023年は2019年以降、2018年は2014年以降に入居した世帯が対象。従前の住まいは家計を主に支える人のもの。",
+  "description": "住宅・土地統計調査で、調査の前の約5年間に今の住宅へ入居した主世帯のうち、直前に持ち家に住んでいた世帯の割合。",
+  "note": "標本調査の推計値。調査した年の約5年前の1月以降に入居した世帯が対象。従前の住まいは家計を主に支える人のもの。",
   "unit": "％",
   "category": "population",
   "source": {
@@ -52,6 +52,33 @@ export const moverFromOwnedHomeRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003355579"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105376",
+        "cdCat01": "00006",
+        "cdCat02": "00000",
+        "cdCat03": "00000",
+        "cdCat06": "00000",
+        "cdCat07": "00013",
+        "cdTab": "03",
+        "axisRatio": {
+          "axis": "cat04",
+          "denominatorCodes": [
+            "00000"
+          ],
+          "numeratorCodes": [
+            "00002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105376"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -59,6 +86,7 @@ export const moverFromOwnedHomeRatio: MetricConfig = {
   ],
   "years": {
     "years": [
+      2013,
       2018,
       2023
     ]

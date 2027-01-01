@@ -14,6 +14,21 @@ export const nationalMedicalExpenseTotal: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356095",
+        "cdCat01": "100",
+        "displayName": "国民医療費",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356095"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
@@ -33,7 +48,8 @@ export const nationalMedicalExpenseTotal: MetricConfig = {
       2020,
       2021,
       2022,
-    ],
+      2023
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

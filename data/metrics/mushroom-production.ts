@@ -36,6 +36,40 @@ export const mushroomProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003446942"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290639",
+        "cdCat01": "020",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874271",
+        "cdCat02": "018",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874271"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -44,8 +78,12 @@ export const mushroomProduction: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2021
+    "years": [
+      2017,
+      2019,
+      2020,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -50,13 +50,52 @@ export const agricultureForestryFisheryWorkerAverageAge: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003067221"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033205",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "007",
+        "cdCat04": "001",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033205"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000034172",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "007",
+        "cdCat04": "000",
+        "cdCat05": "001",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000034172"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2000,
+      2005,
       2010,
       2015,
       2020

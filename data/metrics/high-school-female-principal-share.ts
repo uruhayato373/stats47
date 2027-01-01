@@ -75,9 +75,7 @@ export const highSchoolFemalePrincipalShare: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2013
-      ],
+      "years": [2011, 2012, 2013],
       "source": {
         "kind": "estat",
         "statsDataId": "0003065684",
@@ -96,6 +94,106 @@ export const highSchoolFemalePrincipalShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003065684"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003018086",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "060"
+          ],
+          "denominatorCodes": [
+            "050",
+            "060"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003018086"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003020841",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "060"
+          ],
+          "denominatorCodes": [
+            "050",
+            "060"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003020841"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003060075",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000000015"
+          ],
+          "denominatorCodes": [
+            "0000000014",
+            "0000000015"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003060075"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003046579",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000000015"
+          ],
+          "denominatorCodes": [
+            "0000000014",
+            "0000000015"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003046579"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -106,8 +204,18 @@ export const highSchoolFemalePrincipalShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
-    "to": 2016
+    "years": [
+      2006,
+      2007,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -1,0 +1,813 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:ice-cream-price",
+      "kind": "municipality-ranking",
+      "key": "ice-cream-price",
+      "title": "アイスクリームの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/ice-cream-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ice-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "ice-manufacturing-employee-count",
+      "title": "製氷業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/ice-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ice-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "ice-manufacturing-establishment-count",
+      "title": "製氷業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/ice-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ih-cooking-heater-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "ih-cooking-heater-household-ownership-rate",
+      "title": "IHクッキングヒーターの普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/ih-cooking-heater-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ikebana-tea-school-establishments",
+      "kind": "municipality-ranking",
+      "key": "ikebana-tea-school-establishments",
+      "title": "生け花・茶道の教室の数の市区町村ランキング",
+      "href": "/municipalities/ranking/ikebana-tea-school-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ikebana-tea-school-workers",
+      "kind": "municipality-ranking",
+      "key": "ikebana-tea-school-workers",
+      "title": "生け花・茶道の教室で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/ikebana-tea-school-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:imported-beef-loin-100g-price",
+      "kind": "municipality-ranking",
+      "key": "imported-beef-loin-100g-price",
+      "title": "輸入牛ロース肉の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/imported-beef-loin-100g-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:imported-broccoli-1kg-price",
+      "kind": "municipality-ranking",
+      "key": "imported-broccoli-1kg-price",
+      "title": "輸入ブロッコリーの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/imported-broccoli-1kg-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:imported-chicken-thigh-price",
+      "kind": "municipality-ranking",
+      "key": "imported-chicken-thigh-price",
+      "title": "輸入鶏もも肉の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/imported-chicken-thigh-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:imported-shiitake-100g-price",
+      "kind": "municipality-ranking",
+      "key": "imported-shiitake-100g-price",
+      "title": "輸入生しいたけの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/imported-shiitake-100g-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:imported-tv-14-price",
+      "kind": "municipality-ranking",
+      "key": "imported-tv-14-price",
+      "title": "輸入品の14型テレビの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/imported-tv-14-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:induced-housing-standard-households",
+      "kind": "municipality-ranking",
+      "key": "induced-housing-standard-households",
+      "title": "誘導居住面積水準以上の主世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/induced-housing-standard-households",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:industrial-and-quasi-industrial-area",
+      "kind": "municipality-ranking",
+      "key": "industrial-and-quasi-industrial-area",
+      "title": "工業・準工業地域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-and-quasi-industrial-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:industrial-crop-growing-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-crop-growing-farm-entity-count",
+      "title": "工芸作物を作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-crop-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-crop-main-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-crop-main-farm-entity-count",
+      "title": "茶やさとうきびなどの工芸作物が稼ぎ頭の農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-crop-main-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-crop-planted-area-census",
+      "kind": "municipality-ranking",
+      "key": "industrial-crop-planted-area-census",
+      "title": "工芸作物の作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-crop-planted-area-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-crop-share-of-agricultural-output",
+      "kind": "municipality-ranking",
+      "key": "industrial-crop-share-of-agricultural-output",
+      "title": "農業産出額に占める工芸農作物の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-crop-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-district-area",
+      "kind": "municipality-ranking",
+      "key": "industrial-district-area",
+      "title": "工業地域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-district-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:industrial-electrical-equipment-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-electrical-equipment-manufacturing-employee-count",
+      "title": "電気溶接機・エンジン電装品などの製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-electrical-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-electrical-equipment-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-electrical-equipment-manufacturing-establishment-count",
+      "title": "電気溶接機・エンジン電装品などの製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-electrical-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-land-price",
+      "kind": "municipality-ranking",
+      "key": "industrial-land-price",
+      "title": "標準価格の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-land-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-leasing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-leasing-employee-count",
+      "title": "産業用機械のリース・レンタル業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-leasing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-leasing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-leasing-establishment-count",
+      "title": "産業用機械のリース・レンタル業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-leasing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-wholesale-establishments",
+      "title": "産業機械の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-wholesale-sales",
+      "title": "産業機械の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-wholesale-workers",
+      "title": "産業機械の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-plastic-product-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-plastic-product-manufacturing-employee-count",
+      "title": "工業用プラスチック製品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-plastic-product-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-plastic-product-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-plastic-product-manufacturing-establishment-count",
+      "title": "工業用プラスチック製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-plastic-product-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-vehicle-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-vehicle-manufacturing-employee-count",
+      "title": "フォークリフトなど産業用運搬車両の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-vehicle-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-waste-disposal-employee-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-waste-disposal-employee-count",
+      "title": "産業廃棄物処理業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-waste-disposal-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-waste-disposal-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-waste-disposal-establishment-count",
+      "title": "産業廃棄物処理業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-waste-disposal-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:infant-deaths",
+      "kind": "municipality-ranking",
+      "key": "infant-deaths",
+      "title": "乳児死亡数の市区町村ランキング",
+      "href": "/municipalities/ranking/infant-deaths",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inflow-population-from-other-prefectures",
+      "kind": "municipality-ranking",
+      "key": "inflow-population-from-other-prefectures",
+      "title": "流入人口（他県に常住）の市区町村ランキング",
+      "href": "/municipalities/ranking/inflow-population-from-other-prefectures",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:inflow-population-within-prefecture",
+      "kind": "municipality-ranking",
+      "key": "inflow-population-within-prefecture",
+      "title": "流入人口（県内他市区町村に常住）の市区町村ランキング",
+      "href": "/municipalities/ranking/inflow-population-within-prefecture",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:information-communication-private-net-value-added",
+      "kind": "municipality-ranking",
+      "key": "information-communication-private-net-value-added",
+      "title": "業種別の純付加価値額（民営・情報通信業）の市区町村ランキング",
+      "href": "/municipalities/ranking/information-communication-private-net-value-added",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:information-communication-private-sales",
+      "kind": "municipality-ranking",
+      "key": "information-communication-private-sales",
+      "title": "売上金額（民営・情報通信業）の市区町村ランキング",
+      "href": "/municipalities/ranking/information-communication-private-sales",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:information-communications-employed-ratio",
+      "kind": "municipality-ranking",
+      "key": "information-communications-employed-ratio",
+      "title": "情報通信業で働く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/information-communications-employed-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:information-private-employees",
+      "kind": "municipality-ranking",
+      "key": "information-private-employees",
+      "title": "情報通信業従業者数（民営）の市区町村ランキング",
+      "href": "/municipalities/ranking/information-private-employees",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:information-private-establishments",
+      "kind": "municipality-ranking",
+      "key": "information-private-establishments",
+      "title": "情報通信業事業所数（民営）の市区町村ランキング",
+      "href": "/municipalities/ranking/information-private-establishments",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:information-service-employee-count",
+      "kind": "municipality-ranking",
+      "key": "information-service-employee-count",
+      "title": "情報サービス業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/information-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:information-service-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "information-service-establishment-count",
+      "title": "情報サービス業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/information-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inland-aquaculture-employee-count",
+      "kind": "municipality-ranking",
+      "key": "inland-aquaculture-employee-count",
+      "title": "川・湖・池の養殖業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/inland-aquaculture-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inland-aquaculture-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "inland-aquaculture-establishment-count",
+      "title": "川・湖・池の養殖業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/inland-aquaculture-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inland-water-transport-employee-count",
+      "kind": "municipality-ranking",
+      "key": "inland-water-transport-employee-count",
+      "title": "港の中・川・湖の水運業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/inland-water-transport-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inland-water-transport-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "inland-water-transport-establishment-count",
+      "title": "港の中・川・湖の水運業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/inland-water-transport-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inorganic-chemical-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "inorganic-chemical-manufacturing-employee-count",
+      "title": "無機化学工業製品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/inorganic-chemical-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inorganic-chemical-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "inorganic-chemical-manufacturing-establishment-count",
+      "title": "無機化学工業製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/inorganic-chemical-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inspection-service-employee-count",
+      "kind": "municipality-ranking",
+      "key": "inspection-service-employee-count",
+      "title": "商品・非破壊検査業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/inspection-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:inspection-service-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "inspection-service-establishment-count",
+      "title": "商品・非破壊検査業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/inspection-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:instant-coffee-special-sale-price",
+      "kind": "municipality-ranking",
+      "key": "instant-coffee-special-sale-price",
+      "title": "インスタントコーヒーの特売価格の市区町村ランキング",
+      "href": "/municipalities/ranking/instant-coffee-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:instant-noodles-price",
+      "kind": "municipality-ranking",
+      "key": "instant-noodles-price",
+      "title": "即席めんの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/instant-noodles-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:instant-noodles-special-sale-price",
+      "kind": "municipality-ranking",
+      "key": "instant-noodles-special-sale-price",
+      "title": "即席めんの特売価格の市区町村ランキング",
+      "href": "/municipalities/ranking/instant-noodles-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:institutional-catering-employee-count",
+      "kind": "municipality-ranking",
+      "key": "institutional-catering-employee-count",
+      "title": "学校・病院・会社などの給食業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/institutional-catering-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:institutional-catering-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "institutional-catering-establishment-count",
+      "title": "学校・病院・会社などの給食業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/institutional-catering-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:institutional-household-members",
+      "kind": "municipality-ranking",
+      "key": "institutional-household-members",
+      "title": "施設等の世帯人員数の市区町村ランキング",
+      "href": "/municipalities/ranking/institutional-household-members",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:institutional-households",
+      "kind": "municipality-ranking",
+      "key": "institutional-households",
+      "title": "施設等の世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/institutional-households",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:insurance-agency-employee-count",
+      "kind": "municipality-ranking",
+      "key": "insurance-agency-employee-count",
+      "title": "保険代理業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-agency-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-agency-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "insurance-agency-establishment-count",
+      "title": "保険代理業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-agency-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-employee-count",
+      "kind": "municipality-ranking",
+      "key": "insurance-employee-count",
+      "title": "保険業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "insurance-establishment-count",
+      "title": "保険業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-premiums-worker-households",
+      "kind": "municipality-ranking",
+      "key": "insurance-premiums-worker-households",
+      "title": "保険料の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-premiums-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-proceeds-worker-households",
+      "kind": "municipality-ranking",
+      "key": "insurance-proceeds-worker-households",
+      "title": "保険金の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-proceeds-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-service-employee-count",
+      "kind": "municipality-ranking",
+      "key": "insurance-service-employee-count",
+      "title": "保険料率の算出や損害査定などの保険サービス業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:insurance-service-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "insurance-service-establishment-count",
+      "title": "保険料率の算出や損害査定などの保険サービス業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/insurance-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:integrated-childcare-center-employee-count",
+      "kind": "municipality-ranking",
+      "key": "integrated-childcare-center-employee-count",
+      "title": "幼保連携型認定こども園（公立を除く）で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-childcare-center-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:integrated-ece-center-enrolled-children",
+      "kind": "municipality-ranking",
+      "key": "integrated-ece-center-enrolled-children",
+      "title": "認定こども園在所児数（幼保連携型）の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-ece-center-enrolled-children",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:integrated-kindergarten-enrollment",
+      "kind": "municipality-ranking",
+      "key": "integrated-kindergarten-enrollment",
+      "title": "幼保連携型認定こども園在園者数の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-kindergarten-enrollment",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:integrated-school-affairs-system-rate-all",
+      "kind": "municipality-ranking",
+      "key": "integrated-school-affairs-system-rate-all",
+      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-school-affairs-system-rate-all",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:integrated-school-affairs-system-rate-elementary",
+      "kind": "municipality-ranking",
+      "key": "integrated-school-affairs-system-rate-elementary",
+      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-school-affairs-system-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:integrated-school-affairs-system-rate-high-school",
+      "kind": "municipality-ranking",
+      "key": "integrated-school-affairs-system-rate-high-school",
+      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-school-affairs-system-rate-high-school",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:integrated-school-affairs-system-rate-junior-high",
+      "kind": "municipality-ranking",
+      "key": "integrated-school-affairs-system-rate-junior-high",
+      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-school-affairs-system-rate-junior-high",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:integrated-school-affairs-system-rate-special-needs",
+      "kind": "municipality-ranking",
+      "key": "integrated-school-affairs-system-rate-special-needs",
+      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "href": "/municipalities/ranking/integrated-school-affairs-system-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:intellectual-disability-support-facility-capacity",
+      "kind": "municipality-ranking",
+      "key": "intellectual-disability-support-facility-capacity",
+      "title": "知的障害者援護施設定員数の市区町村ランキング",
+      "href": "/municipalities/ranking/intellectual-disability-support-facility-capacity",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:intellectual-disability-support-facility-residents",
+      "kind": "municipality-ranking",
+      "key": "intellectual-disability-support-facility-residents",
+      "title": "知的障害者援護施設在所者数の市区町村ランキング",
+      "href": "/municipalities/ranking/intellectual-disability-support-facility-residents",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:intellectually-disabled-support-facility-count",
+      "kind": "municipality-ranking",
+      "key": "intellectually-disabled-support-facility-count",
+      "title": "知的障害者援護施設数の市区町村ランキング",
+      "href": "/municipalities/ranking/intellectually-disabled-support-facility-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-classroom-rate-all",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-classroom-rate-all",
+      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-all",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-classroom-rate-elementary",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-classroom-rate-elementary",
+      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-classroom-rate-high-school",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-classroom-rate-high-school",
+      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-high-school",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-classroom-rate-junior-high",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-classroom-rate-junior-high",
+      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-junior-high",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-classroom-rate-special-needs",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-classroom-rate-special-needs",
+      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-all",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-all",
+      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-all",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-elementary",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-elementary",
+      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-high-school",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-high-school",
+      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-high-school",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-junior-high",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-junior-high",
+      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-junior-high",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-special-needs",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-special-needs",
+      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboards-per-school-all",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboards-per-school-all",
+      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboards-per-school-all",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboards-per-school-elementary",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboards-per-school-elementary",
+      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboards-per-school-elementary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboards-per-school-high-school",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboards-per-school-high-school",
+      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboards-per-school-high-school",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboards-per-school-junior-high",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboards-per-school-junior-high",
+      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboards-per-school-junior-high",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interactive-whiteboards-per-school-special-needs",
+      "kind": "municipality-ranking",
+      "key": "interactive-whiteboards-per-school-special-needs",
+      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "href": "/municipalities/ranking/interactive-whiteboards-per-school-special-needs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interest-tax-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "interest-tax-grant-municipal",
+      "title": "利子割交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/interest-tax-grant-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:internet-service-employee-count",
+      "kind": "municipality-ranking",
+      "key": "internet-service-employee-count",
+      "title": "サイト運営などのネットサービス業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/internet-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:internet-service-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "internet-service-establishment-count",
+      "title": "サイト運営などのネットサービス業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/internet-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:intracerebral-hemorrhage-death-count",
+      "kind": "municipality-ranking",
+      "key": "intracerebral-hemorrhage-death-count",
+      "title": "脳内出血による死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/intracerebral-hemorrhage-death-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:investment-expenditure-municipal",
+      "kind": "municipality-ranking",
+      "key": "investment-expenditure-municipal",
+      "title": "投資的経費の市区町村ランキング",
+      "href": "/municipalities/ranking/investment-expenditure-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:investments-and-capital-municipal",
+      "kind": "municipality-ranking",
+      "key": "investments-and-capital-municipal",
+      "title": "投資及び出資金の市区町村ランキング",
+      "href": "/municipalities/ranking/investments-and-capital-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:iron-casting-forging-employee-count",
+      "kind": "municipality-ranking",
+      "key": "iron-casting-forging-employee-count",
+      "title": "鉄の鋳物・鍛造品などの製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/iron-casting-forging-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:iron-casting-forging-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "iron-casting-forging-establishment-count",
+      "title": "鉄の鋳物・鍛造品などの製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/iron-casting-forging-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:italian-necktie-price",
+      "kind": "municipality-ranking",
+      "key": "italian-necktie-price",
+      "title": "イタリア製ネクタイの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/italian-necktie-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:izakaya-establishments",
+      "kind": "municipality-ranking",
+      "key": "izakaya-establishments",
+      "title": "居酒屋・ビヤホールの数の市区町村ランキング",
+      "href": "/municipalities/ranking/izakaya-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:izakaya-workers",
+      "kind": "municipality-ranking",
+      "key": "izakaya-workers",
+      "title": "居酒屋・ビヤホールで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/izakaya-workers",
+      "published": false
+    }
+  ]
+}

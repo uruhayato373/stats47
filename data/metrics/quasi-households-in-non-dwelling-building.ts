@@ -14,8 +14,17 @@ export const quasiHouseholdsInNonDwellingBuilding: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003356479",
+    "cdCat01": "2",
+    "cdTab": "12-2018",
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003356479"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",

@@ -87,6 +87,7 @@ describe('entrypoint checker', () => {
       ['prefRegex', 'new RegExp', 'const re = new RegExp("^\\\\d{2}000$");'],
       ['prefRegex', 'endsWith', 'const isPref = areaCode.endsWith("000");'],
       ['nationalLiteral', 'string', 'const national = "00000";'],
+      ['nationalLiteral', 'cdArea without areaAxis', 'const source = { "cdArea": "00000" };'],
       ['nationalLiteral', 'compare', "if (row.areaCode === '00000') skip();"],
       ['pref2Compare', 'equality', 'if (prefCode === "13") return 1;'],
       ['pref2Compare', 'startsWith', 'const okinawa = areaCode.startsWith("47");'],
@@ -110,6 +111,7 @@ describe('entrypoint checker', () => {
   describe('does not fire on the canonical way or on look-alikes', () => {
     const clean: Array<[string, string]> = [
       ['e-Stat classification codes', 'const source = { "cdCat01": "00000", axisRatio: { numeratorCodes: ["00000"] } };'],
+      ['cdArea of a table whose prefectures are on another axis', 'const source = { "cdArea": "00000", "areaAxis": { axis: "cat01" } };'],
       ['calls the canonical helpers', 'import { to2DigitPrefCode, isPrefectureAreaCode, NATIONAL_AREA_CODE, PREFECTURE_COUNT } from "@stats47/area/area-code";\nconst pref = to2DigitPrefCode(areaCode);\nif (isPrefectureAreaCode(code) && code !== NATIONAL_AREA_CODE && rows.length === PREFECTURE_COUNT) keep();'],
       ['mesh code slice', 'const prefix = meshCode.slice(0, 2);'],
       ['mesh code padStart', 'const meshCode = String(row).padStart(5, "0");'],

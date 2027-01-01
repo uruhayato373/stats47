@@ -15,6 +15,20 @@ export const pollutionComplaintsCausedByKaraokeCount: MetricConfig = {
     "displayName": "公害苦情調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003293290"
   },
+  "supplementalSources": [
+    {
+      "years": [1999, 2000, 2001, 2002, 2003],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003293013",
+        "cdTab": "160",
+        "cdCat01": "100",
+        "displayName": "公害苦情調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003293013"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "pollution-complaint-survey",
   "seriesEnd": {
@@ -25,7 +39,7 @@ export const pollutionComplaintsCausedByKaraokeCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
+    "from": 1999,
     "to": 2016
   },
   "yearFormat": "fiscal",

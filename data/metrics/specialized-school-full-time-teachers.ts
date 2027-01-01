@@ -67,6 +67,110 @@ export const specializedSchoolFullTimeTeachers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003078039"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003011841",
+        "cdCat01": "0000000010",
+        "cdCat02": "00000",
+        "cdCat03": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003011841"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003022610",
+        "cdCat02": "010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003022610"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023606",
+        "cdCat02": "010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023606"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066098",
+        "cdTab": "0000000190",
+        "cdCat03": "0000000010",
+        "cdCat04": "00000",
+        "cdCat05": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066098"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003059607",
+        "cdCat03": "0000000010",
+        "cdCat04": "00000",
+        "cdCat05": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003059607"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003047238",
+        "cdCat03": "0000000010",
+        "cdCat04": "00000",
+        "cdCat05": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003047238"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105493",
+        "cdTab": "0000000130",
+        "cdCat01": "00000100",
+        "cdCat03": "0000000010",
+        "cdCat04": "00000",
+        "cdCat05": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105493"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -77,12 +181,8 @@ export const specializedSchoolFullTimeTeachers: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2011,
-      2013,
-      2015,
-      2016
-    ]
+    "from": 2006,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

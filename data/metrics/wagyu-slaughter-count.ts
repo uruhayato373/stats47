@@ -27,7 +27,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0002066123",
-        "cdCat02": "1002",
+        "cdCat02": "1004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -44,7 +44,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001995481",
-        "cdCat02": "1002",
+        "cdCat02": "1004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -61,7 +61,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001899313",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -78,7 +78,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001875397",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -95,7 +95,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001874750",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -112,7 +112,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003275292",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -129,7 +129,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003215900",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -155,6 +155,53 @@ export const wagyuSlaughterCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002111088"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001882460",
+        "cdCat02": "004",
+        "areaTables": "livestock-slaughter",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001882460"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "denominator": "none",
@@ -163,7 +210,7 @@ export const wagyuSlaughterCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2016,
+    "from": 1985,
     "to": 2024
   },
   "yearFormat": "calendar",

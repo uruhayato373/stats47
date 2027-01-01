@@ -5,7 +5,7 @@ export const cyclamenPottedShipment: MetricConfig = {
   "key": "cyclamen-potted-shipment",
   "title": "鉢植えのシクラメンの出荷量",
   "description": "作物統計調査の花きの調査で調べた鉢植えのシクラメンの出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千鉢",
   "category": "agriculture",
   "source": {
@@ -20,9 +20,7 @@ export const cyclamenPottedShipment: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
-      "years": [
-        2007
-      ],
+      "years": [2007, 2008],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313727",
@@ -31,14 +29,12 @@ export const cyclamenPottedShipment: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313727"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2002,
-        2003,
-        2004
-      ],
+      "years": [2002, 2003, 2004, 2005, 2006],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313732",
@@ -47,7 +43,26 @@ export const cyclamenPottedShipment: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313732"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896230",
+        "cdCat02": "001",
+        "cdCat03": "003",
+        "cdCat04": "003",
+        "areaTables": "potted-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896230"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -57,15 +72,7 @@ export const cyclamenPottedShipment: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2002,
-      2003,
-      2004,
-      2007,
-      2019
-    ]
-  },
+  "years": {"years": [1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

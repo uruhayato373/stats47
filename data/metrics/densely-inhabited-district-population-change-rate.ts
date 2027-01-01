@@ -16,20 +16,76 @@ export const denselyInhabitedDistrictPopulationChangeRate: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004065883"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004031804",
+        "cdCat01": "0000A",
+        "cdTab": "2020_35",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004031804"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003445101",
+        "cdCat01": "0000A",
+        "cdTab": "2020_35",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445101"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003148500",
+        "cdTab": "108",
+        "cdCat01": "00711",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003148500"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture",
+        "city"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "census",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
-    "from": 2025,
-    "to": 2025
+    "years": [
+      2015,
+      2020,
+      2025
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
-    "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorScheme": "interpolateRdBu",
+    "colorSchemeType": "diverging",
+    "divergingMidpoint": "zero",
   },
   "display": {
     "conversionFactor": 1,

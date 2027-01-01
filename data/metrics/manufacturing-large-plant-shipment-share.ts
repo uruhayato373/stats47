@@ -6,7 +6,7 @@ export const manufacturingLargePlantShipmentShare: MetricConfig = {
   "title": "大規模工場が占める出荷額の割合",
   "subtitle": "従業者300人以上",
   "description": "製造業の出荷額のうち、従業者300人以上の事業所が出荷した分の割合。",
-  "note": "工業統計調査で、従業者4人以上の事業所が対象。",
+  "note": "従業者4人以上の事業所が対象。2016年からの金額は、前の年の1年間の値。",
   "unit": "％",
   "category": "miningindustry",
   "source": {
@@ -251,6 +251,28 @@ export const manufacturingLargePlantShipmentShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003013992"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003412798",
+        "cdTab": "9700",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "160"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003412798"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -265,6 +287,7 @@ export const manufacturingLargePlantShipmentShare: MetricConfig = {
       2012,
       2013,
       2014,
+      2016,
       2017,
       2018,
       2019,

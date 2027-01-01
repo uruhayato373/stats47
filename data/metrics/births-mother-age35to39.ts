@@ -18,6 +18,15 @@ export const birthsMotherAge35to39: MetricConfig = {
     url: 'https://www.e-stat.go.jp/dbview?sid=0003411631',
     cdCat01: '00260',
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003412062",
+    "cdCat01": "00260",
+    "cdCat02": "00100",
+    "cdTab": "10040",
+    "displayName": "人口動態統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003412062"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -32,7 +41,10 @@ export const birthsMotherAge35to39: MetricConfig = {
         "displayName": "人口動態統計",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003402674"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -47,7 +59,10 @@ export const birthsMotherAge35to39: MetricConfig = {
         "displayName": "人口動態統計",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003402683"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -62,7 +77,10 @@ export const birthsMotherAge35to39: MetricConfig = {
         "displayName": "人口動態統計",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003402691"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -77,10 +95,16 @@ export const birthsMotherAge35to39: MetricConfig = {
         "displayName": "人口動態統計",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003402699"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  entities: ['prefecture'],
+  entities: [
+    "prefecture",
+    "city"
+  ],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
@@ -92,6 +116,7 @@ export const birthsMotherAge35to39: MetricConfig = {
       2000,
       2005,
       2010,
+      2014,
       2015,
       2016,
       2017,

@@ -220,6 +220,38 @@ export const snapBeanWholesaleMarketShipmentVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003322181"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004044441",
+        "cdCat02": "1001",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "1001",
+            "1002",
+            "1004",
+            "1006",
+            "1007",
+            "1008",
+            "1009",
+            "1010",
+            "1011"
+          ]
+        },
+        "timeScope": "annual",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "青果物卸売市場調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004044441"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -233,7 +265,8 @@ export const snapBeanWholesaleMarketShipmentVolume: MetricConfig = {
       2020,
       2021,
       2022,
-      2023
+      2023,
+      2024
     ]
   },
   "yearFormat": "calendar",

@@ -21,7 +21,7 @@ export const handballThrowJuniorHigh2Male: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2008,
+    "from": 2005,
     "to": 2024
   },
   "yearFormat": "fiscal",

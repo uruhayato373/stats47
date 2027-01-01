@@ -161,25 +161,173 @@ export const roundwoodChipProductionVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003093721"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003121997",
+        "cdCat01": "004",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003121997"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2002, 2003],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdTab": "130",
+        "cdCat01": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234623",
+        "cdTab": "130",
+        "cdCat01": "100",
+        "cdCat02": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234623"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003159348",
+        "cdCat01": "004",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003159348"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002066021",
+        "cdCat02": "1028",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002066021"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119481",
+        "cdCat02": "1028",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119481"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004041999",
+        "cdCat02": "1028",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004041999"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234706",
+        "cdCat01": "130",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234706"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020
-    ]
+    "from": 1963,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

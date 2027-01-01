@@ -11,6 +11,7 @@ export const lpgStorageTankCapacity: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003169800",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "030",
     "cdCat01": "100",
     "cdCat02": "100",

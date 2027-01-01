@@ -55,6 +55,40 @@ export const cinemaSalesPerWorker: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003184591"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003114417",
+        "cdCat01": "0013005",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003114417"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003132805",
+        "cdCat01": "0013005",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003132805"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -66,6 +100,8 @@ export const cinemaSalesPerWorker: MetricConfig = {
   ],
   "years": {
     "years": [
+      2013,
+      2014,
       2015,
       2017,
       2018

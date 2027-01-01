@@ -25,9 +25,7 @@ export const paddyFieldSurfaceShare: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "crop-statistics",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2011,
     "to": 2020

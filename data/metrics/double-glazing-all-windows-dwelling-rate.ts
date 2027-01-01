@@ -85,6 +85,61 @@ export const doubleGlazingAllWindowsDwellingRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003100886"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083455",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "005"
+          ],
+          "denominatorCodes": [
+            "005",
+            "006",
+            "007"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083455"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009887",
+        "cdCat04": "00",
+        "cdCat03": "00",
+        "cdCat01": "00",
+        "cdCat02": "00",
+        "cdTab": "01",
+        "axisRatio": {
+          "axis": "cat05",
+          "denominatorCodes": [
+            "05",
+            "06",
+            "07"
+          ],
+          "numeratorCodes": [
+            "05"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009887"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -92,6 +147,8 @@ export const doubleGlazingAllWindowsDwellingRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2008,
       2013,
       2018,
       2023

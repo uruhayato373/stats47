@@ -216,28 +216,308 @@ export const sawmillDomesticOnlyPlantShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003093723"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001705266",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "005"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001705266"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001935390",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "005"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001935390"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017620",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1005"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017620"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002066025",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1005"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002066025"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119488",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1005"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119488"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004042003",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1005"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004042003"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234629",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdTab": "140",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234629"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234629",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdTab": "140",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234629"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234629",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdTab": "140",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234629"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234629",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdTab": "140",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234629"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234629",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdTab": "140",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234629"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234629",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdTab": "140",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234629"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2018
-    ]
+    "from": 2002,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

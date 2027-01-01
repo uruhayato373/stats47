@@ -20,7 +20,7 @@ export const tuitionWaiverGrantPrefecture: MetricConfig = {
   "denominator": "none",
   "surveyId": "local-finance",
   "seriesEnd": {
-    "lastYear": 2013,
+    "lastYear": 2015,
     "reason": "2014年度の入学生から高等学校等就学支援金の制度に変わった"
   },
   "entities": [
@@ -28,7 +28,7 @@ export const tuitionWaiverGrantPrefecture: MetricConfig = {
   ],
   "years": {
     "from": 2010,
-    "to": 2013
+    "to": 2015
   },
   "yearFormat": "fiscal",
   "visualization": {

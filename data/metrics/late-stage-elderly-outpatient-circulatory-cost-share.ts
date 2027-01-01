@@ -31,17 +31,8 @@ export const lateStageElderlyOutpatientCirculatoryCostShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2014,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
+    "from": 2014,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

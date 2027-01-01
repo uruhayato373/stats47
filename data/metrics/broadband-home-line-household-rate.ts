@@ -26,7 +26,7 @@ export const broadbandHomeLineHouseholdRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
+    "from": 2010,
     "to": 2016
   },
   "yearFormat": "calendar",

@@ -159,6 +159,122 @@ export const marineAquacultureHarvestShellfish: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003132196"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216660",
+        "cdCat01": "015",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216660"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094108",
+        "cdCat01": "014",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094108"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094552",
+        "cdCat01": "015",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094552"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003133395",
+        "cdCat01": "015",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003133395"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013100",
+        "cdCat01": "13",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013100"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003049155",
+        "cdCat01": "014",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003049155"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061312",
+        "cdCat01": "014",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061312"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -166,9 +282,16 @@ export const marineAquacultureHarvestShellfish: MetricConfig = {
   ],
   "years": {
     "years": [
+      2006,
       2007,
+      2008,
+      2009,
       2010,
+      2011,
+      2012,
+      2013,
       2014,
+      2016,
       2017,
       2018,
       2019,

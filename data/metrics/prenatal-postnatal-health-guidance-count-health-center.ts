@@ -20,7 +20,7 @@ export const prenatalPostnatalHealthGuidanceCountHealthCenter: MetricConfig = {
   ],
   "years": {
     "from": 2005,
-    "to": 2019
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

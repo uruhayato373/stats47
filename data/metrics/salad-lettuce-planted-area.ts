@@ -44,12 +44,27 @@ export const saladLettucePlantedArea: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216512",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216512"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2013,
-    "reason": "e-Stat のデータベースに2013年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
@@ -59,7 +74,8 @@ export const saladLettucePlantedArea: MetricConfig = {
       2003,
       2004,
       2010,
-      2013
+      2013,
+      2016
     ]
   },
   "yearFormat": "calendar",

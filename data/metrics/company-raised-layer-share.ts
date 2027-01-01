@@ -106,22 +106,7 @@ export const companyRaisedLayerShare: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2003,
-      2006,
-      2007,
-      2008,
-      2009,
-      2011,
-      2012,
-      2013,
-      2014,
-      2016,
-      2017,
-      2018
-    ]
-  },
+  "years": {"years": [2003, 2006, 2007, 2008, 2009, 2011, 2012, 2013, 2014, 2016, 2017, 2018]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

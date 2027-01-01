@@ -96,13 +96,7 @@ export const newInpatientAmbulanceRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2017,
-      2020,
-      2023
-    ]
-  },
+  "years": {"years": [2017, 2020, 2023]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

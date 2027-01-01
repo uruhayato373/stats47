@@ -57,9 +57,7 @@ export const thinnedWoodFuelChipUse: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2016
-      ],
+      "years": [2015, 2016],
       "source": {
         "kind": "estat",
         "statsDataId": "0003223349",
@@ -89,6 +87,7 @@ export const thinnedWoodFuelChipUse: MetricConfig = {
   ],
   "years": {
     "years": [
+      2015,
       2016,
       2017,
       2018,

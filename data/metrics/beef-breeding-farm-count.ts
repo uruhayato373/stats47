@@ -55,15 +55,147 @@ export const beefBreedingFarmCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002115655"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017724",
+        "cdCat02": "1061",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218321",
+        "cdCat01": "002",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218321"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238222",
+        "cdTab": "120",
+        "cdCat01": "110",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238222"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2017],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218076",
+        "cdCat01": "002",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218076"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2018],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003274416",
+        "cdCat01": "002",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003274416"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2019],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001871755",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001871755"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2020],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001873221",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001873221"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2021],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001923901",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001923901"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2023,
-    "to": 2025
-  },
+  "years": {"years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

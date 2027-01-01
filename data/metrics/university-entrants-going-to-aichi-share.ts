@@ -134,6 +134,86 @@ export const universityEntrantsGoingToAichiShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003048319"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023902",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "area",
+          "numeratorCodes": [
+            "23000"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023902"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003073924",
+        "cdCat01": "00000",
+        "cdTab": "0000000420",
+        "axisRatio": {
+          "axis": "area",
+          "numeratorCodes": [
+            "23000"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003073924"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003022964",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "area",
+          "numeratorCodes": [
+            "23000"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003022964"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -146,6 +226,10 @@ export const universityEntrantsGoingToAichiShare: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2009,
+      2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

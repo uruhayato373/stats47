@@ -19,6 +19,14 @@ export const autumnWinterNapaCabbagePlantedArea: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0002116334"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002017433",
+    "cdCat02": "1037",
+    "areaTables": "vegetables-municipal-2021",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002017433"
+  },
   "denominator": "none",
   "surveyId": "crop-statistics",
   "supplementalSources": [
@@ -100,6 +108,10 @@ export const autumnWinterNapaCabbagePlantedArea: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -127,24 +139,188 @@ export const autumnWinterNapaCabbagePlantedArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003011948"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001931363",
+        "cdTab": "01",
+        "cdCat01": "120",
+        "areaTables": "vegetables-leafy-municipal-2020",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001931363"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003425092",
+        "cdTab": "01",
+        "cdCat01": "120",
+        "areaTables": "vegetables-leafy-municipal-2019",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003425092"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001803779",
+        "cdCat01": "001",
+        "cdCat02": "003",
+        "areaTables": "vegetables-leafy-municipal-2018",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001803779"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003289102",
+        "cdCat01": "001",
+        "cdCat02": "003",
+        "areaTables": "vegetables-leafy-municipal-2017",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003289102"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003093001",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003093001"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003103543",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003103543"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003127360",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003127360"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003171508",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003171508"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216495",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216495"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003423835",
+        "cdCat01": "001",
+        "cdCat02": "0320",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003423835"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "years": [
-      2003,
-      2004,
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2022
-    ]
+    "from": 2003,
+    "to": 2022
   },
   "yearFormat": "calendar",
   "visualization": {

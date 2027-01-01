@@ -35,7 +35,7 @@ export const sevenOrMorePersonHouseholdRatio: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003445262",
+        "statsDataId": "0003445278",
         "axisRatio": {
           "axis": "cat01",
           "numeratorCodes": [
@@ -49,7 +49,7 @@ export const sevenOrMorePersonHouseholdRatio: MetricConfig = {
           ]
         },
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003445262"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445278"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
@@ -78,13 +78,44 @@ export const sevenOrMorePersonHouseholdRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003411719"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1995,
+        2000,
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003408192",
+        "cdTab": "6",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "170",
+            "180",
+            "190",
+            "200"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003408192"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1995,
+      2000,
+      2005,
       2010,
       2015,
       2020,

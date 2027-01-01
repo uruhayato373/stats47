@@ -4,8 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const moverIntoOwnedHomeRatio: MetricConfig = {
   "key": "mover-into-owned-home-ratio",
   "title": "引っ越し世帯のうち持ち家に入った割合",
-  "description": "住宅・土地統計調査の2019年1月以降に今の住宅へ入居した主世帯のうち、今の住まいが持ち家の世帯の割合。",
-  "note": "標本調査の推計値。2023年は2019年以降、2018年は2014年以降に入居した世帯が対象。",
+  "description": "住宅・土地統計調査で、調査の前の約5年間に今の住宅へ入居した主世帯のうち、今の住まいが持ち家の世帯の割合。",
+  "note": "標本調査の推計値。調査した年の約5年前の1月以降に入居した世帯が対象。",
   "unit": "％",
   "category": "construction",
   "source": {
@@ -52,6 +52,128 @@ export const moverIntoOwnedHomeRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003355579"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080767",
+        "cdCat03": "000",
+        "cdCat04": "001",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080767"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105376",
+        "cdCat01": "00006",
+        "cdCat03": "00000",
+        "cdCat04": "00000",
+        "cdCat06": "00000",
+        "cdCat07": "00013",
+        "cdTab": "03",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "00000"
+          ],
+          "numeratorCodes": [
+            "00002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105376"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009929",
+        "cdCat02": "00",
+        "cdCat04": "00",
+        "cdCat06": "00",
+        "cdTab": "13",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "00"
+          ],
+          "numeratorCodes": [
+            "02"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009929"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083921",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083921"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081804",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081804"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -59,6 +181,11 @@ export const moverIntoOwnedHomeRatio: MetricConfig = {
   ],
   "years": {
     "years": [
+      1993,
+      1998,
+      2003,
+      2008,
+      2013,
       2018,
       2023
     ]

@@ -16,6 +16,15 @@ export const monthlyRentElderlySingleHousehold: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004021496"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004021526",
+    "cdCat01": "02",
+    "cdCat02": "2",
+    "cdTab": "41-2023",
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004021526"
+  },
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "supplementalSources": [
@@ -31,7 +40,10 @@ export const monthlyRentElderlySingleHousehold: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003356465"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -47,11 +59,33 @@ export const monthlyRentElderlySingleHousehold: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003104020"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356466",
+        "cdCat01": "02",
+        "cdCat02": "2",
+        "cdTab": "95-2018",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356466"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

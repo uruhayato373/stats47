@@ -5,6 +5,7 @@ export const umePicklingUseVolume: MetricConfig = {
   "key": "ume-pickling-use-volume",
   "title": "梅干し用の梅の量",
   "description": "収穫した梅のうち、梅干しや梅漬けの加工に向けた量。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -19,16 +20,13 @@ export const umePicklingUseVolume: MetricConfig = {
   "denominator": "none",
   "surveyId": "special-fruit-production-survey",
   "seriesEnd": {
-    "lastYear": 2006,
-    "reason": "e-Stat のデータベースの2007年より後の年は、値が0でない県が25に満たず、都道府県の順位にできない"
+    "lastYear": 2017,
+    "reason": "e-Stat のデータベースに2017年より後の、この項目の県別の値がある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2006
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2015, 2016, 2017]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

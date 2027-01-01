@@ -79,35 +79,12 @@ export const gingerPlantedArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003067632"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
-    },
-    {
-      "years": [
-        2004
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0003316718",
-        "cdCat01": "290",
-        "cdCat02": "1100",
-        "displayName": "作物統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2004,
-      2010,
-      2013,
-      2016,
-      2019,
-      2022
-    ]
-  },
+  "years": {"years": [2010, 2013, 2016, 2019, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

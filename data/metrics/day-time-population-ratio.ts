@@ -14,18 +14,37 @@ export const dayTimePopulationRatio: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003408173",
+        "cdCat01": "280",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003408173"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "entities": [
     "prefecture",
     "city",
   ],
   "years": {
     "years": [
+      1995,
       2000,
       2005,
       2010,
       2015,
-      2020,
-    ],
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

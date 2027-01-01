@@ -50,6 +50,69 @@ export const childUnderweightRateAge13Female: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003061939"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017067",
+        "cdCat01": "70",
+        "cdCat02": "90",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017067"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037475",
+        "cdTab": "0000020",
+        "cdCat01": "70",
+        "cdCat02": "90",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037475"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037800",
+        "cdTab": "0000020",
+        "cdCat01": "70",
+        "cdCat02": "90",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037800"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039578",
+        "cdTab": "0000020",
+        "cdCat01": "70",
+        "cdCat02": "90",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039578"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -60,7 +123,7 @@ export const childUnderweightRateAge13Female: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2010,
+    "from": 2006,
     "to": 2019
   },
   "yearFormat": "fiscal",

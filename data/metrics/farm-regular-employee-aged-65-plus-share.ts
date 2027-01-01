@@ -31,6 +31,26 @@ export const farmRegularEmployeeAged65PlusShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926052"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072869",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1012",
+        "1013",
+        "1014",
+        "1015",
+        "1016"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-29",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072869"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -57,7 +77,8 @@ export const farmRegularEmployeeAged65PlusShare: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

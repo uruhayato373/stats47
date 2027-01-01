@@ -67,9 +67,7 @@ export const shortHoursEmployedRatio: MetricConfig = {
     "lastYear": 2005,
     "reason": "e-Stat のデータベースに2005年より後の県別の表が無い"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2000,

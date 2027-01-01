@@ -20,8 +20,20 @@ export const unmarriedRatioFemale3034: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004066272",
+    "cdCat01": "0",
+    "cdCat02": "2",
+    "cdCat03": "1",
+    "cdCat04": "04",
+    "cdTab": "2025_43",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004066272"
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -39,7 +51,9 @@ export const unmarriedRatioFemale3034: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [2015],
+      "years": [
+        2015
+      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004019366",
@@ -49,12 +63,17 @@ export const unmarriedRatioFemale3034: MetricConfig = {
         "cdCat03": "1",
         "cdCat04": "04",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004019366",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004019366"
       },
       "reason": "社会・人口統計体系の未婚者割合は、配偶関係「不詳」を含む人口で割るため、不詳の多い大都市ほど低く出る。国勢調査の不詳補完値に置き換える。同じ表の男30〜34歳・女25〜29歳は、社人研「人口統計資料集」表12-36と47都道府県で一致 (2026-12-22)。",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
-      "years": [2020],
+      "years": [
+        2020
+      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004031931",
@@ -64,12 +83,17 @@ export const unmarriedRatioFemale3034: MetricConfig = {
         "cdCat03": "1",
         "cdCat04": "04",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004031931",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004031931"
       },
       "reason": "社会・人口統計体系の未婚者割合は、配偶関係「不詳」を含む人口で割るため、不詳の多い大都市ほど低く出る。国勢調査の不詳補完値に置き換える。2025年と同じ方法で作り直した遡及集計を使う (2026-12-22)。",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
-      "years": [2025],
+      "years": [
+        2025
+      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004066272",
@@ -79,10 +103,53 @@ export const unmarriedRatioFemale3034: MetricConfig = {
         "cdCat03": "1",
         "cdCat04": "04",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004066272",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004066272"
       },
       "reason": "社会・人口統計体系の未婚者割合は、配偶関係「不詳」を含む人口で割るため、不詳の多い大都市ほど低く出る。国勢調査の不詳補完値に置き換える。令和7年国勢調査の公表値 (2026-12-22)。",
+      "entities": [
+        "prefecture"
+      ]
     },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004031931",
+        "cdCat01": "0",
+        "cdCat02": "2",
+        "cdCat03": "1",
+        "cdCat04": "04",
+        "cdTab": "2020_43",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004031931"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004019366",
+        "cdCat01": "0",
+        "cdCat02": "2",
+        "cdCat03": "1",
+        "cdCat04": "04",
+        "cdTab": "2020i_43",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004019366"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
   ],
   "yearFormat": "calendar",
   "visualization": {

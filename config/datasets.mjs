@@ -966,6 +966,12 @@ export const DATASETS = [
       { field: "tables[].metricKeys[]", to: "registry:metrics" },
     ] }),
   d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
+  d("estat.year-decisions", "data/estat/year-decisions/decisions.json", "ledger", "data", "data", "e-Stat の指標へ足さないと決めた年と理由、作らない題材、表が見つからない年、取り違えやすい表、まだ決めていない候補。過去の年を足す前に引く。指標が外した年を載せると npm run estat:year-decisions:check が止める", { schema: "data/estat/year-decisions/decisions.schema.json", refs: [
+      { field: "pending[].metricKeys[]", to: "registry:metrics" },
+    ] }),
+  d("estat.year-decisions-schema", "data/estat/year-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
+  d("estat.area-table-sets", "data/estat/area-table-sets/sets.json", "ledger", "data", "data", "1 県 1 枚に分かれた e-Stat の表の束。県コードと表番号、年のコードと西暦の対応 (沖縄だけ違う束を含む)、市区町村の名前の軸の対応を持つ。指標は source.areaTables で束の名前を指す", { schema: "data/estat/area-table-sets/sets.schema.json" }),
+  d("estat.area-table-sets-schema", "data/estat/area-table-sets/sets.schema.json", "schema", "data", "data", "上の束の JSON Schema"),
   d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),
   d("estat.ssds-level-exceptions-schema", "data/estat/ssds-level-exceptions/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
   d("estat.ssds-city-coverage", "data/estat/ssds-city-coverage/decisions.json", "ledger", "data", "data", "社会・人口統計体系の市区町村 22 表のうち公開指標と対応しない項目の採否 (候補・統合先・保留理由と見直す条件)。npm run estat:ssds-cities が、未分類と、公開済みになったのに残っている行を止める", { schema: "data/estat/ssds-city-coverage/decisions.schema.json", refs: [
@@ -1171,6 +1177,13 @@ export const DATASETS = [
       { field: "keys[]", to: "registry:metrics" },
       { field: "theme.defaultMetricKey", to: "registry:metrics" },
       { field: "notes.$keys", to: "municipalities.housing-survey-expansion", key: "keys[]" },
+    ],
+  }),
+  d("municipalities.survey-expansion", "data/municipalities/catalog/survey-expansion.json", "ledger", "data", "data", "経済センサス・商業統計・国勢調査・住宅・土地統計調査など、社会・人口統計体系以外の調査から足す市区町村指標 (足した回ごとの束と公開の状態・値が入らず待つ指標と理由・0 を除いて順位を付ける指標)。読み込みは packages/data-configs/src/geo-scope/municipality-survey-expansion.ts", {
+    schema: "config/schema/municipalities.survey-expansion.schema.json",
+    refs: [
+      { field: "batches.*.metricKeys[]", to: "registry:metrics" },
+      { field: "positiveOnlyKeys[]", to: "registry:metrics" },
     ],
   }),
   d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定と段階 (約 100 指標ずつ出す。外した指標の理由を excluded に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {

@@ -42,10 +42,11 @@
  */
 import { execFile } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
-import { datasetDir } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 
 const execFileAsync = promisify(execFile);
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
@@ -336,6 +337,12 @@ export const PR_GATES = [
     hint: `${datasetDir("metrics.definitions")}/<key>.ts の yearFormat を表示された区切りに直す (根拠は npx tsx .claude/scripts/estat/check-ssds-year-format.ts --explain <key>)`,
   },
   {
+    name: "Estat Year Decisions",
+    why: "理由があって外した年を、値の照合だけで指標へ戻すと、対象や定義の違う値が混ざる",
+    run: () => tryRun("npm", ["run", "estat:year-decisions:check"]),
+    hint: `${datasetPath("estat.year-decisions")} の理由を読む。戻すと決めたら台帳の年を消し、そうでなければ指標の years から外す`,
+  },
+  {
     name: "SSDS Level Coverage",
     why: "市区町村の表だけを出典にした指標を足すと、都道府県ランキングが作られないまま残る",
     run: () => tryRun("npm", ["run", "estat:ssds-level:check"]),
@@ -565,10 +572,17 @@ async function main() {
 
   // ★並列。1 つ落ちても他を止めない (まとめて出すのが本スクリプトの目的)。
   // Collect every failure while bounding local peak memory, including PR gates.
-  // CI は 8 本ずつ。指標が 1.9 万件になり 1 本が 0.5GB 近く使うので、72 本を同時に走らせると
+  // CI は絞る。指標が 1.9 万件になり 1 本が 0.5GB 近く使うので、72 本を同時に走らせると
   // 実行機 (16GB) に途中で止められた (2026-12-31 run 52908033401、exit 143)。
-  const concurrency = process.env.CI && !commitStatic ? 8 : 2;
-  const results = await runGates(gates, all, concurrency);
+  // 8 本でも開始 8 秒で空きが 13.9GB から 10.4GB へ減った直後に止められた (2027-01-01 run 53069280446) ので、コア数と同じ 4 本にする。
+  const concurrency = process.env.CI && !commitStatic ? 4 : 2;
+  // CI の実行機が途中で止まると (exit 143) 結果が 1 つも残らないので、どの検査の途中だったかと空きメモリを先に出す
+  const trace = (mark, gate) => console.log(`${DIM}${mark} ${gate.name} (${Math.round((Date.now() - started) / 1000)}s・空き ${(os.freemem() / 2 ** 30).toFixed(1)}GB)${NC}`);
+  const traced = !process.env.CI ? gates : gates.map((gate) => ({ ...gate, run: async (a) => {
+    trace("開始", gate);
+    try { return await gate.run(a); } finally { trace("終了", gate); }
+  } }));
+  const results = await runGates(traced, all, concurrency);
 
   const failed = [];
   for (const { gate, result } of results) {

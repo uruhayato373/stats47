@@ -12,6 +12,7 @@ export const powerSprayerCountOnFarms: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003278802",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0130",
     "cdCat01": "150",
     "displayName": "農林業センサス",

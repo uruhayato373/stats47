@@ -18,8 +18,8 @@ export const floodDamageBuildingsBelowFloorLevelCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2018
+    "from": 2015,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -143,6 +143,166 @@ export const maleRegularEmployeeIncome5mYenPlusRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090150"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000140576",
+        "cdCat01": "001",
+        "cdCat02": "003",
+        "cdCat04": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "009",
+            "010",
+            "011"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000140576"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005005",
+        "cdCat03": "001",
+        "cdCat02": "009",
+        "cdTab": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "013",
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "020"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "012",
+            "013",
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "020"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005005"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141742",
+        "cdCat01": "001",
+        "cdCat02": "003",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "009",
+            "010",
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141742"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141045",
+        "cdCat01": "001",
+        "cdCat02": "003",
+        "cdCat04": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "009",
+            "010",
+            "011"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141045"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -150,6 +310,10 @@ export const maleRegularEmployeeIncome5mYenPlusRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1992,
+      1997,
+      2002,
+      2007,
       2012,
       2017,
       2022

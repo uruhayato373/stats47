@@ -67,6 +67,21 @@ export const miniKabochaHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003366209"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366124",
+        "cdCat01": "003",
+        "cdCat02": "002",
+        "cdCat03": "320",
+        "displayName": "地域特産野菜生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366124"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -75,6 +90,7 @@ export const miniKabochaHarvestVolume: MetricConfig = {
   "years": {
     "years": [
       2012,
+      2014,
       2016,
       2018,
       2020

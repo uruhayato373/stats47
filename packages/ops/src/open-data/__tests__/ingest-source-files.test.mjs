@@ -202,7 +202,8 @@ test('指標定義: 47 指標すべてに定義があり、年の範囲と取り
   assert.equal(Object.keys(DATASETS).length, 47);
   for (const key of Object.keys(DATASETS)) {
     const config = loadMetricConfig(key);
-    assert.deepEqual(config.entities, ['prefecture'], key);
+    // 市区町村の値は e-Stat の別の表 (citySource) から取る指標にだけ付く。この台本が作るのは県の値だけ
+    assert.deepEqual(config.entities, config.citySource ? ['prefecture', 'city'] : ['prefecture'], key);
     assert.equal(config.source.fetcherKey, 'manual', key);
     assert.match(config.source.config.provenance.restore, new RegExp(`ingest-source-files\\.mjs --metric ${key} `), key);
   }

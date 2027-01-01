@@ -157,13 +157,31 @@ export const nationalForestAnnualGrowth: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003365605"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365571",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国有林野事業統計書",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365571"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.001
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2016,
+    "from": 2015,
     "to": 2024
   },
   "yearFormat": "calendar",

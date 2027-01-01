@@ -88,6 +88,10 @@ export const jaPurchaseAndSaleShare: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003411041",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "100",
         "axisRatio": {
           "axis": "tab",
@@ -102,19 +106,114 @@ export const jaPurchaseAndSaleShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003411041"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001800267",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001800267"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001871956",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001871956"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015687",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1002"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015687"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001998636",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1002"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001998636"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2015,
-      2016,
-      2021,
-      2022,
-      2023
-    ]
+    "from": 2015,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

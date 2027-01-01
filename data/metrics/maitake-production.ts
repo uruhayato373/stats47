@@ -5,7 +5,7 @@ export const maitakeProduction: MetricConfig = {
   "key": "maitake-production",
   "title": "まいたけの生産量",
   "description": "1年間に生産されたまいたけの重さ。",
-  "note": "林野庁「特用林産基礎資料」の値。生産者が特定されるため公表されない神奈川・富山・三重・滋賀・兵庫・奈良・広島・山口・長崎・熊本・鹿児島と、生産量の計上がない大阪・和歌山・徳島・香川・愛媛・佐賀・大分・沖縄は、順位に含まない。",
+  "note": "林野庁「特用林産基礎資料」の値。最新の年に生産者が特定されるため公表されない神奈川・富山・三重・滋賀・兵庫・奈良・広島・山口・長崎・熊本・鹿児島と、生産量の計上がない大阪・和歌山・徳島・香川・愛媛・佐賀・大分・沖縄は、順位に含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -36,6 +36,40 @@ export const maitakeProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003446942"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290639",
+        "cdCat01": "011",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874271",
+        "cdCat02": "009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874271"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -44,8 +78,12 @@ export const maitakeProduction: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2021
+    "years": [
+      2017,
+      2019,
+      2020,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -33,7 +33,7 @@ export const bakedFriedSeafoodSnackProduction: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2016,
+    "lastYear": 2017,
     "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
   },
   "entities": [

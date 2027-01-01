@@ -5,7 +5,7 @@ export const prostateCancerDeathCount: MetricConfig = {
   "key": "prostate-cancer-death-count",
   "title": "前立腺がんによる死亡者数",
   "description": "人口動態調査の死因簡単分類で、死因が「前立腺の悪性新生物」に分類された人の数。",
-  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。10万人当たりの値の分母は、男女を合わせた人口。",
+  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。10万人当たりの値の分母は、男女を合わせた人口。1995・2000・2005・2010年は、その年の4月から翌年3月までに亡くなった15歳以上の人の数。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
@@ -17,13 +17,94 @@ export const prostateCancerDeathCount: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0003411701",
     "cdCat02": "02115"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003402743",
+        "cdTab": "20200",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "0390",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003402743"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003402733",
+        "cdTab": "20200",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "0390",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003402733"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003402723",
+        "cdTab": "20200",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "0390",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003402723"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003402713",
+        "cdTab": "20200",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "0390",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003402713"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "vital-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2024
+    "years": [
+      1995,
+      2000,
+      2005,
+      2010,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

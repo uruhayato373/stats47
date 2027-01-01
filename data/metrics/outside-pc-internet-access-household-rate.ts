@@ -25,10 +25,7 @@ export const outsidePcInternetAccessHouseholdRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2013,
-    "to": 2016
-  },
+  "years": {"years": [2013, 2014, 2015, 2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

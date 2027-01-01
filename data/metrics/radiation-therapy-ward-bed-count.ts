@@ -61,6 +61,42 @@ export const radiationTherapyWardBedCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003295963"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124637",
+        "cdCat02": "1",
+        "cdCat03": "15",
+        "cdTab": "52",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124637"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027109",
+        "cdCat01": "27",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027109"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -68,6 +104,8 @@ export const radiationTherapyWardBedCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
+      2014,
       2017,
       2020,
       2023

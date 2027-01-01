@@ -209,6 +209,8 @@ export const barleyAndWheatPlantedArea: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003323105"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -275,13 +277,34 @@ export const barleyAndWheatPlantedArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003023333"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003318316",
+        "cdCat01": "0120",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003318316"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2004,
+    "from": 1995,
     "to": 2023
   },
   "yearFormat": "calendar",

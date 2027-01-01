@@ -25,10 +25,7 @@ export const avgBaseSalarySkilledLaborPrefecture: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2008,
-    "to": 2008
-  },
+  "years": {"years": [2008]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

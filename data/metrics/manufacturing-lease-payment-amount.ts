@@ -102,26 +102,52 @@ export const manufacturingLeasePaymentAmount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003092849"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [2011],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389796",
+        "cdCat01": "240",
+        "cdCat02": "000",
+        "cdCat03": "1750",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389796"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2016],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389395",
+        "cdCat01": "360",
+        "cdCat02": "01490",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389395"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに、2014年より後の工業統計調査のこの項目の県別の表が無い"
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに、2016年より後のこの項目の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2007,
-      2008,
-      2009,
-      2010,
-      2012,
-      2013,
-      2014
-    ]
-  },
+  "years": {"years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

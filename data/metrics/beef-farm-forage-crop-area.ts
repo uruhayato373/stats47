@@ -49,18 +49,7 @@ export const beefFarmForageCropArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2006,
-        2007,
-        2008,
-        2009,
-        2010,
-        2011,
-        2012,
-        2013,
-        2014,
-        2015
-      ],
+      "years": [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003238231",
@@ -82,6 +71,19 @@ export const beefFarmForageCropArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003218093"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238231",
+        "cdCat01": "140",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -92,7 +94,7 @@ export const beefFarmForageCropArea: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2006,
+    "from": 2004,
     "to": 2019
   },
   "yearFormat": "calendar",

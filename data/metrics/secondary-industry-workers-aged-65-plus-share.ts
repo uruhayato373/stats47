@@ -102,13 +102,86 @@ export const secondaryIndustryWorkersAged65PlusShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000010106"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000010106",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "F2213"
+          ],
+          "denominatorCodes": [
+            "F2211"
+          ]
+        },
+        "displayName": "社会・人口統計体系",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000010106"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000010106",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "F2213"
+          ],
+          "denominatorCodes": [
+            "F2211"
+          ]
+        },
+        "displayName": "社会・人口統計体系",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000010106"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000010106",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "F2213"
+          ],
+          "denominatorCodes": [
+            "F2211"
+          ]
+        },
+        "displayName": "社会・人口統計体系",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000010106"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1980,
+      1985,
+      1990,
       1995,
       2000,
       2005,

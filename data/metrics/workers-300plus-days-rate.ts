@@ -87,6 +87,35 @@ export const workers300plusDaysRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086531"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003004507",
+        "cdTab": "001",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "cdCat05": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "070"
+          ],
+          "denominatorCodes": [
+            "001",
+            "040",
+            "055",
+            "070"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003004507"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -94,6 +123,7 @@ export const workers300plusDaysRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2012,
       2017,
       2022

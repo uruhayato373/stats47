@@ -25,7 +25,7 @@ export const illegalDumpingComplaintsScrapMetalCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2001,
+    "from": 1999,
     "to": 2003
   },
   "yearFormat": "fiscal",

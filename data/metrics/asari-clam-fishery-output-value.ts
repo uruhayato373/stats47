@@ -48,6 +48,19 @@ export const asariClamFisheryOutputValue: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003270465"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218314",
+        "cdCat01": "072",
+        "displayName": "漁業産出額",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218314"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -58,7 +71,7 @@ export const asariClamFisheryOutputValue: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2016,
+    "from": 2015,
     "to": 2018
   },
   "yearFormat": "calendar",

@@ -88,6 +88,36 @@ export const highSchoolGraduatesToVocationalCollegeRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003047534"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066042",
+        "cdTab": "0000000410",
+        "cdCat01": "002",
+        "cdCat03": "630",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066042"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003022698",
+        "cdCat01": "010",
+        "cdCat02": "180",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003022698"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -100,7 +130,10 @@ export const highSchoolGraduatesToVocationalCollegeRate: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2009,
       2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

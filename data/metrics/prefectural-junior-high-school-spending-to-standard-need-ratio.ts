@@ -47,6 +47,70 @@ export const prefecturalJuniorHighSchoolSpendingToStandardNeedRatio: MetricConfi
         "url": "https://www.e-stat.go.jp/dbview?sid=0003363836"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003087894",
+        "cdCat03": "00000300",
+        "cdCat04": "00000300",
+        "cdCat01": "00000200",
+        "cdTab": "00001600",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003087894"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003103006",
+        "cdCat03": "00000300",
+        "cdCat04": "00000300",
+        "cdCat01": "00000200",
+        "cdTab": "00001600",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003103006"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107728",
+        "cdCat03": "00000300",
+        "cdCat04": "00000300",
+        "cdCat01": "00000200",
+        "cdTab": "00001600",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107728"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130925",
+        "cdCat03": "00000300",
+        "cdCat04": "00000300",
+        "cdCat01": "00000200",
+        "cdTab": "00001600",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130925"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -57,7 +121,7 @@ export const prefecturalJuniorHighSchoolSpendingToStandardNeedRatio: MetricConfi
     "prefecture"
   ],
   "years": {
-    "from": 2014,
+    "from": 2010,
     "to": 2016
   },
   "yearFormat": "fiscal",

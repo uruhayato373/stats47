@@ -5,7 +5,7 @@ export const sameAddressAs5YearsAgoShare: MetricConfig = {
   "key": "same-address-as-5-years-ago-share",
   "title": "5年前と同じ住所に住んでいる人の割合",
   "description": "常住者のうち、5年前も今と同じ住所に住んでいた人の割合。",
-  "note": "10月1日現在の常住地と5年前の常住地を比べた不詳補完値（答えなかった人を総務省が補って集計した参考表）。5年の間に転出して戻った人は移動に数えない。5歳未満は出生後に主に住んでいた場所で数える。",
+  "note": "10月1日現在の常住地と5年前の常住地を比べた不詳補完値（答えなかった人を総務省が補って集計した参考表）。5年の間に転出して戻った人は移動に数えない。5歳未満は出生後に主に住んでいた場所で数える。2010年以前は、不詳を補う前の値。",
   "unit": "％",
   "category": "population",
   "source": {
@@ -76,13 +76,67 @@ export const sameAddressAs5YearsAgoShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0004019720"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124350",
+        "cdTab": "020",
+        "cdCat02": "028",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "00020"
+          ],
+          "denominatorCodes": [
+            "00020",
+            "00030",
+            "00080"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124350"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410871",
+        "cdCat01": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410871"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2000,
+      2010,
       2015,
       2020,
       2025

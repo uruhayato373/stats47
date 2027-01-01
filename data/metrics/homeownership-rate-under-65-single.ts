@@ -5,7 +5,7 @@ export const homeownershipRateUnder65Single: MetricConfig = {
   "key": "homeownership-rate-under-65-single",
   "title": "65歳未満の一人暮らしの持ち家率",
   "description": "住宅・土地統計調査の主世帯のうち、65歳未満の単身世帯で持ち家に住む割合。",
-  "note": "標本調査の推計値。持ち家と借家の合計に占める持ち家の割合で、住宅の所有の関係が分からない世帯は分母に含めない。",
+  "note": "標本調査の推計値。持ち家と借家の合計に占める持ち家の割合で、住宅の所有の関係が分からない世帯は分母に含めない。2003年は、住宅以外の建物に住む世帯なども含む「普通世帯」の値。",
   "unit": "％",
   "category": "construction",
   "source": {
@@ -80,6 +80,78 @@ export const homeownershipRateUnder65Single: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003100904"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080686",
+        "cdCat03": "002",
+        "cdCat04": "001",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080686"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081714",
+        "cdCat02": "002",
+        "cdCat03": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081714"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083638",
+        "cdCat02": "002",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "002",
+            "003"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083638"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -87,6 +159,9 @@ export const homeownershipRateUnder65Single: MetricConfig = {
   ],
   "years": {
     "years": [
+      1993,
+      1998,
+      2003,
       2013,
       2018,
       2023

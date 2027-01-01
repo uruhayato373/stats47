@@ -14,6 +14,65 @@ export const dwellingsTatami3036: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080256",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "011",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080256"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080614",
+        "cdCat01": "00700",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "cdCat05": "011",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080614"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081644",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "011",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081644"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   // 市区町村の値は、都道府県版を足す前 (2026-12-18) と同じ表・項目から取る (取り込みの値を変えないため明示する)
   "citySource": {
     "kind": "estat",
@@ -27,8 +86,16 @@ export const dwellingsTatami3036: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2003,
-    "to": 2023,
+    "years": [
+      1988,
+      1993,
+      1998,
+      2003,
+      2008,
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

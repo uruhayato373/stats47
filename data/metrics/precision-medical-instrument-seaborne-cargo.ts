@@ -29,23 +29,7 @@ export const precisionMedicalInstrumentSeaborneCargo: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2005,
-      2006,
-      2007,
-      2011,
-      2012,
-      2014,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2023
-    ]
-  },
+  "years": {"from": 2005, "to": 2023},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

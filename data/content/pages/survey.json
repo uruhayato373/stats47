@@ -130,6 +130,14 @@
       "published": true
     },
     {
+      "id": "survey:basic-survey-business-activities",
+      "kind": "survey",
+      "key": "basic-survey-business-activities",
+      "title": "経済産業省企業活動基本調査",
+      "href": "/survey/basic-survey-business-activities",
+      "published": false
+    },
+    {
       "id": "survey:boj-statistics",
       "kind": "survey",
       "key": "boj-statistics",
@@ -690,6 +698,14 @@
       "published": true
     },
     {
+      "id": "survey:home-visit-nursing-expense-survey",
+      "kind": "survey",
+      "key": "home-visit-nursing-expense-survey",
+      "title": "訪問看護療養費実態調査",
+      "href": "/survey/home-visit-nursing-expense-survey",
+      "published": false
+    },
+    {
       "id": "survey:hospital-report",
       "kind": "survey",
       "key": "hospital-report",
@@ -1248,6 +1264,14 @@
       "title": "自然環境保全地域各種データ",
       "href": "/survey/natural-conservation-area-data",
       "published": true
+    },
+    {
+      "id": "survey:natural-environment-vegetation-survey",
+      "kind": "survey",
+      "key": "natural-environment-vegetation-survey",
+      "title": "自然環境保全基礎調査（植生調査）",
+      "href": "/survey/natural-environment-vegetation-survey",
+      "published": false
     },
     {
       "id": "survey:natural-park-area",

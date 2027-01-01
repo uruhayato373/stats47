@@ -79,6 +79,114 @@ export const seafoodProcessingPlantCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003262456"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1973
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419231",
+        "cdCat01": "035",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -45
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1978
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419231",
+        "cdCat01": "040",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -40
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419231",
+        "cdCat01": "055",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -25
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1983
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419231",
+        "cdCat01": "045",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -35
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419231",
+        "cdCat01": "060",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -20
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419231",
+        "cdCat01": "050",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -30
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -86,6 +194,12 @@ export const seafoodProcessingPlantCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1973,
+      1978,
+      1983,
+      1988,
+      1993,
+      1998,
       2003,
       2008,
       2013,

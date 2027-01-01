@@ -26,8 +26,8 @@ export const totalRevenueMunicipal: MetricConfig = {
     "city"
   ],
   "years": {
-    "from": 1980,
-    "to": 2022,
+    "from": 1975,
+    "to": 2022
   },
   "yearFormat": "fiscal",
   "visualization": {

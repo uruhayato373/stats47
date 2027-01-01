@@ -107,14 +107,100 @@ export const marineAquacultureHarvestOyster: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001803976"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003132196",
+        "cdCat01": "017",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003132196"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216660",
+        "cdCat01": "017",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216660"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003322147",
+        "cdCat01": "017",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003322147"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094552",
+        "cdCat01": "017",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094552"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003133395",
+        "cdCat01": "017",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003133395"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2023
+    "years": [
+      2012,
+      2013,
+      2014,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -52,13 +52,30 @@ export const neverAttendedSchoolPopulation: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000033151"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003385913",
+        "cdCat01": "160",
+        "cdCat02": "100",
+        "cdTab": "320",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003385913"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1990,
       2000,
       2010,
       2020

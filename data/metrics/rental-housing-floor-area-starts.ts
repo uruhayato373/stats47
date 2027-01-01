@@ -26,8 +26,8 @@ export const rentalHousingFloorAreaStarts: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2024,
+    "from": 1975,
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -16,12 +16,42 @@ export const childChronicDiseaseRecipientCount: MetricConfig = {
     "displayName": "衛生行政報告例",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004066917"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004026905",
+        "cdCat01": "100",
+        "cdTab": "1480",
+        "displayName": "衛生行政報告例",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026905"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048080",
+        "cdCat01": "100",
+        "cdTab": "1480",
+        "displayName": "衛生行政報告例",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048080"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "health-admin-report",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
+    "from": 2020,
     "to": 2022
   },
   "yearFormat": "fiscal",

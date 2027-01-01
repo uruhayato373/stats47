@@ -14,61 +14,42 @@ export const deathsCerebrovascularDisease: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003412081",
+    "cdCat01": "00100",
+    "cdCat02": "Se21",
+    "cdTab": "10100",
+    "displayName": "人口動態統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003412081"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003412081",
+        "cdCat01": "00100",
+        "cdCat02": "Se21",
+        "cdTab": "10100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003412081"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
-    "years": [
-      1975,
-      1976,
-      1977,
-      1978,
-      1979,
-      1980,
-      1981,
-      1982,
-      1983,
-      1984,
-      1985,
-      1986,
-      1987,
-      1988,
-      1989,
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1995,
-      1996,
-      1997,
-      1998,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-    ],
+    "from": 1975,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

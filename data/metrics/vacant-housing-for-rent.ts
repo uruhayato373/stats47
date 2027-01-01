@@ -20,6 +20,14 @@ export const vacantHousingForRent: MetricConfig = {
     displayName: '住宅・土地統計調査',
     url: 'https://www.stat.go.jp/data/jyutaku/2023/index.html',
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004021421",
+    "cdCat01": "222",
+    "cdTab": "01-2023",
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004021421"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -32,7 +40,10 @@ export const vacantHousingForRent: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003355276"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -45,7 +56,10 @@ export const vacantHousingForRent: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003099761"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -58,10 +72,50 @@ export const vacantHousingForRent: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003009571"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083298",
+        "cdCat01": "00700",
+        "cdCat02": "010",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083298"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003355290",
+        "cdCat01": "222",
+        "cdTab": "01-2018",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003355290"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
-  entities: ['prefecture'],
+  entities: [
+    "prefecture",
+    "city"
+  ],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
@@ -69,6 +123,7 @@ export const vacantHousingForRent: MetricConfig = {
   },
   years: {
     "years": [
+      2003,
       2008,
       2013,
       2018,

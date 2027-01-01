@@ -5,6 +5,7 @@ export const femaleWorkerShareRetail: MetricConfig = {
   "key": "female-worker-share-retail",
   "title": "小売業で働く人に占める女性の割合",
   "description": "経済センサス‐活動調査で、小売業の事業所の従業者のうち女性の割合。",
+  "note": "2012・2016・2021年は経済センサス‐活動調査、ほかの年は商業統計調査の値で、調査によって対象の事業所が少し違う。",
   "unit": "％",
   "category": "laborwage",
   "source": {
@@ -76,6 +77,53 @@ export const femaleWorkerShareRetail: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003406575"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014350",
+        "cdCat01": "020020000",
+        "cdCat02": "010000000",
+        "cdCat03": "010020000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "010020000"
+          ],
+          "denominatorCodes": [
+            "010000000"
+          ]
+        },
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014350"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149487",
+        "cdCat01": "0020310",
+        "cdCat02": "020020000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "020020000"
+          ],
+          "denominatorCodes": [
+            "020000000"
+          ]
+        },
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149487"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -83,7 +131,9 @@ export const femaleWorkerShareRetail: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2012,
+      2014,
       2016,
       2021
     ]

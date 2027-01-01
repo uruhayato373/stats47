@@ -5,7 +5,7 @@ export const otherGoodsRentalIndustryAnnualSales: MetricConfig = {
   "key": "other-goods-rental-industry-annual-sales",
   "title": "衣装・映像ソフトなどのレンタル業の年間売上高",
   "description": "特定サービス産業実態調査で、その他の物品賃貸業（貸衣装、映像ソフト、映画・演劇用品など）を主な業務とする事業所の年間売上高（主な業務以外の売上も含む）の合計。",
-  "note": "対象はその他の物品賃貸業を主な業務にしている事業所。ほかの業種の事業所が副業として行う分は含まない。事業所の所在地で集計した。",
+  "note": "対象はその他の物品賃貸業を主な業務にしている事業所。ほかの業種の事業所が副業として行う分は含まない。事業所の所在地で集計した。2016年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -123,6 +123,21 @@ export const otherGoodsRentalIndustryAnnualSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003106342"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003215421",
+        "cdTab": "813",
+        "cdCat01": "0000",
+        "cdCat02": "14260",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003215421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -139,6 +154,7 @@ export const otherGoodsRentalIndustryAnnualSales: MetricConfig = {
       2013,
       2014,
       2015,
+      2016,
       2017,
       2018
     ]

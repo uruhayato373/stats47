@@ -29,10 +29,7 @@ export const personalWebsiteBlogUserRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2013,
-    "to": 2014
-  },
+  "years": {"years": [2013, 2014]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

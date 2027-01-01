@@ -4,8 +4,9 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const acuteKidneyFailureDeathCount: MetricConfig = {
   "key": "acute-kidney-failure-death-count",
   "title": "急性腎不全による死亡者数",
+  "subtitle": "2017年からの分類",
   "description": "人口動態調査の死因簡単分類で、死因が「急性腎不全」に分類された人の数。",
-  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。2017年に死因の分類の基準が変わったため、2016年以前の値は載せていない。",
+  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。2017年に死因の分類の基準が変わったため、2016年以前の値は分けて載せている。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
@@ -21,10 +22,7 @@ export const acuteKidneyFailureDeathCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2017,
-    "to": 2024
-  },
+  "years": {"years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearExclusions": [
     {
       "years": [

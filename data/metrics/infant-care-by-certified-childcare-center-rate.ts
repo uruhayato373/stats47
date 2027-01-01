@@ -5,7 +5,7 @@ export const infantCareByCertifiedChildcareCenterRate: MetricConfig = {
   "key": "infant-care-by-certified-childcare-center-rate",
   "title": "認定こども園を利用する乳幼児の割合",
   "description": "小学校に入る前の子のうち、日中の保育で認定こども園を利用している子の割合。",
-  "note": "2019年の大規模調査の値。抽出調査で、世帯数は千世帯単位の推計値。複数回答。",
+  "note": "3年ごとの大規模調査の値。抽出調査で、世帯数は千世帯単位の推計値。複数回答。",
   "unit": "％",
   "category": "educationsports",
   "source": {
@@ -48,11 +48,33 @@ export const infantCareByCertifiedChildcareCenterRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003200244"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002041640",
+        "cdTab": "155",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "220"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002041640"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の県別の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Stat のデータベースに2022年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
@@ -60,7 +82,8 @@ export const infantCareByCertifiedChildcareCenterRate: MetricConfig = {
   "years": {
     "years": [
       2016,
-      2019
+      2019,
+      2022
     ]
   },
   "yearFormat": "calendar",

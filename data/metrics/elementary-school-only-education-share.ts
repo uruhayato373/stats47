@@ -32,9 +32,7 @@ export const elementarySchoolOnlyEducationShare: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "census",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2020,
     "to": 2020

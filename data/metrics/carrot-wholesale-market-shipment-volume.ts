@@ -260,6 +260,69 @@ export const carrotWholesaleMarketShipmentVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003288090"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004044411",
+        "cdCat02": "1001",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "1001",
+            "1002",
+            "1004",
+            "1006",
+            "1007",
+            "1008",
+            "1009",
+            "1010",
+            "1011"
+          ]
+        },
+        "timeScope": "annual",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "青果物卸売市場調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004044411"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003211583",
+        "cdCat02": "001",
+        "axisSum": {
+          "axis": "area",
+          "codes": [
+            "N0002",
+            "N0004",
+            "N0019",
+            "N0005",
+            "N0007",
+            "N0008",
+            "N0009",
+            "N0010",
+            "N0011"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "青果物卸売市場調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003211583"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -279,13 +342,15 @@ export const carrotWholesaleMarketShipmentVolume: MetricConfig = {
       2012,
       2013,
       2014,
+      2015,
       2016,
       2018,
       2019,
       2020,
       2021,
       2022,
-      2023
+      2023,
+      2024
     ]
   },
   "yearFormat": "calendar",

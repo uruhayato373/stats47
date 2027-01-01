@@ -19,13 +19,49 @@ export const netOutMigrationToTokyoArea: MetricConfig = {
     "displayName": "住民基本台帳人口移動報告",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003419949"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003405394",
+        "cdCat01": "51000",
+        "cdCat02": "000",
+        "cdCat03": "0",
+        "cdCat04": "60000",
+        "cdTab": "04",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003405394"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003461895",
+        "cdCat01": "51000",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "cdCat04": "000",
+        "cdTab": "04",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003461895"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "resident-registry-migration-report",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2018,
     "to": 2025
   },
   "yearFormat": "calendar",

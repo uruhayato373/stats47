@@ -6,7 +6,7 @@ export const golfEquipmentHouseholdOwnershipRate: MetricConfig = {
   "title": "ゴルフ用具を持つ世帯の割合",
   "subtitle": "二人以上の世帯",
   "description": "全国消費実態調査で、二人以上の世帯のうちゴルフ用具一式（ハーフセットを含む）を持っている世帯の割合。",
-  "note": "二人以上の世帯の値で、一人暮らしは含まない。調査した年の秋に調べた標本調査。",
+  "note": "二人以上の世帯の値で、一人暮らしは含まない。調査した年の秋に調べた標本調査。1999年以前は当時の集計方法による値で、その後の年とは作り方が少し違う。",
   "unit": "％",
   "category": "educationsports",
   "source": {
@@ -68,6 +68,35 @@ export const golfEquipmentHouseholdOwnershipRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000110589"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1984
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000110150",
+        "cdCat01": "1",
+        "cdCat02": "059",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000110150"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000110298",
+        "cdCat01": "1",
+        "cdCat02": "00",
+        "cdCat03": "100",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000110298"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -79,6 +108,8 @@ export const golfEquipmentHouseholdOwnershipRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1984,
+      1989,
       1994,
       1999,
       2004,

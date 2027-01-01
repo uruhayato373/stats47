@@ -215,24 +215,39 @@ export const farmersMarket50kBuyersShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003216376"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001879390",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "007",
+            "008",
+            "009",
+            "010"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001879390"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2013,
-      2014,
-      2015,
-      2016,
-      2017,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
+    "from": 2013,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

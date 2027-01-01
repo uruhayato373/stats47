@@ -5,7 +5,7 @@ export const hassakuShipmentVolume: MetricConfig = {
   "key": "hassaku-shipment-volume",
   "title": "はっさくの出荷量",
   "description": "作物統計調査で調べたはっさくの出荷量。",
-  "note": "自家消費した分などは含まない。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "自家消費した分などは含まない。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -25,10 +25,7 @@ export const hassakuShipmentVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

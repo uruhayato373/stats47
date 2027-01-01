@@ -35,6 +35,24 @@ export const forestryOwnForestFinalFellingEntityCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003168858"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055086",
+        "cdCat01": "020",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055086"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -42,6 +60,7 @@ export const forestryOwnForestFinalFellingEntityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
       2010,
       2015,
       2020

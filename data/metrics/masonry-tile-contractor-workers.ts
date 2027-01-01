@@ -47,14 +47,68 @@ export const masonryTileContractorWorkers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085572"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003111057",
+        "cdCat02": "510",
+        "cdTab": "004",
+        "cdCat01": "007",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003111057"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003032533",
+        "cdCat01": "051",
+        "cdCat02": "001",
+        "cdTab": "004",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003032533"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdCat01": "510",
+        "cdCat02": "000",
+        "cdTab": "189",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2009,
       2012,
+      2014,
       2016,
       2021
     ]

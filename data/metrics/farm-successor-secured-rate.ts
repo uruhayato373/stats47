@@ -5,7 +5,7 @@ export const farmSuccessorSecuredRate: MetricConfig = {
   "key": "farm-successor-secured-rate",
   "title": "後継者を確保している農業経営体の割合",
   "description": "農業経営体のうち、後継者を確保している経営体の割合。親族のほか、経営の中や外の人材に引き継ぐ場合を含む。",
-  "note": "2025年2月1日現在。5年以内に引き継ぐ予定がない経営体も分母に含む。",
+  "note": "2020年と2025年の2月1日現在。5年以内に引き継ぐ予定がない経営体も分母に含む。",
   "unit": "％",
   "category": "agriculture",
   "source": {
@@ -33,12 +33,58 @@ export const farmSuccessorSecuredRate: MetricConfig = {
     "displayName": "農林水産省「2025年農林業センサス」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072876",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1002"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-36",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072876"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001926067",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農林水産省「2025年農林業センサス」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001926067"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "from": 2025,
-    "to": 2025
+    "years": [
+      2020,
+      2025
+    ]
   },
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,

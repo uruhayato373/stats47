@@ -15,6 +15,23 @@ export const publicTheaterClassCount: MetricConfig = {
     "displayName": "社会教育調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003348993"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003080039",
+        "cdCat01": "160",
+        "cdCat02": "1490",
+        "cdTab": "160",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003080039"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-education-survey",
   "seriesEnd": {
@@ -25,8 +42,10 @@ export const publicTheaterClassCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2010,
+      2014
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

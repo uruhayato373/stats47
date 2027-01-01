@@ -248,6 +248,36 @@ export const elementarySchoolClassOver35Share: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003061516"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065483",
+        "cdTab": "0000000100",
+        "cdCat02": "02000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "0000000080",
+            "0000000090",
+            "0000000100",
+            "0000000110",
+            "0000000120",
+            "0000000130",
+            "0000000140"
+          ],
+          "denominatorCodes": [
+            "0000000010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065483"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -263,6 +293,8 @@ export const elementarySchoolClassOver35Share: MetricConfig = {
       2007,
       2009,
       2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

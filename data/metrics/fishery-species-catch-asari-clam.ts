@@ -137,6 +137,34 @@ export const fisherySpeciesCatchAsariClam: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003238633"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238633",
+        "cdCat01": "0970",
+        "cdTab": "130",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238633"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238633",
+        "cdCat01": "0970",
+        "cdTab": "130",
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238633"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -202,6 +230,8 @@ export const fisherySpeciesCatchAsariClam: MetricConfig = {
       2011,
       2012,
       2013,
+      2014,
+      2015,
       2016,
       2017,
       2018,

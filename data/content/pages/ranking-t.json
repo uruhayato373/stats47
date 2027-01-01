@@ -154,12 +154,28 @@
       "published": false
     },
     {
+      "id": "ranking:takuan-pickle-former-spec-price",
+      "kind": "ranking",
+      "key": "takuan-pickle-former-spec-price",
+      "title": "たくあん漬の価格",
+      "href": "/ranking/takuan-pickle-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:takuan-pickle-price",
       "kind": "ranking",
       "key": "takuan-pickle-price",
       "title": "たくあん漬の価格",
       "href": "/ranking/takuan-pickle-price",
       "published": true
+    },
+    {
+      "id": "ranking:tamogitake-producer-count",
+      "kind": "ranking",
+      "key": "tamogitake-producer-count",
+      "title": "たもぎたけの生産者の数",
+      "href": "/ranking/tamogitake-producer-count",
+      "published": false
     },
     {
       "id": "ranking:tanned-leather-wholesale-goods-seller-count",
@@ -1602,6 +1618,22 @@
       "published": false
     },
     {
+      "id": "ranking:tennis-court-rental-former-spec-fee",
+      "kind": "ranking",
+      "key": "tennis-court-rental-former-spec-fee",
+      "title": "テニスコートの使用料",
+      "href": "/ranking/tennis-court-rental-former-spec-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:tennis-racket-former-spec-price",
+      "kind": "ranking",
+      "key": "tennis-racket-former-spec-price",
+      "title": "テニスラケットの価格",
+      "href": "/ranking/tennis-racket-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:tennis-racket-price",
       "kind": "ranking",
       "key": "tennis-racket-price",
@@ -1874,11 +1906,75 @@
       "published": true
     },
     {
+      "id": "ranking:tertiary-industry-workers-age-15-64",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-15-64",
+      "title": "15～64歳の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-15-64",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-15-64-female",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-15-64-female",
+      "title": "15～64歳・女性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-15-64-male",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-15-64-male",
+      "title": "15～64歳・男性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-65-over",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-65-over",
+      "title": "65歳以上の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-65-over",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-65-over-female",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-65-over-female",
+      "title": "65歳以上・女性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-65-over-male",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-65-over-male",
+      "title": "65歳以上・男性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:tertiary-industry-workers-aged-65-plus-share",
       "kind": "ranking",
       "key": "tertiary-industry-workers-aged-65-plus-share",
       "title": "サービス関連の仕事で働く人に占める65歳以上の割合",
       "href": "/ranking/tertiary-industry-workers-aged-65-plus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-female",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-female",
+      "title": "女性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-male",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-male",
+      "title": "男性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-male",
       "published": false
     },
     {
@@ -2794,6 +2890,14 @@
       "published": false
     },
     {
+      "id": "ranking:thermometer-former-spec-price",
+      "kind": "ranking",
+      "key": "thermometer-former-spec-price",
+      "title": "体温計の価格",
+      "href": "/ranking/thermometer-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:thermometer-price",
       "kind": "ranking",
       "key": "thermometer-price",
@@ -2960,6 +3064,14 @@
       "title": "軽自動車台数",
       "href": "/ranking/three-wheeled-light-vehicle-count",
       "published": true
+    },
+    {
+      "id": "ranking:throat-lozenge-candy-former-spec-price",
+      "kind": "ranking",
+      "key": "throat-lozenge-candy-former-spec-price",
+      "title": "のど飴の価格",
+      "href": "/ranking/throat-lozenge-candy-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:throat-lozenge-candy-price",
@@ -3186,6 +3298,14 @@
       "published": false
     },
     {
+      "id": "ranking:tofu-former-spec-price",
+      "kind": "ranking",
+      "key": "tofu-former-spec-price",
+      "title": "豆腐の価格",
+      "href": "/ranking/tofu-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:tofu-kamaboko-store-establishments",
       "kind": "ranking",
       "key": "tofu-kamaboko-store-establishments",
@@ -3250,6 +3370,14 @@
       "published": true
     },
     {
+      "id": "ranking:toilet-paper-former-spec-price",
+      "kind": "ranking",
+      "key": "toilet-paper-former-spec-price",
+      "title": "トイレットペーパーの価格",
+      "href": "/ranking/toilet-paper-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:toilet-paper-price",
       "kind": "ranking",
       "key": "toilet-paper-price",
@@ -3280,6 +3408,14 @@
       "title": "水道工事費",
       "href": "/ranking/toilet-plumbing-repair-fee",
       "published": true
+    },
+    {
+      "id": "ranking:toilet-plumbing-repair-former-spec-fee",
+      "kind": "ranking",
+      "key": "toilet-plumbing-repair-former-spec-fee",
+      "title": "水道工事費",
+      "href": "/ranking/toilet-plumbing-repair-former-spec-fee",
+      "published": false
     },
     {
       "id": "ranking:toll-road-fee-consumption-expenditure",
@@ -3442,12 +3578,52 @@
       "published": true
     },
     {
+      "id": "ranking:toothpaste-former-spec-price",
+      "kind": "ranking",
+      "key": "toothpaste-former-spec-price",
+      "title": "歯磨き粉の価格",
+      "href": "/ranking/toothpaste-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:toothpaste-price",
       "kind": "ranking",
       "key": "toothpaste-price",
       "title": "歯磨き粉の価格",
       "href": "/ranking/toothpaste-price",
       "published": true
+    },
+    {
+      "id": "ranking:top-buyer-food-industry-share",
+      "kind": "ranking",
+      "key": "top-buyer-food-industry-share",
+      "title": "食品メーカーや外食店が一番の出荷先の経営体の割合",
+      "href": "/ranking/top-buyer-food-industry-share",
+      "published": false
+    },
+    {
+      "id": "ranking:top-buyer-other-collector-share",
+      "kind": "ranking",
+      "key": "top-buyer-other-collector-share",
+      "title": "農協以外の集出荷団体が一番の出荷先の経営体の割合",
+      "href": "/ranking/top-buyer-other-collector-share",
+      "published": false
+    },
+    {
+      "id": "ranking:top-buyer-retailer-share",
+      "kind": "ranking",
+      "key": "top-buyer-retailer-share",
+      "title": "小売業者が一番の出荷先の農業経営体の割合",
+      "href": "/ranking/top-buyer-retailer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:top-buyer-wholesale-market-share",
+      "kind": "ranking",
+      "key": "top-buyer-wholesale-market-share",
+      "title": "卸売市場が一番の出荷先の農業経営体の割合",
+      "href": "/ranking/top-buyer-wholesale-market-share",
+      "published": false
     },
     {
       "id": "ranking:total-administrative-investment",
@@ -4058,6 +4234,14 @@
       "published": true
     },
     {
+      "id": "ranking:trademark-international-application-count",
+      "kind": "ranking",
+      "key": "trademark-international-application-count",
+      "title": "商標の国際登録の出願件数",
+      "href": "/ranking/trademark-international-application-count",
+      "published": false
+    },
+    {
       "id": "ranking:trademark-registration-count",
       "kind": "ranking",
       "key": "trademark-registration-count",
@@ -4626,6 +4810,22 @@
       "published": true
     },
     {
+      "id": "ranking:transport-communication-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "transport-communication-workers-upto2005-female",
+      "title": "運輸・通信従事者数",
+      "href": "/ranking/transport-communication-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:transport-communication-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "transport-communication-workers-upto2005-male",
+      "title": "運輸・通信従事者数",
+      "href": "/ranking/transport-communication-workers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:transport-container-seaborne-cargo",
       "kind": "ranking",
       "key": "transport-container-seaborne-cargo",
@@ -4994,6 +5194,22 @@
       "published": false
     },
     {
+      "id": "ranking:travel-day-trip-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "travel-day-trip-participation-rate-age-15-over-female",
+      "title": "旅行・行楽行動者率",
+      "href": "/ranking/travel-day-trip-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-day-trip-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "travel-day-trip-participation-rate-age-15-over-male",
+      "title": "旅行・行楽行動者率",
+      "href": "/ranking/travel-day-trip-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:travel-excluding-commute-avg-time-female",
       "kind": "ranking",
       "key": "travel-excluding-commute-avg-time-female",
@@ -5080,6 +5296,30 @@
       "title": "旅行・行楽の年間行動者率",
       "href": "/ranking/travel-leisure-annual-participation-rate-15plus",
       "published": true
+    },
+    {
+      "id": "ranking:travel-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "travel-participation-rate-age-15-over",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-participation-rate-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "travel-participation-rate-age-15-over-female",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "travel-participation-rate-age-15-over-male",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-participation-rate-age-15-over-male",
+      "published": false
     },
     {
       "id": "ranking:travel-participation-rate-day-trip",
@@ -5962,6 +6202,14 @@
       "published": true
     },
     {
+      "id": "ranking:tsuwabuki-production",
+      "kind": "ranking",
+      "key": "tsuwabuki-production",
+      "title": "つわぶきの生産量",
+      "href": "/ranking/tsuwabuki-production",
+      "published": false
+    },
+    {
       "id": "ranking:tsuyu-tare-consumption-expenditure",
       "kind": "ranking",
       "key": "tsuyu-tare-consumption-expenditure",
@@ -6407,6 +6655,14 @@
       "key": "two-person-household-ratio",
       "title": "2人で暮らす世帯の割合",
       "href": "/ranking/two-person-household-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:two-row-barley-crop-situation-index",
+      "kind": "ranking",
+      "key": "two-row-barley-crop-situation-index",
+      "title": "二条大麦の作況指数",
+      "href": "/ranking/two-row-barley-crop-situation-index",
       "published": false
     },
     {

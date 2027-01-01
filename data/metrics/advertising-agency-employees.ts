@@ -32,6 +32,44 @@ export const advertisingAgencyEmployees: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "080",
+        "cdCat02": "006",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -10
+        },
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1994
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "080",
+        "cdCat02": "005",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -43,6 +81,8 @@ export const advertisingAgencyEmployees: MetricConfig = {
   ],
   "years": {
     "years": [
+      1989,
+      1994,
       1999,
       2004
     ]

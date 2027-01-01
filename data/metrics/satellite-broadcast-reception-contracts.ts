@@ -27,8 +27,8 @@ export const satelliteBroadcastReceptionContracts: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2024,
+    "from": 1998,
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

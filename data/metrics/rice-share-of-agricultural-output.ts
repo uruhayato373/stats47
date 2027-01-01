@@ -18,6 +18,22 @@ export const riceShareOfAgriculturalOutput: MetricConfig = {
     "displayName": "生産農業所得統計",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001894252"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004049635",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1003"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agricultural-output-municipal-2022",
+    "displayName": "市町村別農業産出額（推計）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004049635"
+  },
   "denominator": "none",
   "surveyId": "agricultural-income-statistics",
   "supplementalSources": [
@@ -36,18 +52,152 @@ export const riceShareOfAgriculturalOutput: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003273643"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002001471",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1003"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "agricultural-output-municipal-2020",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002001471"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001886391",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "003"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "agricultural-output-municipal-2019",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001886391"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874116",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "003"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "agricultural-output-municipal-2018",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874116"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001782329",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "003"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "agricultural-output-municipal-2017",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001782329"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003322467",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "003"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "agricultural-output-municipal-2016",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003322467"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "e-Statのデータベースに2018年より後の県別の構成割合の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Statのデータベースに2022年より後の県別の構成割合の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "from": 2014,
-    "to": 2018
+    "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

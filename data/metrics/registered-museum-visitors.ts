@@ -6,7 +6,7 @@ export const registeredMuseumVisitors: MetricConfig = {
   title: '登録博物館の入館者数',
   subtitle: '美術博物館等を含む',
   description: '登録博物館の入館者数を所在地の都道府県別に比較する。',
-  note: '2024年度社会教育調査の確定値による2023年度間の入館者数。施設所在地の都道府県別で、美術博物館のほか総合・科学・歴史博物館や動植物園・水族館等を含む。実人数や住民の利用率ではなく、特別展は内数。登録博物館・指定施設・博物館類似施設を区別し、美術館だけの入館者数とは呼ばない。既存の施設数とは対象年・法的区分を揃えるまで1施設当たり値を作らない。',
+  note: '社会教育調査の確定値による1年度間の入館者数。2007・2010年度は千人単位で公表された値。施設所在地の都道府県別で、美術博物館のほか総合・科学・歴史博物館や動植物園・水族館等を含む。実人数や住民の利用率ではなく、特別展は内数。登録博物館・指定施設・博物館類似施設を区別し、美術館だけの入館者数とは呼ばない。既存の施設数とは対象年・法的区分を揃えるまで1施設当たり値を作らない。',
   unit: '人',
   category: 'educationsports',
   source: {
@@ -51,6 +51,55 @@ export const registeredMuseumVisitors: MetricConfig = {
       },
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003348798",
+        "cdCat01": "055",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003348798"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079904",
+        "cdTab": "270",
+        "cdCat02": "050",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079904"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 1000
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021762",
+        "cdCat02": "050",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021762"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 1000
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -58,8 +107,12 @@ export const registeredMuseumVisitors: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2023,
-    to: 2023,
+    "years": [
+      2007,
+      2010,
+      2014,
+      2023
+    ]
   },
   yearFormat: 'fiscal',
   display: {

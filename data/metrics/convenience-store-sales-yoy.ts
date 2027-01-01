@@ -18,9 +18,16 @@ export const convenienceStoreSalesYoy: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 2013,
+    "from": 2016,
     "to": 2019,
   },
+  "yearExclusions": [
+    {
+      "years": [2013, 2014, 2015],
+      "kind": "value-error",
+      "reason": "この表では全県の値が0で、販売額として使えない"
+    }
+  ],
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

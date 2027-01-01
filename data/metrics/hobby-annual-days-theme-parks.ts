@@ -5,7 +5,7 @@ export const hobbyAnnualDaysThemeParks: MetricConfig = {
   "key": "hobby-annual-days-theme-parks",
   "title": "遊園地や動植物園に行く人の見物の年間日数",
   "description": "遊園地・動植物園・水族館などを見物した人が、1年間にその活動をした平均の日数。",
-  "note": "過去1年間にその活動をした人だけの平均。活動した人の割合（行動者率）とは別の値。行動した人が少ない活動は県ごとの誤差が大きい。2021年調査は新型コロナウイルス感染症の流行期間を含む。",
+  "note": "過去1年間にその活動をした人だけの平均。活動した人の割合（行動者率）とは別の値。行動した人が少ない活動は県ごとの誤差が大きい。2021年調査は新型コロナウイルス感染症の流行期間を含む。1996年は博覧会の見物も含む。",
   "unit": "日",
   "category": "educationsports",
   "source": {
@@ -17,14 +17,94 @@ export const hobbyAnnualDaysThemeParks: MetricConfig = {
     "displayName": "社会生活基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003456575"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000091299",
+        "cdCat01": "000",
+        "cdCat02": "048",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000091299"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000093567",
+        "cdCat01": "001",
+        "cdCat02": "032",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000093567"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065344",
+        "cdCat02": "001",
+        "cdCat01": "104",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065344"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003188539",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "cdCat04": "H1332",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003188539"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-life-basic-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      1996,
+      2006,
+      2011,
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

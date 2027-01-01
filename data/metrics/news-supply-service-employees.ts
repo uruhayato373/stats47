@@ -5,7 +5,7 @@ export const newsSupplyServiceEmployees: MetricConfig = {
   "key": "news-supply-service-employees",
   "title": "ニュース供給業の従業者数",
   "description": "サービス業基本調査で調べた、ニュース供給業を営む民営の事業所の従業者数。",
-  "note": "民営の事業所だけを数えた値で、国や自治体が営むものは含まない。従業者30人未満の事業所は抽出して調べた推計値。2004年の調査の値。",
+  "note": "民営の事業所だけを数えた値で、国や自治体が営むものは含まない。従業者30人未満の事業所は抽出して調べた推計値。業種の分類は調査した当時のもの。",
   "unit": "人",
   "category": "ict",
   "source": {
@@ -16,6 +16,55 @@ export const newsSupplyServiceEmployees: MetricConfig = {
     "displayName": "サービス業基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0000120290"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "077",
+        "cdCat02": "004",
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120072",
+        "cdCat01": "070",
+        "cdCat02": "002",
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120072"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1994
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "077",
+        "cdCat02": "005",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "service-industry-basic-survey",
   "seriesEnd": {
@@ -26,8 +75,12 @@ export const newsSupplyServiceEmployees: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
-    "to": 2004
+    "years": [
+      1989,
+      1994,
+      1999,
+      2004
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

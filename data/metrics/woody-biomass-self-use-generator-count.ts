@@ -51,6 +51,100 @@ export const woodyBiomassSelfUseGeneratorCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003296652"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015530",
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015530"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003223351",
+        "cdCat01": "110",
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003223351"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003223351",
+        "cdCat01": "110",
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003223351"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004045595",
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004045595"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002116032",
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002116032"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004045565",
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004045565"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -58,9 +152,15 @@ export const woodyBiomassSelfUseGeneratorCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2015,
+      2016,
       2017,
       2018,
-      2020
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
     ]
   },
   "yearFormat": "calendar",

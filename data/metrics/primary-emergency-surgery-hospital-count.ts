@@ -58,6 +58,24 @@ export const primaryEmergencySurgeryHospitalCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003300560"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124734",
+        "cdCat02": "17",
+        "cdTab": "84",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124734"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -65,6 +83,7 @@ export const primaryEmergencySurgeryHospitalCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
       2017,
       2020,
       2023

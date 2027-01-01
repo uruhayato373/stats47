@@ -15,18 +15,54 @@ export const inlandCooperativeExperienceParticipants: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003123756"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124174",
+        "cdTab": "140",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124174"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422147",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "except-okinawa"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422147"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
   "seriesEnd": {
-    "lastYear": 2013,
-    "reason": "e-Stat のデータベースに2013年より後の県別の表が無い"
+    "lastYear": 2018,
+    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2013,
-    "to": 2013
+    "years": [
+      2008,
+      2013,
+      2018
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

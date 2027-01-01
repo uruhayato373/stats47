@@ -5,7 +5,7 @@ export const pumpkinHarvestVolume: MetricConfig = {
   "key": "pumpkin-harvest-volume",
   "title": "かぼちゃの収穫量",
   "description": "1年間に収穫されたかぼちゃの重さ。",
-  "note": "農林水産省「作物統計調査」の野菜の値。47都道府県すべてを調べる年は限られる。主な産地だけを調べた年は除き、全県を調べた年だけを載せる。",
+  "note": "農林水産省「作物統計調査」の野菜の値。47都道府県すべてを調べる年は限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -58,19 +58,24 @@ export const pumpkinHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003067609"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2003, 2004],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003316718",
+        "cdCat01": "140",
+        "cdCat02": "0700",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2010,
-      2013,
-      2016,
-      2022
-    ]
-  },
+  "years": {"years": [2003, 2004, 2010, 2013, 2016, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

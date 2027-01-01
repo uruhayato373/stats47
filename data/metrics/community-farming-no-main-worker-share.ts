@@ -147,7 +147,109 @@ export const communityFarmingNoMainWorkerShare: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369969"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001922880",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "community-farming-main-workers-2021",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001922880"
+      },
+      "reason": "2021年の県の値は、市町村別統計の県の計の行にある。県の表が無い8県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015133",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1002"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-main-workers-2022",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015133"
+      },
+      "reason": "2022年の県の値は、市町村別統計の県の計の行にある。県の表が無い5県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119141",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1002"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-main-workers-2023",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119141"
+      },
+      "reason": "2023年の県の値は、市町村別統計の県の計の行にある。県の表が無い8県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004046808",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1002"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-prefecture-2024-main-workers",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004046808"
+      },
+      "reason": "2024年の県の値は、県ごとに分かれた表か全国の表にある",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -155,7 +257,7 @@ export const communityFarmingNoMainWorkerShare: MetricConfig = {
   ],
   "years": {
     "from": 2005,
-    "to": 2020
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

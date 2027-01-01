@@ -5,7 +5,7 @@ export const enterpriseNetValueAddedAllIndustries: MetricConfig = {
   "key": "enterprise-net-value-added-all-industries",
   "title": "全産業の企業純付加価値額",
   "description": "全産業の企業純付加価値額を都道府県別に比較する。",
-  "note": "必要な経理数値が得られた企業等について、企業本所所在地別に集計した2020年1年間の純付加価値。外国会社・法人でない団体、公務、農林漁業の個人経営等を除く。事業所へ按分したC6201とは県別帰属が異なる。GDPとは含まれる項目が異なる。政治団体・宗教は給与総額＋租税公課の特例算式で、全産業に単一の売上−費用式を当てはめない。",
+  "note": "必要な経理数値が得られた企業等について、企業本所所在地別に集計した2011年・2015年・2020年の各1年間の純付加価値。外国会社・法人でない団体、公務、農林漁業の個人経営等を除く。事業所へ按分したC6201とは県別帰属が異なる。GDPとは含まれる項目が異なる。政治団体・宗教は給与総額＋租税公課の特例算式で、全産業に単一の売上−費用式を当てはめない。",
   "unit": "百万円",
   "category": "economy",
   "source": {
@@ -38,6 +38,69 @@ export const enterpriseNetValueAddedAllIndustries: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003219047",
+        "cdTab": "5090",
+        "cdCat01": "000",
+        "cdCat02": "00010",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003219047"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085560",
+        "cdTab": "828",
+        "cdCat01": "000",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "020",
+            "960",
+            "1460",
+            "1750",
+            "11210",
+            "11380",
+            "11900",
+            "12340",
+            "15680",
+            "16020",
+            "16640",
+            "17470",
+            "18080",
+            "19200",
+            "19840",
+            "20540",
+            "20750"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085560"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -47,8 +110,11 @@ export const enterpriseNetValueAddedAllIndustries: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2011,
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "display": {

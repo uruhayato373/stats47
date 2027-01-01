@@ -34,16 +34,112 @@ export const gameFacilityMeatSalesValue: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003324408"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [2020],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001919673",
+        "cdCat02": "003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001919673"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2021],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017370",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017370"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001876667",
+        "cdCat02": "003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001876667"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119709",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119990",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119990"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004046291",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004046291"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2017,
-      2019
-    ]
+    "from": 2017,
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

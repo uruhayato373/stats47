@@ -5,7 +5,7 @@ export const hospitalMedicalDataSharingRate: MetricConfig = {
   "key": "hospital-medical-data-sharing-rate",
   "title": "医療データをほかの医療機関と共有する病院の割合",
   "description": "病院のうち、医療のデータをほかの医療機関などと連携して利用している施設の割合。",
-  "note": "病院の所在地で数える。3年に1度の詳しい調査（2020年）の値。",
+  "note": "病院の所在地で数える。3年に1度の詳しい調査の値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -58,6 +58,60 @@ export const hospitalMedicalDataSharingRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003300570"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003148781",
+        "cdCat02": "1",
+        "cdTab": "51",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "1"
+          ],
+          "numeratorCodes": [
+            "7"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003148781"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004024863",
+        "cdTab": "51",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "16"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004024863"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -65,8 +119,10 @@ export const hospitalMedicalDataSharingRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
       2017,
-      2020
+      2020,
+      2023
     ]
   },
   "yearFormat": "calendar",

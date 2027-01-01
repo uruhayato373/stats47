@@ -16,13 +16,46 @@ export const foreignCoupleMarriageCount: MetricConfig = {
     "displayName": "人口動態統計",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003458117"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003458106",
+    "cdCat01": "200",
+    "displayName": "人口動態統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003458106"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003412043",
+        "cdTab": "10270",
+        "cdCat01": "00100",
+        "cdCat02": "00100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003412043"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "vital-statistics",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "from": 2020,
+    "from": 2014,
     "to": 2024
   },
   "yearFormat": "calendar",

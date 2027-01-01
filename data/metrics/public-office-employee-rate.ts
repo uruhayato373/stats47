@@ -115,6 +115,127 @@ export const publicOfficeEmployeeRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086582"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141039",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141039"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000140559",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000140559"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141728",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "021"
+          ],
+          "denominatorCodes": [
+            "015",
+            "016",
+            "017",
+            "018",
+            "019",
+            "020",
+            "021",
+            "022"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141728"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003004509",
+        "cdTab": "001",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "027"
+          ],
+          "denominatorCodes": [
+            "021",
+            "022",
+            "023",
+            "024",
+            "025",
+            "026",
+            "027",
+            "028"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003004509"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -122,6 +243,10 @@ export const publicOfficeEmployeeRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1992,
+      1997,
+      2002,
+      2007,
       2012,
       2017,
       2022

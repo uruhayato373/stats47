@@ -21,10 +21,7 @@ export const newHireCountManufacturing: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2014,
-    "to": 2021
-  },
+  "years": {"years": [2014, 2015, 2016, 2017, 2018, 2019, 2021]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

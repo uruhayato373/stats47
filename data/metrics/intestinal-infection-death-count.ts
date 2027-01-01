@@ -5,7 +5,7 @@ export const intestinalInfectionDeathCount: MetricConfig = {
   "key": "intestinal-infection-death-count",
   "title": "腸の感染症による死亡者数",
   "description": "人口動態調査の死因簡単分類で、死因が「腸管感染症」に分類された人の数。",
-  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。",
+  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。1995・2000・2005・2010年は、その年の4月から翌年3月までに亡くなった15歳以上の人の数。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {

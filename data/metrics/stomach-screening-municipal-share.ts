@@ -58,11 +58,38 @@ export const stomachScreeningMunicipalShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003202780"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002041083",
+        "cdTab": "3170",
+        "cdCat02": "120",
+        "cdCat03": "120",
+        "cdCat04": "110",
+        "cdCat05": "1",
+        "cdCat06": "120",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "00010"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002041083"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の県別の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Stat のデータベースに2022年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
@@ -70,7 +97,8 @@ export const stomachScreeningMunicipalShare: MetricConfig = {
   "years": {
     "years": [
       2016,
-      2019
+      2019,
+      2022
     ]
   },
   "yearFormat": "calendar",

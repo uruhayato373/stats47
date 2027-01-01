@@ -50,6 +50,30 @@ export const kindergartenHiredTeacherFormerTemporaryTeacherRate: MetricConfig = 
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086676"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003109325",
+        "cdCat06": "370",
+        "cdCat07": "00000402",
+        "cdTab": "0000000140",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "10"
+          ],
+          "numeratorCodes": [
+            "121"
+          ]
+        },
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003109325"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -62,6 +86,7 @@ export const kindergartenHiredTeacherFormerTemporaryTeacherRate: MetricConfig = 
   "years": {
     "years": [
       2009,
+      2013,
       2016
     ]
   },

@@ -43,9 +43,11 @@ export const seweragePenetrationRatePre2011: MetricConfig = {
       2004,
       2006,
       2007,
+      2008,
+      2009,
       2010,
-      2011,
-    ],
+      2011
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

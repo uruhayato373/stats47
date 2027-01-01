@@ -15,6 +15,41 @@ export const educationBoardLeaderTrainingClassCount: MetricConfig = {
     "displayName": "社会教育調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003222360"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079781",
+        "cdCat01": "180",
+        "cdTab": "110",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079781"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021804",
+        "cdCat01": "190",
+        "cdCat03": "010",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021804"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-education-survey",
   "seriesEnd": {
@@ -24,10 +59,7 @@ export const educationBoardLeaderTrainingClassCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2014,
-    "to": 2014
-  },
+  "years": {"years": [2007, 2010, 2014]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

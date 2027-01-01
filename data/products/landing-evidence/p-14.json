@@ -116,7 +116,7 @@
           2023,
           2024
         ],
-        "retrievedAt": "2026-12-30T07:52:21.916Z",
+        "retrievedAt": "2026-12-15T22:49:55.927Z",
         "tableTitle": "品目分類 品目分類（2025年改定）（総数：金額） / 品目分類 品目分類（2025年改定）（総数：数量）",
         "rows": 282,
         "areas": 47,
@@ -156,7 +156,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "1ba4f17ab919092712a549b5b22a52173306723a7e1e5a135b363215ccdd8728"
+        "inputSha256": "ede314724302faf8f586414b43b23aa21aa5d290852e492125a5279c59278ba9"
       }
     ],
     "results": 12,
@@ -173,12 +173,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "53e28e95b2422b0006fd8648634cf0920a418f63b690a2407fcb897ba1aeb9ce",
+        "sha256": "9eb2f726aad5b42001a8da875cb7d91e60f3f756da3dae88ef882b7ac6e7b1b0",
         "bytes": 17499
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "2bd8866d68c722dd68a831b5a81761d9f1ebfbcec868f5100f265c98c210be8b",
+        "sha256": "6c6c2d1d46c5fcfd0dc45d6a2efe1751f5ea11b4ab25ccc666e4ed725aa37d78",
         "bytes": 1457
       },
       {
@@ -223,7 +223,7 @@
       },
       {
         "file": "inputs/capital-city-beef.json",
-        "sha256": "1ba4f17ab919092712a549b5b22a52173306723a7e1e5a135b363215ccdd8728",
+        "sha256": "ede314724302faf8f586414b43b23aa21aa5d290852e492125a5279c59278ba9",
         "bytes": 1121303
       },
       {
@@ -233,8 +233,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "08c52946f41230913db3edec80c29e721f1ab20c3bfe73309a379fc27e6033bd",
-        "bytes": 314657
+        "sha256": "f9d59eac8c4d7166778c714e0ec7257400ebcc7d63315bda28aad1e552a3a013",
+        "bytes": 314653
       }
     ]
   },

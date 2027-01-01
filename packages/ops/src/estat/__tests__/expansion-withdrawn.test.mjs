@@ -58,6 +58,8 @@ test('取り下げ済みの候補は、検査を通っていても次バッチ�
 test('--mark-withdrawn した候補は、作り直しのあとも withdrawn に key と理由付きで残り、キューには戻らない', () => {
   const t = tempQueue();
   try {
+    // 指標を足した直後の実キューには、定義済みなのに candidate のままの行がある。先に作り直して本当の候補を選ぶ
+    run(t.file);
     const target = t.read().queue.find(e => e.status === 'candidate' && !e.levelGap);
     assert.ok(target, '実キューに candidate が無い');
     run(t.file, '--mark-withdrawn', target.statsDataId, target.cdCat01, 'former-key', '定義から外した');

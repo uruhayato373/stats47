@@ -22,6 +22,7 @@ export const youthEducationFacilityCountPerMillion: MetricConfig = {
     "years": [
       1975,
       1978,
+      1979,
       1981,
       1984,
       1987,
@@ -35,8 +36,8 @@ export const youthEducationFacilityCountPerMillion: MetricConfig = {
       2011,
       2015,
       2018,
-      2021,
-    ],
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

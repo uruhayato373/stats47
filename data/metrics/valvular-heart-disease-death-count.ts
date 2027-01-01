@@ -5,7 +5,7 @@ export const valvularHeartDiseaseDeathCount: MetricConfig = {
   "key": "valvular-heart-disease-death-count",
   "title": "心臓弁膜症による死亡者数",
   "description": "人口動態調査の死因簡単分類で、死因が「慢性非リウマチ性心内膜疾患」に分類された人の数。",
-  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。リウマチ性の弁の病気は含まない。",
+  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。リウマチ性の弁の病気は含まない。1995・2000・2005・2010年は、その年の4月から翌年3月までに亡くなった15歳以上の人の数。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
@@ -33,6 +33,54 @@ export const valvularHeartDiseaseDeathCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003404310"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404510",
+        "cdTab": "20200",
+        "cdCat03": "0740",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404510"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404314",
+        "cdTab": "20200",
+        "cdCat03": "0740",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404314"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404316",
+        "cdTab": "20200",
+        "cdCat03": "0740",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404316"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "surveyId": "vital-statistics",
@@ -41,6 +89,9 @@ export const valvularHeartDiseaseDeathCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1995,
+      2000,
+      2005,
       2010,
       2014,
       2015,

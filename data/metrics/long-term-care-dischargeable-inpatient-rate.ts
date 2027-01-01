@@ -64,6 +64,46 @@ export const longTermCareDischargeableInpatientRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003128879"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003072813",
+        "cdTab": "55",
+        "cdCat04": "05",
+        "cdCat01": "04",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003072813"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002726",
+        "cdTab": "55",
+        "cdCat02": "05",
+        "cdCat03": "04",
+        "cdCat04": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002726"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -71,8 +111,10 @@ export const longTermCareDischargeableInpatientRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2011,
       2014,
       2017,
+      2020,
       2023
     ]
   },

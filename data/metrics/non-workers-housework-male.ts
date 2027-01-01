@@ -1,0 +1,35 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const nonWorkersHouseworkMale: MetricConfig = {
+  "isActive": true,
+  "key": "non-workers-housework-male",
+  "title": "男性の無業者数・家事をしている者",
+  "unit": "千人",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0000010106",
+    "cdCat01": "F120601",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": "all",
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateOranges",
+    "colorSchemeType": "sequential"
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": []
+  }
+};

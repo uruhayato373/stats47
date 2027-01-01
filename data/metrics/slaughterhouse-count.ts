@@ -155,6 +155,227 @@ export const slaughterhouseCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003215900"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003368795",
+        "cdCat01": "310",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003368795"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -163,7 +384,7 @@ export const slaughterhouseCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2016,
+    "from": 1999,
     "to": 2024
   },
   "yearFormat": "calendar",

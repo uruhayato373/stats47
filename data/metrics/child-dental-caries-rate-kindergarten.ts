@@ -85,6 +85,37 @@ export const childDentalCariesRateKindergarten: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003039924"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017235",
+        "cdCat01": "10",
+        "cdCat02": "10",
+        "cdCat03": "100",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017235"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039922",
+        "cdTab": "0000050",
+        "cdCat01": "10",
+        "cdCat02": "10",
+        "cdCat03": "100",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039922"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -95,20 +126,8 @@ export const childDentalCariesRateKindergarten: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019
-    ]
+    "from": 2006,
+    "to": 2019
   },
   "yearFormat": "fiscal",
   "visualization": {

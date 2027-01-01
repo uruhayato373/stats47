@@ -89,13 +89,31 @@ export const productionForestryCooperativeTendingArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001924472"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001873203",
+        "cdCat02": "002",
+        "cdCat03": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001873203"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2019,
+    "from": 2018,
     "to": 2023
   },
   "yearFormat": "fiscal",

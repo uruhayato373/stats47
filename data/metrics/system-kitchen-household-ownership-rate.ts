@@ -18,6 +18,15 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
     "displayName": "全国家計構造調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003108733"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003108769",
+    "cdCat01": "00130",
+    "cdCat03": "07001",
+    "cdTab": "002",
+    "displayName": "全国家計構造調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003108769"
+  },
   "denominator": "none",
   "surveyId": "national-household-survey",
   "supplementalSources": [
@@ -34,7 +43,10 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
         "displayName": "全国家計構造調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003015920"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -50,7 +62,10 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
         "displayName": "全国家計構造調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000111470"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -66,7 +81,10 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
         "displayName": "全国家計構造調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000111013"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -82,7 +100,10 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
         "displayName": "全国家計構造調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000110589"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -97,7 +118,10 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
         "displayName": "全国家計構造調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000110298"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -105,7 +129,8 @@ export const systemKitchenHouseholdOwnershipRate: MetricConfig = {
     "reason": "2019年以降の全国家計構造調査は主要耐久消費財の所有状況を調べていない"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

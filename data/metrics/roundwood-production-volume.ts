@@ -6,7 +6,7 @@ export const roundwoodProductionVolume: MetricConfig = {
   "title": "素材生産量",
   "subtitle": "木材需給報告書・国産材",
   "description": "素材生産量を都道府県別に比較する。",
-  "note": "木材需給報告書の確報。素材生産量は山元の直接実測ではなく、製材・合単板・木材チップ工場への国産材入荷量を入荷元の県へ集計した量。薪炭材・しいたけ原木を含まない。表示単位未満四捨五入。原表の「-」は事実なしで0、数値0は単位未満を含む。すぎ・ひのきは合計の内数で、2樹種だけでは全量にならない。2007年までのSSDS素材生産量とは系列を接続しない。",
+  "note": "木材需給報告書の確報。素材生産量は山元の直接実測ではなく、製材・合単板・木材チップ工場への国産材入荷量を入荷元の県へ集計した量。薪炭材・しいたけ原木を含まない。表示単位未満四捨五入。原表の「-」は事実なしで0、数値0は単位未満を含む。すぎ・ひのきは合計の内数で、2樹種だけでは全量にならない。2011〜2012年が全県で一致することを確かめた木材統計調査の長期の表で、1960年までさかのぼる。",
   "unit": "千ｍ3",
   "category": "agriculture",
   "source": {
@@ -159,6 +159,794 @@ export const roundwoodProductionVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094136"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002066021",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002066021"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119481",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119481"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004041999",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004041999"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1994
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1991
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1987
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1986
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1984
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1983
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1982
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1981
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1979
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1978
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1977
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1976
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1975
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1974
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1973
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1972
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1971
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1970
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1969
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1968
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1967
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1966
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1965
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1964
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1963
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1962
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1961
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1960
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234708",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003121962",
+        "cdCat01": "001",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003121962"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003071198",
+        "cdCat01": "001",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003071198"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003070045",
+        "cdCat01": "001",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003070045"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055361",
+        "cdCat01": "001",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055361"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003159348",
+        "cdCat01": "001",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003159348"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234621",
+        "cdCat01": "100",
+        "cdTab": "130",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -170,17 +958,8 @@ export const roundwoodProductionVolume: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "years": [
-      2011,
-      2012,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2024
-    ]
+    "from": 1960,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "display": {

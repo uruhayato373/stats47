@@ -23,14 +23,40 @@ export const visuallyImpairedMassagePractitionerRate: MetricConfig = {
     "displayName": "衛生行政報告例",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004068970"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004026940",
+        "cdTab": "0110",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "120"
+          ]
+        },
+        "displayName": "衛生行政報告例",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026940"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "health-admin-report",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2020,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -5,12 +5,13 @@ export const umeNankoShipmentVolume: MetricConfig = {
   "key": "ume-nanko-shipment-volume",
   "title": "南高梅の出荷量",
   "description": "作物統計調査で調べた南高梅の出荷量。",
-  "note": "自家消費した分などは含まない。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "自家消費した分などは含まない。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "170",
     "cdCat02": "0830",
     "displayName": "作物統計調査",
@@ -25,10 +26,7 @@ export const umeNankoShipmentVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -72,9 +72,7 @@ export const highSchoolTeachersOnSickLeave: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2013
-      ],
+      "years": [2012, 2013],
       "source": {
         "kind": "estat",
         "statsDataId": "0003065608",
@@ -92,6 +90,74 @@ export const highSchoolTeachersOnSickLeave: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003065608"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021110",
+        "cdCat01": "010",
+        "cdCat04": "010",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "040",
+            "050",
+            "060"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021110"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003018090",
+        "cdCat01": "010",
+        "cdCat04": "010",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "040",
+            "050",
+            "060"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003018090"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065608",
+        "cdTab": "0000000280",
+        "cdCat01": "00011",
+        "cdCat04": "0000000200",
+        "cdCat05": "000",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "01110",
+            "01200",
+            "01300"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065608"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -102,7 +168,7 @@ export const highSchoolTeachersOnSickLeave: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
+    "from": 2009,
     "to": 2016
   },
   "yearFormat": "fiscal",

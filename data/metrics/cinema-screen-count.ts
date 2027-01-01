@@ -106,6 +106,23 @@ export const cinemaScreenCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003082237"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003184623",
+        "cdCat01": "0019021",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003184623"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -121,6 +138,7 @@ export const cinemaScreenCount: MetricConfig = {
       2010,
       2013,
       2014,
+      2015,
       2017,
       2018
     ]

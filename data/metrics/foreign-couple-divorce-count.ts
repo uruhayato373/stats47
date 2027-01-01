@@ -18,7 +18,8 @@ export const foreignCoupleDivorceCount: MetricConfig = {
   "denominator": "none",
   "surveyId": "vital-statistics",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

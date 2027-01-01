@@ -5,7 +5,7 @@ export const medicineStoreEstablishments: MetricConfig = {
   "key": "medicine-store-establishments",
   "title": "薬店（調剤薬局を除く医薬品の店）の数",
   "description": "経済センサス‐活動調査で、主な事業が「医薬品小売業(調剤薬局を除く)」の民営事業所の数。",
-  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。",
+  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。2014年は商業統計調査、ほかの年は経済センサス‐活動調査の値で、調査の方法が違うため前後をそのまま比べられない。",
   "unit": "事業所",
   "category": "commercial",
   "source": {
@@ -32,6 +32,20 @@ export const medicineStoreEstablishments: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389829"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149486",
+        "cdCat01": "0131000",
+        "cdCat02": "6032",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149486"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -44,6 +58,7 @@ export const medicineStoreEstablishments: MetricConfig = {
   "years": {
     "years": [
       2012,
+      2014,
       2016
     ]
   },

@@ -5,7 +5,7 @@ export const covid19DeathCount: MetricConfig = {
   "key": "covid19-death-count",
   "title": "新型コロナウイルス感染症による死亡者数",
   "description": "人口動態調査の死因簡単分類で、死因が「新型コロナウイルス感染症」に分類された人の数。",
-  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。この表で新型コロナウイルス感染症が独立した項目として集計されている2023年以降の値。",
+  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。2020年からの値。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
@@ -17,12 +17,59 @@ export const covid19DeathCount: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0003411701",
     "cdCat02": "22201"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003412079",
+        "cdCat01": "00100",
+        "cdCat02": "222002017",
+        "cdTab": "10100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003412079"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003412079",
+        "cdCat01": "00100",
+        "cdCat02": "222002017",
+        "cdTab": "10100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003412079"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003412079",
+        "cdCat01": "00100",
+        "cdCat02": "222002017",
+        "cdTab": "10100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003412079"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "vital-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
+    "from": 2020,
     "to": 2024
   },
   "yearFormat": "calendar",

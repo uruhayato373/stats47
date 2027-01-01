@@ -26,7 +26,7 @@ export const prefectureBondRestrictionRatio: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1987,
+    "from": 1989,
     "to": 2009
   },
   "yearFormat": "fiscal",

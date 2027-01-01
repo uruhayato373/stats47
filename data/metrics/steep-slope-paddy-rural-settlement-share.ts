@@ -11,6 +11,7 @@ export const steepSlopePaddyRuralSettlementShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279519",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0080",
     "cdCat02": "110",
     "axisRatio": {

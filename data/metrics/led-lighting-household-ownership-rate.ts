@@ -18,6 +18,15 @@ export const ledLightingHouseholdOwnershipRate: MetricConfig = {
     "displayName": "全国家計構造調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003108733"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003108769",
+    "cdCat01": "00440",
+    "cdCat03": "07001",
+    "cdTab": "002",
+    "displayName": "全国家計構造調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003108769"
+  },
   "denominator": "none",
   "surveyId": "national-household-survey",
   "seriesEnd": {
@@ -25,7 +34,8 @@ export const ledLightingHouseholdOwnershipRate: MetricConfig = {
     "reason": "2019年以降の全国家計構造調査は主要耐久消費財の所有状況を調べていない"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2014,

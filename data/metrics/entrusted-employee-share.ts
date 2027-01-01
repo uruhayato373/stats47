@@ -80,6 +80,36 @@ export const entrustedEmployeeShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086449"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005041",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdTab": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "019"
+          ],
+          "denominatorCodes": [
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "019",
+            "020"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005041"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -87,6 +117,7 @@ export const entrustedEmployeeShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2012,
       2017,
       2022

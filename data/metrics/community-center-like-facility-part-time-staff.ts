@@ -32,6 +32,38 @@ export const communityCenterLikeFacilityPartTimeStaff: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079812"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021620",
+        "cdCat01": "010",
+        "cdCat02": "110",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021620"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003103054",
+        "cdCat01": "010",
+        "cdCat02": "110",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003103054"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -43,6 +75,8 @@ export const communityCenterLikeFacilityPartTimeStaff: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
+      2008,
       2011,
       2015
     ]

@@ -5,12 +5,13 @@ export const umeNankoYieldPer10a: MetricConfig = {
   "key": "ume-nanko-yield-per-10a",
   "title": "南高梅の10a当たり収量",
   "description": "作物統計調査で調べた、南高梅の結果樹面積10a(1000平方メートル)当たりの収穫量。",
-  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "kg",
   "category": "agriculture",
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "130",
     "cdCat02": "0830",
     "displayName": "作物統計調査",
@@ -25,10 +26,7 @@ export const umeNankoYieldPer10a: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

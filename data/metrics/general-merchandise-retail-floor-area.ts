@@ -14,8 +14,36 @@ export const generalMerchandiseRetailFloorArea: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004003263",
+    "cdCat01": "56",
+    "cdTab": "704-2021",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004003263"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389449",
+        "cdCat01": "11980",
+        "cdTab": "10080",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389449"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",

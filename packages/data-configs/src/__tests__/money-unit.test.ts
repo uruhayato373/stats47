@@ -24,6 +24,7 @@ describe("moneyUnitExponent", () => {
     expect(moneyUnitExponent("万円")).toBe(4);
     expect(moneyUnitExponent("百万円")).toBe(6);
     expect(moneyUnitExponent("億円")).toBe(8);
+    expect(moneyUnitExponent("1,000万円")).toBe(7); // 林業産出額の表の書き方
   });
 
   it("前後の空白を無視する (e-Stat の @unit は空白を含むことがある)", () => {
@@ -196,6 +197,9 @@ describe("pinnedClassUnit", () => {
 
   it("経済構造実態調査は項目名の末尾の【百万円】を単位として読み、単位でない【】は読まない", () => {
     expect(pinnedClassUnit("集計項目", { name: "製造品出荷額等【百万円】", unit: null })).toBe("百万円");
+    // 企業活動基本調査の「売上高_百万円」。「企業数_社」は金額ではない
+    expect(pinnedClassUnit("表頭", { name: "売上高_百万円", unit: null })).toBe("百万円");
+    expect(pinnedClassUnit("表頭", { name: "企業数_社", unit: null })).toBeNull();
     expect(pinnedClassUnit("銘柄", { name: "豚肉（国産品）【バラ】", unit: null })).toBeNull();
   });
 

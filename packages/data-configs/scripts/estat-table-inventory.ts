@@ -68,7 +68,7 @@ export function collectReferences(metrics: readonly { key: string; isActive?: bo
         const id = string(record.statsDataId);
         if (!id || !/^\d{10}$/.test(id)) throw new Error(`Invalid table reference: ${metric.key}.${path}`);
         const query = Object.fromEntries(Object.entries(record).filter(([key]) =>
-          /^(statsDataId|cdTab|cdCat\d+|tabCombination|axisSum|axisRatio|areaAxis)$/.test(key)));
+          /^(statsDataId|cdTab|cdCat\d+|tabCombination|axisSum|axisRatio|areaAxis|areaTables)$/.test(key)));
         const refs = result.get(id) ?? [];
         refs.push({ metricKey: metric.key, path, sourceKind, query });
         result.set(id, refs);

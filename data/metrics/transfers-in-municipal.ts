@@ -26,8 +26,8 @@ export const transfersInMunicipal: MetricConfig = {
     "city"
   ],
   "years": {
-    "from": 1997,
-    "to": 2022,
+    "from": 1975,
+    "to": 2022
   },
   "yearFormat": "fiscal",
   "visualization": {

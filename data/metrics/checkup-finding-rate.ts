@@ -5,7 +5,7 @@ export const checkupFindingRate: MetricConfig = {
   "key": "checkup-finding-rate",
   "title": "健診で異常などの指摘を受けた人の割合",
   "description": "国民生活基礎調査で、健診や人間ドックを受けた20歳以上の人のうち、何らかの指摘を受けた人の割合。",
-  "note": "調査の名前は平成16年（2004年）国民生活基礎調査だが、e-Stat では2006年の値として載っている。自分で答える抽出調査の推計値。",
+  "note": "自分で答える抽出調査の推計値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -26,18 +26,50 @@ export const checkupFindingRate: MetricConfig = {
     "displayName": "国民生活基礎調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003136296"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004052038",
+        "cdCat01": "1",
+        "cdCat03": "1",
+        "cdTab": "3510",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "1"
+          ],
+          "numeratorCodes": [
+            "2"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat04",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004052038"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "comprehensive-living-conditions-survey",
   "seriesEnd": {
-    "lastYear": 2004,
+    "lastYear": 2007,
     "reason": "e-Stat のデータベースに2006年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2004,
-    "to": 2004
+    "years": [
+      2004,
+      2007
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

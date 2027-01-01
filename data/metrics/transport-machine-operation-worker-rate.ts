@@ -19,10 +19,20 @@ export const transportMachineOperationWorkerRate: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003410411"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003450714",
+    "cdCat01": "0",
+    "cdCat02": "I",
+    "cdTab": "2020_45",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003450714"
+  },
   "denominator": "none",
   "surveyId": "census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

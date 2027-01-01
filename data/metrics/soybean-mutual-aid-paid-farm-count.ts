@@ -47,14 +47,7 @@ export const soybeanMutualAidPaidFarmCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2018
-    ]
-  },
+  "years": {"years": [2014, 2015, 2016, 2018]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

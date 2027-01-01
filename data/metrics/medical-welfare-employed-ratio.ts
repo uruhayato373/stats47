@@ -97,13 +97,38 @@ export const medicalWelfareEmployedRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003010969"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003407992",
+        "cdTab": "334",
+        "cdCat02": "100",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "270"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003407992"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2000,
       2005,
       2010,
       2015,

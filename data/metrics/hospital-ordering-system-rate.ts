@@ -5,7 +5,7 @@ export const hospitalOrderingSystemRate: MetricConfig = {
   "key": "hospital-ordering-system-rate",
   "title": "オーダリングシステムを入れている病院の割合",
   "description": "病院のうち、検査や薬の指示をコンピュータで出すオーダリングシステムを導入している施設の割合。",
-  "note": "病院の所在地で数える。3年に1度の詳しい調査（2020年）の値。",
+  "note": "病院の所在地で数える。3年に1度の詳しい調査の値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -58,6 +58,60 @@ export const hospitalOrderingSystemRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003300567"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124721",
+        "cdCat02": "1",
+        "cdTab": "51",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "1"
+          ],
+          "numeratorCodes": [
+            "2"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124721"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004024860",
+        "cdTab": "51",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "2"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004024860"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -65,8 +119,10 @@ export const hospitalOrderingSystemRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
       2017,
-      2020
+      2020,
+      2023
     ]
   },
   "yearFormat": "calendar",

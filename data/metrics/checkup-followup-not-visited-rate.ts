@@ -5,7 +5,7 @@ export const checkupFollowupNotVisitedRate: MetricConfig = {
   "key": "checkup-followup-not-visited-rate",
   "title": "健診で受診を勧められても病院に行かなかった人の割合",
   "description": "国民生活基礎調査で、健診で指摘を受けて受診を勧められた20歳以上の人のうち、医療機関に行かなかった人の割合。",
-  "note": "調査の名前は平成16年（2004年）国民生活基礎調査だが、e-Stat では2006年の値として載っている。自分で答える抽出調査の推計値。",
+  "note": "自分で答える抽出調査の推計値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {

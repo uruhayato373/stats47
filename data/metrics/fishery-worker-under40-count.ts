@@ -58,6 +58,52 @@ export const fisheryWorkerUnder40Count: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001828543"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003121806",
+        "cdCat02": "11",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003121806"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122643",
+        "cdCat02": "11",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122643"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -65,6 +111,8 @@ export const fisheryWorkerUnder40Count: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
+      2013,
       2018,
       2023
     ]

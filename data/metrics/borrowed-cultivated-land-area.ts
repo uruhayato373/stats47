@@ -19,6 +19,14 @@ export const borrowedCultivatedLandArea: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926011"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072851",
+    "cdCat02": "1004",
+    "areaTables": "agri-census-2020-11",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072851"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -51,7 +59,8 @@ export const borrowedCultivatedLandArea: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

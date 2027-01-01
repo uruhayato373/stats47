@@ -26,10 +26,7 @@ export const noSpamEmailCountermeasuresHouseholdRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2011,
-    "to": 2012
-  },
+  "years": {"years": [2011, 2012]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

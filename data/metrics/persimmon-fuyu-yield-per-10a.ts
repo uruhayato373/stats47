@@ -5,7 +5,7 @@ export const persimmonFuyuYieldPer10a: MetricConfig = {
   "key": "persimmon-fuyu-yield-per-10a",
   "title": "富有柿の10a当たり収量",
   "description": "作物統計調査で調べた、富有柿の結果樹面積10a(1000平方メートル)当たりの収穫量。",
-  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "kg",
   "category": "agriculture",
   "source": {
@@ -25,10 +25,7 @@ export const persimmonFuyuYieldPer10a: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

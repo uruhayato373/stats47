@@ -21,7 +21,7 @@ export const temporaryRevenueCompensationBondBalancePrefecture: MetricConfig = {
   "denominator": "none",
   "surveyId": "local-finance",
   "seriesEnd": {
-    "lastYear": 2016,
+    "lastYear": 2017,
     "reason": "臨時税収補てん債は1997年度だけ発行され、返済が進んで2017年度は半数近くの県が0になった"
   },
   "entities": [
@@ -29,7 +29,7 @@ export const temporaryRevenueCompensationBondBalancePrefecture: MetricConfig = {
   ],
   "years": {
     "from": 1997,
-    "to": 2016
+    "to": 2017
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -5,7 +5,7 @@ export const stationeryStoreEstablishments: MetricConfig = {
   "key": "stationery-store-establishments",
   "title": "文房具店の数",
   "description": "経済センサス‐活動調査で、主な事業が「紙・文房具小売業」の民営事業所の数。",
-  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。",
+  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。2007年と2014年は商業統計調査、ほかの年は経済センサス‐活動調査の値で、調査の方法が違うため前後をそのまま比べられない。",
   "unit": "事業所",
   "category": "commercial",
   "source": {
@@ -32,6 +32,35 @@ export const stationeryStoreEstablishments: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389829"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014349",
+        "cdCat01": "010010000",
+        "cdCat02": "010000000",
+        "cdCat03": "6043",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014349"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149486",
+        "cdCat01": "0131000",
+        "cdCat02": "6064",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149486"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -43,7 +72,9 @@ export const stationeryStoreEstablishments: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2012,
+      2014,
       2016
     ]
   },

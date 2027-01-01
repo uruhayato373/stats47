@@ -107,6 +107,57 @@ export const certifiedFarmerOtherLivestockCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002125045"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002011906",
+        "cdCat02": "1016",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002011906"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002074547",
+        "cdCat02": "1016",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002074547"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003295866",
+        "cdCat01": "015",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003295866"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -114,9 +165,12 @@ export const certifiedFarmerOtherLivestockCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2016,
       2017,
       2019,
       2020,
+      2021,
+      2022,
       2023,
       2024,
       2025

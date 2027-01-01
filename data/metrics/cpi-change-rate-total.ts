@@ -18,8 +18,8 @@ export const cpiChangeRateTotal: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 1976,
-    "to": 2025,
+    "from": 1975,
+    "to": 2025
   },
   "supplementalSources": [
     {

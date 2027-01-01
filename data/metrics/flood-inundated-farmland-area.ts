@@ -23,7 +23,8 @@ export const floodInundatedFarmlandArea: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2006,

@@ -26,8 +26,8 @@ export const commercialAndNeighborhoodCommercialArea: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 1985,
-    "to": 2023,
+    "from": 1975,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

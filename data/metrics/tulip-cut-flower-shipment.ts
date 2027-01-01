@@ -5,12 +5,13 @@ export const tulipCutFlowerShipment: MetricConfig = {
   "key": "tulip-cut-flower-shipment",
   "title": "チューリップ(切り花)の出荷量",
   "description": "作物統計調査の花きの調査で調べたチューリップ(切り花)の出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千本",
   "category": "agriculture",
   "source": {
     "kind": "estat",
     "statsDataId": "0003313730",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "160",
     "cdCat02": "270",
     "displayName": "作物統計調査",
@@ -19,16 +20,13 @@ export const tulipCutFlowerShipment: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2004
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

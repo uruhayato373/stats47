@@ -104,6 +104,78 @@ export const femaleHighSchoolGraduateEmploymentRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003004494"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000140555",
+        "cdCat01": "002",
+        "cdCat04": "003",
+        "cdCat02": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000140555"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141033",
+        "cdCat01": "002",
+        "cdCat04": "003",
+        "cdCat02": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141033"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141707",
+        "cdCat01": "002",
+        "cdCat04": "003",
+        "cdCat03": "515",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141707"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -111,6 +183,9 @@ export const femaleHighSchoolGraduateEmploymentRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1992,
+      1997,
+      2002,
       2007,
       2012,
       2017,

@@ -27,10 +27,7 @@ export const nationalDisasterPreventionBondBalancePrefecture: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2015,
-    "to": 2017
-  },
+  "years": {"years": [2013, 2014, 2015, 2016, 2017]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

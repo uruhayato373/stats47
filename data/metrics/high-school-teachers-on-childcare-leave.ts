@@ -90,25 +90,115 @@ export const highSchoolTeachersOnChildcareLeave: MetricConfig = {
     },
     {
       "years": [
-        2008
+        2010
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003044171",
-        "cdCat01": "01400",
-        "cdTab": "0000000280",
-        "cdCat03": "00000",
+        "statsDataId": "0003021110",
+        "cdCat02": "070",
+        "cdCat04": "010",
         "axisSum": {
-          "axis": "cat02",
+          "axis": "cat01",
+          "codes": [
+            "010",
+            "020"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021110"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065608",
+        "cdTab": "0000000280",
+        "cdCat01": "00011",
+        "cdCat03": "01400",
+        "cdCat05": "000",
+        "axisSum": {
+          "axis": "cat04",
           "codes": [
             "0000000200",
             "0000000300"
           ]
         },
         "displayName": "学校基本調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003044171"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065608"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003018090",
+        "cdCat02": "070",
+        "cdCat04": "010",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "010",
+            "020"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003018090"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003046583",
+        "cdTab": "0000000280",
+        "cdCat01": "00000",
+        "cdCat03": "01400",
+        "cdCat05": "000",
+        "axisSum": {
+          "axis": "cat04",
+          "codes": [
+            "0000000201",
+            "0000000300"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003046583"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003060079",
+        "cdTab": "0000000280",
+        "cdCat01": "00011",
+        "cdCat03": "01400",
+        "cdCat05": "000",
+        "axisSum": {
+          "axis": "cat04",
+          "codes": [
+            "0000000201",
+            "0000000300"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003060079"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -118,15 +208,7 @@ export const highSchoolTeachersOnChildcareLeave: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2008,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
-  },
+  "years": {"years": [2006, 2007, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -41,31 +41,58 @@ export function fillMissingTimeFromSurveyDate<T extends { "@time"?: string }>(
 }
 
 /**
- * 時間軸のコードが年でない表 (国民生活基礎調査の `15` = `2022年(令和4年)`) を、時間軸の**名称**の年に直す。
+ * 時間軸のコードが年でない表 (国民生活基礎調査の `15` = `2022年(令和4年)`、商業動態統計の `27000000` = `平成27年`) を、
+ * 時間軸の**名称**の年に直す。
  *
  * コードの先頭 4 桁を年と読む通常経路では、短い通し番号の行が年の範囲外として全部落ちる。
- * 名称からも年を読めなければ推測せず throw する。
+ * 名称が「計」「年計」だけの表 (青果物卸売市場調査の `10` = `計`、ほかは各月) は、調査の期間が 1 月から 12 月までのときだけその年とする。
+ * 名称からも年を読めなければ推測せず throw する。`annualOnly` (`timeScope: "annual"`) のときは、月・四半期・年度の行を落とす。
  */
 export function resolveSerialTimeCodes<T extends { "@time"?: string }>(
   values: T[],
   classObj: unknown,
   statsDataId: string,
+  { tableInf, annualOnly = false }: { tableInf?: unknown; annualOnly?: boolean } = {},
 ): T[] {
-  const isSerial = (code: string | undefined) => code !== undefined && !/^\d{4}/.test(code);
+  const isSerial = (code: string | undefined) => code !== undefined && !/^(1[89]|20)\d\d/.test(code);
   if (!values.some((v) => isSerial(v["@time"]))) return values;
 
   const asArray = (x: unknown) => (Array.isArray(x) ? x : x ? [x] : []) as Record<string, unknown>[];
   const time = asArray(classObj).find((axis) => axis["@id"] === "time");
-  const nameOf = new Map(asArray(time?.CLASS).map((c) => [String(c["@code"]), String(c["@name"])]));
+  const nameOf = new Map(asArray(time?.CLASS).map((c) => [String(c["@code"]), String(c["@name"]).normalize("NFKC").trim()]));
+  const surveyDate = String((tableInf as { SURVEY_DATE?: unknown } | undefined)?.SURVEY_DATE ?? "");
+  const calendarYear = /^(\d{4})01-\1(12)$/.exec(surveyDate)?.[1] ?? null;
 
-  for (const v of values) {
+  return values.filter((v) => {
     const code = v["@time"];
-    if (code === undefined || !isSerial(code)) continue;
-    const year = yearFromTimeName(nameOf.get(code) ?? "");
+    if (code === undefined || !isSerial(code)) return true;
+    const name = nameOf.get(code) ?? "";
+    if (annualOnly && !/^年?計$/.test(name) && !/年(\(.*\))?$/.test(name)) return false;
+    const year = /^年?計$/.test(name) ? calendarYear : yearFromTimeName(name);
     if (!year) {
       throw new Error(`時間コード ${code} の名称から年を決められません (statsDataId=${statsDataId})`);
     }
     v["@time"] = `${year}000000`;
+    return true;
+  });
+}
+
+/**
+ * 「2020年10月～2021年9月」のように、前年 10 月から当年 9 月までの 1 年間を 1 時点とする時間軸 (人口推計の増減率の表) を、
+ * 終わりの年に直す。コードの先頭 4 桁は始まりの年 (`2020001011`) なので、そのまま読むと 1 年前の値として配信してしまう。
+ * 社会・人口統計体系も同じ率を終わりの年 (10 月 1 日現在の人口の年) に載せている。
+ */
+export function resolvePopulationYearTimeCodes<T extends { "@time"?: string }>(values: T[], classObj: unknown): T[] {
+  const asArray = (x: unknown) => (Array.isArray(x) ? x : x ? [x] : []) as Record<string, unknown>[];
+  const time = asArray(classObj).find((axis) => axis["@id"] === "time");
+  const yearOf = new Map<string, string>();
+  for (const c of asArray(time?.CLASS)) {
+    const span = /^(\d{4})年10月[~〜-](\d{4})年9月$/.exec(String(c["@name"]).normalize("NFKC").replace(/\s/g, ""));
+    if (span && Number(span[2]) === Number(span[1]) + 1) yearOf.set(String(c["@code"]), span[2]!);
   }
-  return values;
+  if (yearOf.size === 0) return values;
+  return values.map((v) => {
+    const year = v["@time"] === undefined ? undefined : yearOf.get(v["@time"]);
+    return year ? { ...v, "@time": `${year}000000` } : v;
+  });
 }

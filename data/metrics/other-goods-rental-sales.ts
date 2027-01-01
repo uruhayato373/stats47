@@ -5,7 +5,7 @@ export const otherGoodsRentalSales: MetricConfig = {
   "key": "other-goods-rental-sales",
   "title": "衣装・映像ソフトなどのレンタル売上高",
   "description": "その他の物品賃貸業の事業所の、主な業務のうちレンタル（短期の貸し出し）の年間売上高。",
-  "note": "その他の物品賃貸業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。",
+  "note": "その他の物品賃貸業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。2012年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -123,6 +123,20 @@ export const otherGoodsRentalSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003106342"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094839",
+        "cdTab": "1022",
+        "cdCat01": "16560",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094839"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -136,6 +150,7 @@ export const otherGoodsRentalSales: MetricConfig = {
     "years": [
       2009,
       2010,
+      2012,
       2013,
       2014,
       2015,

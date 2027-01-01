@@ -136,6 +136,52 @@ export const juniorCollegeGraduatesFurtherStudyRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003055492"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003074182",
+        "cdTab": "0000000410",
+        "cdCat01": "0000000010",
+        "axisRatio": {
+          "axis": "cat06",
+          "numeratorCodes": [
+            "650"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003074182"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003012128",
+        "cdCat02": "0000000010",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "0000000000"
+          ],
+          "numeratorCodes": [
+            "0000001000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003012128"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -148,7 +194,10 @@ export const juniorCollegeGraduatesFurtherStudyRate: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2008,
       2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

@@ -19,7 +19,7 @@ export const drinkingWaterQualityTestCount: MetricConfig = {
   ],
   "years": {
     "from": 2000,
-    "to": 2016
+    "to": 2017
   },
   "yearFormat": "fiscal",
   "visualization": {

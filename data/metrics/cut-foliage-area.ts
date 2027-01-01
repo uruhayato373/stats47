@@ -5,7 +5,7 @@ export const cutFoliageArea: MetricConfig = {
   "key": "cut-foliage-area",
   "title": "生け花などに使う切り葉の作付面積",
   "description": "作物統計調査の花きの調査で調べた生け花などに使う切り葉の作付面積。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "a",
   "category": "agriculture",
   "source": {
@@ -37,9 +37,7 @@ export const cutFoliageArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2007
-      ],
+      "years": [2007, 2008],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313726",
@@ -48,14 +46,12 @@ export const cutFoliageArea: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313726"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2002,
-        2003,
-        2004
-      ],
+      "years": [2002, 2003, 2004, 2005, 2006],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313730",
@@ -64,6 +60,8 @@ export const cutFoliageArea: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313730"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -78,22 +76,25 @@ export const cutFoliageArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003214384"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003073126",
+        "cdCat01": "001",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003073126"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2002,
-      2003,
-      2004,
-      2007,
-      2016,
-      2019,
-      2022
-    ]
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2016, 2019, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

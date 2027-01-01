@@ -15,8 +15,40 @@ export const healthCheckupRecipientsLifestyleDiseases: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004044986",
+    "cdCat01": "120",
+    "cdCat02": "100",
+    "cdCat03": "180",
+    "cdTab": "140",
+    "displayName": "地域保健・健康増進事業報告",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004044986"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004027751",
+        "cdCat01": "120",
+        "cdCat02": "100",
+        "cdCat03": "180",
+        "cdTab": "140",
+        "displayName": "地域保健・健康増進事業報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004027751"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "fiscal",

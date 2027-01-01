@@ -18,9 +18,7 @@ export const newspaperSubscriptionRetailItemSales: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "economic-census-activity",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2021,
     "to": 2021

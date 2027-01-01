@@ -114,13 +114,63 @@ export const urbanizationPromotionAreaPopulationRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000033309"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030307",
+        "cdCat02": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "002"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030307"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032526",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "002"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032526"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1980,
+      1995,
       2000,
       2005,
       2010,

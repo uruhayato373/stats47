@@ -14,12 +14,22 @@ export const trafficAccidentDeathByAge: MetricConfig = {
     "displayName": "路上交通事故死亡数（傷害発生地・性年齢総数）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003411708",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003412081",
+    "cdCat01": "00100",
+    "cdCat02": "Se32_1",
+    "cdTab": "10100",
+    "displayName": "人口動態統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003412081"
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
-    "from": 2015,
-    "to": 2024,
+    "from": 2014,
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

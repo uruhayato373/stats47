@@ -196,6 +196,7 @@ updated: 2026-11-25
 - **観測 (2026-12-30)** 本番の /themes/household-food-spending が中身の無い 503 (約 10 秒・5 回連続) を返し、/areas/28000/household-food-spending も 1 回 503。ほかの 55 テーマは 200。このテーマは 202 指標・約 43MB の values.json を読み、React の cache() が全年の行を描画の終わりまで抱えていた (手元の Node の計測で 63.7MiB。最新年だけなら 2.8MiB。Workers の上限は 128MB)。`readThemePrefectureValues` が最新年の値と年ごとの平均だけを返す形に直した (develop・未デプロイ)。[仮説] メモリの上限超過が 503 の原因。検証コマンド: デプロイ後に `curl -s -o /dev/null -w '%{http_code}\n' https://stats47.jp/themes/household-food-spending` を 5 回。503 が残れば HTML の大きさ (県のページで 4.5MB) と CPU 時間を次に調べる
 - **観測 (2026-12-30)** household-food-spending の県のページは 47 県のうち 5 県 (01・17・28・44・46) も 503。同じ作りが市区町村のテーマ 2 種 (/areas/<県>/<テーマ>/cities と /areas/<県>/cities/<市>/<テーマ>) にもあり、population-dynamics は 148 指標の全国の全市区町村の値を抱えていた (手元の Node の計測で 41.3MiB。県内上位 3 件だけなら 0.1MiB。本番は 32 件とも 200)。`pickFromMunicipalityRankings` で同時 12 指標までに絞り、選んだ分だけ残す形に直した (develop・未デプロイ)。デプロイ後の確認は全国 1 件と 47 県を各 1 回
 - **観測 (2026-12-31)** 2026-12-31 Search Console の 5xx の現役の例 5 件 (/areas/03・20・30・40・44000/household-food-spending) は、すべてこのテーマの県別ページ。12-26 の実測でも 3 件が応答なし (03・20・44)。直し (f6359d8b3・12-30) は develop にあり本番は 12-28 の版。本番反映の後に 5 件の 200 を確かめ、Search Console で 5xx の検証を始める
+- **観測 (2027-01-01)** 2027-01-01 11 時台、本番の /themes/household-food-spending が連続 4 回とも 503 (応答まで 10〜11 秒)。12-30 に見つけた件 (全指標の全年の値を描画の終わりまで抱える) が続いている。修正 f6359d8b38 は develop にあり、本番には未反映。再現: curl -s -o /dev/null -w '%{http_code} %{time_total}' https://stats47.jp/themes/household-food-spending
 
 ### [METRIC-DISPLAY-UNIT-WIRING-01] 指標の定義の表示単位 (display) を全画面で効かせる前に、71 指標の換算を監査する
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-02] [領域:サイト] [期日:2026-12-26] [待ち:観測]
@@ -303,7 +304,7 @@ updated: 2026-11-25
 - **残り (GSC 案 17・18)**:
   1. ランキングの `lastmod` の出所を決める。今は 2,596 件すべてが `SITEMAP_BASELINE` (2026-05-25) になる (ビルド時の `readActiveKeysForSitemapFromR2` が `updatedAt: null` を返すため)。候補は R2 `app/stats/<key>/values.json` の Last-Modified。**[仮説]** 差分 push で中身が変わったキーだけ日付が動くなら実更新日に近い。**検証**: `packages/r2-storage/src/scripts/diff-push-r2.ts` の skip 条件を読み、`sync-snapshots.yml` の直近 run のログで values.json の送信件数を確かめる。**期日** 2026-11-25。送信が変更分だけなら採用、全件なら不採用。決まるまで根拠の無い一律の日付を出し続けるか、`lastmod` を出さないかも決める。採用時は `sitemap-ranking-keys.ts` を key → 日付に変え、`url-policy.ts`・`ranking-key-consistency.test.ts`・`legacy-ksj-retirement.test.ts`・sitemap のテスト 2 本・`sync-snapshots.yml` の KEY_FILES の差分判定への影響を確かめる。
   2. `lastmod` の無い 8 本 (県×テーマ・市区町村・市区町村ランキングなど) に出せる根拠があるかを決める。
-  3. 11-25 以降に GSC の検証結果の通知と送信済みビューの 3 件数 (404・5xx・リダイレクトエラー) を読む。市区町村ページの 2 件の検証は `GSC-MESSAGE-TRIAGE-01`。
+  3. 11-25 以降に GSC の検証結果の通知と送信済みビューの 3 件数 (404・5xx・リダイレクトエラー) を読む。市区町村ページの 2 件の検証は `GSC-COVERAGE-DEPLOY-01`。
   4. **[仮説]** ブログ 12 件の 404 は、サイトマップに載った直後のクロールで ISR の 404 キャッシュを返した。**検証**: 次にブログを公開した直後、新しい記事 URL を Googlebot UA で取得して 200 か 404 かを記録する。404 なら公開手順にキャッシュの解消を足す。
   5. サイトマップ掲載 URL と HTTP・noindex・canonical の矛盾を、既存の check-sitemap-index・route smoke・page-quality で拾えるかを確かめ、不足だけ既存 gate と週次全 URL 検査へ足す。
   6. 別件 (未確認): 実行時に R2 から 0 件が返るとランキングのサイトマップが空になる経路がありうる (`sitemap.ts` 478-480 行のコメントと実装の食い違い)。再現を確かめてから別カードにする。
@@ -932,6 +933,8 @@ updated: 2026-11-25
 - **観測 (2026-12-16)** 12-16 公開検査279件合格。12-12 未登録ランキング235件・10-16ソフト404修正15件・11-21標本のうち掲載中の404が25件、5xxが4件。12-10→12-12の共通432件で登録へ27・逆0。管理画面 /site/index-coverage と data/gsc/coverage-remediation/index-watch.json で追跡。12-19 は取得状況を確認。本変更が入った初回の週次CIで gsc-analyst が ①固定50件と未確認の修正15件の検査 ②公開検査と結果の保存 ③変更後のクロールとPASSの両方を検証。欠測週は比較せず、実際の再クロール後も未登録なら県×テーマと記事の本文・意図・内部リンクを同種の登録済みURLと比較。次の確定28日窓で表示とクリックも照合し、HTTP成功だけでは閉じない。
 - **観測 (2026-12-20)** 2026-12-20 Muse #1446: noindex による除外 45,702 件 (W47 は 4,603 件) の内訳をテンプレート別に棚卸しする
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。本体の確認は済み。12-16 追記の未登録ページの本文比較と次の 28 日窓の照合が残る。被リンク照合も未実施。
+- **観測 (2027-01-01)** 2027-01-01 GSC-MESSAGE-TRIAGE-01 から引き継ぎ: 送信済みビューの noindex は 524 件 (12-26) で、12-26 に 500 件超なら例を見る条件に当たった。サイトマップの標本 395 件は noindex 0 件、URL 検査 786 件でも /search 以外に無い。次の GSC の取得で noindex (全体 45,702・送信済み 524) の例の URL とクロール日を書き出す。10-21 以後のクロールで noindex の現行 URL だけが直す対象。根拠は improvement-log の「GSC 通知の対応付け」
+- **観測 (2027-01-01)** 2026-12-31 に調べた分 (閉じた GSC-MESSAGE-TRIAGE-01 から移した)。12-30 22:20 UTC の通知で、送信済みページの noindex の検証が不合格 (一部のページが残る)。コードを読んで、サイトマップに載せる条件と noindex の条件が食い違う箇所は見つからなかった。[仮説] 残りは Google が古い内容を持っているため。例の URL とクロール日を読む期日は 2027-01-09
 
 ### [E2E-FAILURE-EVIDENCE-01] 代表 E2E が落ちても、サーバーの例外と R2 の取得失敗が残らない
 タグ: [インフラ・計測] [種類:改善] [実行:sweep] [起票:2026-10-23] [領域:管理] [待ち:観測] [期日:2027-01-09]

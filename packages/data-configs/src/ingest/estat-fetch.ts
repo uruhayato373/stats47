@@ -1,10 +1,17 @@
 import { readSnapshot, assertLiveEstatAllowed, type SourceEvidence } from "../../scripts/lib/estat-table-reader.js";
-import { fillMissingTimeFromSurveyDate, resolveSerialTimeCodes } from "../estat-time.js";
+import { fillMissingTimeFromSurveyDate, resolvePopulationYearTimeCodes, resolveSerialTimeCodes } from "../estat-time.js";
 import { combineLinear, ratioPercent, round1, sumMembers, toEstatValue } from "../estat-transform.js";
 import type { SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
 import { fetchEstatAreaAxis } from "./area-axis-fetch.js";
+import { fetchEstatAreaTables } from "./area-tables.js";
+import { mismatchedPrefectureCodes } from "../area-axis.js";
+import { OFFSET_PREFECTURE_CODE_TABLES } from "./city-source.js";
 import { ESTAT_API, ESTAT_ENDPOINTS } from "../../../estat-api/src/ingest";
+import { executeWithRetry } from "../../../estat-api/src/core/utils/retry";
+
+/** 人口集中地区そのものを指標にしている表。国勢調査は、県全体の表と題がほぼ同じ「（人口集中地区）」の表を並べて載せる */
+const DENSELY_INHABITED_DISTRICT_TABLES: ReadonlySet<string> = new Set(["0004065863", "0004065883", "0003445101", "0004031804", "0003445079"]);
 
 /** e-Stat の取得 (表の写しを先に読み、無ければ live)。CLI の使い方は scripts/page-data-batch.ts の冒頭。 */
 
@@ -256,6 +263,8 @@ export async function fetchEstatData(
   appId: string,
   config: Extract<SourceConfig, { kind: "estat" }>,
   forceApi = false,
+  /** 地域軸のコードをそのまま県のコードとして使うか。名前で県を決める areaAxis (axis: area) だけが false を渡す */
+  usesAreaCodes = true,
 ): Promise<EstatFetchResult> {
   if (config.tabCombination && config.tabCombination.length > 0) {
     return fetchEstatCombination(appId, config, config.tabCombination);
@@ -265,6 +274,9 @@ export async function fetchEstatData(
   }
   if (config.axisSum && config.axisSum.codes.length > 0) {
     return fetchEstatAxisSum(appId, config, config.axisSum);
+  }
+  if (config.areaTables) {
+    return fetchEstatAreaTables(config, config.areaTables, (statsDataId) => fetchEstatData(appId, { kind: "estat", statsDataId }));
   }
   if (config.areaAxis) {
     return fetchEstatAreaAxis(appId, config, config.areaAxis);
@@ -298,7 +310,15 @@ export async function fetchEstatData(
     if (config.cdArea) params.set("cdArea", config.cdArea);
     if (config.cdTab) params.set("cdTab", config.cdTab);
     const url = `${ESTAT_API.BASE_URL}${ESTAT_ENDPOINTS.GET_STATS_DATA}?${params}`;
-    const res = await fetch(url);
+    // 接続の切断と、混雑・サーバー側の失敗 (429・5xx) は間を置いて取り直す
+    const res = await executeWithRetry(
+      async () => {
+        const response = await fetch(url);
+        if (response.status === 429 || response.status >= 500) throw new Error(`e-Stat HTTP ${response.status}`);
+        return response;
+      },
+      { isRetryable: (error) => error instanceof Error && /fetch failed|e-Stat HTTP/.test(error.message) },
+    );
     if (!res.ok) throw new Error(`e-Stat HTTP ${res.status}`);
     json = (await res.json()) as Record<string, unknown>;
   }
@@ -336,6 +356,19 @@ export async function fetchEstatData(
       ? [rawValue as EstatValue]
       : [];
 
+  if (usesAreaCodes && !OFFSET_PREFECTURE_CODE_TABLES.has(config.statsDataId)) {
+    const axes = [(stat.CLASS_INF as { CLASS_OBJ?: unknown } | undefined)?.CLASS_OBJ ?? []].flat() as Array<{ "@id": string; "@name"?: string; CLASS?: unknown }>;
+    const areaAxis = axes.find((axis) => axis["@id"] === "area");
+    if (/（人口集中地区）$/.test(areaAxis?.["@name"] ?? "") && !DENSELY_INHABITED_DISTRICT_TABLES.has(config.statsDataId)) {
+      throw new Error(`${config.statsDataId}: 人口集中地区だけの表で、県全体の値ではない。同じ題で「（人口集中地区）」の付かない表を使う`);
+    }
+    const areas = [areaAxis?.CLASS ?? []].flat() as Array<{ "@code": string; "@name": string }>;
+    const mismatched = mismatchedPrefectureCodes(areas.map((area) => ({ code: area["@code"], name: area["@name"] })));
+    if (mismatched.length > 0) {
+      throw new Error(`${config.statsDataId}: 県コードと県名が食い違う (${mismatched.slice(0, 3).join("・")} ほか)。areaAxis { axis: "area", scheme: "name" } で名前から県を決める`);
+    }
+  }
+
   // RESULT_INF: {TOTAL_NUMBER, FROM_NUMBER, TO_NUMBER, NEXT_KEY}
   // 分類軸の絞り忘れで数百万セルになる表があり、limit で静かに切られたまま配信されていた。
   const resultInf = stat.RESULT_INF as Record<string, unknown> | undefined;
@@ -362,19 +395,21 @@ export async function fetchEstatData(
     stat.TABLE_INF,
     config.statsDataId,
   );
-  resolveSerialTimeCodes(
-    values,
-    (stat.CLASS_INF as Record<string, unknown> | undefined)?.CLASS_OBJ,
+  const classObj = (stat.CLASS_INF as Record<string, unknown> | undefined)?.CLASS_OBJ;
+  const dated = resolveSerialTimeCodes(
+    resolvePopulationYearTimeCodes(values, classObj),
+    classObj,
     config.statsDataId,
+    { tableInf: stat.TABLE_INF, annualOnly: config.timeScope === "annual" },
   );
 
   // timeScope: "annual" — 月次・四半期を落として年計だけを残す。
   // 商業動態統計のように 1 年あたり 年計1 + 四半期4 + 月次12 を同居させる表があり、
   // extractYearCode で 4 桁年へ正規化すると同じ年に 17 行が潰れて重複する。
   if (config.timeScope === "annual") {
-    return { values: values.filter((v) => /^\d{4}0{6}$/.test(String(v["@time"] ?? ""))), raw, sources };
+    return { values: dated.filter((v) => /^\d{4}0{6}$/.test(String(v["@time"] ?? ""))), raw, sources };
   }
-  return { values, raw, sources };
+  return { values: dated, raw, sources };
 }
 
 /**

@@ -5,7 +5,7 @@ export const environmentalMeasurementCertificationSales: MetricConfig = {
   "key": "environmental-measurement-certification-sales",
   "title": "環境の計量証明・測定の年間売上高",
   "description": "計量証明業の事業所の、大気・水質・騒音などを測る環境計量証明の業務の年間売上高。",
-  "note": "計量証明業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。",
+  "note": "計量証明業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。2012年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -130,6 +130,20 @@ export const environmentalMeasurementCertificationSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003082136"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094905",
+        "cdCat01": "1120",
+        "cdCat02": "17330",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094905"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -143,6 +157,7 @@ export const environmentalMeasurementCertificationSales: MetricConfig = {
     "years": [
       2009,
       2010,
+      2012,
       2013,
       2014,
       2015,

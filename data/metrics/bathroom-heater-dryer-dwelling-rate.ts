@@ -29,9 +29,7 @@ export const bathroomHeaterDryerDwellingRate: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "housing-land-survey",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2023,
     "to": 2023

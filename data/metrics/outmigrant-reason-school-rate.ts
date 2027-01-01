@@ -35,14 +35,84 @@ export const outmigrantReasonSchoolRate: MetricConfig = {
     "displayName": "就業構造基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004008570"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222857",
+        "cdCat02": "1",
+        "cdTab": "001-2017",
+        "cdCat01": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222857"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141785",
+        "cdCat01": "001",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "011"
+          ],
+          "denominatorCodes": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141785"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "employment-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2002,
+      2017,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -19,7 +19,7 @@ export const welfarePensionPaymentAnnualAmount: MetricConfig = {
   ],
   "years": {
     "from": 1975,
-    "to": 2015
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

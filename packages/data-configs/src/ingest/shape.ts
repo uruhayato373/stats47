@@ -210,8 +210,9 @@ export function shapeForPrefecture(
 export function shapeForCity(config: MetricConfig, values: EstatValue[], actualSource: Extract<SourceConfig, { kind: "estat" }>) {
   const masters = loadAreaMasters();
   const scale = actualSource.valueScale;
+  const excludedYears = new Set((config.cityYearExclusions ?? []).flatMap(({ years }) => years.map(String)));
   const rawRows: ShapedRow[] = values
-    .filter((v) => isIngestableCityCode(v["@area"], masters.city) && inYearRange((typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4)), config))
+    .filter((v) => !excludedYears.has(v["@time"].slice(0, 4)) && isIngestableCityCode(v["@area"], masters.city) && inYearRange((typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4)), config))
     .map((v) => {
       const yearCode = (typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4));
       return {
@@ -260,6 +261,21 @@ export function rescaleSupplementValues(
     const n = parseEstatValue(v.$);
     const scaled = applyValueScale(n, relative);
     return scaled === null ? v : { ...v, $: String(scaled) };
+  });
+}
+
+/**
+ * 「時間.分」で書かれた値 (7.45 = 7 時間 45 分) を分へ直す。小数部は 60 進なので倍率では直せない。
+ * 分が 60 以上の値は書き方が違う表なので止める。非数 (秘匿など) はそのまま。
+ */
+export function hoursMinutesToMinutes(values: readonly EstatValue[]): EstatValue[] {
+  return values.map((v) => {
+    const n = parseEstatValue(v.$);
+    if (n === null) return v;
+    const hundredths = Math.round(n * 100);
+    const minutes = hundredths % 100;
+    if (n < 0 || minutes >= 60) throw new Error(`「時間.分」として読めない値: ${v.$}`);
+    return { ...v, $: String(((hundredths - minutes) / 100) * 60 + minutes) };
   });
 }
 
@@ -321,12 +337,17 @@ export async function applySupplements(
         return { years: s.years, values, raw: { totalNumber: values.length, toNumber: values.length }, sources: [] };
       }
       const estatSource = s.source;
+      if (s.valueNotation && (s.valueScale !== undefined || (primaryScale !== undefined && primaryScale !== 1))) {
+        throw new Error(`${config.key}: valueNotation は valueScale と同時に使えない`);
+      }
       const cacheKey = JSON.stringify(estatSource);
       if (!cache.has(cacheKey)) cache.set(cacheKey, fetchEstatData(appId, { ...estatSource }));
       const result = await cache.get(cacheKey)!;
       return {
         years: s.years,
-        values: rescaleSupplementValues(remapSupplementAreas(result.values, s.areaRemap), s.valueScale, primaryScale),
+        values: s.valueNotation === "hours-minutes"
+          ? hoursMinutesToMinutes(remapSupplementAreas(result.values, s.areaRemap))
+          : rescaleSupplementValues(remapSupplementAreas(result.values, s.areaRemap), s.valueScale, primaryScale),
         raw: result.raw,
         sources: result.sources,
       };

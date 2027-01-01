@@ -22,8 +22,41 @@ export const earlyNeonatalDeaths: MetricConfig = {
   },
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 1995,
-    "to": 2024,
+    "years": [
+      1980,
+      1985,
+      1990,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   },
   "supplementalSources": [
     {
@@ -37,6 +70,54 @@ export const earlyNeonatalDeaths: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003411562",
       },
       "reason": "社会・人口統計体系に2024年の値が未反映のため、人口動態調査 確定数 (0003411562・都道府県別にみた人口動態総覧) の「早期新生児死亡」から直接取る。2014〜2023年は47都道府県の全セルが社会・人口統計体系の値と一致することを確認済み (2026-12-17。早期新生児死亡のみ、一致しなかった3セル (2014年島根・2018年佐賀・2022年秋田) は、人口動態調査が「-」(該当なし)、社会・人口統計体系が 0 と載せた違いで、値の意味は同じ)",
+    },
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411827",
+        "cdCat01": "00120",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411827"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411827",
+        "cdCat01": "00120",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411827"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411827",
+        "cdCat01": "00120",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411827"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
   ],
   "yearFormat": "calendar",

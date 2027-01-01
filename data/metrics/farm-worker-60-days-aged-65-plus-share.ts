@@ -31,10 +31,31 @@ export const farmWorker60DaysAged65PlusShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926047"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072866",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1012",
+        "1013",
+        "1014",
+        "1015",
+        "1016"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-26",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072866"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

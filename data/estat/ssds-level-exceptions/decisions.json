@@ -278,8 +278,8 @@
     {
       "id": "0000010108|H132102",
       "title": "都市再生機構（ＵＲ）・公社の借家数",
-      "decision": "exclude",
-      "reason": "47県のうち値があるのは2018年が37県、2023年が30県。最新の年で47県の順位を付けられない",
+      "decision": "independent",
+      "reason": "1978年から県の値がある。値の載る県は2018年が37、2023年が30だが、調べた県がそろわないことは外す理由にしない (2026-12-31 オーナー判断)。市区町村で公開中の ur-corporation-rented-dwellings に都道府県を足した",
       "auditIssues": [
         "最終年47県未充足",
         "県の完全年が古い"
@@ -305,11 +305,7 @@
           "retrievedAt": "2026-12-25",
           "note": "公開画面の値で確認"
         }
-      ],
-      "recheck": {
-        "condition": "非公開 R2 の表 0000010108 の写しを読める環境で、2013・2018・2023 の欠測県と値の理由 (秘匿・該当なし) を特定。最終年が47県そろえば independent、そろわなければ年の古い県版は作らない",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010101|A110101",
@@ -2711,8 +2707,8 @@
     {
       "id": "0000010102|B3101",
       "title": "植生自然度1（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-urban-and-developed-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2728,8 +2724,8 @@
     {
       "id": "0000010102|B3102",
       "title": "植生自然度2（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-paddy-and-field-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2745,8 +2741,8 @@
     {
       "id": "0000010102|B3103",
       "title": "植生自然度3（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-orchard-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2762,8 +2758,8 @@
     {
       "id": "0000010102|B3104",
       "title": "植生自然度4（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-short-grassland-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2779,8 +2775,8 @@
     {
       "id": "0000010102|B3105",
       "title": "植生自然度5（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-tall-grassland-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2796,8 +2792,8 @@
     {
       "id": "0000010102|B3106",
       "title": "植生自然度6（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-planted-forest-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2813,8 +2809,8 @@
     {
       "id": "0000010102|B3107",
       "title": "植生自然度7（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-secondary-forest-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2830,8 +2826,8 @@
     {
       "id": "0000010102|B3108",
       "title": "植生自然度8（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-near-natural-secondary-forest-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2847,8 +2843,8 @@
     {
       "id": "0000010102|B3109",
       "title": "植生自然度9（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-natural-forest-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -2864,8 +2860,8 @@
     {
       "id": "0000010102|B3110",
       "title": "植生自然度10（構成比）",
-      "decision": "exclude",
-      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "decision": "independent",
+      "reason": "1988年と1997年に47県の値がある。収録が古いことは外す理由にしない。vegetation-natural-grassland-share として載せる",
       "auditIssues": [
         "年・年度不明",
         "調査未解決"
@@ -3149,6 +3145,1631 @@
           "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
           "retrievedAt": "2026-12-25",
           "note": "月1回以上の活動実績があり構成員5人以上の団体。12月末。2013〜2024年は47県"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F620101",
+      "title": "きまって支給する現金給与額（男）（～2019）",
+      "decision": "merge",
+      "mergeInto": [
+        "regular-cash-salary-male-pre2019"
+      ],
+      "reason": "公開中の regular-cash-salary-male-pre2019 と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "regular-cash-salary-male-pre2019 と県別の値を照合 (一致 2114・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F620102",
+      "title": "きまって支給する現金給与額（女）（～2019）",
+      "decision": "merge",
+      "mergeInto": [
+        "regular-cash-salary-female-pre2019"
+      ],
+      "reason": "公開中の regular-cash-salary-female-pre2019 と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "regular-cash-salary-female-pre2019 と県別の値を照合 (一致 2115・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F620215",
+      "title": "きまって支給する現金給与額（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "regular-cash-salary-male"
+      ],
+      "reason": "公開中の regular-cash-salary-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "regular-cash-salary-male と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F620216",
+      "title": "きまって支給する現金給与額（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "regular-cash-salary-female"
+      ],
+      "reason": "公開中の regular-cash-salary-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "regular-cash-salary-female と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6401",
+      "title": "新規学卒者初任給（高校）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-starting-salary-highschool-male"
+      ],
+      "reason": "公開中の new-graduate-starting-salary-highschool-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-starting-salary-highschool-male と県別の値を照合 (一致 2115・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6402",
+      "title": "新規学卒者初任給（高校）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-starting-salary-highschool-female"
+      ],
+      "reason": "公開中の new-graduate-starting-salary-highschool-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-starting-salary-highschool-female と県別の値を照合 (一致 2115・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6403",
+      "title": "新規学卒者初任給（大学）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-starting-salary-university-male"
+      ],
+      "reason": "公開中の new-graduate-starting-salary-university-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-starting-salary-university-male と県別の値を照合 (一致 2115・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6405",
+      "title": "新規学卒者初任給（大学）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-starting-salary-university-female"
+      ],
+      "reason": "公開中の new-graduate-starting-salary-university-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-starting-salary-university-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6407",
+      "title": "新規学卒者所定内給与額（高校）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-scheduled-salary-highschool-male"
+      ],
+      "reason": "公開中の new-graduate-scheduled-salary-highschool-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-scheduled-salary-highschool-male と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6408",
+      "title": "新規学卒者所定内給与額（高校）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-scheduled-salary-highschool-female"
+      ],
+      "reason": "公開中の new-graduate-scheduled-salary-highschool-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-scheduled-salary-highschool-female と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6409",
+      "title": "新規学卒者所定内給与額（高専・短大）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-scheduled-salary-college-male"
+      ],
+      "reason": "公開中の new-graduate-scheduled-salary-college-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-scheduled-salary-college-male と県別の値を照合 (一致 232・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6410",
+      "title": "新規学卒者所定内給与額（高専・短大）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-scheduled-salary-college-female"
+      ],
+      "reason": "公開中の new-graduate-scheduled-salary-college-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-scheduled-salary-college-female と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6411",
+      "title": "新規学卒者所定内給与額（大学）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-scheduled-salary-university-male"
+      ],
+      "reason": "公開中の new-graduate-scheduled-salary-university-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-scheduled-salary-university-male と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6412",
+      "title": "新規学卒者所定内給与額（大学）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-scheduled-salary-university-female"
+      ],
+      "reason": "公開中の new-graduate-scheduled-salary-university-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-scheduled-salary-university-female と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2503",
+      "title": "保育所等数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "nursery-facility-count"
+      ],
+      "reason": "公開中の nursery-facility-count と同じ施設を数えた項目。2017年以前の値はこの項目から nursery-facility-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "nursery-facility-count と県別の値を照合"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A410201",
+      "title": "出生数（母親の年齢15歳未満）",
+      "decision": "exclude",
+      "reason": "全国で年に9〜48人で、2007年も23県が0人。47都道府県の順位が成立しない。10代の出生は births-age-15-19 で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A410209",
+      "title": "出生数（母親の年齢50歳以上）",
+      "decision": "exclude",
+      "reason": "全国で年に0〜19人で、ほとんどの県が0人。47都道府県の順位が成立しない。高い年齢の出生は births-age-45-49 で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010105|E630111",
+      "title": "短期大学学生数（国立）（男）",
+      "decision": "exclude",
+      "reason": "国立の短期大学は1990年代後半から閉じられ、2007年に学生がいるのは1県。男女の合計は national-junior-college-students で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010105|E630112",
+      "title": "短期大学学生数（国立）（女）",
+      "decision": "exclude",
+      "reason": "国立の短期大学は1990年代後半から閉じられ、2007年に学生がいるのは2県。男女の合計は national-junior-college-students で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010105|E630121",
+      "title": "短期大学学生数（公立）（男）",
+      "decision": "exclude",
+      "reason": "2008年に30県が0人。男女の合計は junior-college-students-public で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010105|E630122",
+      "title": "短期大学学生数（公立）（女）",
+      "decision": "exclude",
+      "reason": "2008年に26県が0人。男女の合計は junior-college-students-public で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J250101",
+      "title": "児童福祉施設等数（詳細票）（保育所等を除く）",
+      "decision": "exclude",
+      "reason": "公開中の child-welfare-facility-count-basic-excl-nursery (基本票) と同じ年の値が合わない (2018年 7,964 と 15,249)。数える施設の範囲が違い、系列がつながらない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J250301",
+      "title": "公営保育所等数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "public-nursery-facility-count"
+      ],
+      "reason": "公開中の public-nursery-facility-count と同じ施設を数えた項目。2017年以前の値はこの項目から public-nursery-facility-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "public-nursery-facility-count と県別の値を照合"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A161001",
+      "title": "未婚者割合（15歳以上人口）",
+      "decision": "merge",
+      "mergeInto": [
+        "ratio-never-married-15-plus"
+      ],
+      "reason": "公開中の ratio-never-married-15-plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "ratio-never-married-15-plus と県別の値を照合 (一致 94・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A161004",
+      "title": "未婚者割合（65歳以上・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "never-married-ratio-male-65-plus"
+      ],
+      "reason": "公開中の never-married-ratio-male-65-plus が国勢調査から同じ割合を載せている。差は年齢不詳の扱いと丸めによる 0.8% 以内",
+      "auditIssues": [
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "never-married-ratio-male-65-plus と県別の値を照合 (一致 37・相違 10)"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A161005",
+      "title": "未婚者割合（65歳以上・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "never-married-ratio-female-65-plus"
+      ],
+      "reason": "公開中の never-married-ratio-female-65-plus が国勢調査から同じ割合を載せている。差は年齢不詳の扱いと丸めによる 1.5% 以内",
+      "auditIssues": [
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "never-married-ratio-female-65-plus と県別の値を照合 (一致 25・相違 22)"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A424001",
+      "title": "年齢調整死亡率（男）（昭和60年モデル人口）",
+      "decision": "exclude",
+      "reason": "同じ死亡率を1985年の年齢構成で計算した古い系列で、収集は2015年で終わった。新しい基準の age-adjusted-mortality-male を1980年から載せる",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A424002",
+      "title": "年齢調整死亡率（女）（昭和60年モデル人口）",
+      "decision": "exclude",
+      "reason": "同じ死亡率を1985年の年齢構成で計算した古い系列で、収集は2015年で終わった。新しい基準の age-adjusted-mortality-female を1980年から載せる",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010101",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A424011",
+      "title": "年齢調整死亡率（男）（平成27年モデル人口）",
+      "decision": "independent",
+      "reason": "全死因の年齢調整死亡率を載せる指標が無いので、age-adjusted-mortality-male として載せる (1980〜2020年・5年ごと)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2027-01-01",
+          "note": "人口10万人対の年齢調整死亡率。昭和60年モデル人口の系列は収集中止 (蓄積データ 1975〜2015年)"
+        }
+      ]
+    },
+    {
+      "id": "0000010101|A424012",
+      "title": "年齢調整死亡率（女）（平成27年モデル人口）",
+      "decision": "independent",
+      "reason": "全死因の年齢調整死亡率を載せる指標が無いので、age-adjusted-mortality-female として載せる (1980〜2020年・5年ごと)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/A",
+          "retrievedAt": "2027-01-01",
+          "note": "人口10万人対の年齢調整死亡率。昭和60年モデル人口の系列は収集中止 (蓄積データ 1975〜2015年)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6417",
+      "title": "ボランティア活動行動者率（10歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "volunteer-activity-annual-participation-rate-10plus"
+      ],
+      "reason": "公開中の volunteer-activity-annual-participation-rate-10plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "volunteer-activity-annual-participation-rate-10plus と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6430",
+      "title": "ボランティア活動行動者率（15歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "volunteer-activity-annual-participation-rate-15plus"
+      ],
+      "reason": "公開中の volunteer-activity-annual-participation-rate-15plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "volunteer-activity-annual-participation-rate-15plus と県別の値を照合 (一致 423・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6500",
+      "title": "スポーツ行動者率（10歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "sports-annual-participation-rate-10plus"
+      ],
+      "reason": "公開中の sports-annual-participation-rate-10plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "sports-annual-participation-rate-10plus と県別の値を照合 (一致 282・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6600",
+      "title": "旅行・行楽行動者率（10歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "travel-leisure-annual-participation-rate-10plus"
+      ],
+      "reason": "公開中の travel-leisure-annual-participation-rate-10plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "travel-leisure-annual-participation-rate-10plus と県別の値を照合 (一致 282・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6605",
+      "title": "海外旅行行動者率（10歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "overseas-travel-annual-participation-rate-10plus"
+      ],
+      "reason": "公開中の overseas-travel-annual-participation-rate-10plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "overseas-travel-annual-participation-rate-10plus と県別の値を照合 (一致 282・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6610",
+      "title": "旅行・行楽行動者率（15歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "travel-leisure-annual-participation-rate-15plus"
+      ],
+      "reason": "公開中の travel-leisure-annual-participation-rate-15plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "travel-leisure-annual-participation-rate-15plus と県別の値を照合 (一致 188・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6615",
+      "title": "海外旅行行動者率（15歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "overseas-travel-annual-participation-rate-15plus"
+      ],
+      "reason": "公開中の overseas-travel-annual-participation-rate-15plus と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "overseas-travel-annual-participation-rate-15plus と県別の値を照合 (一致 235・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I411301",
+      "title": "身長（高校2年）（男）",
+      "decision": "independent",
+      "reason": "高校2年男子の身長だけ指標が無かったので、average-height-high-school-second-grade-male として載せる",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "1975年度からの県別の値"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I411302",
+      "title": "身長（高校2年）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-height-high-school-second-grade-female"
+      ],
+      "reason": "公開中の average-height-high-school-second-grade-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-height-high-school-second-grade-female と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I412301",
+      "title": "体重（高校2年）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-weight-high-school-second-grade-male"
+      ],
+      "reason": "公開中の average-weight-high-school-second-grade-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-weight-high-school-second-grade-male と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I412302",
+      "title": "体重（高校2年）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-weight-high-school-second-grade-female"
+      ],
+      "reason": "公開中の average-weight-high-school-second-grade-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-weight-high-school-second-grade-female と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0412001",
+      "title": "未婚者割合（15～64歳・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "never-married-ratio-age-15-64-male"
+      ],
+      "reason": "公開中の never-married-ratio-age-15-64-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "never-married-ratio-age-15-64-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0412002",
+      "title": "未婚者割合（15～64歳・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "never-married-ratio-age-15-64-female"
+      ],
+      "reason": "公開中の never-married-ratio-age-15-64-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "never-married-ratio-age-15-64-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0413001",
+      "title": "未婚者割合（65歳以上・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "never-married-ratio-male-65-plus"
+      ],
+      "reason": "公開中の never-married-ratio-male-65-plus が国勢調査から同じ割合を載せている。差は年齢不詳の扱いと丸めによる 0.8% 以内",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "never-married-ratio-male-65-plus と県別の値を照合 (一致 37・相違 10)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0413002",
+      "title": "未婚者割合（65歳以上・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "never-married-ratio-female-65-plus"
+      ],
+      "reason": "公開中の never-married-ratio-female-65-plus が国勢調査から同じ割合を載せている。差は年齢不詳の扱いと丸めによる 1.5% 以内",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "never-married-ratio-female-65-plus と県別の値を照合 (一致 25・相違 22)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0421001",
+      "title": "有配偶者割合（15～64歳・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "married-ratio-age-15-64-male"
+      ],
+      "reason": "公開中の married-ratio-age-15-64-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "married-ratio-age-15-64-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0421002",
+      "title": "有配偶者割合（15～64歳・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "married-ratio-age-15-64-female"
+      ],
+      "reason": "公開中の married-ratio-age-15-64-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "married-ratio-age-15-64-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0422001",
+      "title": "有配偶者割合（65歳以上・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "married-ratio-age-65-over-male"
+      ],
+      "reason": "公開中の married-ratio-age-65-over-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "married-ratio-age-65-over-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0422002",
+      "title": "有配偶者割合（65歳以上・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "married-ratio-age-65-over-female"
+      ],
+      "reason": "公開中の married-ratio-age-65-over-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "married-ratio-age-65-over-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0430801",
+      "title": "死別者割合（15～64歳・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "widowed-ratio-age-15-64-male"
+      ],
+      "reason": "公開中の widowed-ratio-age-15-64-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "widowed-ratio-age-15-64-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0430802",
+      "title": "死別者割合（15～64歳・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "widowed-ratio-age-15-64-female"
+      ],
+      "reason": "公開中の widowed-ratio-age-15-64-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "widowed-ratio-age-15-64-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0430901",
+      "title": "死別者割合（65歳以上・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "widowed-ratio-age-65-over-male"
+      ],
+      "reason": "公開中の widowed-ratio-age-65-over-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "widowed-ratio-age-65-over-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0430902",
+      "title": "死別者割合（65歳以上・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "widowed-ratio-age-65-over-female"
+      ],
+      "reason": "公開中の widowed-ratio-age-65-over-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "widowed-ratio-age-65-over-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0440701",
+      "title": "離別者割合（15～64歳・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "divorced-ratio-age-15-64-male"
+      ],
+      "reason": "公開中の divorced-ratio-age-15-64-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "divorced-ratio-age-15-64-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0440702",
+      "title": "離別者割合（15～64歳・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "divorced-ratio-age-15-64-female"
+      ],
+      "reason": "公開中の divorced-ratio-age-15-64-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "divorced-ratio-age-15-64-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0440801",
+      "title": "離別者割合（65歳以上・男）",
+      "decision": "merge",
+      "mergeInto": [
+        "divorced-ratio-age-65-over-male"
+      ],
+      "reason": "公開中の divorced-ratio-age-65-over-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "divorced-ratio-age-65-over-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010201|#A0440802",
+      "title": "離別者割合（65歳以上・女）",
+      "decision": "merge",
+      "mergeInto": [
+        "divorced-ratio-age-65-over-female"
+      ],
+      "reason": "公開中の divorced-ratio-age-65-over-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "元の項目の候補と同量",
+        "候補内で同名"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2027-01-01",
+          "note": "divorced-ratio-age-65-over-female と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6404",
+      "title": "新規学卒者初任給（高専・短大）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-starting-salary-college-female"
+      ],
+      "reason": "公開中の new-graduate-starting-salary-college-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-starting-salary-college-female と県別の値を照合 (一致 2114・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010106|F6406",
+      "title": "新規学卒者初任給（高専・短大）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "new-graduate-starting-salary-college-male"
+      ],
+      "reason": "公開中の new-graduate-starting-salary-college-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2027-01-01",
+          "note": "new-graduate-starting-salary-college-male と県別の値を照合 (一致 47・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010105|E451101",
+      "title": "高等学校生徒数（国立）（男）",
+      "decision": "exclude",
+      "reason": "国立の高校に生徒がいるのは8〜9県だけで、ほかは0人。男女の合計は high-school-students-national で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010105|E451102",
+      "title": "高等学校生徒数（国立）（女）",
+      "decision": "exclude",
+      "reason": "国立の高校に生徒がいるのは8〜9県だけで、ほかは0人。男女の合計は high-school-students-national で載せている",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010105",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I5501",
+      "title": "介護老人保健施設数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "geriatric-health-facility-count"
+      ],
+      "reason": "公開中の geriatric-health-facility-count と同じ施設を数えた項目。2017年以前の値はこの項目から geriatric-health-facility-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "geriatric-health-facility-count と県別の値を照合 (一致 282・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I5502",
+      "title": "介護老人保健施設定員数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "geriatric-health-facility-capacity"
+      ],
+      "reason": "公開中の geriatric-health-facility-capacity と同じ施設を数えた項目。2017年以前の値はこの項目から geriatric-health-facility-capacity に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "geriatric-health-facility-capacity と県別の値を照合 (一致 118・相違 164)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2201",
+      "title": "保護施設数（詳細票）（医療保護施設を除く）",
+      "decision": "merge",
+      "mergeInto": [
+        "protective-facility-count"
+      ],
+      "reason": "公開中の protective-facility-count と同じ施設を数えた項目。2017年以前の値はこの項目から protective-facility-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "protective-facility-count と県別の値を照合 (一致 274・相違 8)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2301",
+      "title": "老人福祉施設数（詳細票）",
+      "decision": "exclude",
+      "reason": "2007年に44,432から9,446へ減り、2018年以降も公開中の elderly-welfare-facility-count (基本票) と値が合わない (2018年 3,258 と 5,251)。数える施設の範囲が違い、系列がつながらない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230111",
+      "title": "養護老人ホーム数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "care-home-yogo-count"
+      ],
+      "reason": "公開中の care-home-yogo-count と同じ施設を数えた項目。2017年以前の値はこの項目から care-home-yogo-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "care-home-yogo-count と県別の値を照合 (一致 272・相違 10)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230112",
+      "title": "養護老人ホーム定員数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "care-home-yogo-capacity"
+      ],
+      "reason": "公開中の care-home-yogo-capacity と同じ施設を数えた項目。2017年以前の値はこの項目から care-home-yogo-capacity に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "care-home-yogo-capacity と県別の値を照合 (一致 166・相違 116)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230121",
+      "title": "介護老人福祉施設数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "special-nursing-home-count"
+      ],
+      "reason": "公開中の special-nursing-home-count と同じ施設を数えた項目。2017年以前の値はこの項目から special-nursing-home-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "special-nursing-home-count と県別の値を照合 (一致 282・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230124",
+      "title": "介護老人福祉施設定員数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "special-nursing-home-capacity"
+      ],
+      "reason": "公開中の special-nursing-home-capacity と同じ施設を数えた項目。2017年以前の値はこの項目から special-nursing-home-capacity に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "special-nursing-home-capacity と県別の値を照合 (一致 159・相違 123)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230131",
+      "title": "軽費老人ホーム数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "low-cost-care-home-count"
+      ],
+      "reason": "公開中の low-cost-care-home-count と同じ施設を数えた項目。2017年以前の値はこの項目から low-cost-care-home-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "low-cost-care-home-count と県別の値を照合 (一致 280・相違 2)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230132",
+      "title": "軽費老人ホーム定員数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "low-cost-care-home-capacity"
+      ],
+      "reason": "公開中の low-cost-care-home-capacity と同じ施設を数えた項目。2017年以前の値はこの項目から low-cost-care-home-capacity に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "low-cost-care-home-capacity と県別の値を照合 (一致 109・相違 173)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230221",
+      "title": "有料老人ホーム数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "paid-nursing-home-count"
+      ],
+      "reason": "公開中の paid-nursing-home-count と同じ施設を数えた項目。2017年以前の値はこの項目から paid-nursing-home-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "paid-nursing-home-count と県別の値を照合 (一致 273・相違 9)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J230222",
+      "title": "有料老人ホーム定員数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "paid-nursing-home-capacity"
+      ],
+      "reason": "公開中の paid-nursing-home-capacity と同じ施設を数えた項目。2017年以前の値はこの項目から paid-nursing-home-capacity に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "paid-nursing-home-capacity と県別の値を照合 (一致 97・相違 185)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2501",
+      "title": "児童福祉施設等数（詳細票）",
+      "decision": "exclude",
+      "reason": "公開中の child-welfare-facility-count (基本票) と同じ年の値が合わない (2018年 35,915 と 43,200)。数える施設の範囲が違い、系列がつながらない",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "県別の値を年ごとに集計して確認"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2801",
+      "title": "母子・父子福祉施設数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "mother-father-welfare-facility-count-basic"
+      ],
+      "reason": "公開中の mother-father-welfare-facility-count-basic と同じ施設を数えた項目。2017年以前の値はこの項目から mother-father-welfare-facility-count-basic に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "mother-father-welfare-facility-count-basic と県別の値を照合 (一致 280・相違 2)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2901",
+      "title": "障害者支援施設等数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "disability-support-facility-count"
+      ],
+      "reason": "公開中の disability-support-facility-count と同じ施設を数えた項目。2017年以前の値はこの項目から disability-support-facility-count に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "disability-support-facility-count と県別の値を照合 (一致 280・相違 2)"
+        }
+      ]
+    },
+    {
+      "id": "0000010110|J2904",
+      "title": "婦人保護施設数（詳細票）",
+      "decision": "merge",
+      "mergeInto": [
+        "women-protection-facility-count-basic"
+      ],
+      "reason": "公開中の women-protection-facility-count-basic と同じ施設を数えた項目。2017年以前の値はこの項目から women-protection-facility-count-basic に補った",
+      "auditIssues": [],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2027-01-01",
+          "note": "women-protection-facility-count-basic と県別の値を照合"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I1201",
+      "title": "平均余命（20歳）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-life-expectancy-male"
+      ],
+      "reason": "公開中の average-life-expectancy-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-life-expectancy-male と県別の値を照合 (一致 470・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I1202",
+      "title": "平均余命（20歳）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-life-expectancy-female-20"
+      ],
+      "reason": "公開中の average-life-expectancy-female-20 と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-life-expectancy-female-20 と県別の値を照合 (一致 470・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I1501",
+      "title": "平均余命（65歳）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "life-expectancy-65-male"
+      ],
+      "reason": "公開中の life-expectancy-65-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "life-expectancy-65-male と県別の値を照合 (一致 470・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I1502",
+      "title": "平均余命（65歳）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-life-expectancy-female-65"
+      ],
+      "reason": "公開中の average-life-expectancy-female-65 と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-life-expectancy-female-65 と県別の値を照合 (一致 470・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I411101",
+      "title": "身長（小学5年）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-height-primary-school-fifth-grade-male"
+      ],
+      "reason": "公開中の average-height-primary-school-fifth-grade-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-height-primary-school-fifth-grade-male と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I411102",
+      "title": "身長（小学5年）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-height-primary-school-fifth-grade-female"
+      ],
+      "reason": "公開中の average-height-primary-school-fifth-grade-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-height-primary-school-fifth-grade-female と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I411201",
+      "title": "身長（中学2年）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-height-middle-school-second-grade-male"
+      ],
+      "reason": "公開中の average-height-middle-school-second-grade-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-height-middle-school-second-grade-male と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I411202",
+      "title": "身長（中学2年）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-height-middle-school-second-grade-female"
+      ],
+      "reason": "公開中の average-height-middle-school-second-grade-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-height-middle-school-second-grade-female と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I412101",
+      "title": "体重（小学5年）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-weight-primary-school-fifth-grade-male"
+      ],
+      "reason": "公開中の average-weight-primary-school-fifth-grade-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-weight-primary-school-fifth-grade-male と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I412102",
+      "title": "体重（小学5年）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-weight-primary-school-fifth-grade-female"
+      ],
+      "reason": "公開中の average-weight-primary-school-fifth-grade-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-weight-primary-school-fifth-grade-female と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I412201",
+      "title": "体重（中学2年）（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-weight-middle-school-second-grade-male"
+      ],
+      "reason": "公開中の average-weight-middle-school-second-grade-male と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-weight-middle-school-second-grade-male と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I412202",
+      "title": "体重（中学2年）（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "average-weight-middle-school-second-grade-female"
+      ],
+      "reason": "公開中の average-weight-middle-school-second-grade-female と同じ量 (両方にある年の47県の値が一致)",
+      "auditIssues": [
+        "別名の指標が既存定義にある"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2027-01-01",
+          "note": "average-weight-middle-school-second-grade-female と県別の値を照合 (一致 2300・相違 0)"
+        }
+      ]
+    },
+    {
+      "id": "0000010107|G6450",
+      "title": "国際協力に関係したボランティア活動行動者率（15歳以上）",
+      "decision": "merge",
+      "mergeInto": [
+        "volunteer-activity-international-cooperation-15plus"
+      ],
+      "reason": "既存の定義 volunteer-activity-international-cooperation-15plus と同じ項目 (2006年)。非公開だったものを公開にした",
+      "auditIssues": [
+        "既存定義と同名",
+        "既存定義と同じ項目"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010107",
+          "retrievedAt": "2027-01-01",
+          "note": "2006年の47県の値が一致"
         }
       ]
     }

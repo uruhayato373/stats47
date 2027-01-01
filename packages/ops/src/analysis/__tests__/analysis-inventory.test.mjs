@@ -20,7 +20,7 @@ test("M01 で見落とした純付加価値額は「製造」と市区町村で�
   // 2026-12-18: 題名の重複を解くため「民営・製造業」を内訳 (subtitle) に移したので、内訳で拾う
   assert.deepEqual(hit.matched, ["subtitle"]);
   assert.deepEqual(hit.entities, ["city"]);
-  assert.deepEqual({ first: hit.years.first, last: hit.years.last, count: hit.years.count }, { first: 2020, last: 2020, count: 1 });
+  assert.deepEqual({ first: hit.years.first, last: hit.years.last, count: hit.years.count }, { first: 2011, last: 2020, count: 3 });
   assert.equal(hit.isActive, true);
   assert.deepEqual(hit.source, { kind: "estat", statsDataId: "0000010103", displayName: "社会・人口統計体系" });
 });

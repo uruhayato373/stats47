@@ -151,24 +151,27 @@ export const fisheryOperatedMarketSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003216325"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003294614",
+        "cdCat02": "120",
+        "cdCat01": "100",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003294614"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
-  },
+  "years": {"from": 2013, "to": 2023},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

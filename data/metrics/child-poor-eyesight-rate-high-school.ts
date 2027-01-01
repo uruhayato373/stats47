@@ -51,6 +51,73 @@ export const childPoorEyesightRateHighSchool: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003069083"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003146847",
+        "cdTab": "0000050",
+        "cdCat01": "10",
+        "cdCat02": "105",
+        "cdCat03": "10",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003146847"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017235",
+        "cdCat01": "10",
+        "cdCat02": "105",
+        "cdCat03": "10",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017235"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039924",
+        "cdCat02": "105",
+        "cdCat03": "10",
+        "cdTab": "0000050",
+        "cdCat01": "10",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039924"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039922",
+        "cdCat02": "105",
+        "cdCat03": "10",
+        "cdTab": "0000050",
+        "cdCat01": "10",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039922"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -62,10 +129,14 @@ export const childPoorEyesightRateHighSchool: MetricConfig = {
   ],
   "years": {
     "years": [
+      2006,
+      2008,
+      2009,
       2012,
       2013,
       2014,
       2015,
+      2016,
       2017,
       2018,
       2019

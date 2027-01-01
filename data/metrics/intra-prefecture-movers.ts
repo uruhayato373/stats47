@@ -17,13 +17,105 @@ export const intraPrefectureMovers: MetricConfig = {
     "displayName": "住民基本台帳人口移動報告",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003422656"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422373",
+        "cdCat01": "0",
+        "cdCat02": "60000",
+        "cdTab": "01",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422373"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422373",
+        "cdCat01": "0",
+        "cdCat02": "60000",
+        "cdTab": "01",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422373"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422373",
+        "cdCat01": "0",
+        "cdCat02": "60000",
+        "cdTab": "01",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422373"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422373",
+        "cdCat01": "0",
+        "cdCat02": "60000",
+        "cdTab": "01",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422373"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422373",
+        "cdCat01": "0",
+        "cdCat02": "60000",
+        "cdTab": "01",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422373"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003422373",
+        "cdCat01": "0",
+        "cdCat02": "60000",
+        "cdTab": "01",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003422373"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "resident-registry-migration-report",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2014,
     "to": 2025
   },
   "yearFormat": "calendar",

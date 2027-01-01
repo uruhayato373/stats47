@@ -6,7 +6,7 @@ export const smokingRate20plus: MetricConfig = {
   "title": "たばこを吸う人の割合",
   "subtitle": "20歳以上",
   "description": "20歳以上のうち、毎日または時々たばこを吸っている人の割合。",
-  "note": "2022年の大規模調査の値。入院している人は含まない。回答が不詳の人を含む総数に対する割合で、年齢の構成の違いはならしていない。人数は千人単位の推計値。",
+  "note": "3年に1度の大規模調査の値。入院している人は含まない。回答が不詳の人を含む総数に対する割合で、年齢の構成の違いはならしていない。人数は千人単位の推計値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -28,13 +28,94 @@ export const smokingRate20plus: MetricConfig = {
     "displayName": "国民生活基礎調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0002041070"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003169450",
+        "cdTab": "3170",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "120",
+            "130"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003169450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003442403",
+        "cdTab": "3170",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "120",
+            "130"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003442403"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003201726",
+        "cdTab": "3170",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "120",
+            "130"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003201726"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2013,
+      2016,
+      2019,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   visualization: {

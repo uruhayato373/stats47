@@ -18,10 +18,21 @@ export const netMigrationForeign: MetricConfig = {
     "displayName": "住民基本台帳人口移動報告",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003419945",
+    "cdCat01": "000",
+    "cdCat02": "0",
+    "cdCat03": "62000",
+    "cdTab": "04",
+    "displayName": "住民基本台帳人口移動報告",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003419945"
+  },
   "denominator": "none",
   "surveyId": "resident-registry-migration-report",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

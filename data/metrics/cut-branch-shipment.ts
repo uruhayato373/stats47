@@ -5,7 +5,7 @@ export const cutBranchShipment: MetricConfig = {
   "key": "cut-branch-shipment",
   "title": "生け花などに使う切り枝の出荷量",
   "description": "作物統計調査の花きの調査で調べた生け花などに使う切り枝の出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千本",
   "category": "agriculture",
   "source": {
@@ -20,9 +20,7 @@ export const cutBranchShipment: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
-      "years": [
-        2007
-      ],
+      "years": [2007, 2008],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313726",
@@ -31,14 +29,12 @@ export const cutBranchShipment: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313726"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2002,
-        2003,
-        2004
-      ],
+      "years": [2002, 2003, 2004, 2005, 2006],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313730",
@@ -47,6 +43,8 @@ export const cutBranchShipment: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313730"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     }
   ],
@@ -57,15 +55,7 @@ export const cutBranchShipment: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2002,
-      2003,
-      2004,
-      2007,
-      2019
-    ]
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2019]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

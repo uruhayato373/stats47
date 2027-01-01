@@ -15,7 +15,7 @@
       "key": "daikon-agricultural-output-value",
       "title": "だいこんの農業産出額",
       "href": "/ranking/daikon-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-consumption-expenditure",
@@ -39,7 +39,7 @@
       "key": "daikon-food-service-shipment",
       "title": "業務用のだいこんの出荷量",
       "href": "/ranking/daikon-food-service-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-fresh-market-shipment",
@@ -47,7 +47,7 @@
       "key": "daikon-fresh-market-shipment",
       "title": "生食用のだいこんの出荷量",
       "href": "/ranking/daikon-fresh-market-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-growing-farm-entity-count",
@@ -55,7 +55,7 @@
       "key": "daikon-growing-farm-entity-count",
       "title": "だいこんを作る農業経営体の数",
       "href": "/ranking/daikon-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-harvest-volume",
@@ -71,7 +71,7 @@
       "key": "daikon-planted-area",
       "title": "だいこんの作付面積",
       "href": "/ranking/daikon-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-processing-shipment",
@@ -79,7 +79,7 @@
       "key": "daikon-processing-shipment",
       "title": "加工に回るだいこんの出荷量",
       "href": "/ranking/daikon-processing-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-radish-farm-gate-price",
@@ -87,7 +87,7 @@
       "key": "daikon-radish-farm-gate-price",
       "title": "だいこんの農家の販売価格",
       "href": "/ranking/daikon-radish-farm-gate-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-radish-price",
@@ -103,7 +103,7 @@
       "key": "daikon-shipment-volume",
       "title": "だいこんの出荷量",
       "href": "/ranking/daikon-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-wholesale-market-shipment-volume",
@@ -111,7 +111,7 @@
       "key": "daikon-wholesale-market-shipment-volume",
       "title": "だいこんの市場出荷量",
       "href": "/ranking/daikon-wholesale-market-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daikon-yield-per-10a",
@@ -119,7 +119,7 @@
       "key": "daikon-yield-per-10a",
       "title": "だいこんの10a当たり収量",
       "href": "/ranking/daikon-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daily-drinking-rate-20plus",
@@ -127,7 +127,7 @@
       "key": "daily-drinking-rate-20plus",
       "title": "毎日お酒を飲む人の割合",
       "href": "/ranking/daily-drinking-rate-20plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daily-internet-user-rate",
@@ -135,7 +135,7 @@
       "key": "daily-internet-user-rate",
       "title": "インターネットを毎日使う人の割合",
       "href": "/ranking/daily-internet-user-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daily-life-affected-rate-per-1000-6plus",
@@ -151,7 +151,7 @@
       "key": "daily-sns-user-rate",
       "title": "SNSを毎日使う人の割合",
       "href": "/ranking/daily-sns-user-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daily-steps-female-20plus",
@@ -159,7 +159,7 @@
       "key": "daily-steps-female-20plus",
       "title": "女性の1日の平均歩数",
       "href": "/ranking/daily-steps-female-20plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daily-steps-female-20to64-age-adjusted",
@@ -175,7 +175,7 @@
       "key": "daily-steps-male-20plus",
       "title": "男性の1日の平均歩数",
       "href": "/ranking/daily-steps-male-20plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daily-steps-male-20to64-age-adjusted",
@@ -191,7 +191,15 @@
       "key": "daily-video-content-user-rate",
       "title": "ネットの動画や音声を毎日楽しむ人の割合",
       "href": "/ranking/daily-video-content-user-rate",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-breed-carcass-production",
+      "kind": "ranking",
+      "key": "dairy-breed-carcass-production",
+      "title": "乳牛(枝肉)の生産量",
+      "href": "/ranking/dairy-breed-carcass-production",
+      "published": true
     },
     {
       "id": "ranking:dairy-breed-shipment-count",
@@ -199,7 +207,7 @@
       "key": "dairy-breed-shipment-count",
       "title": "乳用種の牛の出荷頭数",
       "href": "/ranking/dairy-breed-shipment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-breed-slaughter-count",
@@ -215,7 +223,31 @@
       "key": "dairy-bull-calf-births",
       "title": "乳用種のおす子牛の出生頭数",
       "href": "/ranking/dairy-bull-calf-births",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-calf-only-farm-count",
+      "kind": "ranking",
+      "key": "dairy-calf-only-farm-count",
+      "title": "育成中の乳牛だけを飼う農家の数",
+      "href": "/ranking/dairy-calf-only-farm-count",
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-calf-slaughter-count",
+      "kind": "ranking",
+      "key": "dairy-calf-slaughter-count",
+      "title": "乳用種の子牛のと畜頭数",
+      "href": "/ranking/dairy-calf-slaughter-count",
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-calved-cow-count",
+      "kind": "ranking",
+      "key": "dairy-calved-cow-count",
+      "title": "子を産んだことのある乳牛の頭数",
+      "href": "/ranking/dairy-calved-cow-count",
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-carcass-weight",
@@ -223,7 +255,7 @@
       "key": "dairy-cattle-carcass-weight",
       "title": "乳用牛の死体の量",
       "href": "/ranking/dairy-cattle-carcass-weight",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-count",
@@ -231,6 +263,22 @@
       "key": "dairy-cattle-count",
       "title": "乳用牛飼養頭数",
       "href": "/ranking/dairy-cattle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-cattle-farm-entity-count",
+      "kind": "ranking",
+      "key": "dairy-cattle-farm-entity-count",
+      "title": "乳牛を飼う農業経営体の数",
+      "href": "/ranking/dairy-cattle-farm-entity-count",
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-cattle-head-count-census",
+      "kind": "ranking",
+      "key": "dairy-cattle-head-count-census",
+      "title": "農業経営体が飼う乳牛の頭数",
+      "href": "/ranking/dairy-cattle-head-count-census",
       "published": true
     },
     {
@@ -247,7 +295,7 @@
       "key": "dairy-cattle-manure-output",
       "title": "乳用牛のふん尿の排出量",
       "href": "/ranking/dairy-cattle-manure-output",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-mortality-rate",
@@ -255,7 +303,7 @@
       "key": "dairy-cattle-mortality-rate",
       "title": "乳用牛の死亡率",
       "href": "/ranking/dairy-cattle-mortality-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-output-national-share",
@@ -263,7 +311,7 @@
       "key": "dairy-cattle-output-national-share",
       "title": "乳用牛の産出額の全国シェア",
       "href": "/ranking/dairy-cattle-output-national-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-per-holding",
@@ -271,7 +319,7 @@
       "key": "dairy-cattle-per-holding",
       "title": "酪農家1戸当たりの乳牛の頭数",
       "href": "/ranking/dairy-cattle-per-holding",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-share-of-agricultural-output",
@@ -279,7 +327,15 @@
       "key": "dairy-cattle-share-of-agricultural-output",
       "title": "農業産出額に占める乳用牛の割合",
       "href": "/ranking/dairy-cattle-share-of-agricultural-output",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-cattle-two-years-and-over-count",
+      "kind": "ranking",
+      "key": "dairy-cattle-two-years-and-over-count",
+      "title": "2歳以上の乳牛の頭数",
+      "href": "/ranking/dairy-cattle-two-years-and-over-count",
+      "published": true
     },
     {
       "id": "ranking:dairy-cooperative-corporation-count",
@@ -287,7 +343,7 @@
       "key": "dairy-cooperative-corporation-count",
       "title": "酪農の農事組合法人の数",
       "href": "/ranking/dairy-cooperative-corporation-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cow-agricultural-output-value",
@@ -295,7 +351,7 @@
       "key": "dairy-cow-agricultural-output-value",
       "title": "乳牛の農業産出額",
       "href": "/ranking/dairy-cow-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cow-crossbred-calf-births",
@@ -303,7 +359,15 @@
       "key": "dairy-cow-crossbred-calf-births",
       "title": "乳牛から生まれる交雑種の子牛の頭数",
       "href": "/ranking/dairy-cow-crossbred-calf-births",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-cow-shipment-count",
+      "kind": "ranking",
+      "key": "dairy-cow-shipment-count",
+      "title": "乳用めす牛の出荷頭数",
+      "href": "/ranking/dairy-cow-shipment-count",
+      "published": true
     },
     {
       "id": "ranking:dairy-eggs-group-consumption-expenditure",
@@ -319,7 +383,7 @@
       "key": "dairy-farm-forage-crop-area",
       "title": "酪農家の飼料作物の作付面積",
       "href": "/ranking/dairy-farm-forage-crop-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-farm-forage-crop-share",
@@ -327,7 +391,7 @@
       "key": "dairy-farm-forage-crop-share",
       "title": "飼料作物を作る酪農家の割合",
       "href": "/ranking/dairy-farm-forage-crop-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-farm-roughage-self-sufficient-share",
@@ -335,7 +399,7 @@
       "key": "dairy-farm-roughage-self-sufficient-share",
       "title": "牧草などのえさの9割以上を自給する酪農家の割合",
       "href": "/ranking/dairy-farm-roughage-self-sufficient-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-grazing-area",
@@ -343,7 +407,7 @@
       "key": "dairy-grazing-area",
       "title": "乳用牛を放牧する土地の面積",
       "href": "/ranking/dairy-grazing-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-grazing-cattle-count",
@@ -351,7 +415,7 @@
       "key": "dairy-grazing-cattle-count",
       "title": "放牧されている乳用牛の頭数",
       "href": "/ranking/dairy-grazing-cattle-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-grazing-farm-count",
@@ -359,7 +423,7 @@
       "key": "dairy-grazing-farm-count",
       "title": "放牧をしている酪農家の戸数",
       "href": "/ranking/dairy-grazing-farm-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-grazing-farm-share",
@@ -367,7 +431,7 @@
       "key": "dairy-grazing-farm-share",
       "title": "放牧をしている酪農家の割合",
       "href": "/ranking/dairy-grazing-farm-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-heifer-calf-births",
@@ -375,7 +439,15 @@
       "key": "dairy-heifer-calf-births",
       "title": "乳用種のめす子牛の出生頭数",
       "href": "/ranking/dairy-heifer-calf-births",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-helper-farm-entity-count",
+      "kind": "ranking",
+      "key": "dairy-helper-farm-entity-count",
+      "title": "酪農ヘルパーをする農業経営体の数",
+      "href": "/ranking/dairy-helper-farm-entity-count",
+      "published": true
     },
     {
       "id": "ranking:dairy-main-farm-entity-count",
@@ -383,7 +455,7 @@
       "key": "dairy-main-farm-entity-count",
       "title": "酪農が稼ぎ頭の農業経営体の数",
       "href": "/ranking/dairy-main-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-plant-count",
@@ -391,7 +463,7 @@
       "key": "dairy-plant-count",
       "title": "牛乳・乳製品の工場の数",
       "href": "/ranking/dairy-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-plant-raw-milk-storage-capacity",
@@ -399,7 +471,7 @@
       "key": "dairy-plant-raw-milk-storage-capacity",
       "title": "牛乳工場の生乳の貯蔵能力",
       "href": "/ranking/dairy-plant-raw-milk-storage-capacity",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-product-maker-establishments",
@@ -407,7 +479,7 @@
       "key": "dairy-product-maker-establishments",
       "title": "バター・チーズ・アイスなど乳製品の製造所の数",
       "href": "/ranking/dairy-product-maker-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-product-manufacturing-industry-employee-count",
@@ -415,7 +487,7 @@
       "key": "dairy-product-manufacturing-industry-employee-count",
       "title": "乳製品製造業の従業者数",
       "href": "/ranking/dairy-product-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-product-plant-count",
@@ -423,7 +495,7 @@
       "key": "dairy-product-plant-count",
       "title": "乳製品を作る工場の数",
       "href": "/ranking/dairy-product-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-product-retail-goods-seller-count",
@@ -431,7 +503,7 @@
       "key": "dairy-product-retail-goods-seller-count",
       "title": "乳製品を売る店の数",
       "href": "/ranking/dairy-product-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-products-group-consumption-expenditure",
@@ -447,7 +519,23 @@
       "key": "dairy-products-retail-item-sales",
       "title": "乳製品の小売販売額",
       "href": "/ranking/dairy-products-retail-item-sales",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-steer-shipment-count",
+      "kind": "ranking",
+      "key": "dairy-steer-shipment-count",
+      "title": "乳用おす牛の出荷頭数",
+      "href": "/ranking/dairy-steer-shipment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:dairy-uncalved-heifer-count",
+      "kind": "ranking",
+      "key": "dairy-uncalved-heifer-count",
+      "title": "2歳以上で子を産んでいない乳牛の頭数",
+      "href": "/ranking/dairy-uncalved-heifer-count",
+      "published": true
     },
     {
       "id": "ranking:dairy-wholesale-establishments",
@@ -455,7 +543,7 @@
       "key": "dairy-wholesale-establishments",
       "title": "牛乳・乳製品の卸売事業所の数",
       "href": "/ranking/dairy-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-wholesale-sales",
@@ -463,7 +551,7 @@
       "key": "dairy-wholesale-sales",
       "title": "牛乳・乳製品の卸売の年間販売額",
       "href": "/ranking/dairy-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-wholesale-workers",
@@ -471,7 +559,7 @@
       "key": "dairy-wholesale-workers",
       "title": "牛乳・乳製品の卸売事業所で働く人の数",
       "href": "/ranking/dairy-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-young-stock-count",
@@ -479,7 +567,23 @@
       "key": "dairy-young-stock-count",
       "title": "育成中の乳牛の頭数",
       "href": "/ranking/dairy-young-stock-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:daisy-bedding-plant-area",
+      "kind": "ranking",
+      "key": "daisy-bedding-plant-area",
+      "title": "デージー(花壇用の苗)の作付面積",
+      "href": "/ranking/daisy-bedding-plant-area",
+      "published": true
+    },
+    {
+      "id": "ranking:daisy-bedding-plant-shipment",
+      "kind": "ranking",
+      "key": "daisy-bedding-plant-shipment",
+      "title": "デージー(花壇用の苗)の出荷量",
+      "href": "/ranking/daisy-bedding-plant-shipment",
+      "published": true
     },
     {
       "id": "ranking:dam-count",
@@ -495,7 +599,7 @@
       "key": "damaged-detached-dwelling-rate",
       "title": "腐朽・破損のある一戸建て住宅の割合",
       "href": "/ranking/damaged-detached-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:damaged-dwelling-rate",
@@ -503,7 +607,7 @@
       "key": "damaged-dwelling-rate",
       "title": "腐朽・破損のある住宅の割合",
       "href": "/ranking/damaged-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:damaged-owner-occupied-dwelling-rate",
@@ -511,7 +615,7 @@
       "key": "damaged-owner-occupied-dwelling-rate",
       "title": "腐朽・破損のある持ち家の割合",
       "href": "/ranking/damaged-owner-occupied-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:damaged-rented-dwelling-rate",
@@ -519,7 +623,7 @@
       "key": "damaged-rented-dwelling-rate",
       "title": "腐朽・破損のある借家の割合",
       "href": "/ranking/damaged-rented-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:damaged-vacant-housing-ratio",
@@ -535,7 +639,7 @@
       "key": "damaged-vacant-rental-dwelling-rate",
       "title": "賃貸用の空き家の腐朽・破損率",
       "href": "/ranking/damaged-vacant-rental-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:damaged-vacant-unused-dwelling-rate",
@@ -543,7 +647,7 @@
       "key": "damaged-vacant-unused-dwelling-rate",
       "title": "使い道の決まっていない空き家の腐朽・破損率",
       "href": "/ranking/damaged-vacant-unused-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:damaged-wooden-dwelling-rate",
@@ -551,7 +655,7 @@
       "key": "damaged-wooden-dwelling-rate",
       "title": "腐朽・破損のある木造住宅の割合",
       "href": "/ranking/damaged-wooden-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dance-hall-count-private",
@@ -575,7 +679,7 @@
       "key": "dancer-actor-entertainer-count",
       "title": "俳優・舞踊家・演芸家の人数",
       "href": "/ranking/dancer-actor-entertainer-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dangerous-driving-suspect-received-count",
@@ -583,7 +687,7 @@
       "key": "dangerous-driving-suspect-received-count",
       "title": "危険運転致死傷事件で検察が受理した人員",
       "href": "/ranking/dangerous-driving-suspect-received-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dashboard-camera-price",
@@ -599,7 +703,7 @@
       "key": "data-broadcasting-news-weather-use-household-rate",
       "title": "データ放送でニュースや天気を見る世帯の割合",
       "href": "/ranking/data-broadcasting-news-weather-use-household-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-broadcasting-participation-use-household-rate",
@@ -607,7 +711,7 @@
       "key": "data-broadcasting-participation-use-household-rate",
       "title": "データ放送でクイズなどの番組に参加する世帯の割合",
       "href": "/ranking/data-broadcasting-participation-use-household-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-broadcasting-program-info-use-household-rate",
@@ -615,7 +719,7 @@
       "key": "data-broadcasting-program-info-use-household-rate",
       "title": "データ放送で番組の関連情報を見る世帯の割合",
       "href": "/ranking/data-broadcasting-program-info-use-household-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-card-outside-connection-user-rate",
@@ -623,7 +727,7 @@
       "key": "data-card-outside-connection-user-rate",
       "title": "外でデータ通信端末を使ってネットにつなぐ人の割合",
       "href": "/ranking/data-card-outside-connection-user-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-entry-operator-count",
@@ -631,7 +735,7 @@
       "key": "data-entry-operator-count",
       "title": "データ入力の仕事をする人の人数",
       "href": "/ranking/data-entry-operator-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-plan-cap-reached-rate",
@@ -639,7 +743,7 @@
       "key": "data-plan-cap-reached-rate",
       "title": "2段階定額の上限に毎月のように達する人の割合",
       "href": "/ranking/data-plan-cap-reached-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-processing-service-employee-count",
@@ -647,7 +751,7 @@
       "key": "data-processing-service-employee-count",
       "title": "情報処理・提供サービス業の従業者数",
       "href": "/ranking/data-processing-service-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-processing-service-employees",
@@ -655,7 +759,7 @@
       "key": "data-processing-service-employees",
       "title": "計算やデータ入力を請け負う情報処理サービス業の従業者数",
       "href": "/ranking/data-processing-service-employees",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-processing-service-establishment-count",
@@ -663,7 +767,7 @@
       "key": "data-processing-service-establishment-count",
       "title": "情報処理・提供サービス業の事業所数",
       "href": "/ranking/data-processing-service-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:data-processing-service-establishments",
@@ -671,7 +775,7 @@
       "key": "data-processing-service-establishments",
       "title": "計算やデータ入力を請け負う情報処理サービス業の事業所数",
       "href": "/ranking/data-processing-service-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:database-service-sales",
@@ -679,7 +783,7 @@
       "key": "database-service-sales",
       "title": "データベースサービスの年間売上高",
       "href": "/ranking/database-service-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:day-count-max-temperature-40c-plus",
@@ -762,6 +866,22 @@
       "published": true
     },
     {
+      "id": "ranking:day-time-population-female",
+      "kind": "ranking",
+      "key": "day-time-population-female",
+      "title": "女性の昼間人口",
+      "href": "/ranking/day-time-population-female",
+      "published": true
+    },
+    {
+      "id": "ranking:day-time-population-male",
+      "kind": "ranking",
+      "key": "day-time-population-male",
+      "title": "男性の昼間人口",
+      "href": "/ranking/day-time-population-male",
+      "published": true
+    },
+    {
       "id": "ranking:day-time-population-ratio",
       "kind": "ranking",
       "key": "day-time-population-ratio",
@@ -775,7 +895,39 @@
       "key": "day-trip-domestic-traveler-count-by-destination",
       "title": "国内の日帰り旅行で訪れた延べ人数",
       "href": "/ranking/day-trip-domestic-traveler-count-by-destination",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:day-trip-participation-rate-age-10-over",
+      "kind": "ranking",
+      "key": "day-trip-participation-rate-age-10-over",
+      "title": "行楽行動者率",
+      "href": "/ranking/day-trip-participation-rate-age-10-over",
+      "published": true
+    },
+    {
+      "id": "ranking:day-trip-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "day-trip-participation-rate-age-15-over",
+      "title": "行楽行動者率",
+      "href": "/ranking/day-trip-participation-rate-age-15-over",
+      "published": true
+    },
+    {
+      "id": "ranking:day-trip-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "day-trip-participation-rate-age-15-over-female",
+      "title": "行楽行動者率",
+      "href": "/ranking/day-trip-participation-rate-age-15-over-female",
+      "published": true
+    },
+    {
+      "id": "ranking:day-trip-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "day-trip-participation-rate-age-15-over-male",
+      "title": "行楽行動者率",
+      "href": "/ranking/day-trip-participation-rate-age-15-over-male",
+      "published": true
     },
     {
       "id": "ranking:daytime-nighttime-population-ratio-age-15-19",
@@ -783,7 +935,7 @@
       "key": "daytime-nighttime-population-ratio-age-15-19",
       "title": "昼夜間人口比率",
       "href": "/ranking/daytime-nighttime-population-ratio-age-15-19",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daytime-nighttime-population-ratio-age-20-24",
@@ -791,7 +943,7 @@
       "key": "daytime-nighttime-population-ratio-age-20-24",
       "title": "昼夜間人口比率",
       "href": "/ranking/daytime-nighttime-population-ratio-age-20-24",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daytime-nighttime-population-ratio-female",
@@ -799,7 +951,7 @@
       "key": "daytime-nighttime-population-ratio-female",
       "title": "昼夜間人口比率",
       "href": "/ranking/daytime-nighttime-population-ratio-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daytime-nighttime-population-ratio-male",
@@ -807,7 +959,7 @@
       "key": "daytime-nighttime-population-ratio-male",
       "title": "昼夜間人口比率",
       "href": "/ranking/daytime-nighttime-population-ratio-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daytime-population-ratio",
@@ -823,7 +975,7 @@
       "key": "dead-livestock-facility-count",
       "title": "死んだ家畜を処理する施設の数",
       "href": "/ranking/dead-livestock-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaf-children-facility-count",
@@ -842,12 +994,28 @@
       "published": true
     },
     {
+      "id": "ranking:death-accident-female",
+      "kind": "ranking",
+      "key": "death-accident-female",
+      "title": "不慮の事故による死亡者数",
+      "href": "/ranking/death-accident-female",
+      "published": true
+    },
+    {
+      "id": "ranking:death-accident-male-persons",
+      "kind": "ranking",
+      "key": "death-accident-male-persons",
+      "title": "不慮の事故による死亡者数",
+      "href": "/ranking/death-accident-male-persons",
+      "published": true
+    },
+    {
       "id": "ranking:death-age-90-or-older-rate",
       "kind": "ranking",
       "key": "death-age-90-or-older-rate",
       "title": "90歳以上で亡くなった人の割合",
       "href": "/ranking/death-age-90-or-older-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:death-count",
@@ -871,7 +1039,7 @@
       "key": "death-count-age-15to64",
       "title": "15〜64歳の死亡数",
       "href": "/ranking/death-count-age-15to64",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:death-count-age-5to14",
@@ -879,7 +1047,7 @@
       "key": "death-count-age-5to14",
       "title": "5〜14歳の死亡数",
       "href": "/ranking/death-count-age-5to14",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:death-count-age-65plus",
@@ -895,7 +1063,7 @@
       "key": "death-count-age-75plus",
       "title": "75歳以上の死亡数",
       "href": "/ranking/death-count-age-75plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:death-count-female",
@@ -935,7 +1103,503 @@
       "key": "death-under-65-rate",
       "title": "65歳未満で亡くなった人の割合",
       "href": "/ranking/death-under-65-rate",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-0-4-female",
+      "kind": "ranking",
+      "key": "deaths-age-0-4-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-0-4-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-0-4-male",
+      "kind": "ranking",
+      "key": "deaths-age-0-4-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-0-4-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-10-14",
+      "kind": "ranking",
+      "key": "deaths-age-10-14",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-10-14",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-10-14-female",
+      "kind": "ranking",
+      "key": "deaths-age-10-14-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-10-14-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-10-14-male",
+      "kind": "ranking",
+      "key": "deaths-age-10-14-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-10-14-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-100-over",
+      "kind": "ranking",
+      "key": "deaths-age-100-over",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-100-over",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-100-over-female",
+      "kind": "ranking",
+      "key": "deaths-age-100-over-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-100-over-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-100-over-male",
+      "kind": "ranking",
+      "key": "deaths-age-100-over-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-100-over-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-15-19",
+      "kind": "ranking",
+      "key": "deaths-age-15-19",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-15-19",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-15-19-female",
+      "kind": "ranking",
+      "key": "deaths-age-15-19-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-15-19-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-15-19-male",
+      "kind": "ranking",
+      "key": "deaths-age-15-19-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-15-19-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-20-24",
+      "kind": "ranking",
+      "key": "deaths-age-20-24",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-20-24",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-20-24-female",
+      "kind": "ranking",
+      "key": "deaths-age-20-24-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-20-24-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-20-24-male",
+      "kind": "ranking",
+      "key": "deaths-age-20-24-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-20-24-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-25-29",
+      "kind": "ranking",
+      "key": "deaths-age-25-29",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-25-29",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-25-29-female",
+      "kind": "ranking",
+      "key": "deaths-age-25-29-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-25-29-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-25-29-male",
+      "kind": "ranking",
+      "key": "deaths-age-25-29-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-25-29-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-30-34",
+      "kind": "ranking",
+      "key": "deaths-age-30-34",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-30-34",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-30-34-female",
+      "kind": "ranking",
+      "key": "deaths-age-30-34-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-30-34-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-30-34-male",
+      "kind": "ranking",
+      "key": "deaths-age-30-34-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-30-34-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-35-39",
+      "kind": "ranking",
+      "key": "deaths-age-35-39",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-35-39",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-35-39-female",
+      "kind": "ranking",
+      "key": "deaths-age-35-39-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-35-39-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-35-39-male",
+      "kind": "ranking",
+      "key": "deaths-age-35-39-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-35-39-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-40-44",
+      "kind": "ranking",
+      "key": "deaths-age-40-44",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-40-44",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-40-44-female",
+      "kind": "ranking",
+      "key": "deaths-age-40-44-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-40-44-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-40-44-male",
+      "kind": "ranking",
+      "key": "deaths-age-40-44-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-40-44-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-45-49",
+      "kind": "ranking",
+      "key": "deaths-age-45-49",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-45-49",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-45-49-female",
+      "kind": "ranking",
+      "key": "deaths-age-45-49-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-45-49-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-45-49-male",
+      "kind": "ranking",
+      "key": "deaths-age-45-49-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-45-49-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-5-9",
+      "kind": "ranking",
+      "key": "deaths-age-5-9",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-5-9",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-5-9-female",
+      "kind": "ranking",
+      "key": "deaths-age-5-9-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-5-9-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-5-9-male",
+      "kind": "ranking",
+      "key": "deaths-age-5-9-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-5-9-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-50-54",
+      "kind": "ranking",
+      "key": "deaths-age-50-54",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-50-54",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-50-54-female",
+      "kind": "ranking",
+      "key": "deaths-age-50-54-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-50-54-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-50-54-male",
+      "kind": "ranking",
+      "key": "deaths-age-50-54-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-50-54-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-55-59",
+      "kind": "ranking",
+      "key": "deaths-age-55-59",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-55-59",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-55-59-female",
+      "kind": "ranking",
+      "key": "deaths-age-55-59-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-55-59-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-55-59-male",
+      "kind": "ranking",
+      "key": "deaths-age-55-59-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-55-59-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-60-64",
+      "kind": "ranking",
+      "key": "deaths-age-60-64",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-60-64",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-60-64-female",
+      "kind": "ranking",
+      "key": "deaths-age-60-64-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-60-64-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-60-64-male",
+      "kind": "ranking",
+      "key": "deaths-age-60-64-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-60-64-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-65-69",
+      "kind": "ranking",
+      "key": "deaths-age-65-69",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-65-69",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-65-69-female",
+      "kind": "ranking",
+      "key": "deaths-age-65-69-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-65-69-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-65-69-male",
+      "kind": "ranking",
+      "key": "deaths-age-65-69-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-65-69-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-70-74",
+      "kind": "ranking",
+      "key": "deaths-age-70-74",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-70-74",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-70-74-female",
+      "kind": "ranking",
+      "key": "deaths-age-70-74-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-70-74-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-70-74-male",
+      "kind": "ranking",
+      "key": "deaths-age-70-74-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-70-74-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-75-79",
+      "kind": "ranking",
+      "key": "deaths-age-75-79",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-75-79",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-75-79-female",
+      "kind": "ranking",
+      "key": "deaths-age-75-79-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-75-79-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-75-79-male",
+      "kind": "ranking",
+      "key": "deaths-age-75-79-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-75-79-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-80-84",
+      "kind": "ranking",
+      "key": "deaths-age-80-84",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-80-84",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-80-84-female",
+      "kind": "ranking",
+      "key": "deaths-age-80-84-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-80-84-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-80-84-male",
+      "kind": "ranking",
+      "key": "deaths-age-80-84-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-80-84-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-85-89",
+      "kind": "ranking",
+      "key": "deaths-age-85-89",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-85-89",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-85-89-female",
+      "kind": "ranking",
+      "key": "deaths-age-85-89-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-85-89-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-85-89-male",
+      "kind": "ranking",
+      "key": "deaths-age-85-89-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-85-89-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-90-94",
+      "kind": "ranking",
+      "key": "deaths-age-90-94",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-90-94",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-90-94-female",
+      "kind": "ranking",
+      "key": "deaths-age-90-94-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-90-94-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-90-94-male",
+      "kind": "ranking",
+      "key": "deaths-age-90-94-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-90-94-male",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-95-99",
+      "kind": "ranking",
+      "key": "deaths-age-95-99",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-95-99",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-95-99-female",
+      "kind": "ranking",
+      "key": "deaths-age-95-99-female",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-95-99-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-age-95-99-male",
+      "kind": "ranking",
+      "key": "deaths-age-95-99-male",
+      "title": "死亡数",
+      "href": "/ranking/deaths-age-95-99-male",
+      "published": true
     },
     {
       "id": "ranking:deaths-cerebral-infarction-per-100k",
@@ -951,6 +1615,22 @@
       "key": "deaths-cerebrovascular-disease",
       "title": "脳血管疾患による死亡者数",
       "href": "/ranking/deaths-cerebrovascular-disease",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-cerebrovascular-disease-female",
+      "kind": "ranking",
+      "key": "deaths-cerebrovascular-disease-female",
+      "title": "脳血管疾患による死亡者数",
+      "href": "/ranking/deaths-cerebrovascular-disease-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-cerebrovascular-disease-male",
+      "kind": "ranking",
+      "key": "deaths-cerebrovascular-disease-male",
+      "title": "脳血管疾患による死亡者数",
+      "href": "/ranking/deaths-cerebrovascular-disease-male",
       "published": true
     },
     {
@@ -986,11 +1666,43 @@
       "published": true
     },
     {
+      "id": "ranking:deaths-digestive-diseases-female",
+      "kind": "ranking",
+      "key": "deaths-digestive-diseases-female",
+      "title": "女性の消化器系の疾患による死亡者数",
+      "href": "/ranking/deaths-digestive-diseases-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-digestive-diseases-male",
+      "kind": "ranking",
+      "key": "deaths-digestive-diseases-male",
+      "title": "男性の消化器系の疾患による死亡者数",
+      "href": "/ranking/deaths-digestive-diseases-male",
+      "published": true
+    },
+    {
       "id": "ranking:deaths-heart-disease-excl-hypertensive",
       "kind": "ranking",
       "key": "deaths-heart-disease-excl-hypertensive",
       "title": "心疾患（高血圧性を除く）による死亡者数",
       "href": "/ranking/deaths-heart-disease-excl-hypertensive",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-heart-disease-excl-hypertensive-female",
+      "kind": "ranking",
+      "key": "deaths-heart-disease-excl-hypertensive-female",
+      "title": "心疾患による死亡者数",
+      "href": "/ranking/deaths-heart-disease-excl-hypertensive-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-heart-disease-excl-hypertensive-male",
+      "kind": "ranking",
+      "key": "deaths-heart-disease-excl-hypertensive-male",
+      "title": "心疾患による死亡者数",
+      "href": "/ranking/deaths-heart-disease-excl-hypertensive-male",
       "published": true
     },
     {
@@ -1010,6 +1722,22 @@
       "published": true
     },
     {
+      "id": "ranking:deaths-hypertensive-diseases-female",
+      "kind": "ranking",
+      "key": "deaths-hypertensive-diseases-female",
+      "title": "高血圧性疾患による死亡者数",
+      "href": "/ranking/deaths-hypertensive-diseases-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-hypertensive-diseases-male",
+      "kind": "ranking",
+      "key": "deaths-hypertensive-diseases-male",
+      "title": "高血圧性疾患による死亡者数",
+      "href": "/ranking/deaths-hypertensive-diseases-male",
+      "published": true
+    },
+    {
       "id": "ranking:deaths-hypertensive-diseases-per-100k",
       "kind": "ranking",
       "key": "deaths-hypertensive-diseases-per-100k",
@@ -1026,11 +1754,43 @@
       "published": true
     },
     {
+      "id": "ranking:deaths-infectious-parasitic-diseases-female",
+      "kind": "ranking",
+      "key": "deaths-infectious-parasitic-diseases-female",
+      "title": "女性の感染症及び寄生虫症による死亡者数",
+      "href": "/ranking/deaths-infectious-parasitic-diseases-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-infectious-parasitic-diseases-male",
+      "kind": "ranking",
+      "key": "deaths-infectious-parasitic-diseases-male",
+      "title": "男性の感染症及び寄生虫症による死亡者数",
+      "href": "/ranking/deaths-infectious-parasitic-diseases-male",
+      "published": true
+    },
+    {
       "id": "ranking:deaths-lifestyle-diseases",
       "kind": "ranking",
       "key": "deaths-lifestyle-diseases",
       "title": "生活習慣病による死亡者数",
       "href": "/ranking/deaths-lifestyle-diseases",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-lifestyle-diseases-female",
+      "kind": "ranking",
+      "key": "deaths-lifestyle-diseases-female",
+      "title": "生活習慣病による死亡者数",
+      "href": "/ranking/deaths-lifestyle-diseases-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-lifestyle-diseases-male",
+      "kind": "ranking",
+      "key": "deaths-lifestyle-diseases-male",
+      "title": "生活習慣病による死亡者数",
+      "href": "/ranking/deaths-lifestyle-diseases-male",
       "published": true
     },
     {
@@ -1047,6 +1807,22 @@
       "key": "deaths-malignant-neoplasms",
       "title": "悪性新生物（腫瘍）による死亡者数",
       "href": "/ranking/deaths-malignant-neoplasms",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-malignant-neoplasms-female",
+      "kind": "ranking",
+      "key": "deaths-malignant-neoplasms-female",
+      "title": "女性の悪性新生物による死亡者数",
+      "href": "/ranking/deaths-malignant-neoplasms-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-malignant-neoplasms-male",
+      "kind": "ranking",
+      "key": "deaths-malignant-neoplasms-male",
+      "title": "男性の悪性新生物による死亡者数",
+      "href": "/ranking/deaths-malignant-neoplasms-male",
       "published": true
     },
     {
@@ -1074,11 +1850,43 @@
       "published": true
     },
     {
+      "id": "ranking:deaths-respiratory-diseases-female",
+      "kind": "ranking",
+      "key": "deaths-respiratory-diseases-female",
+      "title": "女性の呼吸器系の疾患による死亡者数",
+      "href": "/ranking/deaths-respiratory-diseases-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-respiratory-diseases-male",
+      "kind": "ranking",
+      "key": "deaths-respiratory-diseases-male",
+      "title": "男性の呼吸器系の疾患による死亡者数",
+      "href": "/ranking/deaths-respiratory-diseases-male",
+      "published": true
+    },
+    {
       "id": "ranking:deaths-tuberculosis",
       "kind": "ranking",
       "key": "deaths-tuberculosis",
       "title": "結核による死亡者数",
       "href": "/ranking/deaths-tuberculosis",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-tuberculosis-female",
+      "kind": "ranking",
+      "key": "deaths-tuberculosis-female",
+      "title": "女性の結核による死亡者数",
+      "href": "/ranking/deaths-tuberculosis-female",
+      "published": true
+    },
+    {
+      "id": "ranking:deaths-tuberculosis-male",
+      "kind": "ranking",
+      "key": "deaths-tuberculosis-male",
+      "title": "男性の結核による死亡者数",
+      "href": "/ranking/deaths-tuberculosis-male",
       "published": true
     },
     {
@@ -1103,7 +1911,7 @@
       "key": "debt-burden-agriculture-future-expenditure",
       "title": "農林水産の事業で将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-agriculture-future-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-current-expenditure-prefecture",
@@ -1111,7 +1919,7 @@
       "key": "debt-burden-current-expenditure-prefecture",
       "title": "過去の約束に基づくその年度の支払額（債務負担行為）",
       "href": "/ranking/debt-burden-current-expenditure-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-future-expenditure-prefecture",
@@ -1119,7 +1927,7 @@
       "key": "debt-burden-future-expenditure-prefecture",
       "title": "約束済みで将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-future-expenditure-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-limit-amount-prefecture",
@@ -1127,7 +1935,7 @@
       "key": "debt-burden-limit-amount-prefecture",
       "title": "将来の支払いを約束できる上限額（債務負担行為）",
       "href": "/ranking/debt-burden-limit-amount-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-public-housing-future-expenditure",
@@ -1135,7 +1943,7 @@
       "key": "debt-burden-public-housing-future-expenditure",
       "title": "公営住宅の事業で将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-public-housing-future-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-purchase-future-expenditure",
@@ -1143,7 +1951,7 @@
       "key": "debt-burden-purchase-future-expenditure",
       "title": "土地の購入や工事で将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-purchase-future-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-road-future-expenditure",
@@ -1151,7 +1959,7 @@
       "key": "debt-burden-road-future-expenditure",
       "title": "道路の事業で将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-road-future-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-school-future-expenditure",
@@ -1159,7 +1967,7 @@
       "key": "debt-burden-school-future-expenditure",
       "title": "学校の事業で将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-school-future-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-burden-welfare-future-expenditure",
@@ -1167,7 +1975,7 @@
       "key": "debt-burden-welfare-future-expenditure",
       "title": "社会福祉の事業で将来支払う予定の額（債務負担行為）",
       "href": "/ranking/debt-burden-welfare-future-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-guarantee-limit-amount",
@@ -1175,7 +1983,7 @@
       "key": "debt-guarantee-limit-amount",
       "title": "債務保証・損失補償の限度額",
       "href": "/ranking/debt-guarantee-limit-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-repayment-fund-balance-prefecture",
@@ -1183,7 +1991,7 @@
       "key": "debt-repayment-fund-balance-prefecture",
       "title": "減債基金の残高",
       "href": "/ranking/debt-repayment-fund-balance-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debt-service-by-nature-municipal",
@@ -1207,7 +2015,7 @@
       "key": "debt-to-disposable-income-median-ratio",
       "title": "手取り年収に対する借金の大きさ（中央値）",
       "href": "/ranking/debt-to-disposable-income-median-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deck-engine-crew-count",
@@ -1215,7 +2023,15 @@
       "key": "deck-engine-crew-count",
       "title": "甲板員・機関員などの船員の人数",
       "href": "/ranking/deck-engine-crew-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dedicated-tea-field-area",
+      "kind": "ranking",
+      "key": "dedicated-tea-field-area",
+      "title": "茶だけを植えた畑の面積",
+      "href": "/ranking/dedicated-tea-field-area",
+      "published": true
     },
     {
       "id": "ranking:deep-fried-fish-cake-consumption-expenditure",
@@ -1231,7 +2047,7 @@
       "key": "deer-average-intake-weight",
       "title": "食肉処理施設に運び込んだシカの平均体重",
       "href": "/ranking/deer-average-intake-weight",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deer-carcass-intake-weight",
@@ -1239,7 +2055,7 @@
       "key": "deer-carcass-intake-weight",
       "title": "食肉処理施設に運び込んだシカの重さ",
       "href": "/ranking/deer-carcass-intake-weight",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deer-carcass-purchase-price",
@@ -1247,7 +2063,7 @@
       "key": "deer-carcass-purchase-price",
       "title": "シカの仕入れ価格",
       "href": "/ranking/deer-carcass-purchase-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deer-processed-count",
@@ -1263,7 +2079,7 @@
       "key": "defamation-suspect-received-count",
       "title": "名誉毀損事件で検察が受理した人員",
       "href": "/ranking/defamation-suspect-received-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delaware-grape-price",
@@ -1279,7 +2095,7 @@
       "key": "deli-salad-price",
       "title": "惣菜のサラダの価格",
       "href": "/ranking/deli-salad-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delicatessen-bento-store-establishments",
@@ -1287,7 +2103,7 @@
       "key": "delicatessen-bento-store-establishments",
       "title": "弁当・惣菜など料理品の小売店の数",
       "href": "/ranking/delicatessen-bento-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delicatessen-bento-store-floor-area",
@@ -1295,7 +2111,7 @@
       "key": "delicatessen-bento-store-floor-area",
       "title": "弁当・惣菜など料理品の小売店の売場面積",
       "href": "/ranking/delicatessen-bento-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delicatessen-bento-store-sales",
@@ -1303,7 +2119,7 @@
       "key": "delicatessen-bento-store-sales",
       "title": "弁当・惣菜など料理品の小売店の年間販売額",
       "href": "/ranking/delicatessen-bento-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delicatessen-bento-store-workers",
@@ -1311,7 +2127,7 @@
       "key": "delicatessen-bento-store-workers",
       "title": "弁当・惣菜など料理品の小売店で働く人の数",
       "href": "/ranking/delicatessen-bento-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-clinic-count",
@@ -1343,7 +2159,7 @@
       "key": "delivery-meal-service-establishments",
       "title": "宅配ピザ・仕出し・給食などの配達飲食サービスの事業所の数",
       "href": "/ranking/delivery-meal-service-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-meal-service-workers",
@@ -1351,7 +2167,7 @@
       "key": "delivery-meal-service-workers",
       "title": "宅配ピザ・仕出し・給食などの配達飲食サービスの事業所で働く人の数",
       "href": "/ranking/delivery-meal-service-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-midwife-count-clinic",
@@ -1359,7 +2175,7 @@
       "key": "delivery-midwife-count-clinic",
       "title": "診療所で分娩を担当する助産師数",
       "href": "/ranking/delivery-midwife-count-clinic",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-midwife-count-hospital",
@@ -1367,7 +2183,7 @@
       "key": "delivery-midwife-count-hospital",
       "title": "病院で分娩を担当する助産師数",
       "href": "/ranking/delivery-midwife-count-hospital",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-midwifery-home-count",
@@ -1383,7 +2199,7 @@
       "key": "delivery-physician-count-clinic",
       "title": "診療所で分娩を担当する医師数",
       "href": "/ranking/delivery-physician-count-clinic",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-physician-count-hospital",
@@ -1391,7 +2207,7 @@
       "key": "delivery-physician-count-hospital",
       "title": "病院で分娩を担当する医師数",
       "href": "/ranking/delivery-physician-count-hospital",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:delivery-pizza-price",
@@ -1407,7 +2223,7 @@
       "key": "delivery-worker-count",
       "title": "配達員の人数",
       "href": "/ranking/delivery-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:demand-deposit-balance-per-household",
@@ -1415,7 +2231,7 @@
       "key": "demand-deposit-balance-per-household",
       "title": "1世帯当たりの普通預金などの残高",
       "href": "/ranking/demand-deposit-balance-per-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dementia-death-rate",
@@ -1431,7 +2247,7 @@
       "key": "dementia-group-home-establishments",
       "title": "認知症グループホームの数",
       "href": "/ranking/dementia-group-home-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dementia-group-home-workers",
@@ -1439,7 +2255,7 @@
       "key": "dementia-group-home-workers",
       "title": "認知症グループホームで働く人の数",
       "href": "/ranking/dementia-group-home-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dementia-patient-count",
@@ -1447,7 +2263,7 @@
       "key": "dementia-patient-count",
       "title": "認知症の患者数",
       "href": "/ranking/dementia-patient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dementia-under-treatment-person-count",
@@ -1455,7 +2271,7 @@
       "key": "dementia-under-treatment-person-count",
       "title": "認知症で通院している人の数",
       "href": "/ranking/dementia-under-treatment-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dementia-ward-bed-count",
@@ -1471,7 +2287,7 @@
       "key": "demolition-works-contractor-completed-construction",
       "title": "解体・はつり工事業の完成工事高",
       "href": "/ranking/demolition-works-contractor-completed-construction",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:demolition-works-contractor-count",
@@ -1479,7 +2295,7 @@
       "key": "demolition-works-contractor-count",
       "title": "解体・はつり工事業の建設業者数",
       "href": "/ranking/demolition-works-contractor-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:demolition-works-contractor-worker-count",
@@ -1487,7 +2303,15 @@
       "key": "demolition-works-contractor-worker-count",
       "title": "解体・はつり工事業の業者で働く人の数",
       "href": "/ranking/demolition-works-contractor-worker-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dendrobium-potted-area",
+      "kind": "ranking",
+      "key": "dendrobium-potted-area",
+      "title": "デンドロビウム(鉢植え)の収穫面積",
+      "href": "/ranking/dendrobium-potted-area",
+      "published": true
     },
     {
       "id": "ranking:dendrobium-potted-grower-count",
@@ -1495,7 +2319,15 @@
       "key": "dendrobium-potted-grower-count",
       "title": "鉢植えのデンドロビウムを栽培する農家の数",
       "href": "/ranking/dendrobium-potted-grower-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dendrobium-potted-shipment",
+      "kind": "ranking",
+      "key": "dendrobium-potted-shipment",
+      "title": "デンドロビウム(鉢植え)の出荷量",
+      "href": "/ranking/dendrobium-potted-shipment",
+      "published": true
     },
     {
       "id": "ranking:densely-inhabited-district-population",
@@ -1511,7 +2343,7 @@
       "key": "densely-inhabited-district-population-change-rate",
       "title": "人口集中地区の人口増減率",
       "href": "/ranking/densely-inhabited-district-population-change-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:densely-inhabited-district-population-density",
@@ -1575,7 +2407,7 @@
       "key": "dental-assistant-count",
       "title": "歯科診療所で働く歯科助手などの数",
       "href": "/ranking/dental-assistant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-autoclave-clinic-rate",
@@ -1583,7 +2415,7 @@
       "key": "dental-autoclave-clinic-rate",
       "title": "高圧蒸気の滅菌器がある歯科診療所の割合",
       "href": "/ranking/dental-autoclave-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-cadcam-clinic-rate",
@@ -1591,7 +2423,7 @@
       "key": "dental-cadcam-clinic-rate",
       "title": "歯科用CAD/CAM装置がある歯科診療所の割合",
       "href": "/ranking/dental-cadcam-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-care-facility-cooperation-rate",
@@ -1599,7 +2431,7 @@
       "key": "dental-care-facility-cooperation-rate",
       "title": "介護施設の協力医療機関になっている歯科診療所の割合",
       "href": "/ranking/dental-care-facility-cooperation-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-care-facility-visit-care-count",
@@ -1607,7 +2439,7 @@
       "key": "dental-care-facility-visit-care-count",
       "title": "介護施設で受ける歯科の訪問診療の件数",
       "href": "/ranking/dental-care-facility-visit-care-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-care-facility-visit-clinic-rate",
@@ -1615,7 +2447,7 @@
       "key": "dental-care-facility-visit-clinic-rate",
       "title": "介護施設に訪問診療をする歯科診療所の割合",
       "href": "/ranking/dental-care-facility-visit-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-caries-rate-age-18-months",
@@ -1730,6 +2562,22 @@
       "published": true
     },
     {
+      "id": "ranking:dental-checkup-visit-rate-18months",
+      "kind": "ranking",
+      "key": "dental-checkup-visit-rate-18months",
+      "title": "1歳6か月児の歯科健診の受診率",
+      "href": "/ranking/dental-checkup-visit-rate-18months",
+      "published": true
+    },
+    {
+      "id": "ranking:dental-checkup-visit-rate-age3",
+      "kind": "ranking",
+      "key": "dental-checkup-visit-rate-age3",
+      "title": "3歳児の歯科健診の受診率",
+      "href": "/ranking/dental-checkup-visit-rate-age3",
+      "published": true
+    },
+    {
       "id": "ranking:dental-clinic-assistant-nurse-count",
       "kind": "ranking",
       "key": "dental-clinic-assistant-nurse-count",
@@ -1751,7 +2599,7 @@
       "key": "dental-clinic-closure-count",
       "title": "廃止された歯科診療所の数",
       "href": "/ranking/dental-clinic-closure-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-count",
@@ -1823,7 +2671,7 @@
       "key": "dental-clinic-health-guidance-rate",
       "title": "歯の健康相談や指導をする歯科診療所の割合",
       "href": "/ranking/dental-clinic-health-guidance-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-holiday-morning-open-rate",
@@ -1831,7 +2679,7 @@
       "key": "dental-clinic-holiday-morning-open-rate",
       "title": "祝日の午前に診療する歯科診療所の割合",
       "href": "/ranking/dental-clinic-holiday-morning-open-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-individually-owned-rate",
@@ -1839,7 +2687,7 @@
       "key": "dental-clinic-individually-owned-rate",
       "title": "個人が開いている歯科診療所の割合",
       "href": "/ranking/dental-clinic-individually-owned-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-monday-after-19-open-rate",
@@ -1847,7 +2695,7 @@
       "key": "dental-clinic-monday-after-19-open-rate",
       "title": "月曜の午後7時台も診療する歯科診療所の割合",
       "href": "/ranking/dental-clinic-monday-after-19-open-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-municipal-checkup-rate",
@@ -1855,7 +2703,7 @@
       "key": "dental-clinic-municipal-checkup-rate",
       "title": "市区町村から委託された歯の検診をする歯科診療所の割合",
       "href": "/ranking/dental-clinic-municipal-checkup-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-nurse-count",
@@ -1871,7 +2719,7 @@
       "key": "dental-clinic-opening-count",
       "title": "開設された歯科診療所の数",
       "href": "/ranking/dental-clinic-opening-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-outside-prescription-rate",
@@ -1879,7 +2727,7 @@
       "key": "dental-clinic-outside-prescription-rate",
       "title": "歯科診療所の院外処方の割合",
       "href": "/ranking/dental-clinic-outside-prescription-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-preventive-care-rate",
@@ -1887,7 +2735,7 @@
       "key": "dental-clinic-preventive-care-rate",
       "title": "むし歯などの予防処置をする歯科診療所の割合",
       "href": "/ranking/dental-clinic-preventive-care-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-saturday-afternoon-open-rate",
@@ -1895,7 +2743,7 @@
       "key": "dental-clinic-saturday-afternoon-open-rate",
       "title": "土曜の午後も診療する歯科診療所の割合",
       "href": "/ranking/dental-clinic-saturday-afternoon-open-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-self-pay-only-rate",
@@ -1903,7 +2751,7 @@
       "key": "dental-clinic-self-pay-only-rate",
       "title": "自由診療だけの歯科診療所の割合",
       "href": "/ranking/dental-clinic-self-pay-only-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-smoke-free-premises-rate",
@@ -1911,7 +2759,7 @@
       "key": "dental-clinic-smoke-free-premises-rate",
       "title": "敷地内を全面禁煙にしている歯科診療所の割合",
       "href": "/ranking/dental-clinic-smoke-free-premises-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-sunday-hours-registered-per-100k",
@@ -1927,7 +2775,7 @@
       "key": "dental-clinic-sunday-morning-open-rate",
       "title": "日曜の午前に診療する歯科診療所の割合",
       "href": "/ranking/dental-clinic-sunday-morning-open-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-treatment-rate",
@@ -1935,7 +2783,7 @@
       "key": "dental-clinic-treatment-rate",
       "title": "歯科診療所の受療率",
       "href": "/ranking/dental-clinic-treatment-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-weekday-evening-open-rate",
@@ -1943,7 +2791,7 @@
       "key": "dental-clinic-weekday-evening-open-rate",
       "title": "月曜の午後6時台も診療する歯科診療所の割合",
       "href": "/ranking/dental-clinic-weekday-evening-open-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-clinic-workplace-checkup-rate",
@@ -1951,7 +2799,7 @@
       "key": "dental-clinic-workplace-checkup-rate",
       "title": "事業所などから委託された歯の検診をする歯科診療所の割合",
       "href": "/ranking/dental-clinic-workplace-checkup-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-ct-clinic-rate",
@@ -1967,7 +2815,7 @@
       "key": "dental-digital-impression-clinic-rate",
       "title": "デジタルで歯型をとる装置がある歯科診療所の割合",
       "href": "/ranking/dental-digital-impression-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-extraoral-vacuum-clinic-rate",
@@ -1975,7 +2823,7 @@
       "key": "dental-extraoral-vacuum-clinic-rate",
       "title": "口腔外バキュームがある歯科診療所の割合",
       "href": "/ranking/dental-extraoral-vacuum-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-fee-consumption-expenditure",
@@ -1991,7 +2839,7 @@
       "key": "dental-first-visit-patient-count",
       "title": "歯科診療所の初診患者数",
       "href": "/ranking/dental-first-visit-patient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-guidance-person-days-infants",
@@ -2039,7 +2887,7 @@
       "key": "dental-home-hygiene-guidance-clinic-rate",
       "title": "訪問歯科衛生指導をする歯科診療所の割合",
       "href": "/ranking/dental-home-hygiene-guidance-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-home-visit-care-count",
@@ -2047,7 +2895,7 @@
       "key": "dental-home-visit-care-count",
       "title": "自宅で受ける歯科の訪問診療の件数",
       "href": "/ranking/dental-home-visit-care-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-home-visit-clinic-count",
@@ -2063,7 +2911,7 @@
       "key": "dental-home-visit-patient-count",
       "title": "歯科の訪問診療を受けた患者数",
       "href": "/ranking/dental-home-visit-patient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-hygienist-annual-income",
@@ -2103,7 +2951,7 @@
       "key": "dental-implant-surgery-count",
       "title": "歯科診療所のインプラント手術の件数",
       "href": "/ranking/dental-implant-surgery-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-laboratory-establishments-census",
@@ -2111,7 +2959,7 @@
       "key": "dental-laboratory-establishments-census",
       "title": "歯科技工所の数",
       "href": "/ranking/dental-laboratory-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-laboratory-revenue",
@@ -2119,7 +2967,7 @@
       "key": "dental-laboratory-revenue",
       "title": "歯科技工所の収入額",
       "href": "/ranking/dental-laboratory-revenue",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-laboratory-workers",
@@ -2127,7 +2975,7 @@
       "key": "dental-laboratory-workers",
       "title": "歯科技工所で働く人の数",
       "href": "/ranking/dental-laboratory-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-material-manufacturing-industry-employee-count",
@@ -2135,7 +2983,7 @@
       "key": "dental-material-manufacturing-industry-employee-count",
       "title": "歯科材料製造業の従業者数",
       "href": "/ranking/dental-material-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-medical-expense",
@@ -2143,7 +2991,7 @@
       "key": "dental-medical-expense",
       "title": "歯科の医療費",
       "href": "/ranking/dental-medical-expense",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-on-call-rotation-rate",
@@ -2151,7 +2999,7 @@
       "key": "dental-on-call-rotation-rate",
       "title": "歯の休日当番医を引き受ける歯科診療所の割合",
       "href": "/ranking/dental-on-call-rotation-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-outpatient-visit-count",
@@ -2159,7 +3007,7 @@
       "key": "dental-outpatient-visit-count",
       "title": "歯科診療所の外来患者の延べ数",
       "href": "/ranking/dental-outpatient-visit-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-overseas-dental-lab-order-rate",
@@ -2167,7 +3015,7 @@
       "key": "dental-overseas-dental-lab-order-rate",
       "title": "入れ歯などの製作を海外に委託する歯科診療所の割合",
       "href": "/ranking/dental-overseas-dental-lab-order-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-panoramic-xray-clinic-rate",
@@ -2175,7 +3023,7 @@
       "key": "dental-panoramic-xray-clinic-rate",
       "title": "パノラマエックス線装置がある歯科診療所の割合",
       "href": "/ranking/dental-panoramic-xray-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-portable-unit-clinic-rate",
@@ -2183,7 +3031,7 @@
       "key": "dental-portable-unit-clinic-rate",
       "title": "持ち運べる歯科の診療機器がある歯科診療所の割合",
       "href": "/ranking/dental-portable-unit-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-preventive-treatment-person-days",
@@ -2231,7 +3079,7 @@
       "key": "dental-surgical-microscope-clinic-rate",
       "title": "手術用の顕微鏡がある歯科診療所の割合",
       "href": "/ranking/dental-surgical-microscope-clinic-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-technician-annual-income",
@@ -2239,7 +3087,7 @@
       "key": "dental-technician-annual-income",
       "title": "歯科技工士の平均年収",
       "href": "/ranking/dental-technician-annual-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dental-technician-rate",
@@ -2255,7 +3103,7 @@
       "key": "dental-under-treatment-person-count",
       "title": "歯の病気で通院している人の数",
       "href": "/ranking/dental-under-treatment-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dentist-annual-income",
@@ -2303,7 +3151,7 @@
       "key": "department-gms-industry-annual-sales",
       "title": "百貨店・総合スーパーの年間商品販売額",
       "href": "/ranking/department-gms-industry-annual-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-gms-industry-sales-floor-area",
@@ -2311,7 +3159,7 @@
       "key": "department-gms-industry-sales-floor-area",
       "title": "百貨店・総合スーパーの売場面積",
       "href": "/ranking/department-gms-industry-sales-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-store-count-per-100k",
@@ -2327,7 +3175,7 @@
       "key": "department-store-format-annual-sales",
       "title": "百貨店の年間商品販売額",
       "href": "/ranking/department-store-format-annual-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-store-format-employee-count",
@@ -2335,7 +3183,7 @@
       "key": "department-store-format-employee-count",
       "title": "百貨店の従業者数",
       "href": "/ranking/department-store-format-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-store-format-establishment-count",
@@ -2343,7 +3191,7 @@
       "key": "department-store-format-establishment-count",
       "title": "百貨店の事業所数",
       "href": "/ranking/department-store-format-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-store-format-sales-floor-area",
@@ -2351,7 +3199,7 @@
       "key": "department-store-format-sales-floor-area",
       "title": "百貨店の売場面積",
       "href": "/ranking/department-store-format-sales-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-store-gms-workers",
@@ -2359,7 +3207,7 @@
       "key": "department-store-gms-workers",
       "title": "百貨店・総合スーパーで働く人の数",
       "href": "/ranking/department-store-gms-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-store-share-of-consumption",
@@ -2367,7 +3215,7 @@
       "key": "department-store-share-of-consumption",
       "title": "百貨店で買う割合",
       "href": "/ranking/department-store-share-of-consumption",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-stores-10-per",
@@ -2402,6 +3250,14 @@
       "published": false
     },
     {
+      "id": "ranking:department-supermarket-employee-count",
+      "kind": "ranking",
+      "key": "department-supermarket-employee-count",
+      "title": "百貨店とスーパーで働く人の数",
+      "href": "/ranking/department-supermarket-employee-count",
+      "published": true
+    },
+    {
       "id": "ranking:department-supermarket-food-sales",
       "kind": "ranking",
       "key": "department-supermarket-food-sales",
@@ -2415,6 +3271,22 @@
       "key": "department-supermarket-sales",
       "title": "百貨店・スーパー販売額",
       "href": "/ranking/department-supermarket-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:department-supermarket-sales-floor-area",
+      "kind": "ranking",
+      "key": "department-supermarket-sales-floor-area",
+      "title": "百貨店とスーパーの売場面積",
+      "href": "/ranking/department-supermarket-sales-floor-area",
+      "published": true
+    },
+    {
+      "id": "ranking:department-supermarket-store-count",
+      "kind": "ranking",
+      "key": "department-supermarket-store-count",
+      "title": "百貨店とスーパーの店舗数",
+      "href": "/ranking/department-supermarket-store-count",
       "published": true
     },
     {
@@ -2434,12 +3306,20 @@
       "published": false
     },
     {
+      "id": "ranking:departures-abroad-japanese",
+      "kind": "ranking",
+      "key": "departures-abroad-japanese",
+      "title": "国外への転出者数",
+      "href": "/ranking/departures-abroad-japanese",
+      "published": true
+    },
+    {
       "id": "ranking:dependent-allowance-admin-prefecture",
       "kind": "ranking",
       "key": "dependent-allowance-admin-prefecture",
       "title": "一般行政職 扶養手当",
       "href": "/ranking/dependent-allowance-admin-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dependent-population-index",
@@ -2455,7 +3335,7 @@
       "key": "depopulated-area-rural-settlement-share",
       "title": "過疎地域にある農業集落の割合",
       "href": "/ranking/depopulated-area-rural-settlement-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deposit-balance",
@@ -2471,7 +3351,7 @@
       "key": "deposit-balance-per-household",
       "title": "1世帯当たりの預貯金残高",
       "href": "/ranking/deposit-balance-per-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deposit-balance-per-person",
@@ -2487,7 +3367,7 @@
       "key": "deposit-interest-revenue-prefecture",
       "title": "預金利子収入",
       "href": "/ranking/deposit-interest-revenue-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deposit-money-acceptance-count",
@@ -2495,7 +3375,7 @@
       "key": "deposit-money-acceptance-count",
       "title": "供託金の受け入れ件数",
       "href": "/ranking/deposit-money-acceptance-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deposit-share-of-financial-assets",
@@ -2503,7 +3383,7 @@
       "key": "deposit-share-of-financial-assets",
       "title": "貯蓄のうち預貯金が占める割合",
       "href": "/ranking/deposit-share-of-financial-assets",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deposit-withdrawals-worker-households",
@@ -2551,7 +3431,7 @@
       "key": "depression-mental-under-treatment-person-count",
       "title": "うつ病などこころの病気で通院している人の数",
       "href": "/ranking/depression-mental-under-treatment-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dermatomyositis-polymyositis-recipient-count",
@@ -2575,7 +3455,7 @@
       "key": "design-business-sales",
       "title": "デザイン業の年間売上高",
       "href": "/ranking/design-business-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-division-worker-count",
@@ -2583,7 +3463,7 @@
       "key": "design-division-worker-count",
       "title": "デザインの部門で働く人の数",
       "href": "/ranking/design-division-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-industry-female-worker-rate",
@@ -2591,7 +3471,7 @@
       "key": "design-industry-female-worker-rate",
       "title": "デザイン業で働く人のうち女性の割合",
       "href": "/ranking/design-industry-female-worker-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-industry-operating-expenses",
@@ -2599,7 +3479,7 @@
       "key": "design-industry-operating-expenses",
       "title": "デザイン業の年間営業費用",
       "href": "/ranking/design-industry-operating-expenses",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-industry-part-time-worker-rate",
@@ -2607,7 +3487,7 @@
       "key": "design-industry-part-time-worker-rate",
       "title": "デザイン業で働く人のうちパート・アルバイトの割合",
       "href": "/ranking/design-industry-part-time-worker-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-industry-sales-per-establishment",
@@ -2615,7 +3495,7 @@
       "key": "design-industry-sales-per-establishment",
       "title": "デザイン業の1事業所当たりの年間売上高",
       "href": "/ranking/design-industry-sales-per-establishment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-industry-sales-per-worker",
@@ -2623,7 +3503,7 @@
       "key": "design-industry-sales-per-worker",
       "title": "デザイン業の従業者1人当たりの年間売上高",
       "href": "/ranking/design-industry-sales-per-worker",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-registration-count",
@@ -2639,7 +3519,7 @@
       "key": "design-service-employee-count",
       "title": "デザイン業の従業者数",
       "href": "/ranking/design-service-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:design-service-establishment-count",
@@ -2647,7 +3527,7 @@
       "key": "design-service-establishment-count",
       "title": "デザイン業の事業所数",
       "href": "/ranking/design-service-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:designated-difficult-disease",
@@ -2679,7 +3559,7 @@
       "key": "designated-industry-large-plant-electricity-consumption",
       "title": "大工場の電力消費量",
       "href": "/ranking/designated-industry-large-plant-electricity-consumption",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:designated-industry-large-plant-energy-consumption",
@@ -2687,7 +3567,7 @@
       "key": "designated-industry-large-plant-energy-consumption",
       "title": "大工場のエネルギー消費量",
       "href": "/ranking/designated-industry-large-plant-energy-consumption",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:designated-industry-large-plant-fuel-consumption",
@@ -2695,7 +3575,7 @@
       "key": "designated-industry-large-plant-fuel-consumption",
       "title": "大工場の燃料消費量",
       "href": "/ranking/designated-industry-large-plant-fuel-consumption",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:designated-meal-facility-dietitian-rate",
@@ -2711,7 +3591,7 @@
       "key": "designated-museum-count",
       "title": "博物館相当施設の数",
       "href": "/ranking/designated-museum-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:designated-museum-visitors",
@@ -2735,7 +3615,7 @@
       "key": "designer-worker-count",
       "title": "デザイナーの人数",
       "href": "/ranking/designer-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:desktop-pc-household-ownership-rate",
@@ -2743,7 +3623,7 @@
       "key": "desktop-pc-household-ownership-rate",
       "title": "デスクトップパソコンの普及率",
       "href": "/ranking/desktop-pc-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:desktop-pc-ownership-multi-person-households",
@@ -2759,7 +3639,7 @@
       "key": "desktop-pc-price",
       "title": "デスクトップパソコンの価格",
       "href": "/ranking/desktop-pc-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-building-area-per-dwelling",
@@ -2767,7 +3647,7 @@
       "key": "detached-house-building-area-per-dwelling",
       "title": "一戸建て住宅の建築面積",
       "href": "/ranking/detached-house-building-area-per-dwelling",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-floor-area-per-dwelling",
@@ -2775,7 +3655,7 @@
       "key": "detached-house-floor-area-per-dwelling",
       "title": "一戸建て住宅の延べ面積",
       "href": "/ranking/detached-house-floor-area-per-dwelling",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-floor-area-ratio-to-site",
@@ -2783,7 +3663,7 @@
       "key": "detached-house-floor-area-ratio-to-site",
       "title": "一戸建ての敷地に対する延べ面積の割合",
       "href": "/ranking/detached-house-floor-area-ratio-to-site",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-housing-starts",
@@ -2791,7 +3671,7 @@
       "key": "detached-house-housing-starts",
       "title": "一戸建て住宅の着工戸数",
       "href": "/ranking/detached-house-housing-starts",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-living-rate-child-10-17",
@@ -2799,7 +3679,7 @@
       "key": "detached-house-living-rate-child-10-17",
       "title": "10〜17歳の子がいる夫婦世帯の一戸建て居住率",
       "href": "/ranking/detached-house-living-rate-child-10-17",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-living-rate-child-6-9",
@@ -2807,7 +3687,7 @@
       "key": "detached-house-living-rate-child-6-9",
       "title": "6〜9歳の子がいる夫婦世帯の一戸建て居住率",
       "href": "/ranking/detached-house-living-rate-child-6-9",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-living-rate-child-under-3",
@@ -2815,7 +3695,7 @@
       "key": "detached-house-living-rate-child-under-3",
       "title": "3歳未満の子がいる夫婦世帯の一戸建て居住率",
       "href": "/ranking/detached-house-living-rate-child-under-3",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-living-rate-couple-only",
@@ -2823,7 +3703,7 @@
       "key": "detached-house-living-rate-couple-only",
       "title": "夫婦のみの世帯の一戸建て居住率",
       "href": "/ranking/detached-house-living-rate-couple-only",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-living-rate-elderly-couple",
@@ -2831,7 +3711,7 @@
       "key": "detached-house-living-rate-elderly-couple",
       "title": "高齢夫婦世帯の一戸建て居住率",
       "href": "/ranking/detached-house-living-rate-elderly-couple",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-living-rate-elderly-single",
@@ -2839,7 +3719,7 @@
       "key": "detached-house-living-rate-elderly-single",
       "title": "高齢者の一人暮らしの一戸建て居住率",
       "href": "/ranking/detached-house-living-rate-elderly-single",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-ratio",
@@ -2855,7 +3735,7 @@
       "key": "detached-house-site-300sqm-or-more-rate",
       "title": "敷地が300平方メートル以上ある一戸建ての割合",
       "href": "/ranking/detached-house-site-300sqm-or-more-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-house-site-under-100sqm-rate",
@@ -2863,7 +3743,7 @@
       "key": "detached-house-site-under-100sqm-rate",
       "title": "敷地が100平方メートル未満の一戸建ての割合",
       "href": "/ranking/detached-house-site-under-100sqm-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detached-houses",
@@ -2895,7 +3775,7 @@
       "key": "detailed-machine-design-sales",
       "title": "機械の詳細設計の年間売上高",
       "href": "/ranking/detailed-machine-design-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detained-suspect-count",
@@ -2903,7 +3783,7 @@
       "key": "detained-suspect-count",
       "title": "勾留された被疑者の人員",
       "href": "/ranking/detained-suspect-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detained-suspect-release-rate",
@@ -2911,7 +3791,7 @@
       "key": "detained-suspect-release-rate",
       "title": "勾留後に釈放された被疑者の割合",
       "href": "/ranking/detained-suspect-release-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detective-agency-establishments-census",
@@ -2919,7 +3799,7 @@
       "key": "detective-agency-establishments-census",
       "title": "興信所の数",
       "href": "/ranking/detective-agency-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detective-agency-sales",
@@ -2927,7 +3807,7 @@
       "key": "detective-agency-sales",
       "title": "興信所の年間売上高",
       "href": "/ranking/detective-agency-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detective-agency-workers",
@@ -2935,7 +3815,7 @@
       "key": "detective-agency-workers",
       "title": "興信所で働く人の数",
       "href": "/ranking/detective-agency-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detention-extension-rate",
@@ -2943,7 +3823,7 @@
       "key": "detention-extension-rate",
       "title": "勾留期間が延長された割合",
       "href": "/ranking/detention-extension-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detention-request-rejection-rate",
@@ -2951,7 +3831,7 @@
       "key": "detention-request-rejection-rate",
       "title": "勾留の請求が却下された割合",
       "href": "/ranking/detention-request-rejection-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detergent-retail-goods-seller-count",
@@ -2959,7 +3839,7 @@
       "key": "detergent-retail-goods-seller-count",
       "title": "合成洗剤を売る店の数",
       "href": "/ranking/detergent-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detergent-retail-item-sales",
@@ -2967,7 +3847,7 @@
       "key": "detergent-retail-item-sales",
       "title": "合成洗剤の小売販売額",
       "href": "/ranking/detergent-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detergent-wholesale-establishments",
@@ -2975,7 +3855,7 @@
       "key": "detergent-wholesale-establishments",
       "title": "合成洗剤の卸売事業所の数",
       "href": "/ranking/detergent-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detergent-wholesale-sales",
@@ -2983,7 +3863,7 @@
       "key": "detergent-wholesale-sales",
       "title": "合成洗剤の卸売の年間販売額",
       "href": "/ranking/detergent-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detergent-wholesale-workers",
@@ -2991,7 +3871,7 @@
       "key": "detergent-wholesale-workers",
       "title": "合成洗剤の卸売事業所で働く人の数",
       "href": "/ranking/detergent-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:detergents-group-consumption-expenditure",
@@ -3007,7 +3887,7 @@
       "key": "device-loss-theft-anxiety-rate",
       "title": "スマホなどの端末の紛失や盗難が不安な人の割合",
       "href": "/ranking/device-loss-theft-anxiety-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:device-password-setting-household-rate",
@@ -3015,7 +3895,7 @@
       "key": "device-password-setting-household-rate",
       "title": "端末にパスワードをかけている世帯の割合",
       "href": "/ranking/device-password-setting-household-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diabetes-average-length-of-stay",
@@ -3031,7 +3911,7 @@
       "key": "diabetes-pointed-out-rate-at-checkup",
       "title": "健診で糖尿病を指摘された人の割合",
       "href": "/ranking/diabetes-pointed-out-rate-at-checkup",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diabetes-revisit-interval-days",
@@ -3039,7 +3919,7 @@
       "key": "diabetes-revisit-interval-days",
       "title": "糖尿病の再診の平均間隔",
       "href": "/ranking/diabetes-revisit-interval-days",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diabetes-under-treatment-person-count",
@@ -3047,7 +3927,7 @@
       "key": "diabetes-under-treatment-person-count",
       "title": "糖尿病で通院している人の数",
       "href": "/ranking/diabetes-under-treatment-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dialysis-procedure-count-hospital",
@@ -3055,7 +3935,7 @@
       "key": "dialysis-procedure-count-hospital",
       "title": "病院で行われた人工透析の件数",
       "href": "/ranking/dialysis-procedure-count-hospital",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dialysis-specialized-clinic-count",
@@ -3063,7 +3943,7 @@
       "key": "dialysis-specialized-clinic-count",
       "title": "人工透析を主にする診療所数",
       "href": "/ranking/dialysis-specialized-clinic-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diarrhea-symptom-person-count",
@@ -3071,7 +3951,7 @@
       "key": "diarrhea-symptom-person-count",
       "title": "下痢の自覚症状がある人の数",
       "href": "/ranking/diarrhea-symptom-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-engine-facility-count",
@@ -3079,7 +3959,7 @@
       "key": "diesel-engine-facility-count",
       "title": "ばい煙を出すディーゼルエンジンの数",
       "href": "/ranking/diesel-engine-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-engine-nitrogen-oxide-emissions",
@@ -3087,7 +3967,7 @@
       "key": "diesel-engine-nitrogen-oxide-emissions",
       "title": "ディーゼルエンジンから出る窒素酸化物の量",
       "href": "/ranking/diesel-engine-nitrogen-oxide-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-engine-soot-dust-emissions",
@@ -3095,7 +3975,7 @@
       "key": "diesel-engine-soot-dust-emissions",
       "title": "ディーゼルエンジンから出るばいじんの量",
       "href": "/ranking/diesel-engine-soot-dust-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-engine-sulfur-oxide-emissions",
@@ -3103,7 +3983,7 @@
       "key": "diesel-engine-sulfur-oxide-emissions",
       "title": "ディーゼルエンジンから出る硫黄酸化物の量",
       "href": "/ranking/diesel-engine-sulfur-oxide-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-fuel-retail-item-sales",
@@ -3111,7 +3991,7 @@
       "key": "diesel-fuel-retail-item-sales",
       "title": "軽油の小売販売額",
       "href": "/ranking/diesel-fuel-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-fuel-storage-capacity",
@@ -3119,7 +3999,7 @@
       "key": "diesel-fuel-storage-capacity",
       "title": "軽油の貯油タンクの容量",
       "href": "/ranking/diesel-fuel-storage-capacity",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-oil-retail-goods-seller-count",
@@ -3127,7 +4007,7 @@
       "key": "diesel-oil-retail-goods-seller-count",
       "title": "軽油を売る店の数",
       "href": "/ranking/diesel-oil-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-oil-sales-volume-refiners",
@@ -3135,7 +4015,7 @@
       "key": "diesel-oil-sales-volume-refiners",
       "title": "軽油の販売量",
       "href": "/ranking/diesel-oil-sales-volume-refiners",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-oil-wholesale-goods-sales",
@@ -3143,7 +4023,7 @@
       "key": "diesel-oil-wholesale-goods-sales",
       "title": "軽油の卸売販売額",
       "href": "/ranking/diesel-oil-wholesale-goods-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diesel-oil-wholesale-goods-seller-count",
@@ -3151,7 +4031,7 @@
       "key": "diesel-oil-wholesale-goods-seller-count",
       "title": "軽油を扱う卸売事業所の数",
       "href": "/ranking/diesel-oil-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diet-teacher-share-of-school-dietitians",
@@ -3159,7 +4039,7 @@
       "key": "diet-teacher-share-of-school-dietitians",
       "title": "学校の栄養職員に占める栄養教諭の割合",
       "href": "/ranking/diet-teacher-share-of-school-dietitians",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dietary-supplement-producer-establishment-count",
@@ -3167,7 +4047,7 @@
       "key": "dietary-supplement-producer-establishment-count",
       "title": "栄養補助食品の生産事業所数",
       "href": "/ranking/dietary-supplement-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dietary-supplement-shipment-value",
@@ -3175,7 +4055,7 @@
       "key": "dietary-supplement-shipment-value",
       "title": "栄養補助食品の出荷額",
       "href": "/ranking/dietary-supplement-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dietitian-annual-income",
@@ -3191,7 +4071,15 @@
       "key": "digestive-disease-average-length-of-stay",
       "title": "消化器の病気の平均在院日数",
       "href": "/ranking/digestive-disease-average-length-of-stay",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:digestive-medicine-former-spec-price",
+      "kind": "ranking",
+      "key": "digestive-medicine-former-spec-price",
+      "title": "胃腸薬の価格",
+      "href": "/ranking/digestive-medicine-former-spec-price",
+      "published": true
     },
     {
       "id": "ranking:digestive-medicine-price",
@@ -3207,7 +4095,7 @@
       "key": "digital-broadcast-ready-television-household-ownership-rate",
       "title": "地上デジタル放送に対応したテレビの普及率",
       "href": "/ranking/digital-broadcast-ready-television-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-broadcast-tuner-household-ownership-rate",
@@ -3215,7 +4103,7 @@
       "key": "digital-broadcast-tuner-household-ownership-rate",
       "title": "デジタル放送用のチューナーを持つ世帯の割合",
       "href": "/ranking/digital-broadcast-tuner-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-camera-part-producer-establishment-count",
@@ -3223,7 +4111,7 @@
       "key": "digital-camera-part-producer-establishment-count",
       "title": "デジタルカメラの部分品の生産事業所数",
       "href": "/ranking/digital-camera-part-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-content-purchase-user-rate",
@@ -3231,7 +4119,7 @@
       "key": "digital-content-purchase-user-rate",
       "title": "デジタルコンテンツを購入する人の割合",
       "href": "/ranking/digital-content-purchase-user-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-textbook-deployment-rate-all",
@@ -3239,7 +4127,7 @@
       "key": "digital-textbook-deployment-rate-all",
       "title": "デジタル教科書の整備率",
       "href": "/ranking/digital-textbook-deployment-rate-all",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-textbook-deployment-rate-elementary",
@@ -3271,7 +4159,7 @@
       "key": "digital-textbook-deployment-rate-special-needs",
       "title": "デジタル教科書の整備率",
       "href": "/ranking/digital-textbook-deployment-rate-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-tv-household-ownership-rate",
@@ -3279,7 +4167,7 @@
       "key": "digital-tv-household-ownership-rate",
       "title": "デジタル放送対応テレビを持つ世帯の割合",
       "href": "/ranking/digital-tv-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:digital-video-recorder-household-ownership-rate",
@@ -3287,7 +4175,7 @@
       "key": "digital-video-recorder-household-ownership-rate",
       "title": "デジタル放送対応の録画機を持つ世帯の割合",
       "href": "/ranking/digital-video-recorder-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diligence-allowance-admin-prefecture",
@@ -3295,7 +4183,7 @@
       "key": "diligence-allowance-admin-prefecture",
       "title": "一般行政職 勤勉手当",
       "href": "/ranking/diligence-allowance-admin-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:diner-restaurant-sales",
@@ -3303,7 +4191,7 @@
       "key": "diner-restaurant-sales",
       "title": "食堂・ファミリーレストランなどの年間売上高",
       "href": "/ranking/diner-restaurant-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dining-kitchen-dwelling-rate",
@@ -3311,7 +4199,7 @@
       "key": "dining-kitchen-dwelling-rate",
       "title": "ダイニングキッチンの住宅の割合",
       "href": "/ranking/dining-kitchen-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dining-out-consumption-expenditure",
@@ -3335,7 +4223,7 @@
       "key": "dining-table-set-household-ownership-rate",
       "title": "ダイニングテーブルセットを持つ世帯の割合",
       "href": "/ranking/dining-table-set-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disability-discrimination-human-rights-consultation-count",
@@ -3343,7 +4231,7 @@
       "key": "disability-discrimination-human-rights-consultation-count",
       "title": "障害者差別の人権相談件数",
       "href": "/ranking/disability-discrimination-human-rights-consultation-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disability-support-facility-count",
@@ -3359,7 +4247,7 @@
       "key": "disability-support-grant-prefecture",
       "title": "障害者自立支援給付費の国庫負担金",
       "href": "/ranking/disability-support-grant-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disability-welfare-employee-count",
@@ -3367,7 +4255,7 @@
       "key": "disability-welfare-employee-count",
       "title": "障害者福祉の施設やサービスで働く人の数",
       "href": "/ranking/disability-welfare-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disability-welfare-establishment-count",
@@ -3375,7 +4263,7 @@
       "key": "disability-welfare-establishment-count",
       "title": "障害者福祉の施設やサービスの事業所数",
       "href": "/ranking/disability-welfare-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disabled-children-facility-capacity",
@@ -3439,7 +4327,7 @@
       "key": "disappearance-declaration-notification-count",
       "title": "失踪の届出件数",
       "href": "/ranking/disappearance-declaration-notification-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-affected-household-count",
@@ -3447,7 +4335,7 @@
       "key": "disaster-affected-household-count",
       "title": "災害で住まいに被害を受けた世帯の数",
       "href": "/ranking/disaster-affected-household-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-affected-person-count",
@@ -3455,7 +4343,7 @@
       "key": "disaster-affected-person-count",
       "title": "災害で住まいに被害を受けた人の数",
       "href": "/ranking/disaster-affected-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-base-hospital-count",
@@ -3463,7 +4351,7 @@
       "key": "disaster-base-hospital-count",
       "title": "災害拠点病院の数",
       "href": "/ranking/disaster-base-hospital-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-damage-amount",
@@ -3487,7 +4375,7 @@
       "key": "disaster-damaged-non-residential-building-count",
       "title": "災害で被害を受けた住宅以外の建物の棟数",
       "href": "/ranking/disaster-damaged-non-residential-building-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-damaged-river-site-count",
@@ -3495,7 +4383,7 @@
       "key": "disaster-damaged-river-site-count",
       "title": "災害による河川の損壊箇所数",
       "href": "/ranking/disaster-damaged-river-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-damaged-road-site-count",
@@ -3503,7 +4391,7 @@
       "key": "disaster-damaged-road-site-count",
       "title": "災害による道路の損壊箇所数",
       "href": "/ranking/disaster-damaged-road-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-emergency-work-cost",
@@ -3511,7 +4399,7 @@
       "key": "disaster-emergency-work-cost",
       "title": "公共土木施設の災害応急工事の支出額",
       "href": "/ranking/disaster-emergency-work-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-emergency-work-site-count",
@@ -3519,7 +4407,7 @@
       "key": "disaster-emergency-work-site-count",
       "title": "公共土木施設の災害応急工事の箇所数",
       "href": "/ranking/disaster-emergency-work-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-housing-loss-count",
@@ -3535,7 +4423,7 @@
       "key": "disaster-inundated-above-floor-building-count",
       "title": "災害による床上浸水の棟数",
       "href": "/ranking/disaster-inundated-above-floor-building-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-national-subsidy-granted-amount",
@@ -3543,7 +4431,7 @@
       "key": "disaster-national-subsidy-granted-amount",
       "title": "災害復旧の国庫負担金の交付決定額",
       "href": "/ranking/disaster-national-subsidy-granted-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-prevention-expense-prefecture",
@@ -3551,7 +4439,7 @@
       "key": "disaster-prevention-expense-prefecture",
       "title": "防災費",
       "href": "/ranking/disaster-prevention-expense-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-public-works-national-subsidy",
@@ -3559,7 +4447,7 @@
       "key": "disaster-public-works-national-subsidy",
       "title": "公共土木施設の災害復旧への国庫負担額",
       "href": "/ranking/disaster-public-works-national-subsidy",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-public-works-reported-damage-amount",
@@ -3567,7 +4455,7 @@
       "key": "disaster-public-works-reported-damage-amount",
       "title": "公共土木施設の災害被害の報告額",
       "href": "/ranking/disaster-public-works-reported-damage-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-public-works-restoration-cost",
@@ -3575,7 +4463,7 @@
       "key": "disaster-public-works-restoration-cost",
       "title": "公共土木施設の災害復旧事業費",
       "href": "/ranking/disaster-public-works-restoration-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-recovery-bond-balance-prefecture",
@@ -3583,7 +4471,7 @@
       "key": "disaster-recovery-bond-balance-prefecture",
       "title": "災害復旧の地方債残高",
       "href": "/ranking/disaster-recovery-bond-balance-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-recovery-expenditure-ratio-pref-finance",
@@ -3615,7 +4503,7 @@
       "key": "disaster-recovery-national-subsidy-prefecture",
       "title": "災害復旧事業の国庫支出金",
       "href": "/ranking/disaster-recovery-national-subsidy-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-recovery-project-expense-municipal",
@@ -3655,7 +4543,7 @@
       "key": "disaster-restoration-site-count",
       "title": "公共土木施設の災害復旧工事の箇所数",
       "href": "/ranking/disaster-restoration-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-river-emergency-work-cost",
@@ -3663,7 +4551,7 @@
       "key": "disaster-river-emergency-work-cost",
       "title": "河川と砂防の災害応急工事の支出額",
       "href": "/ranking/disaster-river-emergency-work-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-river-emergency-work-site-count",
@@ -3671,7 +4559,7 @@
       "key": "disaster-river-emergency-work-site-count",
       "title": "河川と砂防の災害応急工事の箇所数",
       "href": "/ranking/disaster-river-emergency-work-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-river-restoration-cost",
@@ -3679,7 +4567,7 @@
       "key": "disaster-river-restoration-cost",
       "title": "河川の災害復旧工事の金額",
       "href": "/ranking/disaster-river-restoration-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-river-restoration-site-count",
@@ -3687,7 +4575,7 @@
       "key": "disaster-river-restoration-site-count",
       "title": "河川の災害復旧工事の箇所数",
       "href": "/ranking/disaster-river-restoration-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-road-emergency-work-cost",
@@ -3695,7 +4583,7 @@
       "key": "disaster-road-emergency-work-cost",
       "title": "道路と橋の災害応急工事の支出額",
       "href": "/ranking/disaster-road-emergency-work-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-road-emergency-work-site-count",
@@ -3703,7 +4591,7 @@
       "key": "disaster-road-emergency-work-site-count",
       "title": "道路と橋の災害応急工事の箇所数",
       "href": "/ranking/disaster-road-emergency-work-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-road-restoration-cost",
@@ -3711,7 +4599,7 @@
       "key": "disaster-road-restoration-cost",
       "title": "道路の災害復旧工事の金額",
       "href": "/ranking/disaster-road-restoration-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:disaster-road-restoration-site-count",
@@ -3719,7 +4607,7 @@
       "key": "disaster-road-restoration-site-count",
       "title": "道路の災害復旧工事の箇所数",
       "href": "/ranking/disaster-road-restoration-site-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discharge-planning-staff-count",
@@ -3727,7 +4615,7 @@
       "key": "discharge-planning-staff-count",
       "title": "病院の退院支援の担当者数",
       "href": "/ranking/discharge-planning-staff-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dischargeable-inpatient-rate",
@@ -3735,7 +4623,7 @@
       "key": "dischargeable-inpatient-rate",
       "title": "受け入れ先が整えば退院できる入院患者の割合",
       "href": "/ranking/dischargeable-inpatient-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discharged-patient-average-length-of-stay",
@@ -3751,7 +4639,7 @@
       "key": "discharged-patient-surgery-rate",
       "title": "入院患者のうち手術を受けた人の割合",
       "href": "/ranking/discharged-patient-surgery-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discharged-patients",
@@ -3783,7 +4671,7 @@
       "key": "discharged-to-another-hospital-rate",
       "title": "退院して別の病院に入院する患者の割合",
       "href": "/ranking/discharged-to-another-hospital-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discharged-to-care-facility-rate",
@@ -3791,7 +4679,7 @@
       "key": "discharged-to-care-facility-rate",
       "title": "退院して介護施設などに入る患者の割合",
       "href": "/ranking/discharged-to-care-facility-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discharged-to-home-medical-care-rate",
@@ -3799,7 +4687,7 @@
       "key": "discharged-to-home-medical-care-rate",
       "title": "退院後に在宅医療を受ける患者の割合",
       "href": "/ranking/discharged-to-home-medical-care-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discharged-to-home-rate",
@@ -3807,7 +4695,7 @@
       "key": "discharged-to-home-rate",
       "title": "退院して自宅に戻る患者の割合",
       "href": "/ranking/discharged-to-home-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discount-store-share-of-consumption",
@@ -3815,7 +4703,7 @@
       "key": "discount-store-share-of-consumption",
       "title": "量販店・ディスカウント店で買う割合",
       "href": "/ranking/discount-store-share-of-consumption",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:discrimination-human-rights-consultation-count",
@@ -3823,7 +4711,7 @@
       "key": "discrimination-human-rights-consultation-count",
       "title": "差別に関する人権相談件数",
       "href": "/ranking/discrimination-human-rights-consultation-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dish-detergent-special-sale-price",
@@ -3831,7 +4719,7 @@
       "key": "dish-detergent-special-sale-price",
       "title": "台所用洗剤の特売価格",
       "href": "/ranking/dish-detergent-special-sale-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dishwasher-household-ownership-rate",
@@ -3839,7 +4727,7 @@
       "key": "dishwasher-household-ownership-rate",
       "title": "食器洗い機の普及率",
       "href": "/ranking/dishwasher-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dishwasher-price",
@@ -3847,7 +4735,23 @@
       "key": "dishwasher-price",
       "title": "食器洗い乾燥機の価格",
       "href": "/ranking/dishwasher-price",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dishwashing-detergent-former-spec-2-price",
+      "kind": "ranking",
+      "key": "dishwashing-detergent-former-spec-2-price",
+      "title": "台所用洗剤の価格",
+      "href": "/ranking/dishwashing-detergent-former-spec-2-price",
+      "published": true
+    },
+    {
+      "id": "ranking:dishwashing-detergent-former-spec-price",
+      "kind": "ranking",
+      "key": "dishwashing-detergent-former-spec-price",
+      "title": "台所用洗剤の価格",
+      "href": "/ranking/dishwashing-detergent-former-spec-price",
+      "published": true
     },
     {
       "id": "ranking:dishwashing-detergent-price",
@@ -3863,7 +4767,15 @@
       "key": "dislocation-sprain-patient-count",
       "title": "脱臼や捻挫の患者数",
       "href": "/ranking/dislocation-sprain-patient-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dispatched-or-subcontract-worker-accepting-establishment-share",
+      "kind": "ranking",
+      "key": "dispatched-or-subcontract-worker-accepting-establishment-share",
+      "title": "派遣や下請けの人を受け入れている事業所の割合",
+      "href": "/ranking/dispatched-or-subcontract-worker-accepting-establishment-share",
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-accepting-establishment-share",
@@ -3871,7 +4783,7 @@
       "key": "dispatched-worker-accepting-establishment-share",
       "title": "派遣社員を受け入れている事業所の割合",
       "href": "/ranking/dispatched-worker-accepting-establishment-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-average-age",
@@ -3879,7 +4791,7 @@
       "key": "dispatched-worker-average-age",
       "title": "派遣社員の平均年齢",
       "href": "/ranking/dispatched-worker-average-age",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-employee-share",
@@ -3887,7 +4799,7 @@
       "key": "dispatched-worker-employee-share",
       "title": "派遣社員として働く人の割合",
       "href": "/ranking/dispatched-worker-employee-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-share-all-industries",
@@ -3895,7 +4807,7 @@
       "key": "dispatched-worker-share-all-industries",
       "title": "働く人に占める派遣社員の割合",
       "href": "/ranking/dispatched-worker-share-all-industries",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-share-information-communication",
@@ -3903,7 +4815,7 @@
       "key": "dispatched-worker-share-information-communication",
       "title": "情報通信業の現場で働く人に占める派遣社員の割合",
       "href": "/ranking/dispatched-worker-share-information-communication",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-share-manufacturing",
@@ -3911,7 +4823,7 @@
       "key": "dispatched-worker-share-manufacturing",
       "title": "製造業の現場で働く人に占める派遣社員の割合",
       "href": "/ranking/dispatched-worker-share-manufacturing",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-worker-share-transport-postal",
@@ -3919,7 +4831,7 @@
       "key": "dispatched-worker-share-transport-postal",
       "title": "運輸業・郵便業の現場で働く人に占める派遣社員の割合",
       "href": "/ranking/dispatched-worker-share-transport-postal",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispatched-workers",
@@ -3935,7 +4847,7 @@
       "key": "dispensing-pharmacy-store-floor-area",
       "title": "調剤薬局の売場面積",
       "href": "/ranking/dispensing-pharmacy-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispensing-pharmacy-store-sales",
@@ -3943,7 +4855,7 @@
       "key": "dispensing-pharmacy-store-sales",
       "title": "調剤薬局の年間販売額",
       "href": "/ranking/dispensing-pharmacy-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dispensing-pharmacy-store-workers",
@@ -3951,7 +4863,23 @@
       "key": "dispensing-pharmacy-store-workers",
       "title": "調剤薬局で働く人の数",
       "href": "/ranking/dispensing-pharmacy-store-workers",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:disposable-contact-lens-former-spec-2-price",
+      "kind": "ranking",
+      "key": "disposable-contact-lens-former-spec-2-price",
+      "title": "使い捨てコンタクトレンズの価格",
+      "href": "/ranking/disposable-contact-lens-former-spec-2-price",
+      "published": true
+    },
+    {
+      "id": "ranking:disposable-contact-lens-former-spec-price",
+      "kind": "ranking",
+      "key": "disposable-contact-lens-former-spec-price",
+      "title": "使い捨てコンタクトレンズの価格",
+      "href": "/ranking/disposable-contact-lens-former-spec-price",
+      "published": true
     },
     {
       "id": "ranking:disposable-contact-lens-price",
@@ -3999,7 +4927,7 @@
       "key": "distillery-establishments",
       "title": "焼酎・ウイスキーなど蒸留酒・混成酒の製造所の数",
       "href": "/ranking/distillery-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:distribution-board-producer-establishment-count",
@@ -4007,7 +4935,7 @@
       "key": "distribution-board-producer-establishment-count",
       "title": "分電盤の生産事業所数",
       "href": "/ranking/distribution-board-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:distribution-board-shipment-value",
@@ -4015,7 +4943,7 @@
       "key": "distribution-board-shipment-value",
       "title": "分電盤の出荷額",
       "href": "/ranking/distribution-board-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:district-park-count",
@@ -4031,7 +4959,7 @@
       "key": "diversified-farm-entity-share",
       "title": "いくつもの部門を組み合わせる農業経営体の割合",
       "href": "/ranking/diversified-farm-entity-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dividend-levy-grant-to-municipalities",
@@ -4039,7 +4967,7 @@
       "key": "dividend-levy-grant-to-municipalities",
       "title": "株式の配当の県民税から市町村に配る交付金",
       "href": "/ranking/dividend-levy-grant-to-municipalities",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorce-by-adjudication-rate",
@@ -4087,7 +5015,7 @@
       "key": "divorce-notification-refusal-request-count",
       "title": "離婚届などの不受理申出の件数",
       "href": "/ranking/divorce-notification-refusal-request-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorce-rate-cohabitation-20-years-or-more",
@@ -4111,7 +5039,7 @@
       "key": "divorce-rate-husband-50-or-older",
       "title": "50歳以上で離婚した夫の割合",
       "href": "/ranking/divorce-rate-husband-50-or-older",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorce-rate-per-1000",
@@ -4127,7 +5055,7 @@
       "key": "divorce-rate-wife-under-30",
       "title": "30歳未満で離婚した妻の割合",
       "href": "/ranking/divorce-rate-wife-under-30",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorce-with-children-rate",
@@ -4135,7 +5063,7 @@
       "key": "divorce-with-children-rate",
       "title": "子どものいる夫婦の離婚の割合",
       "href": "/ranking/divorce-with-children-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorce-worry-person-count",
@@ -4143,7 +5071,7 @@
       "key": "divorce-worry-person-count",
       "title": "離婚の悩みやストレスがある人の数",
       "href": "/ranking/divorce-worry-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-population-female",
@@ -4434,12 +5362,44 @@
       "published": false
     },
     {
+      "id": "ranking:divorced-ratio-age-15-64-female",
+      "kind": "ranking",
+      "key": "divorced-ratio-age-15-64-female",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-age-15-64-female",
+      "published": true
+    },
+    {
+      "id": "ranking:divorced-ratio-age-15-64-male",
+      "kind": "ranking",
+      "key": "divorced-ratio-age-15-64-male",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-age-15-64-male",
+      "published": true
+    },
+    {
+      "id": "ranking:divorced-ratio-age-65-over-female",
+      "kind": "ranking",
+      "key": "divorced-ratio-age-65-over-female",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-age-65-over-female",
+      "published": true
+    },
+    {
+      "id": "ranking:divorced-ratio-age-65-over-male",
+      "kind": "ranking",
+      "key": "divorced-ratio-age-65-over-male",
+      "title": "離別者割合",
+      "href": "/ranking/divorced-ratio-age-65-over-male",
+      "published": true
+    },
+    {
       "id": "ranking:divorced-ratio-female-15-plus",
       "kind": "ranking",
       "key": "divorced-ratio-female-15-plus",
       "title": "離婚して独身の人の割合",
       "href": "/ranking/divorced-ratio-female-15-plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-ratio-female-age-40-49",
@@ -4463,7 +5423,7 @@
       "key": "divorced-ratio-male-15-plus",
       "title": "離婚して独身の人の割合",
       "href": "/ranking/divorced-ratio-male-15-plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-ratio-male-age-40-49",
@@ -4503,7 +5463,7 @@
       "key": "dizziness-symptom-person-count",
       "title": "めまいの自覚症状がある人の数",
       "href": "/ranking/dizziness-symptom-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:doctor-annual-income",
@@ -4519,7 +5479,7 @@
       "key": "doctoral-course-graduates",
       "title": "大学院の博士課程を修了した人の数",
       "href": "/ranking/doctoral-course-graduates",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:doctorate-agri-researcher-share",
@@ -4527,7 +5487,7 @@
       "key": "doctorate-agri-researcher-share",
       "title": "公設試験場の博士号を持つ研究者の割合",
       "href": "/ranking/doctorate-agri-researcher-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:doctorless-district-count",
@@ -4575,7 +5535,7 @@
       "key": "doll-maker-establishments",
       "title": "人形の製造所の数",
       "href": "/ranking/doll-maker-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:doll-manufacturing-industry-employee-count",
@@ -4583,7 +5543,7 @@
       "key": "doll-manufacturing-industry-employee-count",
       "title": "人形製造業の従業者数",
       "href": "/ranking/doll-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-bank-deposit-balance",
@@ -4599,7 +5559,7 @@
       "key": "domestic-beef-loin-100g-price",
       "title": "国産牛ロース肉の価格",
       "href": "/ranking/domestic-beef-loin-100g-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-beef-loin-100g-special-sale-price",
@@ -4607,7 +5567,7 @@
       "key": "domestic-beef-loin-100g-special-sale-price",
       "title": "国産牛ロース肉の特売価格",
       "href": "/ranking/domestic-beef-loin-100g-special-sale-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-brassiere-price",
@@ -4615,7 +5575,7 @@
       "key": "domestic-brassiere-price",
       "title": "国産ブラジャーの価格",
       "href": "/ranking/domestic-brassiere-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-broccoli-1kg-price",
@@ -4623,7 +5583,7 @@
       "key": "domestic-broccoli-1kg-price",
       "title": "国産ブロッコリーの価格",
       "href": "/ranking/domestic-broccoli-1kg-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-business-trip-participation-rate",
@@ -4631,7 +5591,7 @@
       "key": "domestic-business-trip-participation-rate",
       "title": "泊まりがけの国内出張・研修に行く人の割合",
       "href": "/ranking/domestic-business-trip-participation-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-handbag-price",
@@ -4639,7 +5599,7 @@
       "key": "domestic-handbag-price",
       "title": "国産ハンドバッグの価格",
       "href": "/ranking/domestic-handbag-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-necktie-price",
@@ -4647,7 +5607,7 @@
       "key": "domestic-necktie-price",
       "title": "国産ネクタイの価格",
       "href": "/ranking/domestic-necktie-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-package-tour-consumption-expenditure",
@@ -4671,7 +5631,7 @@
       "key": "domestic-shiitake-100g-price",
       "title": "国産生しいたけの価格",
       "href": "/ranking/domestic-shiitake-100g-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-sneakers-price",
@@ -4679,7 +5639,7 @@
       "key": "domestic-sneakers-price",
       "title": "国産の運動靴の価格",
       "href": "/ranking/domestic-sneakers-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-student-remittance-consumption-expenditure",
@@ -4695,7 +5655,7 @@
       "key": "domestic-trade-container-throughput",
       "title": "国内輸送のコンテナ取扱個数",
       "href": "/ranking/domestic-trade-container-throughput",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-travel-consumption-by-destination",
@@ -4703,6 +5663,38 @@
       "key": "domestic-travel-consumption-by-destination",
       "title": "日本人旅行者の県内消費額",
       "href": "/ranking/domestic-travel-consumption-by-destination",
+      "published": true
+    },
+    {
+      "id": "ranking:domestic-travel-participation-rate-age-10-over",
+      "kind": "ranking",
+      "key": "domestic-travel-participation-rate-age-10-over",
+      "title": "国内旅行行動者率",
+      "href": "/ranking/domestic-travel-participation-rate-age-10-over",
+      "published": true
+    },
+    {
+      "id": "ranking:domestic-travel-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "domestic-travel-participation-rate-age-15-over",
+      "title": "国内旅行行動者率",
+      "href": "/ranking/domestic-travel-participation-rate-age-15-over",
+      "published": true
+    },
+    {
+      "id": "ranking:domestic-travel-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "domestic-travel-participation-rate-age-15-over-female",
+      "title": "国内旅行行動者率",
+      "href": "/ranking/domestic-travel-participation-rate-age-15-over-female",
+      "published": true
+    },
+    {
+      "id": "ranking:domestic-travel-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "domestic-travel-participation-rate-age-15-over-male",
+      "title": "国内旅行行動者率",
+      "href": "/ranking/domestic-travel-participation-rate-age-15-over-male",
       "published": true
     },
     {
@@ -4735,7 +5727,7 @@
       "key": "domestic-violence-human-rights-consultation-count",
       "title": "家族間の暴力の人権相談件数",
       "href": "/ranking/domestic-violence-human-rights-consultation-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-violence-human-rights-violation-case-count",
@@ -4743,7 +5735,7 @@
       "key": "domestic-violence-human-rights-violation-case-count",
       "title": "家族間の暴力の人権侵犯事件の件数",
       "href": "/ranking/domestic-violence-human-rights-violation-case-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-wine-price",
@@ -4759,7 +5751,7 @@
       "key": "domestic-wood-pellet-energy-use",
       "title": "燃料に使う国産の木質ペレットの量",
       "href": "/ranking/domestic-wood-pellet-energy-use",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:donations-consumption-expenditure",
@@ -4791,7 +5783,7 @@
       "key": "donko-dried-shiitake-production",
       "title": "どんこ(肉厚の乾しいたけ)の生産量",
       "href": "/ranking/donko-dried-shiitake-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:door-lock-price",
@@ -4799,7 +5791,7 @@
       "key": "door-lock-price",
       "title": "錠前の価格",
       "href": "/ranking/door-lock-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:door-to-door-mobile-sales-worker-count",
@@ -4807,7 +5799,7 @@
       "key": "door-to-door-mobile-sales-worker-count",
       "title": "訪問販売・移動販売の仕事をする人の人数",
       "href": "/ranking/door-to-door-mobile-sales-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dormitory-residence-floor-area-starts",
@@ -4815,7 +5807,7 @@
       "key": "dormitory-residence-floor-area-starts",
       "title": "寮・寄宿舎の着工床面積",
       "href": "/ranking/dormitory-residence-floor-area-starts",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dormitory-student-residents",
@@ -4823,7 +5815,7 @@
       "key": "dormitory-student-residents",
       "title": "学生寮・寄宿舎に住む学生・生徒数",
       "href": "/ranking/dormitory-student-residents",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:double-entry-bookkeeping-farm-household-count",
@@ -4831,7 +5823,7 @@
       "key": "double-entry-bookkeeping-farm-household-count",
       "title": "複式簿記をつけている農家の数",
       "href": "/ranking/double-entry-bookkeeping-farm-household-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:double-glazed-dwellings",
@@ -4847,7 +5839,7 @@
       "key": "double-glazing-all-windows-dwelling-rate",
       "title": "すべての窓が二重窓や複層ガラスの住宅の割合",
       "href": "/ranking/double-glazing-all-windows-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:double-glazing-any-window-dwelling-rate",
@@ -4855,7 +5847,7 @@
       "key": "double-glazing-any-window-dwelling-rate",
       "title": "二重窓や複層ガラスの窓がある住宅の割合",
       "href": "/ranking/double-glazing-any-window-dwelling-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:doughnut-price",
@@ -4863,7 +5855,7 @@
       "key": "doughnut-price",
       "title": "ドーナツの価格",
       "href": "/ranking/doughnut-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drafting-production-support-worker-annual-income",
@@ -4871,7 +5863,7 @@
       "key": "drafting-production-support-worker-annual-income",
       "title": "製図など生産に関わる仕事の平均年収",
       "href": "/ranking/drafting-production-support-worker-annual-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dress-fall-winter-price",
@@ -4903,7 +5895,7 @@
       "key": "dress-shirt-domestic-cotton-price",
       "title": "国産の綿ワイシャツの価格",
       "href": "/ranking/dress-shirt-domestic-cotton-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dress-shirt-italy-france-price",
@@ -4911,7 +5903,7 @@
       "key": "dress-shirt-italy-france-price",
       "title": "イタリア・フランス製ワイシャツの価格",
       "href": "/ranking/dress-shirt-italy-france-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dress-shirt-laundry-fee",
@@ -4935,7 +5927,7 @@
       "key": "dress-up-doll-price",
       "title": "人形の価格",
       "href": "/ranking/dress-up-doll-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dressed-frozen-meat-producer-establishment-count",
@@ -4943,7 +5935,7 @@
       "key": "dressed-frozen-meat-producer-establishment-count",
       "title": "部分肉・冷凍肉の生産事業所数",
       "href": "/ranking/dressed-frozen-meat-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dressed-frozen-meat-shipment-value",
@@ -4951,7 +5943,7 @@
       "key": "dressed-frozen-meat-shipment-value",
       "title": "部分肉・冷凍肉の出荷額",
       "href": "/ranking/dressed-frozen-meat-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dresser-household-ownership-rate",
@@ -4959,7 +5951,7 @@
       "key": "dresser-household-ownership-rate",
       "title": "鏡台（ドレッサー）を持つ世帯の割合",
       "href": "/ranking/dresser-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dressing-consumption-expenditure",
@@ -4983,7 +5975,7 @@
       "key": "dressmaking-lesson-fee",
       "title": "洋裁教室の月謝",
       "href": "/ranking/dressmaking-lesson-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-atka-mackerel-processing-plant-count",
@@ -4991,7 +5983,7 @@
       "key": "dried-atka-mackerel-processing-plant-count",
       "title": "ほっけの干物をつくる加工場の数",
       "href": "/ranking/dried-atka-mackerel-processing-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-boiled-dried-fish-producer-establishment-count",
@@ -4999,7 +5991,7 @@
       "key": "dried-boiled-dried-fish-producer-establishment-count",
       "title": "煮干し・素干しの生産事業所数",
       "href": "/ranking/dried-boiled-dried-fish-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-boiled-dried-fish-shipment-value",
@@ -5007,7 +5999,7 @@
       "key": "dried-boiled-dried-fish-shipment-value",
       "title": "煮干し・素干しの出荷額",
       "href": "/ranking/dried-boiled-dried-fish-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-flounder-processing-plant-count",
@@ -5015,7 +6007,7 @@
       "key": "dried-flounder-processing-plant-count",
       "title": "かれいの干物をつくる加工場の数",
       "href": "/ranking/dried-flounder-processing-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-retail-goods-seller-count",
@@ -5023,7 +6015,7 @@
       "key": "dried-food-retail-goods-seller-count",
       "title": "乾物を売る店の数",
       "href": "/ranking/dried-food-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-retail-item-sales",
@@ -5031,7 +6023,7 @@
       "key": "dried-food-retail-item-sales",
       "title": "乾物の小売販売額",
       "href": "/ranking/dried-food-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-store-establishments",
@@ -5039,7 +6031,7 @@
       "key": "dried-food-store-establishments",
       "title": "乾物屋の数",
       "href": "/ranking/dried-food-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-store-floor-area",
@@ -5047,7 +6039,7 @@
       "key": "dried-food-store-floor-area",
       "title": "乾物屋の売場面積",
       "href": "/ranking/dried-food-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-store-sales",
@@ -5055,7 +6047,7 @@
       "key": "dried-food-store-sales",
       "title": "乾物屋の年間販売額",
       "href": "/ranking/dried-food-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-store-workers",
@@ -5063,7 +6055,7 @@
       "key": "dried-food-store-workers",
       "title": "乾物屋で働く人の数",
       "href": "/ranking/dried-food-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-wholesale-establishments",
@@ -5071,7 +6063,7 @@
       "key": "dried-food-wholesale-establishments",
       "title": "乾物の卸売事業所の数",
       "href": "/ranking/dried-food-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-wholesale-sales",
@@ -5079,7 +6071,7 @@
       "key": "dried-food-wholesale-sales",
       "title": "乾物の卸売の年間販売額",
       "href": "/ranking/dried-food-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-food-wholesale-workers",
@@ -5087,7 +6079,7 @@
       "key": "dried-food-wholesale-workers",
       "title": "乾物の卸売事業所で働く人の数",
       "href": "/ranking/dried-food-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-foods-seaweed-group-consumption-expenditure",
@@ -5119,7 +6111,15 @@
       "key": "dried-horse-mackerel-processing-plant-count",
       "title": "あじの干物をつくる加工場の数",
       "href": "/ranking/dried-horse-mackerel-processing-plant-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dried-kikurage-producer-count",
+      "kind": "ranking",
+      "key": "dried-kikurage-producer-count",
+      "title": "乾燥きくらげの生産者の数",
+      "href": "/ranking/dried-kikurage-producer-count",
+      "published": true
     },
     {
       "id": "ranking:dried-kikurage-production",
@@ -5127,7 +6127,7 @@
       "key": "dried-kikurage-production",
       "title": "乾燥きくらげの生産量",
       "href": "/ranking/dried-kikurage-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-mackerel-consumption-expenditure",
@@ -5151,7 +6151,7 @@
       "key": "dried-mackerel-processing-plant-count",
       "title": "さばの干物をつくる加工場の数",
       "href": "/ranking/dried-mackerel-processing-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-nori-consumption-expenditure",
@@ -5159,6 +6159,14 @@
       "key": "dried-nori-consumption-expenditure",
       "title": "干しのり消費支出額",
       "href": "/ranking/dried-nori-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:dried-nori-former-spec-price",
+      "kind": "ranking",
+      "key": "dried-nori-former-spec-price",
+      "title": "干しのりの価格",
+      "href": "/ranking/dried-nori-former-spec-price",
       "published": true
     },
     {
@@ -5175,7 +6183,7 @@
       "key": "dried-persimmon-production",
       "title": "干し柿の生産量",
       "href": "/ranking/dried-persimmon-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-persimmon-raw-fruit-volume",
@@ -5183,7 +6191,7 @@
       "key": "dried-persimmon-raw-fruit-volume",
       "title": "干し柿の加工に回された柿の量",
       "href": "/ranking/dried-persimmon-raw-fruit-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-persimmon-shipment",
@@ -5191,7 +6199,7 @@
       "key": "dried-persimmon-shipment",
       "title": "干し柿の出荷量",
       "href": "/ranking/dried-persimmon-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-sardine-processing-plant-count",
@@ -5199,7 +6207,7 @@
       "key": "dried-sardine-processing-plant-count",
       "title": "いわしの干物をつくる加工場の数",
       "href": "/ranking/dried-sardine-processing-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-saury-processing-plant-count",
@@ -5207,7 +6215,7 @@
       "key": "dried-saury-processing-plant-count",
       "title": "さんまの干物をつくる加工場の数",
       "href": "/ranking/dried-saury-processing-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-shiitake-consumption-expenditure",
@@ -5223,6 +6231,14 @@
       "key": "dried-shiitake-consumption-quantity",
       "title": "干ししいたけ消費量",
       "href": "/ranking/dried-shiitake-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:dried-shiitake-output-value",
+      "kind": "ranking",
+      "key": "dried-shiitake-output-value",
+      "title": "乾しいたけの産出額",
+      "href": "/ranking/dried-shiitake-output-value",
       "published": true
     },
     {
@@ -5255,7 +6271,7 @@
       "key": "dried-udon-250g-price",
       "title": "干しうどんの価格",
       "href": "/ranking/dried-udon-250g-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dried-udon-soba-consumption-expenditure",
@@ -5279,7 +6295,7 @@
       "key": "dried-unsalted-processing-plant-count",
       "title": "するめなどの素干し品をつくる加工場の数",
       "href": "/ranking/dried-unsalted-processing-plant-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drinking-3plus-days-rate-20plus",
@@ -5295,7 +6311,7 @@
       "key": "drinking-glass-price",
       "title": "ガラスコップの価格",
       "href": "/ranking/drinking-glass-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drinking-milk-manufacturing-industry-employee-count",
@@ -5303,7 +6319,15 @@
       "key": "drinking-milk-manufacturing-industry-employee-count",
       "title": "牛乳・乳飲料製造業の従業者数",
       "href": "/ranking/drinking-milk-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:drinking-milk-total-production",
+      "kind": "ranking",
+      "key": "drinking-milk-total-production",
+      "title": "飲用牛乳等の生産量",
+      "href": "/ranking/drinking-milk-total-production",
+      "published": true
     },
     {
       "id": "ranking:drinking-out-consumption-expenditure",
@@ -5423,7 +6447,7 @@
       "key": "drivetrain-steering-part-producer-establishment-count",
       "title": "自動車の駆動・伝導・操縦装置部品の生産事業所数",
       "href": "/ranking/drivetrain-steering-part-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drivetrain-steering-part-shipment-value",
@@ -5431,7 +6455,7 @@
       "key": "drivetrain-steering-part-shipment-value",
       "title": "自動車の駆動・伝導・操縦装置部品の出荷額",
       "href": "/ranking/drivetrain-steering-part-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:driving-school-classroom-fee",
@@ -5439,7 +6463,7 @@
       "key": "driving-school-classroom-fee",
       "title": "教習所の学科教習料",
       "href": "/ranking/driving-school-classroom-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:driving-school-consumption-expenditure",
@@ -5455,7 +6479,7 @@
       "key": "driving-school-enrollment-fee",
       "title": "教習所の入所料",
       "href": "/ranking/driving-school-enrollment-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:driving-school-fee",
@@ -5471,7 +6495,7 @@
       "key": "driving-school-minimum-course-fee",
       "title": "自動車教習所の最低料金",
       "href": "/ranking/driving-school-minimum-course-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:driving-school-on-site-skill-fee",
@@ -5479,7 +6503,7 @@
       "key": "driving-school-on-site-skill-fee",
       "title": "教習所の所内技能教習料",
       "href": "/ranking/driving-school-on-site-skill-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:driving-school-road-skill-fee",
@@ -5487,7 +6511,7 @@
       "key": "driving-school-road-skill-fee",
       "title": "教習所の路上教習料",
       "href": "/ranking/driving-school-road-skill-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drowning-death-count",
@@ -5503,7 +6527,7 @@
       "key": "drug-cosmetics-store-establishments",
       "title": "ドラッグストア・薬店・化粧品店の数",
       "href": "/ranking/drug-cosmetics-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drug-cosmetics-store-floor-area",
@@ -5511,7 +6535,7 @@
       "key": "drug-cosmetics-store-floor-area",
       "title": "ドラッグストア・薬店・化粧品店の売場面積",
       "href": "/ranking/drug-cosmetics-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drug-cosmetics-store-sales",
@@ -5519,7 +6543,7 @@
       "key": "drug-cosmetics-store-sales",
       "title": "ドラッグストア・薬店・化粧品店の年間販売額",
       "href": "/ranking/drug-cosmetics-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drug-cosmetics-store-workers",
@@ -5527,7 +6551,7 @@
       "key": "drug-cosmetics-store-workers",
       "title": "ドラッグストア・薬店・化粧品店で働く人の数",
       "href": "/ranking/drug-cosmetics-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drug-enforcement-arrest-count",
@@ -5551,7 +6575,23 @@
       "key": "drugstore-employee-count",
       "title": "ドラッグストアの従業者数",
       "href": "/ranking/drugstore-employee-count",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:drugstore-format-annual-sales",
+      "kind": "ranking",
+      "key": "drugstore-format-annual-sales",
+      "title": "ドラッグストアの年間商品販売額",
+      "href": "/ranking/drugstore-format-annual-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:drugstore-format-employee-count",
+      "kind": "ranking",
+      "key": "drugstore-format-employee-count",
+      "title": "ドラッグストアの従業者数",
+      "href": "/ranking/drugstore-format-employee-count",
+      "published": true
     },
     {
       "id": "ranking:drugstore-format-sales-floor-area",
@@ -5559,7 +6599,7 @@
       "key": "drugstore-format-sales-floor-area",
       "title": "ドラッグストアの売場面積",
       "href": "/ranking/drugstore-format-sales-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drugstore-sales",
@@ -5567,6 +6607,14 @@
       "key": "drugstore-sales",
       "title": "ドラッグストア販売額",
       "href": "/ranking/drugstore-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:drugstore-sales-license-count",
+      "kind": "ranking",
+      "key": "drugstore-sales-license-count",
+      "title": "店舗販売業の許可を受けた店の数",
+      "href": "/ranking/drugstore-sales-license-count",
       "published": true
     },
     {
@@ -5591,7 +6639,31 @@
       "key": "drum-type-washer-dryer-household-ownership-rate",
       "title": "乾燥機一体型の洗濯機（ドラム式など）の普及率",
       "href": "/ranking/drum-type-washer-dryer-household-ownership-rate",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dry-cow-count",
+      "kind": "ranking",
+      "key": "dry-cow-count",
+      "title": "乳を休ませている牛の頭数",
+      "href": "/ranking/dry-cow-count",
+      "published": true
+    },
+    {
+      "id": "ranking:dry-dog-food-former-spec-2-price",
+      "kind": "ranking",
+      "key": "dry-dog-food-former-spec-2-price",
+      "title": "ドッグフードの価格",
+      "href": "/ranking/dry-dog-food-former-spec-2-price",
+      "published": true
+    },
+    {
+      "id": "ranking:dry-dog-food-former-spec-price",
+      "kind": "ranking",
+      "key": "dry-dog-food-former-spec-price",
+      "title": "ドッグフードの価格",
+      "href": "/ranking/dry-dog-food-former-spec-price",
+      "published": true
     },
     {
       "id": "ranking:dry-dog-food-price",
@@ -5607,7 +6679,7 @@
       "key": "dry-field-conversion-area",
       "title": "畑の転用面積",
       "href": "/ranking/dry-field-conversion-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dryer-nitrogen-oxide-emissions",
@@ -5615,7 +6687,7 @@
       "key": "dryer-nitrogen-oxide-emissions",
       "title": "乾燥炉から出る窒素酸化物の量",
       "href": "/ranking/dryer-nitrogen-oxide-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dryer-soot-dust-emissions",
@@ -5623,7 +6695,7 @@
       "key": "dryer-soot-dust-emissions",
       "title": "乾燥炉から出るばいじんの量",
       "href": "/ranking/dryer-soot-dust-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dryer-sulfur-oxide-emissions",
@@ -5631,7 +6703,7 @@
       "key": "dryer-sulfur-oxide-emissions",
       "title": "乾燥炉から出る硫黄酸化物の量",
       "href": "/ranking/dryer-sulfur-oxide-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dsl-line-household-rate",
@@ -5639,7 +6711,7 @@
       "key": "dsl-line-household-rate",
       "title": "自宅のネット回線にDSL回線を使う世帯の割合",
       "href": "/ranking/dsl-line-household-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dslr-camera-price",
@@ -5647,7 +6719,7 @@
       "key": "dslr-camera-price",
       "title": "デジタル一眼レフカメラの価格",
       "href": "/ranking/dslr-camera-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-earner-couple-household-income-10m-yen-plus-rate",
@@ -5655,7 +6727,7 @@
       "key": "dual-earner-couple-household-income-10m-yen-plus-rate",
       "title": "世帯年収1,000万円以上の共働き夫婦の割合",
       "href": "/ranking/dual-earner-couple-household-income-10m-yen-plus-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-earner-households-with-child-under-18",
@@ -5663,7 +6735,7 @@
       "key": "dual-earner-households-with-child-under-18",
       "title": "子どもが18歳未満の共働き世帯数",
       "href": "/ranking/dual-earner-households-with-child-under-18",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-earner-households-with-child-under-6",
@@ -5671,7 +6743,7 @@
       "key": "dual-earner-households-with-child-under-6",
       "title": "子どもが6歳未満の共働き世帯数",
       "href": "/ranking/dual-earner-households-with-child-under-6",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-income-household-ratio",
@@ -5690,6 +6762,22 @@
       "published": true
     },
     {
+      "id": "ranking:dual-income-households-child-under-18",
+      "kind": "ranking",
+      "key": "dual-income-households-child-under-18",
+      "title": "共働き世帯数",
+      "href": "/ranking/dual-income-households-child-under-18",
+      "published": true
+    },
+    {
+      "id": "ranking:dual-income-households-child-under-6",
+      "kind": "ranking",
+      "key": "dual-income-households-child-under-6",
+      "title": "共働き世帯数",
+      "href": "/ranking/dual-income-households-child-under-6",
+      "published": true
+    },
+    {
       "id": "ranking:dual-income-households-without-children",
       "kind": "ranking",
       "key": "dual-income-households-without-children",
@@ -5703,7 +6791,7 @@
       "key": "dual-income-husband-housework-childcare-time",
       "title": "共働き世帯の夫の家事関連時間",
       "href": "/ranking/dual-income-husband-housework-childcare-time",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-income-wife-housework-childcare-time",
@@ -5711,7 +6799,7 @@
       "key": "dual-income-wife-housework-childcare-time",
       "title": "共働き世帯の妻の家事関連時間",
       "href": "/ranking/dual-income-wife-housework-childcare-time",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-conveyor-count",
@@ -5719,7 +6807,7 @@
       "key": "dust-conveyor-count",
       "title": "粉じんを出すコンベアの数",
       "href": "/ranking/dust-conveyor-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-crusher-count",
@@ -5727,7 +6815,7 @@
       "key": "dust-crusher-count",
       "title": "粉じんを出す破砕機・摩砕機の数",
       "href": "/ranking/dust-crusher-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-abolition-notification-count",
@@ -5735,7 +6823,7 @@
       "key": "dust-facility-abolition-notification-count",
       "title": "粉じんを出す施設の廃止届出件数",
       "href": "/ranking/dust-facility-abolition-notification-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-administrative-guidance-count",
@@ -5743,7 +6831,7 @@
       "key": "dust-facility-administrative-guidance-count",
       "title": "行政指導を受けた、粉じんを出す施設の数",
       "href": "/ranking/dust-facility-administrative-guidance-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-change-notification-count",
@@ -5751,7 +6839,7 @@
       "key": "dust-facility-change-notification-count",
       "title": "粉じんを出す施設の変更届出件数",
       "href": "/ranking/dust-facility-change-notification-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-establishment-count",
@@ -5759,7 +6847,7 @@
       "key": "dust-facility-establishment-count",
       "title": "粉じん発生施設がある工場・事業場の数",
       "href": "/ranking/dust-facility-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-installation-notification-count",
@@ -5767,7 +6855,7 @@
       "key": "dust-facility-installation-notification-count",
       "title": "粉じんを出す施設の設置届出件数",
       "href": "/ranking/dust-facility-installation-notification-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-mine-safety-law-count",
@@ -5775,7 +6863,7 @@
       "key": "dust-facility-mine-safety-law-count",
       "title": "鉱山の粉じん発生施設の数",
       "href": "/ranking/dust-facility-mine-safety-law-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-screening-machine-count",
@@ -5783,7 +6871,7 @@
       "key": "dust-screening-machine-count",
       "title": "粉じんを出すふるいの数",
       "href": "/ranking/dust-screening-machine-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-storage-yard-count",
@@ -5791,7 +6879,7 @@
       "key": "dust-storage-yard-count",
       "title": "粉じんを出す堆積場の数",
       "href": "/ranking/dust-storage-yard-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:duvet-cover-price",
@@ -5807,7 +6895,7 @@
       "key": "dvd-player-price",
       "title": "DVDプレーヤーの価格",
       "href": "/ranking/dvd-player-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dvd-recorder-price",
@@ -5815,7 +6903,7 @@
       "key": "dvd-recorder-price",
       "title": "DVDレコーダーの価格",
       "href": "/ranking/dvd-recorder-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dvd-rental-fee",
@@ -5831,7 +6919,7 @@
       "key": "dvd-software-price",
       "title": "DVDソフトの価格",
       "href": "/ranking/dvd-software-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwarf-apple-rootstock-area",
@@ -5839,7 +6927,31 @@
       "key": "dwarf-apple-rootstock-area",
       "title": "木を低く育てる台木(わい性台)のりんごの栽培面積",
       "href": "/ranking/dwarf-apple-rootstock-area",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dwelling-density",
+      "kind": "ranking",
+      "key": "dwelling-density",
+      "title": "住宅の密度",
+      "href": "/ranking/dwelling-density",
+      "published": true
+    },
+    {
+      "id": "ranking:dwelling-elderly-couple-households-age-60-over",
+      "kind": "ranking",
+      "key": "dwelling-elderly-couple-households-age-60-over",
+      "title": "住宅に住む高齢夫婦世帯数",
+      "href": "/ranking/dwelling-elderly-couple-households-age-60-over",
+      "published": true
+    },
+    {
+      "id": "ranking:dwelling-elderly-single-households-age-60-over",
+      "kind": "ranking",
+      "key": "dwelling-elderly-single-households-age-60-over",
+      "title": "住宅に住む高齢単身世帯数",
+      "href": "/ranking/dwelling-elderly-single-households-age-60-over",
+      "published": true
     },
     {
       "id": "ranking:dwelling-floor-area-100m2-or-more-household-ratio",
@@ -5847,7 +6959,7 @@
       "key": "dwelling-floor-area-100m2-or-more-household-ratio",
       "title": "延べ面積100㎡以上の住宅に住む世帯の割合",
       "href": "/ranking/dwelling-floor-area-100m2-or-more-household-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-floor-area-under-30m2-household-ratio",
@@ -5855,7 +6967,7 @@
       "key": "dwelling-floor-area-under-30m2-household-ratio",
       "title": "延べ面積30㎡未満の住宅に住む世帯の割合",
       "href": "/ranking/dwelling-floor-area-under-30m2-household-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-per-floor-area",
@@ -6015,7 +7127,7 @@
       "key": "dwellings-demolished-for-rebuilding",
       "title": "建て替えのために取り壊された住宅の戸数",
       "href": "/ranking/dwellings-demolished-for-rebuilding",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwellings-facing-road-10m-plus",
@@ -6151,7 +7263,15 @@
       "key": "dwellings-per-apartment-building",
       "title": "共同住宅1棟あたりの住宅数",
       "href": "/ranking/dwellings-per-apartment-building",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:dwellings-per-household",
+      "kind": "ranking",
+      "key": "dwellings-per-household",
+      "title": "1世帯当たりの住宅の数",
+      "href": "/ranking/dwellings-per-household",
+      "published": true
     },
     {
       "id": "ranking:dwellings-per-row-house-building",
@@ -6159,7 +7279,7 @@
       "key": "dwellings-per-row-house-building",
       "title": "長屋1棟あたりの住宅数",
       "href": "/ranking/dwellings-per-row-house-building",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwellings-repair-needed-ratio-0pct",
@@ -6431,7 +7551,7 @@
       "key": "dye-organic-pigment-manufacturing-industry-employee-count",
       "title": "合成染料・有機顔料製造業の従業者数",
       "href": "/ranking/dye-organic-pigment-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-paint-synthetic-resin-seaborne-cargo",
@@ -6439,7 +7559,7 @@
       "key": "dye-paint-synthetic-resin-seaborne-cargo",
       "title": "染料・塗料・合成樹脂などの化学工業品の海上出入貨物量",
       "href": "/ranking/dye-paint-synthetic-resin-seaborne-cargo",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-pigment-wholesale-establishment-count",
@@ -6447,7 +7567,7 @@
       "key": "dye-pigment-wholesale-establishment-count",
       "title": "染料・顔料の卸売事業所の数",
       "href": "/ranking/dye-pigment-wholesale-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-pigment-wholesale-goods-sales",
@@ -6455,7 +7575,7 @@
       "key": "dye-pigment-wholesale-goods-sales",
       "title": "染料・顔料の卸売販売額",
       "href": "/ranking/dye-pigment-wholesale-goods-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-pigment-wholesale-goods-seller-count",
@@ -6463,7 +7583,7 @@
       "key": "dye-pigment-wholesale-goods-seller-count",
       "title": "染料・顔料を扱う卸売事業所の数",
       "href": "/ranking/dye-pigment-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyeing-factory-establishments",
@@ -6471,7 +7591,7 @@
       "key": "dyeing-factory-establishments",
       "title": "染色の工場・工房の数",
       "href": "/ranking/dyeing-factory-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyeing-factory-workers",
@@ -6479,7 +7599,7 @@
       "key": "dyeing-factory-workers",
       "title": "染色の工場・工房で働く人の数",
       "href": "/ranking/dyeing-factory-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyslipidemia-outpatient-count",
@@ -6487,7 +7607,7 @@
       "key": "dyslipidemia-outpatient-count",
       "title": "脂質異常症の外来患者数",
       "href": "/ranking/dyslipidemia-outpatient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyslipidemia-under-treatment-person-count",
@@ -6495,7 +7615,7 @@
       "key": "dyslipidemia-under-treatment-person-count",
       "title": "脂質異常症で通院している人の数",
       "href": "/ranking/dyslipidemia-under-treatment-person-count",
-      "published": false
+      "published": true
     }
   ]
 }

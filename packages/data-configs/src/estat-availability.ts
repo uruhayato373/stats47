@@ -67,6 +67,7 @@ const QUERY_KEYS = [
   'axisSum',
   'axisRatio',
   'areaAxis',
+  'areaTables',
   'timeScope',
 ] as const satisfies readonly (keyof EstatAvailabilityQuery)[];
 

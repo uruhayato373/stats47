@@ -5,7 +5,7 @@ export const fieldWasabiShipment: MetricConfig = {
   "key": "field-wasabi-shipment",
   "title": "畑わさびの出荷量",
   "description": "1年間に出荷された畑わさびの重さ。根茎と葉柄を合わせた値。",
-  "note": "林野庁「特用林産基礎資料」の値。0の県は、0.1tに満たない量の県。出荷量の計上がない17都府県は、順位に含まない。",
+  "note": "林野庁「特用林産基礎資料」の値。0の県は、0.1tに満たない量の県。最新の年に出荷量の計上がない17都府県は、順位に含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -37,6 +37,43 @@ export const fieldWasabiShipment: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003447001"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003287948",
+        "cdTab": "350",
+        "cdCat01": "520",
+        "cdCat02": "100",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003287948"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002065143",
+        "cdCat02": "1031",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002065143"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -46,7 +83,10 @@ export const fieldWasabiShipment: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
+      2016,
       2020,
+      2022,
       2024
     ]
   },

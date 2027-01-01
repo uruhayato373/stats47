@@ -26,7 +26,7 @@ export const patentInventorCount: MetricConfig = {
   },
   "years": {
     "from": 2016,
-    "to": 2024,
+    "to": 2025
   },
   "yearExclusions": [
     {

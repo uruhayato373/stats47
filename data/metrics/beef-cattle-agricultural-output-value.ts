@@ -20,6 +20,15 @@ export const beefCattleAgriculturalOutputValue: MetricConfig = {
     "displayName": "生産農業所得統計",
     "url": "https://www.e-stat.go.jp/dbview?sid=0002068169"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004049635",
+    "cdCat02": "1015",
+    "areaTables": "agricultural-output-municipal-2022",
+    "displayName": "市町村別農業産出額（推計）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004049635",
+    "valueScale": 0.1
+  },
   "denominator": "none",
   "surveyId": "agricultural-income-statistics",
   "supplementalSources": [
@@ -144,14 +153,100 @@ export const beefCattleAgriculturalOutputValue: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003279901"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002001471",
+        "cdCat02": "1015",
+        "areaTables": "agricultural-output-municipal-2020",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002001471"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001886391",
+        "cdCat02": "015",
+        "areaTables": "agricultural-output-municipal-2019",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001886391"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874116",
+        "cdCat01": "015",
+        "areaTables": "agricultural-output-municipal-2018",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874116"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001782329",
+        "cdCat01": "014",
+        "areaTables": "agricultural-output-municipal-2017",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001782329"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003322467",
+        "cdCat01": "014",
+        "areaTables": "agricultural-output-municipal-2016",
+        "displayName": "市町村別農業産出額（推計）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003322467"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2014,
-    "to": 2021
+    "to": 2022
   },
   "yearFormat": "calendar",
   "visualization": {

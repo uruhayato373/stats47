@@ -38,13 +38,90 @@ export const wheatBarleyMutualAidInsuredArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002124434"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003421358",
+        "cdCat01": "140",
+        "cdCat02": "130",
+        "cdCat03": "100",
+        "displayName": "農作物共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003421358"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001794520",
+        "cdCat02": "004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農作物共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001794520"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356375",
+        "cdCat01": "140",
+        "cdCat02": "130",
+        "cdCat03": "100",
+        "displayName": "農作物共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356375"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356375",
+        "cdCat01": "140",
+        "cdCat02": "130",
+        "cdCat03": "100",
+        "displayName": "農作物共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356375"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356375",
+        "cdCat01": "140",
+        "cdCat02": "130",
+        "cdCat03": "100",
+        "displayName": "農作物共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356375"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2019,
+    "from": 2014,
     "to": 2020
   },
   "yearFormat": "calendar",

@@ -6,7 +6,7 @@ export const nationalPriceRegionalDifferenceIndexCommunication: MetricConfig = {
   "title": "全国物価地域差指数",
   "subtitle": "通信",
   "description": "全国物価統計調査の地域差指数のうち、通信の物価水準。",
-  "note": "全国平均を100とした指数。2007年の公式の算式（フィッシャー類似算式）の値。以前の回の公表表は算式が違うため年をつないでいない。",
+  "note": "全国平均を100とした指数。2007年の公式の算式（フィッシャー類似算式）の値。2007年と以前の回では公表の算式が違うため、年をまたいだ比較はできない。",
   "unit": "指数",
   "category": "economy",
   "source": {
@@ -17,6 +17,38 @@ export const nationalPriceRegionalDifferenceIndexCommunication: MetricConfig = {
     "displayName": "全国物価統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003005926"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000100003",
+        "cdCat02": "057",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "全国物価統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000100003"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000100182",
+        "cdCat01": "056",
+        "displayName": "全国物価統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000100182"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "national-price-statistics-survey",
   "seriesEnd": {
@@ -27,8 +59,11 @@ export const nationalPriceRegionalDifferenceIndexCommunication: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2007,
-    "to": 2007
+    "years": [
+      1992,
+      2002,
+      2007
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

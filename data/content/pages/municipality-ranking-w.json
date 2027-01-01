@@ -1,0 +1,1381 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:warehousing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "warehousing-employee-count",
+      "title": "倉庫業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/warehousing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:warehousing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "warehousing-establishment-count",
+      "title": "倉庫業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/warehousing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:warm-water-bidet-toilet-seat-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "warm-water-bidet-toilet-seat-household-ownership-rate",
+      "title": "温水洗浄便座の普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/warm-water-bidet-toilet-seat-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-direct-recycling",
+      "kind": "municipality-ranking",
+      "key": "waste-direct-recycling",
+      "title": "ごみ処理量（直接資源化）の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-direct-recycling",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-generated-direct-delivery",
+      "kind": "municipality-ranking",
+      "key": "waste-generated-direct-delivery",
+      "title": "ごみの直接搬入量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-generated-direct-delivery",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-generated-group-collection",
+      "kind": "municipality-ranking",
+      "key": "waste-generated-group-collection",
+      "title": "ごみの集団回収量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-generated-group-collection",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-generated-planned-collection",
+      "kind": "municipality-ranking",
+      "key": "waste-generated-planned-collection",
+      "title": "ごみの計画収集量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-generated-planned-collection",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-management-employee-count",
+      "kind": "municipality-ranking",
+      "key": "waste-management-employee-count",
+      "title": "廃棄物処理業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-management-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-management-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "waste-management-establishment-count",
+      "title": "廃棄物処理業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-management-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-per-capita-per-day",
+      "kind": "municipality-ranking",
+      "key": "waste-per-capita-per-day",
+      "title": "1人1日当たりのごみ排出量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-per-capita-per-day",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-recycled-after-processing",
+      "kind": "municipality-ranking",
+      "key": "waste-recycled-after-processing",
+      "title": "中間処理後再生利用量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-recycled-after-processing",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-recycling-rate",
+      "kind": "municipality-ranking",
+      "key": "waste-recycling-rate",
+      "title": "ごみのリサイクル率の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-recycling-rate",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:waste-treated-total",
+      "kind": "municipality-ranking",
+      "key": "waste-treated-total",
+      "title": "ごみ処理量（総量）の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-treated-total",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:watches-glasses-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "watches-glasses-retail-item-sales",
+      "title": "時計・眼鏡の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/watches-glasses-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-heater-ownership-all-households",
+      "kind": "municipality-ranking",
+      "key": "water-heater-ownership-all-households",
+      "title": "給湯器（ガス瞬間湯沸器を除く）所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/water-heater-ownership-all-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-supply-employee-count",
+      "kind": "municipality-ranking",
+      "key": "water-supply-employee-count",
+      "title": "民間が営む上水道業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/water-supply-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-supply-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "water-supply-establishment-count",
+      "title": "民間が営む上水道業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/water-supply-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-supply-sewerage-employee-count",
+      "kind": "municipality-ranking",
+      "key": "water-supply-sewerage-employee-count",
+      "title": "民間が営む上下水道・工業用水道業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/water-supply-sewerage-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-supply-sewerage-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "water-supply-sewerage-establishment-count",
+      "title": "民間が営む上下水道・工業用水道業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/water-supply-sewerage-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-transport-employee-count",
+      "kind": "municipality-ranking",
+      "key": "water-transport-employee-count",
+      "title": "船の運送業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/water-transport-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:water-transport-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "water-transport-establishment-count",
+      "title": "船の運送業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/water-transport-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:watermelon-growing-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "watermelon-growing-farm-entity-count",
+      "title": "すいかを作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/watermelon-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:weaving-mill-establishments",
+      "kind": "municipality-ranking",
+      "key": "weaving-mill-establishments",
+      "title": "織物の製造所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/weaving-mill-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:weaving-mill-workers",
+      "kind": "municipality-ranking",
+      "key": "weaving-mill-workers",
+      "title": "織物の製造所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/weaving-mill-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wedding-hall-business-establishments",
+      "kind": "municipality-ranking",
+      "key": "wedding-hall-business-establishments",
+      "title": "結婚式場の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wedding-hall-business-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wedding-hall-business-workers",
+      "kind": "municipality-ranking",
+      "key": "wedding-hall-business-workers",
+      "title": "結婚式場で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wedding-hall-business-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wedgwood-coffee-cup-price",
+      "kind": "municipality-ranking",
+      "key": "wedgwood-coffee-cup-price",
+      "title": "ブランドのコーヒーカップと皿の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/wedgwood-coffee-cup-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-expense-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-expense-municipal",
+      "title": "民生費の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:welsh-onion-growing-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "welsh-onion-growing-farm-entity-count",
+      "title": "ねぎを作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/welsh-onion-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheat-barley-contract-work-entity-count",
+      "kind": "municipality-ranking",
+      "key": "wheat-barley-contract-work-entity-count",
+      "title": "麦づくりの作業を請け負う農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wheat-barley-contract-work-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheat-barley-main-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "wheat-barley-main-farm-entity-count",
+      "title": "麦づくりが稼ぎ頭の農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wheat-barley-main-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheat-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "wheat-farm-entity-count",
+      "title": "小麦を作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wheat-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheat-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "wheat-harvest-volume",
+      "title": "小麦の収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/wheat-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheat-planted-area",
+      "kind": "municipality-ranking",
+      "key": "wheat-planted-area",
+      "title": "小麦の作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/wheat-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheat-yield-per-10a",
+      "kind": "municipality-ranking",
+      "key": "wheat-yield-per-10a",
+      "title": "小麦の10a当たり収量の市区町村ランキング",
+      "href": "/municipalities/ranking/wheat-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheelchair-accessible-entrance-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "wheelchair-accessible-entrance-dwelling-rate",
+      "title": "道路から玄関まで車いすで行ける住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/wheelchair-accessible-entrance-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wheelchair-width-corridor-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "wheelchair-width-corridor-dwelling-rate",
+      "title": "車いすで通れる廊下のある住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/wheelchair-width-corridor-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:white-goods-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "white-goods-retail-goods-seller-count",
+      "title": "洗濯機や冷蔵庫などの家電を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/white-goods-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:white-goods-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "white-goods-retail-item-sales",
+      "title": "白物家電の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/white-goods-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:white-rice-5kg-price",
+      "kind": "municipality-ranking",
+      "key": "white-rice-5kg-price",
+      "title": "米の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/white-rice-5kg-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-annual-sales-amount",
+      "kind": "municipality-ranking",
+      "key": "wholesale-annual-sales-amount",
+      "title": "卸売業年間商品販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-annual-sales-amount",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-employees",
+      "kind": "municipality-ranking",
+      "key": "wholesale-employees",
+      "title": "卸売業従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-employees",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "wholesale-establishments",
+      "title": "卸売業事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-establishments",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-private-employees",
+      "kind": "municipality-ranking",
+      "key": "wholesale-private-employees",
+      "title": "従業者数（民営・卸売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-private-employees",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-private-establishments",
+      "kind": "municipality-ranking",
+      "key": "wholesale-private-establishments",
+      "title": "事業所数（民営・卸売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-private-establishments",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-employed-ratio",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-employed-ratio",
+      "title": "卸売業・小売業で働く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-employed-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-private-employees",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-private-employees",
+      "title": "従業者数（民営・卸売業、小売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-private-employees",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-private-establishments",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-private-establishments",
+      "title": "事業所数（民営・卸売業、小売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-private-establishments",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-private-net-value-added",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-private-net-value-added",
+      "title": "業種別の純付加価値額（民営・卸売業、小売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-private-net-value-added",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-private-sales",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-private-sales",
+      "title": "売上金額（民営・卸売業、小売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-private-sales",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wide-road-6m-or-more-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "wide-road-6m-or-more-dwelling-rate",
+      "title": "幅6m以上の道路に面した住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/wide-road-6m-or-more-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-25-29",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-25-29",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-30-34",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-30-34",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-35-39",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-35-39",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-40-44",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-40-44",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-45-49",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-45-49",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-50-54",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-50-54",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-55-59",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-55-59",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-60-64",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-60-64",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-65-69",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-65-69",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-70-74",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-70-74",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-75-79",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-75-79",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-80-84",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-80-84",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-female-age-85plus",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-female-age-85plus",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-female-age-85plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-25-29",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-25-29",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-30-34",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-30-34",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-35-39",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-35-39",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-40-44",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-40-44",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-45-49",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-45-49",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-50-54",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-50-54",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-55-59",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-55-59",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-60-64",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-60-64",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-65-69",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-65-69",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-70-74",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-70-74",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-75-79",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-75-79",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-80-84",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-80-84",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-population-male-age-85plus",
+      "kind": "municipality-ranking",
+      "key": "widowed-population-male-age-85plus",
+      "title": "死別人口の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-population-male-age-85plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-ratio-age-15-64-female",
+      "kind": "municipality-ranking",
+      "key": "widowed-ratio-age-15-64-female",
+      "title": "死別者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-ratio-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-ratio-age-15-64-male",
+      "kind": "municipality-ranking",
+      "key": "widowed-ratio-age-15-64-male",
+      "title": "死別者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-ratio-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-ratio-age-65-over-female",
+      "kind": "municipality-ranking",
+      "key": "widowed-ratio-age-65-over-female",
+      "title": "死別者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-ratio-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:widowed-ratio-age-65-over-male",
+      "kind": "municipality-ranking",
+      "key": "widowed-ratio-age-65-over-male",
+      "title": "死別者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/widowed-ratio-age-65-over-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wife-side-parent-coresidence-ratio",
+      "kind": "municipality-ranking",
+      "key": "wife-side-parent-coresidence-ratio",
+      "title": "妻の親と同居する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/wife-side-parent-coresidence-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-cabbage-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-cabbage-harvest-volume",
+      "title": "冬キャベツの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-cabbage-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-cabbage-planted-area",
+      "kind": "municipality-ranking",
+      "key": "winter-cabbage-planted-area",
+      "title": "冬キャベツの作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-cabbage-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-cabbage-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-cabbage-shipment-volume",
+      "title": "冬キャベツの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-cabbage-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-carrot-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-carrot-harvest-volume",
+      "title": "冬にんじんの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-carrot-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-carrot-planted-area",
+      "kind": "municipality-ranking",
+      "key": "winter-carrot-planted-area",
+      "title": "冬にんじんの作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-carrot-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-carrot-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-carrot-shipment-volume",
+      "title": "冬にんじんの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-carrot-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-lettuce-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-lettuce-harvest-volume",
+      "title": "冬レタスの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-lettuce-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-lettuce-planted-area",
+      "kind": "municipality-ranking",
+      "key": "winter-lettuce-planted-area",
+      "title": "冬レタスの作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-lettuce-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-lettuce-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-lettuce-shipment-volume",
+      "title": "冬レタスの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-lettuce-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-bell-pepper-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-bell-pepper-harvest-volume",
+      "title": "冬春ピーマンの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-bell-pepper-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-bell-pepper-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-bell-pepper-shipment-volume",
+      "title": "冬春ピーマンの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-bell-pepper-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-cucumber-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-cucumber-harvest-volume",
+      "title": "冬春きゅうりの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-cucumber-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-cucumber-planted-area",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-cucumber-planted-area",
+      "title": "冬春きゅうりの作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-cucumber-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-cucumber-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-cucumber-shipment-volume",
+      "title": "冬春きゅうりの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-cucumber-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-eggplant-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-eggplant-harvest-volume",
+      "title": "冬春なすの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-eggplant-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-eggplant-planted-area",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-eggplant-planted-area",
+      "title": "冬春なすの作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-eggplant-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-eggplant-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-eggplant-shipment-volume",
+      "title": "冬春なすの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-eggplant-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-tomato-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-tomato-harvest-volume",
+      "title": "冬春トマトの収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-tomato-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-tomato-planted-area",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-tomato-planted-area",
+      "title": "冬春トマトの作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-tomato-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:winter-spring-tomato-shipment-volume",
+      "kind": "municipality-ranking",
+      "key": "winter-spring-tomato-shipment-volume",
+      "title": "冬春トマトの出荷量の市区町村ランキング",
+      "href": "/municipalities/ranking/winter-spring-tomato-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wire-cable-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "wire-cable-manufacturing-employee-count",
+      "title": "電線・ケーブル製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/wire-cable-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wire-cable-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "wire-cable-manufacturing-establishment-count",
+      "title": "電線・ケーブル製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/wire-cable-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wire-product-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "wire-product-manufacturing-employee-count",
+      "title": "針金・金網など金属線製品の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/wire-product-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wire-product-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "wire-product-manufacturing-establishment-count",
+      "title": "針金・金網など金属線製品の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/wire-product-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-childrens-clothing-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-store-establishments",
+      "title": "婦人服・子供服の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-childrens-clothing-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-store-floor-area",
+      "title": "婦人服・子供服の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-childrens-clothing-store-sales",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-store-sales",
+      "title": "婦人服・子供服の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-childrens-clothing-store-workers",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-store-workers",
+      "title": "婦人服・子供服の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-store-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-clothing-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "womens-clothing-retail-item-sales",
+      "title": "婦人服の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-clothing-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-jacket-price",
+      "kind": "municipality-ranking",
+      "key": "womens-jacket-price",
+      "title": "婦人上着の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-jacket-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-kimono-price-national-survey",
+      "kind": "municipality-ranking",
+      "key": "womens-kimono-price-national-survey",
+      "title": "婦人着物の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-kimono-price-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-sweater-price",
+      "kind": "municipality-ranking",
+      "key": "womens-sweater-price",
+      "title": "婦人セーターの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-sweater-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-wool-kimono-price",
+      "kind": "municipality-ranking",
+      "key": "womens-wool-kimono-price",
+      "title": "婦人ウール着物の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-wool-kimono-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womenswear-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "womenswear-retail-goods-seller-count",
+      "title": "婦人服を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/womenswear-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-container-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "wooden-container-manufacturing-employee-count",
+      "title": "木製容器製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-container-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-container-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "wooden-container-manufacturing-establishment-count",
+      "title": "木製容器製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-container-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-dwellings",
+      "kind": "municipality-ranking",
+      "key": "wooden-dwellings",
+      "title": "木造住宅数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-dwellings",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wooden-dwellings-non-fireproof",
+      "kind": "municipality-ranking",
+      "key": "wooden-dwellings-non-fireproof",
+      "title": "木造住宅数（防火木造を除く）の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-dwellings-non-fireproof",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:wooden-house-builder-establishments",
+      "kind": "municipality-ranking",
+      "key": "wooden-house-builder-establishments",
+      "title": "木造住宅を建てる工務店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-house-builder-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-house-builder-workers",
+      "kind": "municipality-ranking",
+      "key": "wooden-house-builder-workers",
+      "title": "木造住宅を建てる工務店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-house-builder-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-housing-starts",
+      "kind": "municipality-ranking",
+      "key": "wooden-housing-starts",
+      "title": "木造住宅の着工戸数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-housing-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-share-of-apartment-dwellings",
+      "kind": "municipality-ranking",
+      "key": "wooden-share-of-apartment-dwellings",
+      "title": "共同住宅のうち木造の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-share-of-apartment-dwellings",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:woodland-area",
+      "kind": "municipality-ranking",
+      "key": "woodland-area",
+      "title": "森林面積の市区町村ランキング",
+      "href": "/municipalities/ranking/woodland-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:word-processing-software-price",
+      "kind": "municipality-ranking",
+      "key": "word-processing-software-price",
+      "title": "ワープロソフト（一太郎）の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/word-processing-software-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-accommodation-food",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-accommodation-food",
+      "title": "宿泊業・飲食業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-accommodation-food",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-agriculture-forestry",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-agriculture-forestry",
+      "title": "農業・林業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-agriculture-forestry",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-all",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-all",
+      "title": "働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-all",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-compound-services",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-compound-services",
+      "title": "郵便局・協同組合で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-compound-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-construction",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-construction",
+      "title": "建設業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-construction",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-education",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-education",
+      "title": "教育・学習支援業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-education",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-finance-insurance",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-finance-insurance",
+      "title": "金融業・保険業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-finance-insurance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-fishery",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-fishery",
+      "title": "漁業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-fishery",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-information-communications",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-information-communications",
+      "title": "情報通信業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-information-communications",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-living-amusement",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-living-amusement",
+      "title": "生活サービス・娯楽業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-living-amusement",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-manufacturing",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-manufacturing",
+      "title": "製造業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-manufacturing",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-medical-welfare",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-medical-welfare",
+      "title": "医療・福祉で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-medical-welfare",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-mining",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-mining",
+      "title": "鉱業・採石業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-mining",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-other-services",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-other-services",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-other-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-professional-technical",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-professional-technical",
+      "title": "研究・専門サービス業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-professional-technical",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-public-service",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-public-service",
+      "title": "公務で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-public-service",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-real-estate",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-real-estate",
+      "title": "不動産業・物品賃貸業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-real-estate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-transport-postal",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-transport-postal",
+      "title": "運輸業・郵便業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-transport-postal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-utilities",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-utilities",
+      "title": "電気・ガス・水道業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-utilities",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-average-age-wholesale-retail",
+      "kind": "municipality-ranking",
+      "key": "worker-average-age-wholesale-retail",
+      "title": "卸売業・小売業で働く人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-average-age-wholesale-retail",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-dispatch-employee-count",
+      "kind": "municipality-ranking",
+      "key": "worker-dispatch-employee-count",
+      "title": "労働者派遣業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-dispatch-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:worker-dispatch-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "worker-dispatch-establishment-count",
+      "title": "労働者派遣業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/worker-dispatch-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-agriculture-forestry-fishery",
+      "kind": "municipality-ranking",
+      "key": "workers-agriculture-forestry-fishery",
+      "title": "従業者数（農林漁業）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-agriculture-forestry-fishery",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-by-place-of-work",
+      "kind": "municipality-ranking",
+      "key": "workers-by-place-of-work",
+      "title": "従業地による就業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-by-place-of-work",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-from-other-prefecture-share",
+      "kind": "municipality-ranking",
+      "key": "workers-from-other-prefecture-share",
+      "title": "他の都道府県から通う就業者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-from-other-prefecture-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-in-other-municipality-same-prefecture",
+      "kind": "municipality-ranking",
+      "key": "workers-in-other-municipality-same-prefecture",
+      "title": "県内他市区町村で従業している就業者数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-other-municipality-same-prefecture",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-other-municipality-same-prefecture-female",
+      "kind": "municipality-ranking",
+      "key": "workers-in-other-municipality-same-prefecture-female",
+      "title": "県内他市区町村で従業している就業者数（女）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-other-municipality-same-prefecture-female",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-other-municipality-same-prefecture-male",
+      "kind": "municipality-ranking",
+      "key": "workers-in-other-municipality-same-prefecture-male",
+      "title": "県内他市区町村で従業している就業者数（男）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-other-municipality-same-prefecture-male",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-other-prefecture",
+      "kind": "municipality-ranking",
+      "key": "workers-in-other-prefecture",
+      "title": "他県で従業している就業者数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-other-prefecture",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-other-prefecture-female",
+      "kind": "municipality-ranking",
+      "key": "workers-in-other-prefecture-female",
+      "title": "他県で従業している就業者数（女）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-other-prefecture-female",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-other-prefecture-male",
+      "kind": "municipality-ranking",
+      "key": "workers-in-other-prefecture-male",
+      "title": "他県で従業している就業者数（男）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-other-prefecture-male",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-own-municipality",
+      "kind": "municipality-ranking",
+      "key": "workers-in-own-municipality",
+      "title": "自市区町村で従業している就業者数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-own-municipality",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-own-municipality-female",
+      "kind": "municipality-ranking",
+      "key": "workers-in-own-municipality-female",
+      "title": "自市区町村で従業している就業者数（女）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-own-municipality-female",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-in-own-municipality-male",
+      "kind": "municipality-ranking",
+      "key": "workers-in-own-municipality-male",
+      "title": "自市区町村で従業している就業者数（男）の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-in-own-municipality-male",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-living-in-other-prefecture",
+      "kind": "municipality-ranking",
+      "key": "workers-living-in-other-prefecture",
+      "title": "他県に常住している就業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-living-in-other-prefecture",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-accommodation-food",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-accommodation-food",
+      "title": "宿泊業・飲食サービス業の1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-accommodation-food",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-all-industries",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-all-industries",
+      "title": "1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-all-industries",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-construction",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-construction",
+      "title": "建設業の1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-construction",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-manufacturing",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-manufacturing",
+      "title": "製造業の1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-manufacturing",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-medical-welfare",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-medical-welfare",
+      "title": "医療・福祉の1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-medical-welfare",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-transport-postal",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-transport-postal",
+      "title": "運輸業・郵便業の1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-transport-postal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:workers-per-establishment-wholesale-retail",
+      "kind": "municipality-ranking",
+      "key": "workers-per-establishment-wholesale-retail",
+      "title": "卸売業・小売業の1事業所当たりの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/workers-per-establishment-wholesale-retail",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:writer-artist-business-employee-count",
+      "kind": "municipality-ranking",
+      "key": "writer-artist-business-employee-count",
+      "title": "著述・芸術家業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/writer-artist-business-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:writer-journalist-editor-count",
+      "kind": "municipality-ranking",
+      "key": "writer-journalist-editor-count",
+      "title": "著述家・記者・編集者の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/writer-journalist-editor-count",
+      "published": false
+    }
+  ]
+}

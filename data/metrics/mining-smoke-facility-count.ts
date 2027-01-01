@@ -25,13 +25,7 @@ export const miningSmokeFacilityCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2008,
-      2011,
-      2014
-    ]
-  },
+  "years": {"years": [2008, 2014]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

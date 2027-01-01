@@ -170,6 +170,63 @@ export const beefJapaneseBreedsCattleCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001871752"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1981,
+        1982,
+        1983,
+        1984,
+        1986,
+        1987,
+        1988,
+        1989,
+        1991,
+        1992,
+        1993,
+        1994,
+        1996,
+        1997,
+        1998,
+        1999,
+        2001,
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001884152",
+        "cdCat02": "004",
+        "areaTables": "beef-cattle",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001884152"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017724",
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -177,6 +234,30 @@ export const beefJapaneseBreedsCattleCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1974,
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1981,
+      1982,
+      1983,
+      1984,
+      1986,
+      1987,
+      1988,
+      1989,
+      1991,
+      1992,
+      1993,
+      1994,
+      1996,
+      1997,
+      1998,
+      1999,
+      2001,
+      2002,
       2003,
       2004,
       2005,
@@ -196,6 +277,7 @@ export const beefJapaneseBreedsCattleCount: MetricConfig = {
       2019,
       2020,
       2021,
+      2022,
       2023,
       2024,
       2025

@@ -55,6 +55,40 @@ export const fisheryCooperativeLivingGoodsSupplyValue: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003404530"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002122343",
+        "cdCat02": "1037",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002122343"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001996469",
+        "cdCat02": "1037",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001996469"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -66,6 +100,8 @@ export const fisheryCooperativeLivingGoodsSupplyValue: MetricConfig = {
       2016,
       2017,
       2018,
+      2020,
+      2021,
       2022,
       2023
     ]

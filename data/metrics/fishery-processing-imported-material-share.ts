@@ -137,10 +137,7 @@ export const fisheryProcessingImportedMaterialShare: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2013,
-        2015
-      ],
+      "years": [2013, 2014, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003318457",
@@ -189,18 +186,7 @@ export const fisheryProcessingImportedMaterialShare: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2013,
-      2015,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
-  },
+  "years": {"years": [2013, 2014, 2015, 2018, 2019, 2020, 2021, 2022, 2023]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

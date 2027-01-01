@@ -111,6 +111,23 @@ export const fermentedMilkPlantCapacity: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003214334"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001997404",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001997404"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -122,6 +139,7 @@ export const fermentedMilkPlantCapacity: MetricConfig = {
       2017,
       2018,
       2019,
+      2021,
       2022,
       2023,
       2024

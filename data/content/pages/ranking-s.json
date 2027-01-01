@@ -10,6 +10,14 @@
       "published": false
     },
     {
+      "id": "ranking:sakaki-production",
+      "kind": "ranking",
+      "key": "sakaki-production",
+      "title": "さかきの生産量",
+      "href": "/ranking/sakaki-production",
+      "published": false
+    },
+    {
       "id": "ranking:sake-brewery-industry-workers",
       "kind": "ranking",
       "key": "sake-brewery-industry-workers",
@@ -32,6 +40,14 @@
       "title": "清酒消費量",
       "href": "/ranking/sake-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:sake-former-spec-price",
+      "kind": "ranking",
+      "key": "sake-former-spec-price",
+      "title": "清酒の価格",
+      "href": "/ranking/sake-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:sake-lees-producer-establishment-count",
@@ -248,6 +264,22 @@
       "title": "販売従事者数",
       "href": "/ranking/sales-workers-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:sales-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "sales-workers-upto2005-female",
+      "title": "販売従事者数",
+      "href": "/ranking/sales-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:sales-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "sales-workers-upto2005-male",
+      "title": "販売従事者数",
+      "href": "/ranking/sales-workers-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:salmon-100g-price",
@@ -498,6 +530,22 @@
       "published": true
     },
     {
+      "id": "ranking:sanitary-napkin-former-spec-2-price",
+      "kind": "ranking",
+      "key": "sanitary-napkin-former-spec-2-price",
+      "title": "生理用ナプキンの価格",
+      "href": "/ranking/sanitary-napkin-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:sanitary-napkin-former-spec-price",
+      "kind": "ranking",
+      "key": "sanitary-napkin-former-spec-price",
+      "title": "生理用ナプキンの価格",
+      "href": "/ranking/sanitary-napkin-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:sanitary-napkin-price",
       "kind": "ranking",
       "key": "sanitary-napkin-price",
@@ -674,12 +722,28 @@
       "published": false
     },
     {
+      "id": "ranking:saucepan-former-spec-price",
+      "kind": "ranking",
+      "key": "saucepan-former-spec-price",
+      "title": "鍋の価格",
+      "href": "/ranking/saucepan-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:saucepan-price",
       "kind": "ranking",
       "key": "saucepan-price",
       "title": "鍋の価格",
       "href": "/ranking/saucepan-price",
       "published": true
+    },
+    {
+      "id": "ranking:sauna-bath-facility-count",
+      "kind": "ranking",
+      "key": "sauna-bath-facility-count",
+      "title": "サウナ風呂の施設数",
+      "href": "/ranking/sauna-bath-facility-count",
+      "published": false
     },
     {
       "id": "ranking:saury-consumption-expenditure",
@@ -1136,6 +1200,110 @@
       "title": "風致公園数",
       "href": "/ranking/scenic-park-count",
       "published": true
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-25-29-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-25-29-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-25-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-25-29-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-25-29-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-25-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-35-39-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-35-39-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-35-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-35-39-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-35-39-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-35-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-55-59-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-55-59-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-55-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-female-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-female-upto2019",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-female-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-male-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-male-upto2019",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-male-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-10-99-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-10-99-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-10-99-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-10-99-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-10-99-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-10-99-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-100-999-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-100-999-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-100-999-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-100-999-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-100-999-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-100-999-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-hours-worked-female-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-hours-worked-female-upto2019",
+      "title": "所定内実労働時間数",
+      "href": "/ranking/scheduled-hours-worked-female-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-hours-worked-male-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-hours-worked-male-upto2019",
+      "title": "所定内実労働時間数",
+      "href": "/ranking/scheduled-hours-worked-male-upto2019",
+      "published": false
     },
     {
       "id": "ranking:scheduled-salary-male",
@@ -1658,6 +1826,14 @@
       "published": false
     },
     {
+      "id": "ranking:schoolwork-daily-participation-rate",
+      "kind": "ranking",
+      "key": "schoolwork-daily-participation-rate",
+      "title": "1日のうちに学業をする人の割合",
+      "href": "/ranking/schoolwork-daily-participation-rate",
+      "published": false
+    },
+    {
       "id": "ranking:schoolwork-time-all",
       "kind": "ranking",
       "key": "schoolwork-time-all",
@@ -1711,6 +1887,14 @@
       "key": "sea-bream-fishery-output-value",
       "title": "たい類の漁業産出額",
       "href": "/ranking/sea-bream-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:sea-bream-former-spec-price",
+      "kind": "ranking",
+      "key": "sea-bream-former-spec-price",
+      "title": "たいの価格",
+      "href": "/ranking/sea-bream-former-spec-price",
       "published": false
     },
     {
@@ -2578,11 +2762,75 @@
       "published": true
     },
     {
+      "id": "ranking:secondary-industry-workers-age-15-64",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-15-64",
+      "title": "15～64歳の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-15-64",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-15-64-female",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-15-64-female",
+      "title": "15～64歳・女性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-15-64-male",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-15-64-male",
+      "title": "15～64歳・男性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-65-over",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-65-over",
+      "title": "65歳以上の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-65-over",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-65-over-female",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-65-over-female",
+      "title": "65歳以上・女性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-65-over-male",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-65-over-male",
+      "title": "65歳以上・男性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:secondary-industry-workers-aged-65-plus-share",
       "kind": "ranking",
       "key": "secondary-industry-workers-aged-65-plus-share",
       "title": "鉱業・建設業・製造業で働く人に占める65歳以上の割合",
       "href": "/ranking/secondary-industry-workers-aged-65-plus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-female",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-female",
+      "title": "女性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-male",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-male",
+      "title": "男性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-male",
       "published": false
     },
     {
@@ -2826,6 +3074,22 @@
       "published": true
     },
     {
+      "id": "ranking:security-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "security-workers-upto2005-female",
+      "title": "保安職業従事者数",
+      "href": "/ranking/security-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:security-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "security-workers-upto2005-male",
+      "title": "保安職業従事者数",
+      "href": "/ranking/security-workers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:seed-seedling-retail-goods-seller-count",
       "kind": "ranking",
       "key": "seed-seedling-retail-goods-seller-count",
@@ -2938,6 +3202,22 @@
       "published": true
     },
     {
+      "id": "ranking:self-employed-and-family-workers-female",
+      "kind": "ranking",
+      "key": "self-employed-and-family-workers-female",
+      "title": "女性の自営業主及び家族従業者数",
+      "href": "/ranking/self-employed-and-family-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-employed-and-family-workers-male",
+      "kind": "ranking",
+      "key": "self-employed-and-family-workers-male",
+      "title": "男性の自営業主及び家族従業者数",
+      "href": "/ranking/self-employed-and-family-workers-male",
+      "published": false
+    },
+    {
       "id": "ranking:self-employed-continuous-business-years",
       "kind": "ranking",
       "key": "self-employed-continuous-business-years",
@@ -2952,6 +3232,22 @@
       "title": "自営業主数",
       "href": "/ranking/self-employed-count",
       "published": true
+    },
+    {
+      "id": "ranking:self-employed-count-female",
+      "kind": "ranking",
+      "key": "self-employed-count-female",
+      "title": "女性の自営業主数",
+      "href": "/ranking/self-employed-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-employed-count-male",
+      "kind": "ranking",
+      "key": "self-employed-count-male",
+      "title": "男性の自営業主数",
+      "href": "/ranking/self-employed-count-male",
+      "published": false
     },
     {
       "id": "ranking:self-employed-household-birth-rate",
@@ -3000,6 +3296,22 @@
       "title": "雇人のない業主数",
       "href": "/ranking/self-employed-without-employees",
       "published": true
+    },
+    {
+      "id": "ranking:self-employed-without-employees-female",
+      "kind": "ranking",
+      "key": "self-employed-without-employees-female",
+      "title": "女性の雇人のない業主数",
+      "href": "/ranking/self-employed-without-employees-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-employed-without-employees-male",
+      "kind": "ranking",
+      "key": "self-employed-without-employees-male",
+      "title": "男性の雇人のない業主数",
+      "href": "/ranking/self-employed-without-employees-male",
+      "published": false
     },
     {
       "id": "ranking:self-employed-worker-share",
@@ -3114,11 +3426,43 @@
       "published": false
     },
     {
+      "id": "ranking:self-study-daily-participation-rate",
+      "kind": "ranking",
+      "key": "self-study-daily-participation-rate",
+      "title": "1日のうちに学習・自己啓発をする人の割合",
+      "href": "/ranking/self-study-daily-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:self-study-time-all",
+      "kind": "ranking",
+      "key": "self-study-time-all",
+      "title": "学習・自己啓発の平均時間",
+      "href": "/ranking/self-study-time-all",
+      "published": false
+    },
+    {
       "id": "ranking:self-study-time-learners",
       "kind": "ranking",
       "key": "self-study-time-learners",
       "title": "自主的に勉強する人の学習時間",
       "href": "/ranking/self-study-time-learners",
+      "published": false
+    },
+    {
+      "id": "ranking:self-sufficient-farm-household-land-area",
+      "kind": "ranking",
+      "key": "self-sufficient-farm-household-land-area",
+      "title": "自給的農家が耕す耕地の面積",
+      "href": "/ranking/self-sufficient-farm-household-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:self-sufficient-farm-household-lent-land-area",
+      "kind": "ranking",
+      "key": "self-sufficient-farm-household-lent-land-area",
+      "title": "自給的農家が貸している耕地の面積",
+      "href": "/ranking/self-sufficient-farm-household-lent-land-area",
       "published": false
     },
     {
@@ -3370,6 +3714,14 @@
       "published": true
     },
     {
+      "id": "ranking:sepsis-death-count-former-classification",
+      "kind": "ranking",
+      "key": "sepsis-death-count-former-classification",
+      "title": "敗血症による死亡者数",
+      "href": "/ranking/sepsis-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:septic-tank-cleaning-establishments",
       "kind": "ranking",
       "key": "septic-tank-cleaning-establishments",
@@ -3447,6 +3799,14 @@
       "key": "service-amusement-machinery-manufacturing-establishment-count",
       "title": "サービス用・娯楽用機械器具製造業の事業所数",
       "href": "/ranking/service-amusement-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:service-establishments-branch-opened-share",
+      "kind": "ranking",
+      "key": "service-establishments-branch-opened-share",
+      "title": "支店として開いたサービス業事業所の割合",
+      "href": "/ranking/service-establishments-branch-opened-share",
       "published": false
     },
     {
@@ -3671,6 +4031,14 @@
       "key": "service-establishments-saturday-holiday-share",
       "title": "土曜日が定休日のサービス業事業所の割合",
       "href": "/ranking/service-establishments-saturday-holiday-share",
+      "published": false
+    },
+    {
+      "id": "ranking:service-establishments-spun-off-share",
+      "kind": "ranking",
+      "key": "service-establishments-spun-off-share",
+      "title": "独立して開いたサービス業事業所の割合",
+      "href": "/ranking/service-establishments-spun-off-share",
       "published": false
     },
     {
@@ -3922,11 +4290,27 @@
       "published": true
     },
     {
+      "id": "ranking:service-workers-paid-officer-share",
+      "kind": "ranking",
+      "key": "service-workers-paid-officer-share",
+      "title": "サービス業で働く人の会社役員の割合",
+      "href": "/ranking/service-workers-paid-officer-share",
+      "published": false
+    },
+    {
       "id": "ranking:service-workers-part-time-share",
       "kind": "ranking",
       "key": "service-workers-part-time-share",
       "title": "サービス業で働く人のパート・アルバイトの割合",
       "href": "/ranking/service-workers-part-time-share",
+      "published": false
+    },
+    {
+      "id": "ranking:service-workers-regular-staff-share",
+      "kind": "ranking",
+      "key": "service-workers-regular-staff-share",
+      "title": "サービス業で働く人の正社員の割合",
+      "href": "/ranking/service-workers-regular-staff-share",
       "published": false
     },
     {
@@ -3952,6 +4336,30 @@
       "title": "サービス職業従事者数",
       "href": "/ranking/service-workers-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:service-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "service-workers-upto2005-female",
+      "title": "サービス職業従事者数",
+      "href": "/ranking/service-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:service-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "service-workers-upto2005-male",
+      "title": "サービス職業従事者数",
+      "href": "/ranking/service-workers-upto2005-male",
+      "published": false
+    },
+    {
+      "id": "ranking:sesame-dressing-former-spec-price",
+      "kind": "ranking",
+      "key": "sesame-dressing-former-spec-price",
+      "title": "ごまドレッシングの価格",
+      "href": "/ranking/sesame-dressing-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:sesame-dressing-price",
@@ -4250,6 +4658,38 @@
       "published": false
     },
     {
+      "id": "ranking:shampoo-refill-former-spec-2-price",
+      "kind": "ranking",
+      "key": "shampoo-refill-former-spec-2-price",
+      "title": "シャンプーの価格",
+      "href": "/ranking/shampoo-refill-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:shampoo-refill-former-spec-3-price",
+      "kind": "ranking",
+      "key": "shampoo-refill-former-spec-3-price",
+      "title": "シャンプーの価格",
+      "href": "/ranking/shampoo-refill-former-spec-3-price",
+      "published": false
+    },
+    {
+      "id": "ranking:shampoo-refill-former-spec-4-price",
+      "kind": "ranking",
+      "key": "shampoo-refill-former-spec-4-price",
+      "title": "シャンプーの価格",
+      "href": "/ranking/shampoo-refill-former-spec-4-price",
+      "published": false
+    },
+    {
+      "id": "ranking:shampoo-refill-former-spec-price",
+      "kind": "ranking",
+      "key": "shampoo-refill-former-spec-price",
+      "title": "シャンプーの価格",
+      "href": "/ranking/shampoo-refill-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:shampoo-refill-price",
       "kind": "ranking",
       "key": "shampoo-refill-price",
@@ -4319,6 +4759,22 @@
       "key": "shaved-fish-flakes-production",
       "title": "けずり節の生産量",
       "href": "/ranking/shaved-fish-flakes-production",
+      "published": false
+    },
+    {
+      "id": "ranking:sheep-shipment-count",
+      "kind": "ranking",
+      "key": "sheep-shipment-count",
+      "title": "めん羊の出荷頭数",
+      "href": "/ranking/sheep-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sheep-slaughter-count",
+      "kind": "ranking",
+      "key": "sheep-slaughter-count",
+      "title": "めん羊のと畜頭数",
+      "href": "/ranking/sheep-slaughter-count",
       "published": false
     },
     {
@@ -4490,11 +4946,27 @@
       "published": true
     },
     {
+      "id": "ranking:shiitake-corporate-producer-count",
+      "kind": "ranking",
+      "key": "shiitake-corporate-producer-count",
+      "title": "しいたけを生産する法人の数",
+      "href": "/ranking/shiitake-corporate-producer-count",
+      "published": false
+    },
+    {
       "id": "ranking:shiitake-producer-count",
       "kind": "ranking",
       "key": "shiitake-producer-count",
       "title": "しいたけの生産者の数",
       "href": "/ranking/shiitake-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:shikimi-production",
+      "kind": "ranking",
+      "key": "shikimi-production",
+      "title": "しきみの生産量",
+      "href": "/ranking/shikimi-production",
       "published": false
     },
     {
@@ -4512,6 +4984,14 @@
       "title": "しめじ消費量",
       "href": "/ranking/shimeji-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:shimeji-mushroom-former-spec-price",
+      "kind": "ranking",
+      "key": "shimeji-mushroom-former-spec-price",
+      "title": "しめじの価格",
+      "href": "/ranking/shimeji-mushroom-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:shimeji-mushroom-price",
@@ -5071,6 +5551,14 @@
       "key": "shopping-street-retail-establishment-count",
       "title": "商店街にある小売店の数",
       "href": "/ranking/shopping-street-retail-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:shopping-time-all",
+      "kind": "ranking",
+      "key": "shopping-time-all",
+      "title": "買い物の平均時間",
+      "href": "/ranking/shopping-time-all",
       "published": false
     },
     {
@@ -6258,6 +6746,14 @@
       "published": true
     },
     {
+      "id": "ranking:six-row-barley-crop-situation-index",
+      "kind": "ranking",
+      "key": "six-row-barley-crop-situation-index",
+      "title": "六条大麦の作況指数",
+      "href": "/ranking/six-row-barley-crop-situation-index",
+      "published": false
+    },
+    {
       "id": "ranking:six-row-barley-harvest-volume",
       "kind": "ranking",
       "key": "six-row-barley-harvest-volume",
@@ -6386,6 +6882,14 @@
       "published": true
     },
     {
+      "id": "ranking:skin-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "skin-disease-death-count-former-classification",
+      "title": "皮膚の病気による死亡者数",
+      "href": "/ranking/skin-disease-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:skin-lotion-consumption-expenditure",
       "kind": "ranking",
       "key": "skin-lotion-consumption-expenditure",
@@ -6424,6 +6928,22 @@
       "title": "外傷・皮膚病薬消費支出額",
       "href": "/ranking/skin-medicine-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:skin-medicine-former-spec-2-price",
+      "kind": "ranking",
+      "key": "skin-medicine-former-spec-2-price",
+      "title": "皮膚病薬の価格",
+      "href": "/ranking/skin-medicine-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:skin-medicine-former-spec-price",
+      "kind": "ranking",
+      "key": "skin-medicine-former-spec-price",
+      "title": "皮膚病薬の価格",
+      "href": "/ranking/skin-medicine-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:skin-medicine-price",
@@ -6594,12 +7114,28 @@
       "published": false
     },
     {
+      "id": "ranking:sliced-cheese-domestic-former-spec-price",
+      "kind": "ranking",
+      "key": "sliced-cheese-domestic-former-spec-price",
+      "title": "国産チーズの価格",
+      "href": "/ranking/sliced-cheese-domestic-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:sliced-cheese-domestic-price",
       "kind": "ranking",
       "key": "sliced-cheese-domestic-price",
       "title": "国産チーズの価格",
       "href": "/ranking/sliced-cheese-domestic-price",
       "published": true
+    },
+    {
+      "id": "ranking:sliced-roast-pork-former-spec-price",
+      "kind": "ranking",
+      "key": "sliced-roast-pork-former-spec-price",
+      "title": "焼豚の価格",
+      "href": "/ranking/sliced-roast-pork-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:sliced-roast-pork-price",
@@ -7834,6 +8370,14 @@
       "published": false
     },
     {
+      "id": "ranking:socializing-time-all",
+      "kind": "ranking",
+      "key": "socializing-time-all",
+      "title": "交際・付き合いの平均時間",
+      "href": "/ranking/socializing-time-all",
+      "published": false
+    },
+    {
       "id": "ranking:socializing-time-doers",
       "kind": "ranking",
       "key": "socializing-time-doers",
@@ -8154,11 +8698,83 @@
       "published": true
     },
     {
+      "id": "ranking:sole-proprietor-chain-member-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-chain-member-rate",
+      "title": "チェーン組織に加盟する個人企業の割合",
+      "href": "/ranking/sole-proprietor-chain-member-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-closing-intention-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-closing-intention-rate",
+      "title": "廃業したい個人企業の割合",
+      "href": "/ranking/sole-proprietor-closing-intention-rate",
+      "published": false
+    },
+    {
       "id": "ranking:sole-proprietor-establishment-share",
       "kind": "ranking",
       "key": "sole-proprietor-establishment-share",
       "title": "個人経営の事業所の割合",
       "href": "/ranking/sole-proprietor-establishment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-expansion-intention-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-expansion-intention-rate",
+      "title": "事業を広げたい個人企業の割合",
+      "href": "/ranking/sole-proprietor-expansion-intention-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-founded-before-1985-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-founded-before-1985-rate",
+      "title": "開業から40年ほど続く個人企業の割合",
+      "href": "/ranking/sole-proprietor-founded-before-1985-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-home-shop-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-home-shop-rate",
+      "title": "自宅と兼用の建物で営業する個人企業の割合",
+      "href": "/ranking/sole-proprietor-home-shop-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-material-cost-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-material-cost-rate",
+      "title": "仕入価格の上昇に悩む個人企業の割合",
+      "href": "/ranking/sole-proprietor-material-cost-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-no-employee-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-no-employee-rate",
+      "title": "事業主だけで営む個人企業の割合",
+      "href": "/ranking/sole-proprietor-no-employee-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-open-300days-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-open-300days-rate",
+      "title": "年300日以上営業する個人企業の割合",
+      "href": "/ranking/sole-proprietor-open-300days-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-open-under200days-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-open-under200days-rate",
+      "title": "営業日が年200日に満たない個人企業の割合",
+      "href": "/ranking/sole-proprietor-open-under200days-rate",
       "published": false
     },
     {
@@ -8168,6 +8784,22 @@
       "title": "個人企業の営業利益",
       "href": "/ranking/sole-proprietor-operating-profit",
       "published": true
+    },
+    {
+      "id": "ranking:sole-proprietor-owned-premises-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-owned-premises-rate",
+      "title": "土地も建物も自分で持つ個人企業の割合",
+      "href": "/ranking/sole-proprietor-owned-premises-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-pc-use-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-pc-use-rate",
+      "title": "仕事でパソコンを使う個人企業の割合",
+      "href": "/ranking/sole-proprietor-pc-use-rate",
+      "published": false
     },
     {
       "id": "ranking:sole-proprietor-retail-establishment-share",
@@ -8266,6 +8898,22 @@
       "published": false
     },
     {
+      "id": "ranking:sole-proprietor-successor-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-successor-rate",
+      "title": "後継者がいる個人企業の割合",
+      "href": "/ranking/sole-proprietor-successor-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sole-proprietor-weak-demand-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-weak-demand-rate",
+      "title": "売上の停滞に悩む個人企業の割合",
+      "href": "/ranking/sole-proprietor-weak-demand-rate",
+      "published": false
+    },
+    {
       "id": "ranking:sole-proprietor-wholesale-establishment-share",
       "kind": "ranking",
       "key": "sole-proprietor-wholesale-establishment-share",
@@ -8303,6 +8951,30 @@
       "key": "solvent-based-paint-producer-establishment-count",
       "title": "溶剤系の合成樹脂塗料の生産事業所数",
       "href": "/ranking/solvent-based-paint-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:somen-noodles-former-spec-2-price",
+      "kind": "ranking",
+      "key": "somen-noodles-former-spec-2-price",
+      "title": "そうめんの価格",
+      "href": "/ranking/somen-noodles-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:somen-noodles-former-spec-3-price",
+      "kind": "ranking",
+      "key": "somen-noodles-former-spec-3-price",
+      "title": "そうめんの価格",
+      "href": "/ranking/somen-noodles-former-spec-3-price",
+      "published": false
+    },
+    {
+      "id": "ranking:somen-noodles-former-spec-price",
+      "kind": "ranking",
+      "key": "somen-noodles-former-spec-price",
+      "title": "そうめんの価格",
+      "href": "/ranking/somen-noodles-former-spec-price",
       "published": false
     },
     {
@@ -8506,6 +9178,14 @@
       "published": false
     },
     {
+      "id": "ranking:sow-keeping-pig-farm-count",
+      "kind": "ranking",
+      "key": "sow-keeping-pig-farm-count",
+      "title": "母豚を飼う養豚農家の数",
+      "href": "/ranking/sow-keeping-pig-farm-count",
+      "published": false
+    },
+    {
       "id": "ranking:soy-milk-price",
       "kind": "ranking",
       "key": "soy-milk-price",
@@ -8536,6 +9216,14 @@
       "title": "しょう油消費量",
       "href": "/ranking/soy-sauce-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:soy-sauce-former-spec-price",
+      "kind": "ranking",
+      "key": "soy-sauce-former-spec-price",
+      "title": "しょう油の価格",
+      "href": "/ranking/soy-sauce-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:soy-sauce-manufacturing-industry-employee-count",
@@ -8599,6 +9287,14 @@
       "key": "soybean-contract-work-entity-count",
       "title": "大豆づくりの作業を請け負う農業経営体の数",
       "href": "/ranking/soybean-contract-work-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:soybean-crop-situation-index",
+      "kind": "ranking",
+      "key": "soybean-crop-situation-index",
+      "title": "大豆の作況指数",
+      "href": "/ranking/soybean-crop-situation-index",
       "published": false
     },
     {
@@ -8754,6 +9450,14 @@
       "published": false
     },
     {
+      "id": "ranking:spaghetti-former-spec-price",
+      "kind": "ranking",
+      "key": "spaghetti-former-spec-price",
+      "title": "スパゲッティの価格",
+      "href": "/ranking/spaghetti-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:spaghetti-price",
       "kind": "ranking",
       "key": "spaghetti-price",
@@ -8871,6 +9575,14 @@
       "key": "special-law-offense-suspect-received-count",
       "title": "特別法違反で検察が受理した人員",
       "href": "/ranking/special-law-offense-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:special-law-prosecution-disposition-over-6-months-rate",
+      "kind": "ranking",
+      "key": "special-law-prosecution-disposition-over-6-months-rate",
+      "title": "特別法犯の処理に検察で6か月を超えてかかった人の割合",
+      "href": "/ranking/special-law-prosecution-disposition-over-6-months-rate",
       "published": false
     },
     {
@@ -9146,6 +9858,22 @@
       "published": true
     },
     {
+      "id": "ranking:special-needs-school-teachers-public-female",
+      "kind": "ranking",
+      "key": "special-needs-school-teachers-public-female",
+      "title": "特別支援学校教員数",
+      "href": "/ranking/special-needs-school-teachers-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:special-needs-school-teachers-public-male",
+      "kind": "ranking",
+      "key": "special-needs-school-teachers-public-male",
+      "title": "特別支援学校教員数",
+      "href": "/ranking/special-needs-school-teachers-public-male",
+      "published": false
+    },
+    {
       "id": "ranking:special-needs-school-welfare-facility-residents-share",
       "kind": "ranking",
       "key": "special-needs-school-welfare-facility-residents-share",
@@ -9191,6 +9919,14 @@
       "key": "special-nursing-home-workers",
       "title": "特別養護老人ホームで働く人の数",
       "href": "/ranking/special-nursing-home-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:special-paddy-field-area",
+      "kind": "ranking",
+      "key": "special-paddy-field-area",
+      "title": "特殊田の面積",
+      "href": "/ranking/special-paddy-field-area",
       "published": false
     },
     {
@@ -9754,6 +10490,30 @@
       "published": false
     },
     {
+      "id": "ranking:sports-annual-days-gateball",
+      "kind": "ranking",
+      "key": "sports-annual-days-gateball",
+      "title": "ゲートボールをする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-gateball",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-golf",
+      "kind": "ranking",
+      "key": "sports-annual-days-golf",
+      "title": "ゴルフをする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-golf",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-gym-training",
+      "kind": "ranking",
+      "key": "sports-annual-days-gym-training",
+      "title": "器具を使ったトレーニングをする人の年間日数",
+      "href": "/ranking/sports-annual-days-gym-training",
+      "published": false
+    },
+    {
       "id": "ranking:sports-annual-days-hiking",
       "kind": "ranking",
       "key": "sports-annual-days-hiking",
@@ -9767,6 +10527,54 @@
       "key": "sports-annual-days-jogging",
       "title": "ジョギングをする人のランニングの年間日数",
       "href": "/ranking/sports-annual-days-jogging",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-skiing",
+      "kind": "ranking",
+      "key": "sports-annual-days-skiing",
+      "title": "スキー・スノーボードをする人の年間日数",
+      "href": "/ranking/sports-annual-days-skiing",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-soccer",
+      "kind": "ranking",
+      "key": "sports-annual-days-soccer",
+      "title": "サッカーをする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-soccer",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-softball",
+      "kind": "ranking",
+      "key": "sports-annual-days-softball",
+      "title": "ソフトボールをする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-softball",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-table-tennis",
+      "kind": "ranking",
+      "key": "sports-annual-days-table-tennis",
+      "title": "卓球をする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-table-tennis",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-tennis",
+      "kind": "ranking",
+      "key": "sports-annual-days-tennis",
+      "title": "テニスをする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-tennis",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-annual-days-volleyball",
+      "kind": "ranking",
+      "key": "sports-annual-days-volleyball",
+      "title": "バレーボールをする人のプレーの年間日数",
+      "href": "/ranking/sports-annual-days-volleyball",
       "published": false
     },
     {
@@ -10106,6 +10914,14 @@
       "published": false
     },
     {
+      "id": "ranking:sports-participation-rate-archery",
+      "kind": "ranking",
+      "key": "sports-participation-rate-archery",
+      "title": "アーチェリーをする人の割合",
+      "href": "/ranking/sports-participation-rate-archery",
+      "published": false
+    },
+    {
       "id": "ranking:sports-participation-rate-badminton",
       "kind": "ranking",
       "key": "sports-participation-rate-badminton",
@@ -10151,6 +10967,14 @@
       "key": "sports-participation-rate-dodgeball",
       "title": "ドッジボールをする人の割合",
       "href": "/ranking/sports-participation-rate-dodgeball",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-participation-rate-exercise-stroll",
+      "kind": "ranking",
+      "key": "sports-participation-rate-exercise-stroll",
+      "title": "運動として散歩をする人の割合",
+      "href": "/ranking/sports-participation-rate-exercise-stroll",
       "published": false
     },
     {
@@ -10210,12 +11034,28 @@
       "published": false
     },
     {
+      "id": "ranking:sports-participation-rate-handball",
+      "kind": "ranking",
+      "key": "sports-participation-rate-handball",
+      "title": "ハンドボールをする人の割合",
+      "href": "/ranking/sports-participation-rate-handball",
+      "published": false
+    },
+    {
       "id": "ranking:sports-participation-rate-hiking",
       "kind": "ranking",
       "key": "sports-participation-rate-hiking",
       "title": "登山・ハイキングの行動者率",
       "href": "/ranking/sports-participation-rate-hiking",
       "published": true
+    },
+    {
+      "id": "ranking:sports-participation-rate-horse-riding",
+      "kind": "ranking",
+      "key": "sports-participation-rate-horse-riding",
+      "title": "乗馬をする人の割合",
+      "href": "/ranking/sports-participation-rate-horse-riding",
+      "published": false
     },
     {
       "id": "ranking:sports-participation-rate-ice-skating",
@@ -10250,12 +11090,60 @@
       "published": false
     },
     {
+      "id": "ranking:sports-participation-rate-karate",
+      "kind": "ranking",
+      "key": "sports-participation-rate-karate",
+      "title": "空手・合気道をする人の割合",
+      "href": "/ranking/sports-participation-rate-karate",
+      "published": false
+    },
+    {
       "id": "ranking:sports-participation-rate-kendo",
       "kind": "ranking",
       "key": "sports-participation-rate-kendo",
       "title": "剣道の行動者率",
       "href": "/ranking/sports-participation-rate-kendo",
       "published": true
+    },
+    {
+      "id": "ranking:sports-participation-rate-kyudo",
+      "kind": "ranking",
+      "key": "sports-participation-rate-kyudo",
+      "title": "弓道をする人の割合",
+      "href": "/ranking/sports-participation-rate-kyudo",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-participation-rate-light-exercise",
+      "kind": "ranking",
+      "key": "sports-participation-rate-light-exercise",
+      "title": "軽い体操をする人の割合",
+      "href": "/ranking/sports-participation-rate-light-exercise",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-participation-rate-rugby",
+      "kind": "ranking",
+      "key": "sports-participation-rate-rugby",
+      "title": "ラグビーをする人の割合",
+      "href": "/ranking/sports-participation-rate-rugby",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-participation-rate-scuba",
+      "kind": "ranking",
+      "key": "sports-participation-rate-scuba",
+      "title": "スキューバダイビングをする人の割合",
+      "href": "/ranking/sports-participation-rate-scuba",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-participation-rate-shooting",
+      "kind": "ranking",
+      "key": "sports-participation-rate-shooting",
+      "title": "射撃をする人の割合",
+      "href": "/ranking/sports-participation-rate-shooting",
+      "published": false
     },
     {
       "id": "ranking:sports-participation-rate-skateboarding",
@@ -10288,6 +11176,22 @@
       "title": "ソフトボールの行動者率",
       "href": "/ranking/sports-participation-rate-softball",
       "published": true
+    },
+    {
+      "id": "ranking:sports-participation-rate-sumo",
+      "kind": "ranking",
+      "key": "sports-participation-rate-sumo",
+      "title": "相撲をする人の割合",
+      "href": "/ranking/sports-participation-rate-sumo",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-participation-rate-surfing",
+      "kind": "ranking",
+      "key": "sports-participation-rate-surfing",
+      "title": "サーフィンをする人の割合",
+      "href": "/ranking/sports-participation-rate-surfing",
+      "published": false
     },
     {
       "id": "ranking:sports-participation-rate-swimming",
@@ -10338,6 +11242,14 @@
       "published": true
     },
     {
+      "id": "ranking:sports-participation-rate-yacht",
+      "kind": "ranking",
+      "key": "sports-participation-rate-yacht",
+      "title": "ヨットをする人の割合",
+      "href": "/ranking/sports-participation-rate-yacht",
+      "published": false
+    },
+    {
       "id": "ranking:sports-participation-rate-yoga",
       "kind": "ranking",
       "key": "sports-participation-rate-yoga",
@@ -10352,6 +11264,14 @@
       "title": "スポーツ観覧料消費支出額",
       "href": "/ranking/sports-spectating-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:sports-time-all",
+      "kind": "ranking",
+      "key": "sports-time-all",
+      "title": "スポーツの平均時間",
+      "href": "/ranking/sports-time-all",
+      "published": false
     },
     {
       "id": "ranking:sports-time-players",
@@ -11890,6 +12810,14 @@
       "published": true
     },
     {
+      "id": "ranking:stereo-system-former-spec-price",
+      "kind": "ranking",
+      "key": "stereo-system-former-spec-price",
+      "title": "ステレオの価格",
+      "href": "/ranking/stereo-system-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:stereo-system-price",
       "kind": "ranking",
       "key": "stereo-system-price",
@@ -12018,6 +12946,30 @@
       "published": false
     },
     {
+      "id": "ranking:stock-cut-flower-area",
+      "kind": "ranking",
+      "key": "stock-cut-flower-area",
+      "title": "ストック(切り花)の作付面積",
+      "href": "/ranking/stock-cut-flower-area",
+      "published": false
+    },
+    {
+      "id": "ranking:stock-cut-flower-grower-count",
+      "kind": "ranking",
+      "key": "stock-cut-flower-grower-count",
+      "title": "ストック(切り花)を栽培する農家の数",
+      "href": "/ranking/stock-cut-flower-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:stock-cut-flower-shipment",
+      "kind": "ranking",
+      "key": "stock-cut-flower-shipment",
+      "title": "ストック(切り花)の出荷量",
+      "href": "/ranking/stock-cut-flower-shipment",
+      "published": false
+    },
+    {
       "id": "ranking:stock-holdings-per-household",
       "kind": "ranking",
       "key": "stock-holdings-per-household",
@@ -12103,6 +13055,22 @@
       "key": "stomach-screening-workplace-share",
       "title": "胃がん検診を勤め先の健診で受けた人の割合",
       "href": "/ranking/stomach-screening-workplace-share",
+      "published": false
+    },
+    {
+      "id": "ranking:stomach-xray-cancer-detailed-exam-need-rate",
+      "kind": "ranking",
+      "key": "stomach-xray-cancer-detailed-exam-need-rate",
+      "title": "胃がん検診(バリウム検査)で要精密検査となった人の割合",
+      "href": "/ranking/stomach-xray-cancer-detailed-exam-need-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:stomach-xray-cancer-detailed-exam-visit-rate",
+      "kind": "ranking",
+      "key": "stomach-xray-cancer-detailed-exam-visit-rate",
+      "title": "胃がん検診(バリウム検査)の後に精密検査を受けた人の割合",
+      "href": "/ranking/stomach-xray-cancer-detailed-exam-visit-rate",
       "published": false
     },
     {
@@ -12226,6 +13194,14 @@
       "published": true
     },
     {
+      "id": "ranking:strawberry-former-spec-price",
+      "kind": "ranking",
+      "key": "strawberry-former-spec-price",
+      "title": "いちごの価格",
+      "href": "/ranking/strawberry-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:strawberry-growing-farm-entity-count",
       "kind": "ranking",
       "key": "strawberry-growing-farm-entity-count",
@@ -12240,6 +13216,14 @@
       "title": "いちごの収穫量",
       "href": "/ranking/strawberry-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:strawberry-jam-former-spec-price",
+      "kind": "ranking",
+      "key": "strawberry-jam-former-spec-price",
+      "title": "いちごジャムの価格",
+      "href": "/ranking/strawberry-jam-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:strawberry-jam-price",
@@ -12271,6 +13255,14 @@
       "key": "strawberry-shipment-volume",
       "title": "いちごの出荷量",
       "href": "/ranking/strawberry-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:strawberry-shortcake-former-spec-price",
+      "kind": "ranking",
+      "key": "strawberry-shortcake-former-spec-price",
+      "title": "いちごショートケーキの価格",
+      "href": "/ranking/strawberry-shortcake-former-spec-price",
       "published": false
     },
     {
@@ -12552,6 +13544,14 @@
       "title": "パソコンなどの情報処理の行動者率",
       "href": "/ranking/study-participation-rate-computer",
       "published": true
+    },
+    {
+      "id": "ranking:study-participation-rate-cooking-beauty",
+      "kind": "ranking",
+      "key": "study-participation-rate-cooking-beauty",
+      "title": "調理・理容・美容を学ぶ人の割合",
+      "href": "/ranking/study-participation-rate-cooking-beauty",
+      "published": false
     },
     {
       "id": "ranking:study-participation-rate-current-affairs",
@@ -12856,6 +13856,22 @@
       "title": "65歳以上の自殺者数",
       "href": "/ranking/suicide-count-65plus",
       "published": true
+    },
+    {
+      "id": "ranking:suicide-count-female",
+      "kind": "ranking",
+      "key": "suicide-count-female",
+      "title": "自殺者数",
+      "href": "/ranking/suicide-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:suicide-count-male",
+      "kind": "ranking",
+      "key": "suicide-count-male",
+      "title": "自殺者数",
+      "href": "/ranking/suicide-count-male",
+      "published": false
     },
     {
       "id": "ranking:suicide-rate-per-100k",

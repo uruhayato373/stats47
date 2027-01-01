@@ -61,12 +61,7 @@ export const retailSmallFloorStoreShare: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2016,
-      2021
-    ]
-  },
+  "years": {"years": [2016, 2021]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

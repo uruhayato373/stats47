@@ -5,7 +5,7 @@ export const paddyFieldUtilizationRate: MetricConfig = {
   "key": "paddy-field-utilization-rate",
   "title": "田の耕地利用率",
   "description": "田の面積に対する、1年間に作物を作付け（栽培）した延べ面積の割合。同じ土地で2回作ると2回分を数える。",
-  "note": "2023年の値。100％を超えるのは、同じ土地を年に2回以上使う場合があるため。",
+  "note": "100％を超えるのは、同じ土地を年に2回以上使う場合があるため。",
   "unit": "％",
   "category": "agriculture",
   "source": {
@@ -19,13 +19,49 @@ export const paddyFieldUtilizationRate: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004046171"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002114639",
+        "cdCat02": "1015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002114639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002008234",
+        "cdCat02": "1015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002008234"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
+    "from": 2021,
     "to": 2023
   },
   "yearFormat": "calendar",

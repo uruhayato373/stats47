@@ -51,6 +51,36 @@ export const floorAreaPerDwellingCoupleOnlyHousehold: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003103087"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080686",
+        "cdCat02": "000",
+        "cdCat03": "005",
+        "cdCat04": "008",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080686"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081714",
+        "cdCat01": "000",
+        "cdCat02": "005",
+        "cdCat03": "008",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081714"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -58,6 +88,8 @@ export const floorAreaPerDwellingCoupleOnlyHousehold: MetricConfig = {
   ],
   "years": {
     "years": [
+      1993,
+      1998,
       2013,
       2018,
       2023

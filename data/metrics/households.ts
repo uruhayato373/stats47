@@ -19,6 +19,14 @@ export const households: MetricConfig = {
   ],
   "years": {
     "years": [
+      1920,
+      1930,
+      1940,
+      1950,
+      1955,
+      1960,
+      1965,
+      1970,
       1975,
       1980,
       1985,
@@ -29,8 +37,8 @@ export const households: MetricConfig = {
       2010,
       2015,
       2020,
-      2025,
-    ],
+      2025
+    ]
   },
   "supplementalSources": [
     {
@@ -44,6 +52,142 @@ export const households: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0004065901",
       },
       "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065901）から直接取る (単一の分類)。2020年は旧表 0003445098 の同じ分類で社会・人口統計体系の値と市区町村 1909/1911 一致を確認済み (2026-12-17)。残りは 2020年が 0 で表が「-」の 1 地域と浜松市天竜区 (22140) の 1 地域 (2020年の表に同じコードが無い)。",
+    },
+    {
+      "years": [
+        1970
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411648",
+        "cdCat01": "100",
+        "cdTab": "040",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411648"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1965
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411648",
+        "cdCat01": "100",
+        "cdTab": "040",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411648"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1960
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411648",
+        "cdCat01": "100",
+        "cdTab": "040",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411648"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1955
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411648",
+        "cdCat01": "100",
+        "cdTab": "040",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411648"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1950
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411648",
+        "cdCat01": "100",
+        "cdTab": "040",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411648"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1940
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410421",
+        "cdTab": "040",
+        "cdCat01": "100",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1930
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410421",
+        "cdTab": "040",
+        "cdCat01": "100",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1920
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410421",
+        "cdTab": "040",
+        "cdCat01": "100",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
   ],
   "yearFormat": "calendar",

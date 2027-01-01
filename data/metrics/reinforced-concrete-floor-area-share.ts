@@ -65,6 +65,29 @@ export const reinforcedConcreteFloorAreaShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119768",
+        "cdCat02": "11",
+        "cdTab": "13",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "11"
+          ],
+          "numeratorCodes": [
+            "14"
+          ]
+        },
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119768"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -72,7 +95,7 @@ export const reinforcedConcreteFloorAreaShare: MetricConfig = {
   ],
   "years": {
     "from": 1988,
-    "to": 2023
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -26,6 +26,30 @@
       "published": false
     },
     {
+      "id": "ranking:wagyu-carcass-production",
+      "kind": "ranking",
+      "key": "wagyu-carcass-production",
+      "title": "和牛(枝肉)の生産量",
+      "href": "/ranking/wagyu-carcass-production",
+      "published": false
+    },
+    {
+      "id": "ranking:wagyu-cow-shipment-count",
+      "kind": "ranking",
+      "key": "wagyu-cow-shipment-count",
+      "title": "めす和牛の出荷頭数",
+      "href": "/ranking/wagyu-cow-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wagyu-cow-slaughter-count",
+      "kind": "ranking",
+      "key": "wagyu-cow-slaughter-count",
+      "title": "めす和牛のと畜頭数",
+      "href": "/ranking/wagyu-cow-slaughter-count",
+      "published": false
+    },
+    {
       "id": "ranking:wagyu-shipment-count",
       "kind": "ranking",
       "key": "wagyu-shipment-count",
@@ -40,6 +64,22 @@
       "title": "和牛のと畜頭数",
       "href": "/ranking/wagyu-slaughter-count",
       "published": true
+    },
+    {
+      "id": "ranking:wagyu-steer-shipment-count",
+      "kind": "ranking",
+      "key": "wagyu-steer-shipment-count",
+      "title": "去勢和牛の出荷頭数",
+      "href": "/ranking/wagyu-steer-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wagyu-steer-slaughter-count",
+      "kind": "ranking",
+      "key": "wagyu-steer-slaughter-count",
+      "title": "去勢和牛のと畜頭数",
+      "href": "/ranking/wagyu-steer-slaughter-count",
+      "published": false
     },
     {
       "id": "ranking:waiter-attendant-count",
@@ -154,6 +194,22 @@
       "published": false
     },
     {
+      "id": "ranking:wasabi-cultivated-area",
+      "kind": "ranking",
+      "key": "wasabi-cultivated-area",
+      "title": "わさびの栽培面積",
+      "href": "/ranking/wasabi-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:wasabi-leaf-stalk-production",
+      "kind": "ranking",
+      "key": "wasabi-leaf-stalk-production",
+      "title": "わさびの葉や茎の生産量",
+      "href": "/ranking/wasabi-leaf-stalk-production",
+      "published": false
+    },
+    {
       "id": "ranking:wasabi-leaf-stalk-shipment",
       "kind": "ranking",
       "key": "wasabi-leaf-stalk-shipment",
@@ -170,6 +226,22 @@
       "published": true
     },
     {
+      "id": "ranking:wasabi-production",
+      "kind": "ranking",
+      "key": "wasabi-production",
+      "title": "わさびの生産量",
+      "href": "/ranking/wasabi-production",
+      "published": false
+    },
+    {
+      "id": "ranking:wasabi-rhizome-production",
+      "kind": "ranking",
+      "key": "wasabi-rhizome-production",
+      "title": "わさびの根茎の生産量",
+      "href": "/ranking/wasabi-rhizome-production",
+      "published": false
+    },
+    {
       "id": "ranking:wasabi-rhizome-shipment",
       "kind": "ranking",
       "key": "wasabi-rhizome-shipment",
@@ -184,6 +256,14 @@
       "title": "わさびの出荷量",
       "href": "/ranking/wasabi-shipment",
       "published": true
+    },
+    {
+      "id": "ranking:washer-dryer-former-spec-price",
+      "kind": "ranking",
+      "key": "washer-dryer-former-spec-price",
+      "title": "全自動洗濯乾燥機の価格",
+      "href": "/ranking/washer-dryer-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:washer-dryer-price",
@@ -754,11 +834,43 @@
       "published": false
     },
     {
+      "id": "ranking:water-wasabi-cultivated-area",
+      "kind": "ranking",
+      "key": "water-wasabi-cultivated-area",
+      "title": "水わさびの栽培面積",
+      "href": "/ranking/water-wasabi-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:water-wasabi-leaf-stalk-production",
+      "kind": "ranking",
+      "key": "water-wasabi-leaf-stalk-production",
+      "title": "水わさびの葉や茎の生産量",
+      "href": "/ranking/water-wasabi-leaf-stalk-production",
+      "published": false
+    },
+    {
       "id": "ranking:water-wasabi-leaf-stalk-shipment",
       "kind": "ranking",
       "key": "water-wasabi-leaf-stalk-shipment",
       "title": "水わさびの葉や茎の出荷量",
       "href": "/ranking/water-wasabi-leaf-stalk-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:water-wasabi-production",
+      "kind": "ranking",
+      "key": "water-wasabi-production",
+      "title": "水わさびの生産量",
+      "href": "/ranking/water-wasabi-production",
+      "published": false
+    },
+    {
+      "id": "ranking:water-wasabi-rhizome-production",
+      "kind": "ranking",
+      "key": "water-wasabi-rhizome-production",
+      "title": "水わさびの根茎の生産量",
+      "href": "/ranking/water-wasabi-rhizome-production",
       "published": false
     },
     {
@@ -1354,6 +1466,30 @@
       "published": false
     },
     {
+      "id": "ranking:wet-cat-food-former-spec-2-price",
+      "kind": "ranking",
+      "key": "wet-cat-food-former-spec-2-price",
+      "title": "キャットフードの価格",
+      "href": "/ranking/wet-cat-food-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:wet-cat-food-former-spec-3-price",
+      "kind": "ranking",
+      "key": "wet-cat-food-former-spec-3-price",
+      "title": "キャットフードの価格",
+      "href": "/ranking/wet-cat-food-former-spec-3-price",
+      "published": false
+    },
+    {
+      "id": "ranking:wet-cat-food-former-spec-price",
+      "kind": "ranking",
+      "key": "wet-cat-food-former-spec-price",
+      "title": "キャットフードの価格",
+      "href": "/ranking/wet-cat-food-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:wet-cat-food-price",
       "kind": "ranking",
       "key": "wet-cat-food-price",
@@ -1490,6 +1626,14 @@
       "published": false
     },
     {
+      "id": "ranking:wheat-crop-situation-index",
+      "kind": "ranking",
+      "key": "wheat-crop-situation-index",
+      "title": "小麦の作況指数",
+      "href": "/ranking/wheat-crop-situation-index",
+      "published": false
+    },
+    {
       "id": "ranking:wheat-farm-entity-count",
       "kind": "ranking",
       "key": "wheat-farm-entity-count",
@@ -1512,6 +1656,14 @@
       "title": "小麦粉消費量",
       "href": "/ranking/wheat-flour-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:wheat-flour-former-spec-price",
+      "kind": "ranking",
+      "key": "wheat-flour-former-spec-price",
+      "title": "小麦粉の価格",
+      "href": "/ranking/wheat-flour-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:wheat-flour-price",
@@ -1656,6 +1808,38 @@
       "title": "食パンの価格",
       "href": "/ranking/white-bread-price",
       "published": true
+    },
+    {
+      "id": "ranking:white-charcoal-entity-count",
+      "kind": "ranking",
+      "key": "white-charcoal-entity-count",
+      "title": "白炭の生産者の数",
+      "href": "/ranking/white-charcoal-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:white-charcoal-kiln-count",
+      "kind": "ranking",
+      "key": "white-charcoal-kiln-count",
+      "title": "白炭の窯の数",
+      "href": "/ranking/white-charcoal-kiln-count",
+      "published": false
+    },
+    {
+      "id": "ranking:white-charcoal-production",
+      "kind": "ranking",
+      "key": "white-charcoal-production",
+      "title": "白炭の生産量",
+      "href": "/ranking/white-charcoal-production",
+      "published": false
+    },
+    {
+      "id": "ranking:white-charcoal-worker-count",
+      "kind": "ranking",
+      "key": "white-charcoal-worker-count",
+      "title": "白炭を作る人の数",
+      "href": "/ranking/white-charcoal-worker-count",
+      "published": false
     },
     {
       "id": "ranking:white-goods-retail-goods-seller-count",
@@ -2130,6 +2314,38 @@
       "published": false
     },
     {
+      "id": "ranking:widowed-ratio-age-15-64-female",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-15-64-female",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-ratio-age-15-64-male",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-15-64-male",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-ratio-age-65-over-female",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-65-over-female",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-ratio-age-65-over-male",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-65-over-male",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:widowed-ratio-female-15-plus",
       "kind": "ranking",
       "key": "widowed-ratio-female-15-plus",
@@ -2354,11 +2570,43 @@
       "published": false
     },
     {
+      "id": "ranking:wild-koshiabura-production",
+      "kind": "ranking",
+      "key": "wild-koshiabura-production",
+      "title": "天然のこしあぶらの生産量",
+      "href": "/ranking/wild-koshiabura-production",
+      "published": false
+    },
+    {
       "id": "ranking:wild-taranome-production",
       "kind": "ranking",
       "key": "wild-taranome-production",
       "title": "天然のたらのめの生産量",
       "href": "/ranking/wild-taranome-production",
+      "published": false
+    },
+    {
+      "id": "ranking:wild-tsuwabuki-production",
+      "kind": "ranking",
+      "key": "wild-tsuwabuki-production",
+      "title": "天然のつわぶきの生産量",
+      "href": "/ranking/wild-tsuwabuki-production",
+      "published": false
+    },
+    {
+      "id": "ranking:wild-warabi-production",
+      "kind": "ranking",
+      "key": "wild-warabi-production",
+      "title": "天然のわらびの生産量",
+      "href": "/ranking/wild-warabi-production",
+      "published": false
+    },
+    {
+      "id": "ranking:wild-zenmai-production",
+      "kind": "ranking",
+      "key": "wild-zenmai-production",
+      "title": "天然の乾ぜんまいの生産量",
+      "href": "/ranking/wild-zenmai-production",
       "published": false
     },
     {
@@ -2992,6 +3240,22 @@
       "title": "女性用ブルージーンズの価格",
       "href": "/ranking/womens-blue-jeans-price",
       "published": true
+    },
+    {
+      "id": "ranking:womens-bra-top-former-spec-2-price",
+      "kind": "ranking",
+      "key": "womens-bra-top-former-spec-2-price",
+      "title": "ランジェリー（カップ付きインナー）の価格",
+      "href": "/ranking/womens-bra-top-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-bra-top-former-spec-price",
+      "kind": "ranking",
+      "key": "womens-bra-top-former-spec-price",
+      "title": "ランジェリー（カップ付きインナー）の価格",
+      "href": "/ranking/womens-bra-top-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:womens-bra-top-price",
@@ -3738,6 +4002,30 @@
       "published": false
     },
     {
+      "id": "ranking:wood-vinegar-liquid-entity-count",
+      "kind": "ranking",
+      "key": "wood-vinegar-liquid-entity-count",
+      "title": "木酢液の生産者の数",
+      "href": "/ranking/wood-vinegar-liquid-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-vinegar-liquid-producer-count",
+      "kind": "ranking",
+      "key": "wood-vinegar-liquid-producer-count",
+      "title": "木酢液を作る人の数",
+      "href": "/ranking/wood-vinegar-liquid-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-vinegar-liquid-production",
+      "kind": "ranking",
+      "key": "wood-vinegar-liquid-production",
+      "title": "木酢液の生産量",
+      "href": "/ranking/wood-vinegar-liquid-production",
+      "published": false
+    },
+    {
       "id": "ranking:wood-waste-boiler-count",
       "kind": "ranking",
       "key": "wood-waste-boiler-count",
@@ -4106,6 +4394,14 @@
       "published": false
     },
     {
+      "id": "ranking:work-daily-participation-rate",
+      "kind": "ranking",
+      "key": "work-daily-participation-rate",
+      "title": "1日のうちに仕事をする人の割合",
+      "href": "/ranking/work-daily-participation-rate",
+      "published": false
+    },
+    {
       "id": "ranking:work-environment-measurement-sales",
       "kind": "ranking",
       "key": "work-environment-measurement-sales",
@@ -4146,12 +4442,44 @@
       "published": true
     },
     {
+      "id": "ranking:work-seekers-female",
+      "kind": "ranking",
+      "key": "work-seekers-female",
+      "title": "女性の就業希望者数",
+      "href": "/ranking/work-seekers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:work-seekers-male",
+      "kind": "ranking",
+      "key": "work-seekers-male",
+      "title": "男性の就業希望者数",
+      "href": "/ranking/work-seekers-male",
+      "published": false
+    },
+    {
       "id": "ranking:work-suspension-seekers",
       "kind": "ranking",
       "key": "work-suspension-seekers",
       "title": "就業休止希望者数",
       "href": "/ranking/work-suspension-seekers",
       "published": true
+    },
+    {
+      "id": "ranking:work-suspension-seekers-female",
+      "kind": "ranking",
+      "key": "work-suspension-seekers-female",
+      "title": "女性の就業休止希望者数",
+      "href": "/ranking/work-suspension-seekers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:work-suspension-seekers-male",
+      "kind": "ranking",
+      "key": "work-suspension-seekers-male",
+      "title": "男性の就業休止希望者数",
+      "href": "/ranking/work-suspension-seekers-male",
+      "published": false
     },
     {
       "id": "ranking:work-suspension-wish-rate",
@@ -4704,6 +5032,22 @@
       "title": "他県に常住している就業者数",
       "href": "/ranking/workers-living-in-other-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:workers-living-in-other-prefecture-female",
+      "kind": "ranking",
+      "key": "workers-living-in-other-prefecture-female",
+      "title": "女性の他県に常住している就業者数",
+      "href": "/ranking/workers-living-in-other-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:workers-living-in-other-prefecture-male",
+      "kind": "ranking",
+      "key": "workers-living-in-other-prefecture-male",
+      "title": "男性の他県に常住している就業者数",
+      "href": "/ranking/workers-living-in-other-prefecture-male",
+      "published": false
     },
     {
       "id": "ranking:workers-per-establishment-accommodation-food",

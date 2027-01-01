@@ -5,6 +5,7 @@ export const smallUmeHarvestVolume: MetricConfig = {
   "key": "small-ume-harvest-volume",
   "title": "小梅の収穫量",
   "description": "小粒の梅(小梅)の1年間の収穫量。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -19,16 +20,13 @@ export const smallUmeHarvestVolume: MetricConfig = {
   "denominator": "none",
   "surveyId": "special-fruit-production-survey",
   "seriesEnd": {
-    "lastYear": 2006,
-    "reason": "e-Stat のデータベースの2007年より後の年は、値が0でない県が25に満たず、都道府県の順位にできない"
+    "lastYear": 2015,
+    "reason": "e-Stat のデータベースの2015年より後は、値のある県が5県に満たない"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2006
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -20,9 +20,7 @@ export const prefabOwnerOccupiedHousingStarts: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "housing-starts-statistics",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2011,
     "to": 2024

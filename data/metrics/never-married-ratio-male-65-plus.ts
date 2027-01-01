@@ -115,13 +115,75 @@ export const neverMarriedRatioMale65Plus: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003038593"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033946",
+        "cdCat01": "00700",
+        "cdCat03": "001",
+        "cdCat04": "565",
+        "cdCat05": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033946"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032970",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "cdCat04": "104",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032970"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2000,
+      2005,
       2010,
       2015,
       2020,

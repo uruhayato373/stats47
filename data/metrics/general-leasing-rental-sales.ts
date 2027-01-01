@@ -72,6 +72,23 @@ export const generalLeasingRentalSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003132371"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105515",
+        "cdCat01": "0009030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105515"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -83,6 +100,7 @@ export const generalLeasingRentalSales: MetricConfig = {
   ],
   "years": {
     "years": [
+      2013,
       2014,
       2015,
       2017,

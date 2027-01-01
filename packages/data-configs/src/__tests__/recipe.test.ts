@@ -806,6 +806,12 @@ describe('parseRecipe — 壊れた ops を部分採用しない', () => {
     });
   });
 
+  it('areaAxis の yearOffset は前回の年の値を選ぶので、宣言したらレシピに載せる', () => {
+    const base = { axis: 'cat01', scheme: 'name' };
+    expect(parseOpsOf({ areaAxis: { ...base, yearOffset: -5 } })?.areaAxis).toEqual({ ...base, yearOffset: -5 });
+    expect(parseOpsOf({ areaAxis: { ...base, yearOffset: 0 } })?.areaAxis).toEqual(base);
+  });
+
   it('areaAxis の compound-name は区切り・役割・分類コードが揃ったときだけ載せる', () => {
     const ok = { axis: 'cat01', scheme: 'compound-name', separator: '_', fields: ['time', 'area', 'areaName', 'class'], classCode: 'E' };
     expect(parseOpsOf({ areaAxis: ok })?.areaAxis).toEqual(ok);
@@ -920,6 +926,26 @@ describe('buildRecipe / parseRecipe — supplementalSources (年の補完)', () 
     expect(parsed?.ops?.supplements).toEqual([
       { years: [2025], estatParams: { statsDataId: '0004065933' } },
     ]);
+  });
+
+  it('補完の表の複数 tab の合成もレシピに載せて読み戻せ、係数を変えると configHash が動く', () => {
+    const of = (factor: number) =>
+      metric(
+        { kind: 'estat', statsDataId: '0003426933' },
+        {
+          supplementalSources: [
+            {
+              years: [2019],
+              source: { kind: 'estat', statsDataId: '0003084609', tabCombination: [{ cdTab: '44', factor: 1 }, { cdTab: '40', factor }] },
+              reason: '年収 = 月額 × 12 + 賞与',
+            },
+          ],
+        }
+      );
+    const recipe = buildRecipe(of(12));
+    expect(recipe.ops?.supplements?.[0].tabCombination).toEqual([{ cdTab: '40', factor: 12 }, { cdTab: '44', factor: 1 }]);
+    expect(parseRecipe(JSON.parse(JSON.stringify(recipe)))?.ops?.supplements).toEqual(recipe.ops?.supplements);
+    expect(recipe.configHash).not.toBe(buildRecipe(of(1)).configHash);
   });
 
   it('都道府県を分類軸に持つ補完表は写像と対象範囲もレシピに載せ、宣言を変えると configHash が動く', () => {

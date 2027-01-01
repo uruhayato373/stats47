@@ -14,6 +14,86 @@ export const medicalDeviceProductionValue: MetricConfig = {
     "displayName": "薬事工業生産動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003139109"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139121",
+        "cdTab": "190",
+        "displayName": "薬事工業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139121",
+        "cdTab": "190",
+        "displayName": "薬事工業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139121",
+        "cdTab": "190",
+        "displayName": "薬事工業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139121",
+        "cdTab": "190",
+        "displayName": "薬事工業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139121",
+        "cdTab": "190",
+        "displayName": "薬事工業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003139121",
+        "cdTab": "190",
+        "displayName": "薬事工業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003139121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "pharmaceutical-production-statistics",
   "seriesEnd": {
@@ -24,7 +104,7 @@ export const medicalDeviceProductionValue: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2005,
+    "from": 1999,
     "to": 2015
   },
   "yearFormat": "calendar",

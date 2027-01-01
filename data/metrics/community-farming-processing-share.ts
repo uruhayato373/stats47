@@ -96,18 +96,285 @@ export const communityFarmingProcessingShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003217817"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001922888",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "008"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "community-farming-activity-2021",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001922888"
+      },
+      "reason": "2021年の県の値は、市町村別統計の県の計の行にある。県の表が無い8県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015141",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1008"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-activity-2022",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015141"
+      },
+      "reason": "2022年の県の値は、市町村別統計の県の計の行にある。県の表が無い5県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119147",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1008"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-activity-2023",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119147"
+      },
+      "reason": "2023年の県の値は、市町村別統計の県の計の行にある。県の表が無い8県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004046814",
+        "cdCat02": "1001",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "1008"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-prefecture-2024-activity",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004046814"
+      },
+      "reason": "2024年の県の値は、県ごとに分かれた表か全国の表にある",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366037",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366037",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366037",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366037",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366037",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366037",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003369974",
+        "cdTab": "0100",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003369974"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003369974",
+        "cdTab": "0100",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "150"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003369974"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2016,
-      2017,
-      2019,
-      2020
-    ]
+    "from": 2009,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

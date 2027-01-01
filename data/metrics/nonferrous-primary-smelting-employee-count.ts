@@ -5,7 +5,7 @@ export const nonferrousPrimarySmeltingEmployeeCount: MetricConfig = {
   "key": "nonferrous-primary-smelting-employee-count",
   "title": "鉱石などからつくる非鉄金属の製錬業の従業者数",
   "description": "産業小分類「非鉄金属第１次製錬・精製業」の民営事業所で働く人の数。",
-  "note": "雇用者のいない個人経営の事業所は含まないため、一人や家族だけで営む事業所は数に入らない。働いている場所の都道府県で数える。",
+  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。働いている場所の都道府県で数える。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
   "unit": "人",
   "category": "miningindustry",
   "source": {
@@ -15,14 +15,113 @@ export const nonferrousPrimarySmeltingEmployeeCount: MetricConfig = {
     "displayName": "経済センサス-基礎調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004040102"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353919",
+        "cdTab": "189",
+        "cdCat01": "185",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353919"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090063",
+        "cdTab": "005",
+        "cdCat02": "7320",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090063"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdTab": "189",
+        "cdCat01": "1830",
+        "cdCat02": "001",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218645",
+        "cdTab": "833",
+        "cdCat03": "06250",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218645"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004005689",
+        "cdTab": "113-2021",
+        "cdCat01": "231",
+        "cdCat02": "1",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "010",
+        "cdCat02": "185",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2006,
+      2009,
+      2012,
+      2014,
+      2016,
+      2021,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

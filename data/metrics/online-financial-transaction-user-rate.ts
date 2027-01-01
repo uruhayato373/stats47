@@ -20,6 +20,27 @@ export const onlineFinancialTransactionUserRate: MetricConfig = {
     "displayName": "通信利用動向調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003162600"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003163235",
+        "cdCat01": "460",
+        "cdCat09": "100",
+        "cdTab": "00100",
+        "areaAxis": {
+          "axis": "cat04",
+          "scheme": "name"
+        },
+        "displayName": "通信利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003163235"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "communications-usage-trend-survey",
   "seriesEnd": {
@@ -30,7 +51,7 @@ export const onlineFinancialTransactionUserRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2011,
+    "from": 2010,
     "to": 2016
   },
   "yearFormat": "calendar",

@@ -23,8 +23,8 @@ export const industrialLandPrice: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2005,
-    "to": 2005,
+    "from": 1976,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "calculation": {

@@ -168,17 +168,21 @@ async function readPublishedCoverage(
   }
 }
 
+function prefectureEstatSupplements(config: MetricConfig) {
+  return (config.supplementalSources ?? []).filter((s) => s.source.kind === "estat" && (s.entities ?? ["prefecture"]).includes("prefecture"));
+}
+
 /**
  * 出どころが e-Stat の外 (`external`) で、過去の年だけを e-Stat の古い表から足す指標か。
  * 主出典の年は外の取り込みが作った公開中の値をそのまま残し、`supplementalSources` の年だけを取りに行く。
  */
 export function addsEstatYearsToExternal(config: MetricConfig): boolean {
-  return config.source.kind === "external" && (config.supplementalSources ?? []).some((s) => s.source.kind === "estat");
+  return config.source.kind === "external" && prefectureEstatSupplements(config).length > 0;
 }
 
 /** 上の指標の主出典の年を公開中の値から読む。1 行も無ければ、過去の年だけで上書きしないよう止める */
 async function fetchPublishedPrimary(config: MetricConfig): Promise<EstatFetchResult> {
-  const supplied = new Set((config.supplementalSources ?? []).flatMap((s) => [...s.years]));
+  const supplied = new Set(prefectureEstatSupplements(config).flatMap((s) => [...s.years]));
   if (config.years === "all") throw new Error(`${config.key}: 外の出典に年を足す指標は years を明示する`);
   const all = "years" in config.years
     ? config.years.years
@@ -201,7 +205,7 @@ export async function processOne(
   if (config.source.kind === "calculated") {
     return { key: config.key, ok: false, status: "skip", message: "calculated metric skipped (deps required)" };
   }
-  const extendsExternal = !independentCity && addsEstatYearsToExternal(config);
+  const extendsExternal = addsEstatYearsToExternal(config);
   if (!independentCity && !extendsExternal && (config.source.kind === "external" || config.source.kind === "mlit")) {
     const relabeled = dryRun ? 0 : await relabelPublishedYearNames(config);
     return { key: config.key, ok: false, status: "skip", relabeled, message: `${config.source.kind} source skipped (fetcher not implemented yet)${relabeled ? ` yearName=${relabeled}` : ""}` };
@@ -218,8 +222,8 @@ export async function processOne(
   } else {
     src = config.citySource!;
   }
-  const wantPref = !independentCity && config.entities.includes("prefecture");
-  const wantCity = !extendsExternal && config.entities.includes("city");
+  const wantPref = (!independentCity || extendsExternal) && config.entities.includes("prefecture");
+  const wantCity = (!extendsExternal || independentCity) && config.entities.includes("city");
   if (!wantPref && !wantCity) {
     return { key: config.key, ok: false, status: "skip", message: "no prefecture/city entity skipped (port/migration not in scope)" };
   }
@@ -365,7 +369,9 @@ export async function processOne(
       const sample = sampleSpec && counts ? { counts, spec: sampleSpec } : undefined;
       const payload = shapeForPrefecture(config, values, sample, sourceEvidence([...fetched.sources, ...(counts?.sources ?? [])]));
       if (sample) notes.push(`reference=${payload.rows.filter((r) => r.reference).length}`);
-      const notEmpty = await gateEmpty("prefecture", values.length, payload.rows.length);
+      // 行があっても値がすべて欠測なら 0 件と同じ。送信の段 (data-refresh の検査) で束ごと止まる前に、ここで指標名を出す
+      const filled = payload.rows.filter((r) => Number.isFinite(r.value)).length;
+      const notEmpty = await gateEmpty("prefecture", values.length, filled);
       // 0 件なら形状は見ない (expected-empty の担当。二重に鳴らさない)
       const shapeOk = notEmpty
         ? await gateShape("prefecture", payload, fetched.raw)

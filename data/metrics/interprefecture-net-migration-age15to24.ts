@@ -22,8 +22,8 @@ export const interprefectureNetMigrationAge15to24: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2020,
-    to: 2025,
+    "from": 2014,
+    "to": 2025
   },
   source: {
     kind: 'estat',
@@ -49,4 +49,138 @@ export const interprefectureNetMigrationAge15to24: MetricConfig = {
     displayName: '総務省「住民基本台帳人口移動報告」2025年 年報第9表',
     url: 'https://www.e-stat.go.jp/dbview?sid=0003419944',
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420482",
+        "cdTab": "04",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "204",
+            "205"
+          ]
+        },
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420482",
+        "cdTab": "04",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "204",
+            "205"
+          ]
+        },
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420482",
+        "cdTab": "04",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "204",
+            "205"
+          ]
+        },
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420482",
+        "cdTab": "04",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "204",
+            "205"
+          ]
+        },
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420482",
+        "cdTab": "04",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "204",
+            "205"
+          ]
+        },
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420482",
+        "cdTab": "04",
+        "cdCat02": "0",
+        "cdCat03": "60000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "204",
+            "205"
+          ]
+        },
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
 };

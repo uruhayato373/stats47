@@ -10,11 +10,11 @@ export const hospitalLongTermInpatientResidents: MetricConfig = {
   "category": "socialsecurity",
   "source": {
     "kind": "estat",
-    "statsDataId": "0004066056",
+    "statsDataId": "0004066071",
     "cdCat02": "22",
     "cdCat01": "0",
     "displayName": "国勢調査",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0004066056"
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004066071"
   },
   "denominator": "none",
   "surveyId": "census",
@@ -147,13 +147,29 @@ export const hospitalLongTermInpatientResidents: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000030343"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030018",
+        "cdCat01": "00700",
+        "cdCat02": "004",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030018"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1980,
       1985,
       1990,
       1995,

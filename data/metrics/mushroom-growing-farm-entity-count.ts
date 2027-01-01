@@ -20,6 +20,14 @@ export const mushroomGrowingFarmEntityCount: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001930859"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072862",
+    "cdCat02": "1011",
+    "areaTables": "agri-census-2020-22",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072862"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -38,7 +46,8 @@ export const mushroomGrowingFarmEntityCount: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

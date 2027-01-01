@@ -21,21 +21,24 @@ export const drugstoreSales: MetricConfig = {
   "supplementalSources": [
     {
       "years": [
-        2014
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003343986",
-        "cdCat01": "100",
-        "timeScope": "annual",
+        "statsDataId": "0003395279",
+        "cdTab": "100",
         "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003343986"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003395279"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },
     {
       "years": [
-        2019,
         2020
       ],
       "source": {
@@ -47,38 +50,6 @@ export const drugstoreSales: MetricConfig = {
         "timeScope": "annual",
         "displayName": "商業動態統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004013862"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
-    {
-      "years": [
-        2018
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0004010388",
-        "cdCat01": "0101300",
-        "cdCat02": "01040110",
-        "cdCat03": "01030100",
-        "timeScope": "annual",
-        "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004010388"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
-    {
-      "years": [
-        2017
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0004009969",
-        "cdCat01": "0101300",
-        "cdCat02": "01040110",
-        "cdCat03": "01030100",
-        "timeScope": "annual",
-        "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004009969"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },
@@ -103,17 +74,8 @@ export const drugstoreSales: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "years": [
-      2014,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024
-    ]
+    "from": 2014,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

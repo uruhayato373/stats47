@@ -32,6 +32,14 @@
         {
           "question": "高校卒業者の就職率が高い都道府県は？",
           "rankingKey": "high-school-graduate-job-placement-rate"
+        },
+        {
+          "question": "高校生の12月末の就職内定率が高い都道府県は？",
+          "rankingKey": "high-school-job-offer-rate-december"
+        },
+        {
+          "question": "卒業後に就職を希望する高校生の割合が高い都道府県は？",
+          "rankingKey": "high-school-job-seeker-rate"
         }
       ],
       "caveats": [
@@ -170,6 +178,14 @@
         {
           "question": "日本人旅行者が1人1回当たりに使う金額が大きい都道府県は？",
           "rankingKey": "domestic-travel-spending-per-visitor-by-destination"
+        },
+        {
+          "question": "日帰り旅行で訪れた人が多い都道府県は？",
+          "rankingKey": "day-trip-domestic-traveler-count-by-destination"
+        },
+        {
+          "question": "国内の宿泊旅行で訪れる人が多い都道府県は？",
+          "rankingKey": "overnight-domestic-traveler-count-by-destination"
         }
       ],
       "caveats": [
@@ -2527,6 +2543,18 @@
         {
           "question": "公共工事の請負契約件数が多い施工先の都道府県は？",
           "rankingKey": "public-construction-contract-count"
+        },
+        {
+          "question": "建築工事業の建設業者が多い都道府県は？",
+          "rankingKey": "building-works-contractor-count"
+        },
+        {
+          "question": "建設業者の受注高が大きい都道府県は？",
+          "rankingKey": "construction-orders-received-amount"
+        },
+        {
+          "question": "県内で施工された工事の完成工事高が大きいのはどこ？",
+          "rankingKey": "in-prefecture-prime-completed-construction"
         }
       ],
       "caveats": [
@@ -3016,6 +3044,18 @@
         {
           "question": "日本語指導が必要な児童生徒が多い都道府県は？",
           "rankingKey": "students-requiring-japanese-instruction"
+        },
+        {
+          "question": "日本語指導が必要な小学生が多い都道府県は？",
+          "rankingKey": "japanese-instruction-students-elementary"
+        },
+        {
+          "question": "ポルトガル語を母語とし、日本語指導が必要な児童生徒が多い都道府県は？",
+          "rankingKey": "japanese-instruction-students-portuguese-speaking"
+        },
+        {
+          "question": "日本語の指導が必要な外国籍の児童生徒が多いのはどこ？",
+          "rankingKey": "japanese-instruction-students-foreign-national"
         }
       ],
       "caveats": [
@@ -4098,6 +4138,18 @@
         {
           "question": "入職者数が多い都道府県は？",
           "rankingKey": "new-hire-count"
+        },
+        {
+          "question": "1年間に離職した人が多い都道府県は？",
+          "rankingKey": "job-separation-count"
+        },
+        {
+          "question": "就職・転職した人のうち大企業に入った人の割合が高い都道府県は？",
+          "rankingKey": "large-company-share-of-new-hires"
+        },
+        {
+          "question": "就職・転職した人のうち県外から来た人の割合が高いのはどこ？",
+          "rankingKey": "new-hire-share-from-other-prefecture"
         }
       ],
       "caveats": [
@@ -4211,10 +4263,22 @@
         {
           "question": "食中毒の患者数が多い都道府県は？",
           "rankingKey": "food-poisoning-patients-annual"
+        },
+        {
+          "question": "食中毒の発生件数が多い都道府県は？",
+          "rankingKey": "food-poisoning-incident-count"
+        },
+        {
+          "question": "ノロウイルスによる食中毒の患者数が多い都道府県は？",
+          "rankingKey": "food-poisoning-norovirus-patient-count"
+        },
+        {
+          "question": "アニサキスによる食中毒が多いのはどこ？",
+          "rankingKey": "food-poisoning-anisakis-incident-count"
         }
       ],
       "caveats": [
-        "患者数であり、事件の件数ではありません。",
+        "患者数と事件の件数は別の指標です。どちらを見ているかを確かめて比べてください。",
         "1件の大きな事件で患者数が大きく増えることがあるため、複数の年を見て比べてください。"
       ]
     },
@@ -4657,6 +4721,22 @@
         {
           "question": "生乳の生産量が多い都道府県は？",
           "rankingKey": "raw-milk-production"
+        },
+        {
+          "question": "牛乳をびん入りで作る割合が高い都道府県は？",
+          "rankingKey": "bottled-milk-share"
+        },
+        {
+          "question": "牛乳・乳製品の工場が多い都道府県は？",
+          "rankingKey": "dairy-plant-count"
+        },
+        {
+          "question": "牛乳の生産量が多い都道府県は？",
+          "rankingKey": "market-milk-production"
+        },
+        {
+          "question": "ヨーグルトなどのはっ酵乳の生産量が多いのはどこ？",
+          "rankingKey": "fermented-milk-production"
         }
       ],
       "caveats": [
@@ -5346,6 +5426,10 @@
         {
           "question": "解体されたシカが多いのはどこ？",
           "rankingKey": "deer-processed-count"
+        },
+        {
+          "question": "食肉処理施設に運び込まれるシカの量が多い都道府県は？",
+          "rankingKey": "deer-carcass-intake-weight"
         }
       ],
       "caveats": [
@@ -5394,6 +5478,14 @@
         {
           "question": "燃料用の木材チップの使用量が多い都道府県は？",
           "rankingKey": "woody-biomass-chip-use"
+        },
+        {
+          "question": "建設廃材から作った燃料チップが多い都道府県は？",
+          "rankingKey": "construction-waste-fuel-chip-use"
+        },
+        {
+          "question": "国産の木質ペレットを燃料に多く使う都道府県は？",
+          "rankingKey": "domestic-wood-pellet-energy-use"
         }
       ],
       "caveats": [

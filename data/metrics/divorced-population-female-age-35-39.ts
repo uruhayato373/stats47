@@ -15,8 +15,62 @@ export const divorcedPopulationFemaleAge3539: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003445236",
+    "cdCat01": "0",
+    "cdCat02": "2",
+    "cdCat03": "4",
+    "cdCat04": "05",
+    "cdTab": "2020_01",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003445236"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003174980",
+        "cdCat01": "0000",
+        "cdCat02": "1250",
+        "cdCat03": "0020",
+        "cdCat04": "0050",
+        "cdTab": "320",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003174980"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003052123",
+        "cdCat01": "002",
+        "cdCat02": "207",
+        "cdCat03": "005",
+        "cdCat04": "000",
+        "cdTab": "320",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003052123"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",

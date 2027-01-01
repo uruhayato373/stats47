@@ -60,6 +60,34 @@ export const preschoolChildDualEarnerRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003222878"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086547",
+        "cdTab": "006",
+        "cdCat02": "000",
+        "cdCat03": "004",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086547"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -67,6 +95,7 @@ export const preschoolChildDualEarnerRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2012,
       2017,
       2022
     ]

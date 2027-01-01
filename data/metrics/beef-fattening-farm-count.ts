@@ -55,13 +55,30 @@ export const beefFatteningFarmCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002115655"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017724",
+        "cdCat02": "1079",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
+    "from": 2022,
     "to": 2025
   },
   "yearFormat": "calendar",

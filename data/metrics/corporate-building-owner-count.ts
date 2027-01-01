@@ -32,6 +32,40 @@ export const corporateBuildingOwnerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003189523"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013526",
+        "cdCat01": "002",
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013526"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013767",
+        "cdCat01": "002",
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013767"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -43,6 +77,8 @@ export const corporateBuildingOwnerCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1998,
+      2003,
       2008,
       2013
     ]

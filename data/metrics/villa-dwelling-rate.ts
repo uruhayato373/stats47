@@ -88,6 +88,94 @@ export const villaDwellingRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003009571"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081625",
+        "cdCat01": "00700",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "009"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081625"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080595",
+        "cdCat01": "00700",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "009"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080595"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083298",
+        "cdCat01": "00700",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "008"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083298"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080243",
+        "cdCat01": "00700",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "009"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080243"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -95,6 +183,10 @@ export const villaDwellingRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      1988,
+      1993,
+      1998,
+      2003,
       2008,
       2013,
       2018,

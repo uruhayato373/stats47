@@ -19,10 +19,29 @@ export const mixedUseDwellingHousingStarts: MetricConfig = {
     "displayName": "建築着工統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003114521"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003114542",
+    "cdTab": "19",
+    "cdCat01": "11",
+    "cdCat02": "13",
+    "cdCat03": "11",
+    "cdCat04": "11",
+    "displayName": "建築着工統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003114542"
+  },
+  "cityYearExclusions": [
+    {
+      "years": [2019],
+      "kind": "value-error",
+      "reason": "市区町村の表 0003114542 は2019年だけ25県の行がずれていて、県の表 0003114521 の値と合わない"
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-starts-statistics",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2011,

@@ -5,12 +5,13 @@ export const umeNankoBearingTreeArea: MetricConfig = {
   "key": "ume-nanko-bearing-tree-area",
   "title": "南高梅の結果樹面積",
   "description": "作物統計調査の果樹の調査で、実をならせる樹齢に達した南高梅の樹が植わっている面積(結果樹面積)。",
-  "note": "苗木など、まだ実をならせない若い樹の面積は含まない。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "苗木など、まだ実をならせない若い樹の面積は含まない。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "ha",
   "category": "agriculture",
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "0830",
     "displayName": "作物統計調査",
@@ -25,10 +26,7 @@ export const umeNankoBearingTreeArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

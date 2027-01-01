@@ -68,6 +68,25 @@ export const fisheryLonglineEntityCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003123528"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003260176",
+        "cdTab": "150",
+        "cdCat01": "34",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003260176"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -75,6 +94,7 @@ export const fisheryLonglineEntityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
       2008,
       2013,
       2018,

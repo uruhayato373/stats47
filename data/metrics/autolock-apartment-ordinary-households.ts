@@ -14,6 +14,26 @@ export const autolockApartmentOrdinaryHouseholds: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009846",
+        "cdTab": "23",
+        "cdCat01": "00",
+        "cdCat02": "00",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009846"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   // 市区町村の値は、都道府県版を足す前 (2026-12-18) と同じ表・項目から取る (取り込みの値を変えないため明示する)
   "citySource": {
     "kind": "estat",
@@ -27,8 +47,11 @@ export const autolockApartmentOrdinaryHouseholds: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2013,
-    "to": 2018,
+    "years": [
+      2008,
+      2013,
+      2018
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

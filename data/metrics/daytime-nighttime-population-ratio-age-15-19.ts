@@ -18,6 +18,32 @@ export const daytimeNighttimePopulationRatioAge1519: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003142293"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003063756",
+        "cdTab": "020",
+        "cdCat01": "000",
+        "cdCat02": "203",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "023"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003063756"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "census",
   "seriesEnd": {
@@ -28,8 +54,10 @@ export const daytimeNighttimePopulationRatioAge1519: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2015,
-    "to": 2015
+    "years": [
+      2010,
+      2015
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

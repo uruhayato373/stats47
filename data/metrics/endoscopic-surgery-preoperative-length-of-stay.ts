@@ -21,6 +21,46 @@ export const endoscopicSurgeryPreoperativeLengthOfStay: MetricConfig = {
     "displayName": "患者調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003128680"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027946",
+        "cdTab": "13",
+        "cdCat03": "8",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027946"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003070669",
+        "cdTab": "13",
+        "cdCat03": "8",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003070669"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "patient-survey",
   "seriesEnd": {
@@ -31,8 +71,11 @@ export const endoscopicSurgeryPreoperativeLengthOfStay: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2008,
+      2011,
+      2014
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

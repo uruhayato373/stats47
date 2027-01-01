@@ -19,8 +19,8 @@ export const kidneyFailureDeathRate: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 2015,
-    "to": 2024,
+    "from": 2014,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

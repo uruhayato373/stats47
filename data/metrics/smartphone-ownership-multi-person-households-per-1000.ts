@@ -15,8 +15,18 @@ export const smartphoneOwnershipMultiPersonHouseholdsPer1000: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003108769",
+    "cdCat01": "00780",
+    "cdCat03": "07001",
+    "cdTab": "001",
+    "displayName": "全国家計構造調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003108769"
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "from": 2014,

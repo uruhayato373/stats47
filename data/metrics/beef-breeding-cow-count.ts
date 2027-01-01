@@ -153,6 +153,54 @@ export const beefBreedingCowCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001873218"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1987,
+        1988,
+        1989,
+        1991,
+        1992,
+        1993,
+        1994,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001884152",
+        "cdCat02": "021",
+        "areaTables": "beef-cattle",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001884152"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017724",
+        "cdCat02": "1005",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -160,6 +208,20 @@ export const beefBreedingCowCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1987,
+      1988,
+      1989,
+      1991,
+      1992,
+      1993,
+      1994,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
       2003,
       2004,
       2005,
@@ -176,8 +238,10 @@ export const beefBreedingCowCount: MetricConfig = {
       2016,
       2017,
       2018,
+      2019,
       2020,
       2021,
+      2022,
       2023,
       2024,
       2025

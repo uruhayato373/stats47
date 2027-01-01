@@ -15,18 +15,33 @@ export const communityGasSupplyGroupCount: MetricConfig = {
     "displayName": "ガス事業生産動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003225543"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003225540",
+        "cdCat01": "10",
+        "displayName": "ガス事業生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003225540"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "gas-business-production-survey",
   "seriesEnd": {
-    "lastYear": 2017,
-    "reason": "e-Stat のデータベースに、ガス事業生産動態統計調査の簡易ガスの2017年より後の県別の表が無い"
+    "lastYear": 2018,
+    "reason": "e-Stat のデータベースに、ガス事業生産動態統計調査の簡易ガスの2018年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
     "from": 2005,
-    "to": 2017
+    "to": 2018
   },
   "yearFormat": "calendar",
   "visualization": {

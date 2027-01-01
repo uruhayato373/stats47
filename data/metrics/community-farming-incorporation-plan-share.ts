@@ -145,10 +145,7 @@ export const communityFarmingIncorporationPlanShare: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2009,
-        2008
-      ],
+      "years": [2007, 2008, 2009],
       "source": {
         "kind": "estat",
         "statsDataId": "0003369954",
@@ -164,6 +161,8 @@ export const communityFarmingIncorporationPlanShare: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369954"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     }
   ],
@@ -171,7 +170,7 @@ export const communityFarmingIncorporationPlanShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2008,
+    "from": 2007,
     "to": 2020
   },
   "yearFormat": "calendar",

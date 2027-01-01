@@ -18,10 +18,21 @@ export const woodenHousingStarts: MetricConfig = {
     "displayName": "建築着工統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003119735"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003114504",
+    "cdCat01": "11",
+    "cdCat02": "12",
+    "cdCat03": "11",
+    "cdTab": "19",
+    "displayName": "建築着工統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003114504"
+  },
   "denominator": "none",
   "surveyId": "housing-starts-statistics",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 1988,

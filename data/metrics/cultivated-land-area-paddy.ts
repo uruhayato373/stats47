@@ -91,6 +91,57 @@ export const cultivatedLandAreaPaddy: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002112120"
       },
       "reason": "市町村別の値は1年ごとに別の表で公表される。2023年産の田の耕地面積。"
+    },
+    {
+      "years": [
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001883342",
+        "cdCat02": "004",
+        "areaTables": "farmland-levee-area",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001883342"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290724",
+        "cdCat01": "110",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290724"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "yearFormat": "calendar",

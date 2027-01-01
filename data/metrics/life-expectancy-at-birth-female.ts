@@ -26,8 +26,26 @@ export const lifeExpectancyAtBirthFemale: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2010,
-    "to": 2020,
+    "years": [
+      1975,
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
+      2005,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

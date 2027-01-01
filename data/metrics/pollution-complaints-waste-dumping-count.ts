@@ -15,6 +15,47 @@ export const pollutionComplaintsWasteDumpingCount: MetricConfig = {
     "displayName": "公害苦情調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003293285"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003292968",
+        "cdCat01": "420",
+        "displayName": "公害苦情調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003292968"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003292968",
+        "cdCat01": "420",
+        "displayName": "公害苦情調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003292968"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003292968",
+        "cdCat01": "420",
+        "displayName": "公害苦情調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003292968"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "pollution-complaint-survey",
   "seriesEnd": {
@@ -25,7 +66,7 @@ export const pollutionComplaintsWasteDumpingCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
+    "from": 2001,
     "to": 2016
   },
   "yearFormat": "fiscal",

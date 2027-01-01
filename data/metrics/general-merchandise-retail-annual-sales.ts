@@ -16,6 +16,23 @@ export const generalMerchandiseRetailAnnualSales: MetricConfig = {
     "displayName": "商業統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003149486"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014349",
+        "cdCat01": "020010000",
+        "cdCat02": "030000000",
+        "cdCat03": "55",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014349"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "commercial-statistics",
   "seriesEnd": {
@@ -26,8 +43,10 @@ export const generalMerchandiseRetailAnnualSales: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2007,
+      2014
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

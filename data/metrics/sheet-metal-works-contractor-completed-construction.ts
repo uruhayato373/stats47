@@ -5,7 +5,7 @@ export const sheetMetalWorksContractorCompletedConstruction: MetricConfig = {
   "key": "sheet-metal-works-contractor-completed-construction",
   "title": "板金工事業の完成工事高",
   "description": "業種が板金工事業の建設業者が、その年度に完成させた工事の金額。元請と下請を合わせる。",
-  "note": "建設業の許可を受けた業者が対象で、工事の場所ではなく業者の所在地の都道府県で数える。遡って集計し直した表の値で、2019年度以前の表とは水準が大きく違うためつなげていない。",
+  "note": "建設業の許可を受けた業者が対象で、工事の場所ではなく業者の所在地の都道府県で数える。2020年度以降は遡って集計し直した表の値で、2019年度以前とは水準が大きく違うため、年をまたいだ増減は比べられない。",
   "unit": "百万円",
   "category": "construction",
   "source": {
@@ -19,13 +19,56 @@ export const sheetMetalWorksContractorCompletedConstruction: MetricConfig = {
     "displayName": "建設工事受注動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004017127"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126328",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdCat05": "300",
+        "cdTab": "380",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126328"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126328",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "100",
+        "cdCat05": "300",
+        "cdTab": "380",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126328"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "construction-orders-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2011,
     "to": 2024
   },
   "yearFormat": "fiscal",

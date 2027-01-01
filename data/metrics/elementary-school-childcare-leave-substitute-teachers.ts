@@ -137,6 +137,83 @@ export const elementarySchoolChildcareLeaveSubstituteTeachers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003018025"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065502",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "260",
+            "320"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065502"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061533",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "270",
+            "320"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061533"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061548",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "270",
+            "320"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061548"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003010814",
+        "cdCat01": "0000000170",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003010814"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -147,15 +224,8 @@ export const elementarySchoolChildcareLeaveSubstituteTeachers: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017
-    ]
+    "from": 2006,
+    "to": 2017
   },
   "yearFormat": "fiscal",
   "visualization": {

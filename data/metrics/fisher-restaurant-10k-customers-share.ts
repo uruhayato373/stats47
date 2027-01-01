@@ -129,15 +129,7 @@ export const fisherRestaurant10kCustomersShare: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2018,
-      2019,
-      2021,
-      2022,
-      2023
-    ]
-  },
+  "years": {"years": [2018, 2019, 2021, 2022, 2023]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

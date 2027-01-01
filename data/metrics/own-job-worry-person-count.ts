@@ -5,7 +5,7 @@ export const ownJobWorryPersonCount: MetricConfig = {
   "key": "own-job-worry-person-count",
   "title": "自分の仕事の悩みやストレスがある人の数",
   "description": "12歳以上で、自分の仕事を悩みやストレスの原因にあげた人の推計数。",
-  "note": "2022年の大規模調査の値。入院している人は含まない。抽出調査で、人数は千人単位の推計値。原因は複数回答。",
+  "note": "3年に1度の大規模調査の値。入院している人は含まない。抽出調査で、人数は千人単位の推計値。原因は複数回答。",
   "unit": "千人",
   "category": "socialsecurity",
   "source": {
@@ -72,6 +72,44 @@ export const ownJobWorryPersonCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003169430"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003045673",
+        "cdCat02": "19",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003045673"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004052097",
+        "cdCat02": "19",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004052097"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -79,6 +117,8 @@ export const ownJobWorryPersonCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
+      2010,
       2013,
       2016,
       2019,

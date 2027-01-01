@@ -16,6 +16,23 @@ export const internetConnectedTvHouseholdRate: MetricConfig = {
     "displayName": "通信利用動向調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003161381"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003161421",
+        "cdCat01": "110",
+        "cdCat09": "120",
+        "cdTab": "00100",
+        "displayName": "通信利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003161421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "communications-usage-trend-survey",
   "seriesEnd": {
@@ -26,7 +43,7 @@ export const internetConnectedTvHouseholdRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
+    "from": 2012,
     "to": 2015
   },
   "yearFormat": "calendar",

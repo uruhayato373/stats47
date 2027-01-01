@@ -36,22 +36,95 @@ export const coastalFisheryCooperativeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003371212"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404537",
+        "cdCat01": "100",
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404537"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001996492",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001996492"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002122435",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002122435"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002123732",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002123732"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004044100",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "都道府県知事認可漁業協同組合の職員に関する一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004044100"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに沿海地区の出資漁協の2019年度より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2015,
-      2016,
-      2017,
-      2019
-    ]
+    "from": 2015,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

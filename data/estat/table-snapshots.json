@@ -1077,7 +1077,9 @@
       "gzipBytes": 614119,
       "uncompressedBytes": 12442363,
       "catalogReportedRows": 131520,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-25 に更新された。この写しは 2025-11-25 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 2,
       "partitionAxes": [
         "tab",
@@ -1086,7 +1088,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003385946/manifest.json",
       "manifestSha256": "f4795b749bf8b434e105d71c52406abcf16cb95cff9d24972a6f2a2c73d9a88c",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1190,13 +1192,15 @@
       "gzipBytes": 29441,
       "uncompressedBytes": 640840,
       "catalogReportedRows": 5600,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-30 に更新された。この写しは 2026-04-15 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003411610/manifest.json",
       "manifestSha256": "6f6f21dfd16ce9465e5f57e1d7ab92d90ea50f7098301ba459da082f680700f0",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1212,13 +1216,15 @@
       "gzipBytes": 134716,
       "uncompressedBytes": 2587262,
       "catalogReportedRows": 23100,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-30 に更新された。この写しは 2026-04-15 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003411631/manifest.json",
       "manifestSha256": "69dc939956d9c26d67a2597d065b4c5165e717b57cebba06af1df29fad58de3e",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1234,7 +1240,9 @@
       "gzipBytes": 891316,
       "uncompressedBytes": 11287655,
       "catalogReportedRows": 94392,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-30 に更新された。この写しは 2026-04-15 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 2,
       "partitionAxes": [
         "tab",
@@ -1243,7 +1251,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003411663/manifest.json",
       "manifestSha256": "e74f7a4a07531f5811610c818b9531d817ae5a1802b0097a018657410688f20b",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1259,13 +1267,15 @@
       "gzipBytes": 85925,
       "uncompressedBytes": 2063252,
       "catalogReportedRows": 18630,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-30 に更新された。この写しは 2026-04-15 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003411708/manifest.json",
       "manifestSha256": "5fd8ed96ce26696556d372a1a459999e060fc4869950336ded8640728ae329dd",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1281,13 +1291,15 @@
       "gzipBytes": 133700,
       "uncompressedBytes": 2582843,
       "catalogReportedRows": 23100,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-30 に更新された。この写しは 2026-04-15 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003411918/manifest.json",
       "manifestSha256": "0f4928a2a0c0d451adc6a54fe134ab36543711c8a2552e6b7943383a6fbba5ee",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1303,7 +1315,9 @@
       "gzipBytes": 32834326,
       "uncompressedBytes": 531960482,
       "catalogReportedRows": 3787992,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-11-30 に更新された。この写しは 2026-04-15 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 4,
       "partitionAxes": [
         "tab",
@@ -1314,7 +1328,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003412078/manifest.json",
       "manifestSha256": "11af47750760ee8d59e2328884eacd177282238080c4b5ba56bc928806b614f7",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1398,7 +1412,9 @@
       "gzipBytes": 6337025,
       "uncompressedBytes": 137690226,
       "catalogReportedRows": 972972,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 4,
       "partitionAxes": [
         "tab",
@@ -1409,7 +1425,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003445081/manifest.json",
       "manifestSha256": "45dce547453bfd2cf5a4fbde182d46dfd65a5bee15717a0805350bf4d4008b25",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1425,13 +1441,15 @@
       "gzipBytes": 163169,
       "uncompressedBytes": 3685286,
       "catalogReportedRows": 29700,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003450603/manifest.json",
       "manifestSha256": "69ae2a82733b77018ab599dd1b0c35eaa102b7690f9ca8bff4026dc5a8675af9",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1447,7 +1465,9 @@
       "gzipBytes": 5172563,
       "uncompressedBytes": 118828787,
       "catalogReportedRows": 891000,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 3,
       "partitionAxes": [
         "tab",
@@ -1457,7 +1477,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003450610/manifest.json",
       "manifestSha256": "d9743d23391acc68bcf890e0a8a666b22390cb090a06176c994a142e0880db04",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -1473,13 +1493,15 @@
       "gzipBytes": 141646,
       "uncompressedBytes": 3667201,
       "catalogReportedRows": 29700,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003450643/manifest.json",
       "manifestSha256": "c038983b3dc97d1b5cb976a035c3e995daf598a2f3c397d410551febb98ce850",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -2474,13 +2496,15 @@
       "gzipBytes": 3045,
       "uncompressedBytes": 24287,
       "catalogReportedRows": 192,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-25 に更新された。この写しは 2026-09-28 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004026870/manifest.json",
       "manifestSha256": "97a0e7f538f417bc2354c87ce391d176bf4cc5fae380a0151dc43ab4036e0f85",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -2672,13 +2696,15 @@
       "gzipBytes": 20836,
       "uncompressedBytes": 361423,
       "catalogReportedRows": 3886,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-25 に更新された。この写しは 2026-03-27 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004027744/manifest.json",
       "manifestSha256": "e18521d62f10e29d9dc6f0c0274e2f96a74458fb96322cfd2fe4a6586de6ee83",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3073,7 +3099,9 @@
       "gzipBytes": 1188000,
       "uncompressedBytes": 13391727,
       "catalogReportedRows": 78600,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 2,
       "partitionAxes": [
         "tab",
@@ -3082,7 +3110,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003445285/manifest.json",
       "manifestSha256": "7b5007090d1f6cc2167a841d4646e428b370f639b2c3c4f12cda49e17869db85",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3098,7 +3126,9 @@
       "gzipBytes": 19184720,
       "uncompressedBytes": 409213869,
       "catalogReportedRows": 3248145,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 3,
       "partitionAxes": [
         "tab",
@@ -3108,7 +3138,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0003447398/manifest.json",
       "manifestSha256": "4e7126229b58620ea46fb9276f39d3e1fa5eeef7c6b0027e1d3f0204a1c1fd6c",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3422,13 +3452,15 @@
       "gzipBytes": 24263,
       "uncompressedBytes": 498817,
       "catalogReportedRows": 3216,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-25 に更新された。この写しは 2026-03-27 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004027738/manifest.json",
       "manifestSha256": "8f69eb3fe302752458cbbc432857e7223a995f6c9cd1679b129dc04b9b417fbe",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3444,13 +3476,15 @@
       "gzipBytes": 7346,
       "uncompressedBytes": 83571,
       "catalogReportedRows": 670,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-25 に更新された。この写しは 2026-03-27 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004027740/manifest.json",
       "manifestSha256": "4d18eea0b2bc0e1b4581713ae51ce484f44f8f5b2d8b0ce2ea4c2d9d79be5be9",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3466,7 +3500,9 @@
       "gzipBytes": 626773,
       "uncompressedBytes": 14451468,
       "catalogReportedRows": 115374,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-25 に更新された。この写しは 2026-03-27 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 3,
       "partitionAxes": [
         "tab",
@@ -3476,7 +3512,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004027806/manifest.json",
       "manifestSha256": "12afb2f53676aa97585bde1811bb843640ca88e09fd6fd62cd7a22e30dbb73fa",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3492,13 +3528,15 @@
       "gzipBytes": 17201,
       "uncompressedBytes": 272781,
       "catalogReportedRows": 2144,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-25 に更新された。この写しは 2026-03-27 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004027833/manifest.json",
       "manifestSha256": "9c6e1660581a7f7ad2be5f5967c6adb8d99a73671b4344e725eada6ec30cfc21",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3514,13 +3552,15 @@
       "gzipBytes": 120093,
       "uncompressedBytes": 1486950,
       "catalogReportedRows": 12246,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004065881/manifest.json",
       "manifestSha256": "b684baf72a3d9fa302184be0de9ab00ebd795b66aa49ac5182e57e2ec81fe4c0",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3536,13 +3576,15 @@
       "gzipBytes": 302176,
       "uncompressedBytes": 3377807,
       "catalogReportedRows": 36738,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 0,
       "partitionAxes": [],
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004065882/manifest.json",
       "manifestSha256": "1e35bb5b04624d35fd10ee049f9f5c7658f78043b6f0e42ed0b0a39a771dc206",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {
@@ -3558,7 +3600,9 @@
       "gzipBytes": 1905348,
       "uncompressedBytes": 26351543,
       "catalogReportedRows": 195936,
-      "warnings": [],
+      "warnings": [
+        "e-Stat の表は 2026-12-18 に更新された。この写しは 2026-09-29 の版で、増えた年や直された値が無いため、取り直して照合するまで指標には e-Stat の値を直接使う。"
+      ],
       "depth": 3,
       "partitionAxes": [
         "tab",
@@ -3568,7 +3612,7 @@
       "rowLimit": 50000,
       "manifestKey": "estat-tables/0004065933/manifest.json",
       "manifestSha256": "d61e30d7cc29a18f8eda4b367167eeb74535579570eaa1a501bf865d71038edb",
-      "status": "verified",
+      "status": "pushed",
       "bucket": "stats47-private"
     },
     {

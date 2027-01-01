@@ -5,7 +5,7 @@ export const industryMedicalWelfareAverageTenure: MetricConfig = {
   "key": "industry-medical-welfare-average-tenure",
   "title": "医療・福祉の平均勤続年数",
   "description": "企業規模10人以上の事業所の一般労働者（短時間労働者を除く）のうち、医療・福祉で働く人が今の会社で働いてきた年数の平均。",
-  "note": "賃金構造基本統計調査の抽出調査による推計値で、事業所がある都道府県で数える。",
+  "note": "賃金構造基本統計調査の抽出調査による推計値で、事業所がある都道府県で数える。2020年に推計の方法が変わったため、2019年以前と2020年以降をそのまま比べられない。",
   "unit": "年",
   "category": "laborwage",
   "source": {
@@ -19,13 +19,41 @@ export const industryMedicalWelfareAverageTenure: MetricConfig = {
     "displayName": "賃金構造基本統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003426933"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003084609",
+        "cdTab": "34",
+        "cdCat01": "01",
+        "cdCat02": "01",
+        "cdCat03": "01",
+        "cdCat04": "94",
+        "displayName": "賃金構造基本統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003084609"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "wage-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2010,
     "to": 2023
   },
   "yearFormat": "calendar",

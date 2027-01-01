@@ -44,6 +44,46 @@ export const menopausalDisorderPatientCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003315929"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128858",
+        "cdTab": "18",
+        "cdCat01": "294",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128858"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004026082",
+        "cdTab": "18",
+        "cdCat01": "294",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026082"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -51,8 +91,10 @@ export const menopausalDisorderPatientCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
       2017,
-      2020
+      2020,
+      2023
     ]
   },
   "yearFormat": "calendar",

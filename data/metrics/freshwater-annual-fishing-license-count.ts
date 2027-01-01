@@ -34,19 +34,52 @@ export const freshwaterAnnualFishingLicenseCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003118730"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001838853",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "except-okinawa"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001838853"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002146618",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002146618"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2013,
-    "reason": "e-Stat のデータベースに2013年より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
     "years": [
       2008,
-      2013
+      2013,
+      2018,
+      2023
     ]
   },
   "yearFormat": "calendar",

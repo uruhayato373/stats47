@@ -15,8 +15,21 @@ export const dualIncomeHouseholds: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003450557",
+    "cdCat01": "0",
+    "cdCat02": "1",
+    "cdCat03": "0",
+    "cdCat04": "0",
+    "cdCat05": "1",
+    "cdTab": "2020_16",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003450557"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",

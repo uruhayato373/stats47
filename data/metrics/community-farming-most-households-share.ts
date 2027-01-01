@@ -113,29 +113,171 @@ export const communityFarmingMostHouseholdsShare: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369966"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001922879",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "006",
+            "007",
+            "008"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaTables": "community-farming-member-share-2021",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001922879"
+      },
+      "reason": "2021年の県の値は、市町村別統計の県の計の行にある。県の表が無い8県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015132",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1006",
+            "1007",
+            "1008"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-member-share-2022",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015132"
+      },
+      "reason": "2022年の県の値は、市町村別統計の県の計の行にある。県の表が無い5県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119140",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1006",
+            "1007",
+            "1008"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-member-share-2023",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119140"
+      },
+      "reason": "2023年の県の値は、市町村別統計の県の計の行にある。県の表が無い8県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004046807",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1006",
+            "1007",
+            "1008"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaTables": "community-farming-prefecture-2024-member-share",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004046807"
+      },
+      "reason": "2024年の県の値は、県ごとに分かれた表か全国の表にある",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365849",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "210",
+            "220",
+            "250"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365849"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365849",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "210",
+            "220",
+            "250"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365849"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2018,
-      2019,
-      2020
-    ]
+    "from": 2005,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

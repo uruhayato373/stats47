@@ -45,6 +45,15 @@ export const PREFECTURES: ReadonlyArray<{ code: string; name: string; short: str
   }));
 
 const BY_FULL = new Map(PREFECTURES.map((p) => [p.name, p.code]));
+
+/**
+ * 地域軸のうち、県コード (NN000) と名前が食い違う行。県を農政局の順に並べて番号を振った表 (農業協同組合一斉調査は 15000 = 山梨県) や、
+ * 県コードが一律にずれた表 (学校教員統計 2013 年は 04000 = 北海道) をコードのまま読むと、値が別の県に入る。
+ */
+export function mismatchedPrefectureCodes(members: readonly { code: string; name: string }[]): string[] {
+  const shortByCode = new Map(PREFECTURES.map((p) => [p.code, p.short]));
+  return members.filter(({ code, name }) => shortByCode.has(code) && !name.includes(shortByCode.get(code)!)).map(({ code, name }) => `${code}=${name}`);
+}
 const BY_SHORT = new Map(PREFECTURES.map((p) => [p.short, p.code]));
 
 /**
@@ -99,22 +108,28 @@ export const INLAND_PREFECTURES: readonly string[] = INLAND_PREFECTURE_CODES.map
   return name;
 });
 
+/** 表が対象とする県の範囲の宣言。未指定は 47 県 */
+export type AreaCoverage = "coastal" | "except-okinawa" | { missing: readonly string[] };
+
 /**
  * 写像で解決できなかった県が、表の対象範囲から見て想定どおりかを判定する。
  *
  * - `coverage` 未指定: 47 県すべてが解決できていなければならない (従来どおり)
  * - `coastal`: 欠けてよいのは海のない 8 県**ちょうど**。1 県でも多い・少ない・違えば false
  *   (沿岸県が欠けたら写像の誤りなので、宣言で黙らせない)
+ * - `except-okinawa`: 欠けてよいのは沖縄県だけ (内水面の漁協の表・本土復帰前の表は沖縄県の行を持たない)
+ * - `{ missing }`: 欠けてよいのは名指しした県**ちょうど** (米の生産費は調査農家のいない東京都・沖縄県の行を持たない)
  */
 export function hasExpectedCoverage(
   missingPrefectures: readonly string[],
-  coverage?: "coastal",
+  coverage?: AreaCoverage,
 ): boolean {
   if (!coverage) return missingPrefectures.length === 0;
-  const inland = new Set(INLAND_PREFECTURES);
+  if (coverage === "except-okinawa") return missingPrefectures.length === 1 && missingPrefectures[0] === "沖縄県";
+  const allowed = new Set(coverage === "coastal" ? INLAND_PREFECTURES : coverage.missing);
   return (
-    missingPrefectures.length === inland.size &&
-    missingPrefectures.every((name) => inland.has(name))
+    missingPrefectures.length === allowed.size &&
+    missingPrefectures.every((name) => allowed.has(name))
   );
 }
 
@@ -159,7 +174,7 @@ export function yearFromTimeName(name: string): string | null {
  *
  * - 0003015511: 題は「平成19年 石油製品製造・輸入業者 … 販売（平成19年）」だが `SURVEY_DATE` は 200901
  * - 国有林野事業統計書の市町村交付金・治山事業: 表の見出しは「2023年度」だが `SURVEY_DATE` は公表の年 (202401-202412)
- * - 00031362xx・0003136313: 統計名は「平成16年国民生活基礎調査 健康票 第４巻」だが `SURVEY_DATE` は 200601-200612
+ * - 00031362xx・00031363xx・00040513xx・00040514xx: 統計名は「平成16年国民生活基礎調査 健康票 第４巻」だが `SURVEY_DATE` は 200601-200612
  */
 const TABLE_YEAR_CORRECTIONS: ReadonlyMap<string, number> = new Map([
   ["0003015511", 2007],
@@ -171,6 +186,15 @@ const TABLE_YEAR_CORRECTIONS: ReadonlyMap<string, number> = new Map([
   ["0003136296", 2004],
   ["0003136299", 2004],
   ["0003136313", 2004],
+  ["0004051462", 2004],
+  ["0004051459", 2004],
+  ["0004051324", 2004],
+  ["0003136317", 2004],
+  ["0003136315", 2004],
+  ["0003136293", 2004],
+  ["0003136273", 2004],
+  ["0003136261", 2004],
+  ["0003136258", 2004],
   ["0002006216", 2019],
   ["0002006256", 2020],
   ["0002067080", 2021],
@@ -204,6 +228,23 @@ export function surveyYearFromTable(tableInf: unknown): string | null {
   const single = name.replace(new RegExp(`${era}\\s*[~〜～―-]\\s*${era}`, "g"), "");
   const years = new Set([...single.matchAll(new RegExp(era, "g"))].map(([, e, n]) => eraYear(e, n)));
   return years.size === 1 ? String([...years][0]) : null;
+}
+
+/**
+ * 産業と県を 1 つの軸に縦に並べた表から、見出し `group` の行だけを県名にして返す (企業活動基本調査の第 16 表)。
+ * 法人土地基本調査 (2003 年) は「土地所在地」と「本社所在地」の県を 1 つの地域の軸に並べる。
+ * 年ごとに書き方が違う: `総合計　01 北　海　道` / `総合計_総合計_北海道_2019年度` / `総合計_総合計_01_北海道_2024年度`。
+ */
+export function selectRowGroup(members: readonly AreaAxisMember[], group: string): AreaAxisMember[] {
+  const head = group.replace(/[\s　]/g, "");
+  return members.flatMap(({ code, name }) => {
+    const text = name.normalize("NFKC").replace(/\s/g, "");
+    if (!text.startsWith(head)) return [];
+    const rest = text.slice(head.length).replace(/^_?(\d{1,2})?_?/, "").replace(/_\d{4}年度$/, "")
+      // 「土地所在地_東北ブロック_青森県」「土地所在地_北海道ブロック」(法人土地基本調査 2003 年)
+      .replace(/^[^_]*ブロック_/, "").replace(/^北海道ブロック$/, "北海道");
+    return rest ? [{ code, name: rest }] : [];
+  });
 }
 
 export interface AreaAxisMapping {
@@ -258,8 +299,8 @@ export function resolveAreaAxis(
 ): AreaAxisMapping {
   // 「１北海道」「01　北海道」のように県番号を前に付ける表は、番号と名前が一致する行だけを県とする。
   // 番号の無い「北海道」(国有林の森林管理局) や医療圏の行を県と取り違えないため
+  const numbered = new Map<string, string>();
   if (scheme === "name") {
-    const numbered = new Map<string, string>();
     for (const m of members) {
       const parts = /^(\d{1,2})\s*(\D.*)$/.exec(m.name.normalize("NFKC"));
       const code = parts && lookupPrefectureCode(normalizeAreaName(parts[2]));
@@ -267,6 +308,25 @@ export function resolveAreaAxis(
     }
     if (new Set(numbered.values()).size === PREFECTURES.length && numbered.size === PREFECTURES.length) {
       return { byCode: numbered, unresolved: members.filter((m) => !numbered.has(m.code)), missingPrefectures: [] };
+    }
+    // 「1北海道」「関東_15山梨」「【01】北海道」のように表の独自の通し番号を付ける表 (総合農協統計表 2017〜2019 年度・商業統計) は、
+    // 番号が 1〜47 の通しで県名が 47 そろうときだけ、名前で県を決める
+    const serial = new Map<string, string>();
+    const serialNumbers = new Set<number>();
+    for (const m of members) {
+      const parts = /^【?(\d{1,2})】?\s*([^\d\s].*)$/.exec(m.name.normalize("NFKC").replace(/^.*_/, "").trim());
+      const code = parts && lookupPrefectureCode(normalizeAreaName(parts[2]));
+      if (!code) continue;
+      serial.set(m.code, code);
+      serialNumbers.add(Number(parts[1]));
+    }
+    if (
+      serial.size === PREFECTURES.length &&
+      new Set(serial.values()).size === PREFECTURES.length &&
+      serialNumbers.size === PREFECTURES.length &&
+      Math.max(...serialNumbers) === PREFECTURES.length
+    ) {
+      return { byCode: serial, unresolved: members.filter((m) => !serial.has(m.code)), missingPrefectures: [] };
     }
   }
 
@@ -296,6 +356,17 @@ export function resolveAreaAxis(
   }
 
   if (scheme === "name") settleSinglePrefectureRegions(members, byCode, unresolved);
+
+  // 番号付きの表に行の無い県があるとき (国有林の 2018 年度は新潟県が無い) も、番号と名前の一致した県を採る。
+  // 欠けてよい県かどうかは呼び出し側が coverage の宣言と照合する
+  const numberedPrefectures = new Set(numbered.values());
+  if (numberedPrefectures.size === numbered.size && numberedPrefectures.size > new Set(byCode.values()).size) {
+    return {
+      byCode: numbered,
+      unresolved: members.filter((m) => !numbered.has(m.code)),
+      missingPrefectures: PREFECTURES.filter((p) => !numberedPrefectures.has(p.code)).map((p) => p.name),
+    };
+  }
 
   const mapped = new Set(byCode.values());
   const missingPrefectures = PREFECTURES.filter((p) => !mapped.has(p.code)).map((p) => p.name);
@@ -346,15 +417,16 @@ export interface CompoundNameSpec {
 
 /** 名称を分解した結果。`areaCode` は名称のままの桁 (2 桁=全国・県 / 5 桁=市区町村) */
 export interface CompoundNameParts {
-  time: string;
+  /** 名称に時間が無い表では undefined (年は調査年から採る) */
+  time: string | undefined;
   areaCode: string;
   areaName: string;
   classCode: string;
 }
 
-const COMPOUND_REQUIRED_FIELDS: readonly CompoundNameField[] = ["time", "area", "class"];
+const COMPOUND_REQUIRED_FIELDS: readonly CompoundNameField[] = ["area", "class"];
 
-/** 宣言の形を確かめる。`time`・`area`・`class` が 1 つずつ無い宣言では何も解決できないので止める */
+/** 宣言の形を確かめる。`area`・`class` が 1 つずつ無い宣言では何も解決できないので止める */
 function assertCompoundSpec(spec: CompoundNameSpec): void {
   if (!spec.separator) throw new Error("compound-name: separator が空");
   if (!spec.classCode) throw new Error("compound-name: classCode が空");
@@ -386,12 +458,12 @@ export function parseCompoundName(name: string, spec: CompoundNameSpec): Compoun
     const i = spec.fields.indexOf(field);
     return i < 0 ? undefined : parts[i].trim();
   };
-  const time = at("time")!;
+  const time = at("time");
   const areaCode = at("area")!;
   const classCode = at("class")!;
-  if (!/^\d{10}$/.test(time)) throw new Error(`compound-name: 時間が 10 桁の数字でない (${time}): ${name}`);
+  if (time !== undefined && !/^\d{10}$/.test(time)) throw new Error(`compound-name: 時間が 10 桁の数字でない (${time}): ${name}`);
   const year = at("year");
-  if (year !== undefined && year !== time.slice(0, 4)) {
+  if (year !== undefined && year !== time?.slice(0, 4)) {
     throw new Error(`compound-name: 年 ${year} が時間 ${time} と食い違う: ${name}`);
   }
   if (!/^\d+$/.test(areaCode) || (areaCode.length !== 2 && areaCode.length !== 5)) {
@@ -425,7 +497,10 @@ export function resolveCompoundAreaAxis(
   members: readonly AreaAxisMember[],
   spec: CompoundNameSpec,
   currentCityCodes: ReadonlySet<string>,
+  surveyYear: string | null = null,
 ): CompoundAreaMapping {
+  // 地域が年と別の軸にある表は、名称に年が無い。推測せず、表の調査年が決まらなければ止める
+  if (!spec.fields.includes("time") && !surveyYear) throw new Error("compound-name: 名称に時間が無く、調査年も決められない");
   const byCode = new Map<string, { area: string; time: string }>();
   const seen = new Map<string, string>();
   const prefNameByCode = new Map(PREFECTURES.map((p) => [p.code, p.name]));
@@ -454,7 +529,8 @@ export function resolveCompoundAreaAxis(
     }
     if (parsed.classCode !== spec.classCode) continue;
 
-    const time = `${Number(parsed.time.slice(0, 4)) + (spec.yearOffset ?? 0)}${parsed.time.slice(4)}`;
+    const baseTime = parsed.time ?? `${surveyYear}000000`;
+    const time = `${Number(baseTime.slice(0, 4)) + (spec.yearOffset ?? 0)}${baseTime.slice(4)}`;
     const key = `${area}|${time}`;
     const previous = seen.get(key);
     if (previous) throw new Error(`compound-name: ${key} に分類 ${spec.classCode} の行が 2 つある (${previous} / ${m.code})`);

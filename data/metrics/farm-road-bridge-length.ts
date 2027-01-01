@@ -79,6 +79,58 @@ export const farmRoadBridgeLength: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003205900"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874085",
+        "cdCat02": "007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農道整備状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874085"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874154",
+        "cdCat02": "007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農道整備状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874154"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002110995",
+        "cdCat02": "1007",
+        "cdCat03": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農道整備状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002110995"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -89,7 +141,10 @@ export const farmRoadBridgeLength: MetricConfig = {
       2016,
       2017,
       2018,
+      2019,
+      2020,
       2022,
+      2023,
       2024
     ]
   },

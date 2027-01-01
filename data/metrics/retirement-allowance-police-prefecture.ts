@@ -16,18 +16,40 @@ export const retirementAllowancePolicePrefecture: MetricConfig = {
     "displayName": "地方公務員給与実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003131759"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003132972",
+        "cdTab": "840",
+        "cdCat01": "50",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "地方公務員給与実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003132972"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "local-public-employee-salary",
   "seriesEnd": {
-    "lastYear": 2008,
+    "lastYear": 2013,
     "reason": "2013年の表は値が0の県があり、47都道府県がそろうのは2008年の調査まで"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2008,
-    "to": 2008
+    "years": [
+      2008,
+      2013
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

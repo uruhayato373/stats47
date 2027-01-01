@@ -11,6 +11,7 @@ export const peachHakuhoBearingTreeArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "0710",
     "displayName": "作物統計調査",
@@ -25,10 +26,7 @@ export const peachHakuhoBearingTreeArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

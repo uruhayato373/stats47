@@ -109,6 +109,15 @@ export function loadSources(srcDir) {
   return sources;
 }
 
+/**
+ * この取り込みが原典から作る年。それより前の年は e-Stat の累年の表から data-refresh が足す (`supplementalSources`) ので、
+ * 公開中の値をそのまま残す。
+ */
+export function ownYears(config) {
+  const supplied = (config.supplementalSources ?? []).filter((s) => (s.entities ?? ['prefecture']).includes('prefecture')).flatMap((s) => [...s.years]);
+  return { from: supplied.length > 0 ? Math.max(...supplied) + 1 : config.years.from, to: config.years.to };
+}
+
 /** sources(名前 → 解析結果) → 3 指標の行 { key: [{areaCode, areaName, yearCode, value}] }。欠測・年の欠けは落とす。 */
 export function buildRiceRows({ sources, from, to }) {
   assert.ok(Number.isInteger(from) && Number.isInteger(to) && from <= to, 'years must be {from,to}');
@@ -193,14 +202,14 @@ export async function ingestRiceCrop({ configs, srcDir, root = ROOT, writeLocal 
     assert.ok(response.ok, `Public values HTTP ${response.status}`);
     return Buffer.from(await response.arrayBuffer());
   }, now = () => new Date().toISOString() }) {
-  const { from, to } = configs[METRICS[0].key].years;
+  const { from, to } = ownYears(configs[METRICS[0].key]);
   for (const m of METRICS) {
     const c = configs[m.key];
     assert.ok(c, `${m.key}: config missing`);
     assert.equal(c.source.kind, 'external', `${m.key}: source must be external`);
     assert.equal(c.unit, m.unit, `${m.key}: unit mismatch`);
     assert.equal(c.yearFormat, 'calendar', `${m.key}: yearFormat`);
-    assert.deepEqual(c.years, { from, to }, `${m.key}: years differ between metrics`);
+    assert.deepEqual(ownYears(c), { from, to }, `${m.key}: years differ between metrics`);
   }
   const sources = loadSources(srcDir);
   const consistency = assertConsistency({ sources, from, to });
@@ -209,13 +218,17 @@ export async function ingestRiceCrop({ configs, srcDir, root = ROOT, writeLocal 
   assert.ok(writeLocal || stageDir, 'pass --write-local or --stage-dir');
   const files = [];
   const compared = {};
+  const kept = {};
   for (const m of METRICS) {
     const key = statsR2Key(m.key, 'prefecture');
-    compared[m.key] = assertMatchesPublished(m.key, rows[m.key], parseStatsValuesPayload(JSON.parse(String(await readPublic(key)))));
+    const published = parseStatsValuesPayload(JSON.parse(String(await readPublic(key))));
+    kept[m.key] = published.rows.filter((r) => Number(r.yearCode) < from)
+      .map(({ areaCode, areaName, yearCode, value }) => ({ areaCode, areaName, yearCode, value }));
+    compared[m.key] = assertMatchesPublished(m.key, [...kept[m.key], ...rows[m.key]], published);
   }
   for (const m of METRICS) {
     const config = configs[m.key];
-    const { outPath } = writeStatsValues({ metricKey: m.key, unit: m.unit, rows: rows[m.key], yearFormat: config.yearFormat,
+    const { outPath } = writeStatsValues({ metricKey: m.key, unit: m.unit, rows: [...kept[m.key], ...rows[m.key]], yearFormat: config.yearFormat,
       recipe: buildRecipe(config), outDir });
     const content = fs.readFileSync(outPath);
     parseStatsValuesPayload(JSON.parse(String(content)));

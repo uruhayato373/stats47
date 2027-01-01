@@ -123,6 +123,7 @@ export const birthsMotherAge40plus: MetricConfig = {
       2000,
       2005,
       2010,
+      2014,
       2015,
       2016,
       2017,

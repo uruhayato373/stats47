@@ -5,6 +5,7 @@ export const femaleScheduledEarnings: MetricConfig = {
   "key": "female-scheduled-earnings",
   "title": "女性所定内給与額",
   "subtitle": "月額",
+  "note": "2020年に推計の方法が変わったため、2019年以前と2020年以降をそのまま比べられない。",
   "unit": "千円",
   "category": "laborwage",
   "source": {
@@ -17,12 +18,40 @@ export const femaleScheduledEarnings: MetricConfig = {
     "cdCat02": "01",
     "displayName": "賃金構造基本統計調査",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003084609",
+        "cdTab": "42",
+        "cdCat03": "01",
+        "cdCat04": "01",
+        "cdCat01": "03",
+        "cdCat02": "01",
+        "displayName": "賃金構造基本統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003084609"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2020,
-    "to": 2023,
+    "from": 2010,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

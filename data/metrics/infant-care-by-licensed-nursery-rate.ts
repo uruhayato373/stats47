@@ -5,7 +5,7 @@ export const infantCareByLicensedNurseryRate: MetricConfig = {
   "key": "infant-care-by-licensed-nursery-rate",
   "title": "認可保育所を利用する乳幼児の割合",
   "description": "小学校に入る前の子のうち、日中の保育で認可保育所を利用している子の割合。",
-  "note": "2019年の大規模調査の値。抽出調査で、世帯数は千世帯単位の推計値。複数回答。",
+  "note": "3年ごとの大規模調査の値。抽出調査で、世帯数は千世帯単位の推計値。複数回答。",
   "unit": "％",
   "category": "educationsports",
   "source": {
@@ -48,19 +48,150 @@ export const infantCareByLicensedNurseryRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003200244"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002041640",
+        "cdTab": "155",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "160"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002041640"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003136333",
+        "cdTab": "155",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003136333"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003026780",
+        "cdTab": "155",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003026780"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003047111",
+        "cdTab": "155",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003047111"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004067811",
+        "cdTab": "155",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004067811"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の県別の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Stat のデータベースに2022年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
     "years": [
+      2004,
+      2007,
+      2010,
+      2013,
       2016,
-      2019
+      2019,
+      2022
     ]
   },
   "yearFormat": "calendar",

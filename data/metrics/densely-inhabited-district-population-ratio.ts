@@ -13,11 +13,55 @@ export const denselyInhabitedDistrictPopulationRatio: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1960
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003413758",
+        "cdTab": "1630",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003413758"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1965
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003413758",
+        "cdTab": "1630",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003413758"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1970
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003413758",
+        "cdTab": "1630",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003413758"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
     "years": [
+      1960,
+      1965,
+      1970,
       1975,
       1980,
       1985,
@@ -27,8 +71,8 @@ export const denselyInhabitedDistrictPopulationRatio: MetricConfig = {
       2005,
       2010,
       2015,
-      2020,
-    ],
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

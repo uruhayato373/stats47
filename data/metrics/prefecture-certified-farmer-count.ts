@@ -19,13 +19,83 @@ export const prefectureCertifiedFarmerCount: MetricConfig = {
     "displayName": "農業経営改善計画の営農類型別認定状況",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004049353"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002011907",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002011907"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002074548",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002074548"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002125011",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002125011"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002125046",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002125046"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "certified-farmer-status",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2025,
+    "from": 2021,
     "to": 2025
   },
   "yearFormat": "fiscal",

@@ -5,7 +5,7 @@ export const hobbyAnnualDaysHomeMovie: MetricConfig = {
   "key": "hobby-annual-days-home-movie",
   "title": "自宅などで映画を見る人の映画鑑賞の年間日数",
   "description": "映画館以外で映画を見た人が、1年間にその活動をした平均の日数。",
-  "note": "過去1年間にその活動をした人だけの平均。活動した人の割合（行動者率）とは別の値。行動した人が少ない活動は県ごとの誤差が大きい。2021年調査は新型コロナウイルス感染症の流行期間を含む。",
+  "note": "過去1年間にその活動をした人だけの平均。活動した人の割合（行動者率）とは別の値。行動した人が少ない活動は県ごとの誤差が大きい。2021年調査は新型コロナウイルス感染症の流行期間を含む。2011年まではビデオやDVDで見た日数で、テレビ番組の録画は含まない。",
   "unit": "日",
   "category": "educationsports",
   "source": {
@@ -38,6 +38,60 @@ export const hobbyAnnualDaysHomeMovie: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003188539"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000091299",
+        "cdCat01": "000",
+        "cdCat02": "010",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000091299"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000093567",
+        "cdCat01": "001",
+        "cdCat02": "008",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000093567"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065344",
+        "cdCat02": "001",
+        "cdCat01": "080",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065344"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -45,6 +99,9 @@ export const hobbyAnnualDaysHomeMovie: MetricConfig = {
   ],
   "years": {
     "years": [
+      1996,
+      2006,
+      2011,
       2016,
       2021
     ]

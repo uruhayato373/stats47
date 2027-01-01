@@ -26,6 +26,35 @@ export const femaleShareOfEmployed: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003410411"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1980,
+        1985,
+        1990,
+        1995,
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410412",
+        "cdTab": "334",
+        "cdCat01": "100",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410412"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "census",
   "entities": [
@@ -33,6 +62,11 @@ export const femaleShareOfEmployed: MetricConfig = {
   ],
   "years": {
     "years": [
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
       2005,
       2010,
       2015,

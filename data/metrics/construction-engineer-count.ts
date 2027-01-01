@@ -22,10 +22,7 @@ export const constructionEngineerCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2020,
-    "to": 2024
-  },
+  "years": {"years": [2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

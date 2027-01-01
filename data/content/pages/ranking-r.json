@@ -31,7 +31,7 @@
       "key": "radiation-therapy-ward-bed-count",
       "title": "放射線治療病室の病床数",
       "href": "/ranking/radiation-therapy-ward-bed-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:radio-advertising-sales",
@@ -39,7 +39,7 @@
       "key": "radio-advertising-sales",
       "title": "ラジオ広告の年間売上高",
       "href": "/ranking/radio-advertising-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:radiological-technologist-annual-income",
@@ -55,7 +55,7 @@
       "key": "radiological-technologist-count",
       "title": "診療放射線技師の人数",
       "href": "/ranking/radiological-technologist-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:radish-harvest-volume",
@@ -63,7 +63,7 @@
       "key": "radish-harvest-volume",
       "title": "ラディッシュの収穫量",
       "href": "/ranking/radish-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-car-part-producer-establishment-count",
@@ -71,7 +71,7 @@
       "key": "railway-car-part-producer-establishment-count",
       "title": "電車・客車・貨車の部分品の生産事業所数",
       "href": "/ranking/railway-car-part-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-car-part-shipment-value",
@@ -79,7 +79,7 @@
       "key": "railway-car-part-shipment-value",
       "title": "電車・客車・貨車の部分品の出荷額",
       "href": "/ranking/railway-car-part-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-driving-worker-annual-income",
@@ -95,7 +95,7 @@
       "key": "railway-industry-employee-count",
       "title": "鉄道業の従業者数",
       "href": "/ranking/railway-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-industry-establishment-count",
@@ -103,7 +103,7 @@
       "key": "railway-industry-establishment-count",
       "title": "鉄道業の事業所数",
       "href": "/ranking/railway-industry-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-passengers",
@@ -151,7 +151,7 @@
       "key": "railway-track-worker-count",
       "title": "線路工事の仕事をする人の人数",
       "href": "/ranking/railway-track-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-vehicle-manufacturing-employee-count",
@@ -159,7 +159,7 @@
       "key": "railway-vehicle-manufacturing-employee-count",
       "title": "鉄道車両と部品の製造業の従業者数",
       "href": "/ranking/railway-vehicle-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-vehicle-manufacturing-establishment-count",
@@ -167,7 +167,7 @@
       "key": "railway-vehicle-manufacturing-establishment-count",
       "title": "鉄道車両と部品の製造業の事業所数",
       "href": "/ranking/railway-vehicle-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:railway-vehicle-part-manufacturing-industry-employee-count",
@@ -175,7 +175,7 @@
       "key": "railway-vehicle-part-manufacturing-industry-employee-count",
       "title": "鉄道車両用部分品製造業の従業者数",
       "href": "/ranking/railway-vehicle-part-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rainbow-trout-stocking-count",
@@ -183,7 +183,7 @@
       "key": "rainbow-trout-stocking-count",
       "title": "川や湖に放流するにじますの数",
       "href": "/ranking/rainbow-trout-stocking-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rakkyo-harvest-volume",
@@ -191,7 +191,7 @@
       "key": "rakkyo-harvest-volume",
       "title": "らっきょうの収穫量",
       "href": "/ranking/rakkyo-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ramen-dining-consumption-expenditure",
@@ -215,7 +215,7 @@
       "key": "ramen-shop-establishments",
       "title": "ラーメン店の数",
       "href": "/ranking/ramen-shop-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ramen-shop-sales",
@@ -223,7 +223,7 @@
       "key": "ramen-shop-sales",
       "title": "ラーメン店の年間売上高",
       "href": "/ranking/ramen-shop-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ramen-shop-workers",
@@ -231,7 +231,7 @@
       "key": "ramen-shop-workers",
       "title": "ラーメン店で働く人の数",
       "href": "/ranking/ramen-shop-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:randoseru-school-bag-price",
@@ -250,12 +250,20 @@
       "published": true
     },
     {
+      "id": "ranking:range-hood-cleaning-former-spec-fee",
+      "kind": "ranking",
+      "key": "range-hood-cleaning-former-spec-fee",
+      "title": "換気扇クリーニングの料金",
+      "href": "/ranking/range-hood-cleaning-former-spec-fee",
+      "published": true
+    },
+    {
       "id": "ranking:rape-arrestee-count",
       "kind": "ranking",
       "key": "rape-arrestee-count",
       "title": "強姦の検挙人員",
       "href": "/ranking/rape-arrestee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rape-clearance-count",
@@ -263,7 +271,7 @@
       "key": "rape-clearance-count",
       "title": "強姦の検挙件数",
       "href": "/ranking/rape-clearance-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rape-recognized-count",
@@ -271,7 +279,7 @@
       "key": "rape-recognized-count",
       "title": "強姦の認知件数",
       "href": "/ranking/rape-recognized-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rapeseed-farm-entity-count",
@@ -279,7 +287,7 @@
       "key": "rapeseed-farm-entity-count",
       "title": "なたねを作る農業経営体の数",
       "href": "/ranking/rapeseed-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rapeseed-harvest-volume",
@@ -287,7 +295,7 @@
       "key": "rapeseed-harvest-volume",
       "title": "なたねの収穫量",
       "href": "/ranking/rapeseed-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rapeseed-planted-area",
@@ -295,7 +303,7 @@
       "key": "rapeseed-planted-area",
       "title": "なたねの作付面積",
       "href": "/ranking/rapeseed-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rapeseed-yield-per-10a",
@@ -303,7 +311,7 @@
       "key": "rapeseed-yield-per-10a",
       "title": "なたねの10a当たり収量",
       "href": "/ranking/rapeseed-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:rash-symptom-person-count",
@@ -311,7 +319,7 @@
       "key": "rash-symptom-person-count",
       "title": "発疹の自覚症状がある人の数",
       "href": "/ranking/rash-symptom-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ratio-65-plus",
@@ -383,7 +391,7 @@
       "key": "raw-milk-agricultural-output-value",
       "title": "生乳の農業産出額",
       "href": "/ranking/raw-milk-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:raw-milk-farm-gate-price",
@@ -391,7 +399,7 @@
       "key": "raw-milk-farm-gate-price",
       "title": "生乳の農家の販売価格",
       "href": "/ranking/raw-milk-farm-gate-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:raw-milk-for-cream-volume",
@@ -399,7 +407,7 @@
       "key": "raw-milk-for-cream-volume",
       "title": "クリーム向けの生乳の処理量",
       "href": "/ranking/raw-milk-for-cream-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:raw-milk-for-dairy-products-volume",
@@ -407,7 +415,7 @@
       "key": "raw-milk-for-dairy-products-volume",
       "title": "乳製品向けの生乳の処理量",
       "href": "/ranking/raw-milk-for-dairy-products-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:raw-milk-for-drinking-volume",
@@ -415,7 +423,7 @@
       "key": "raw-milk-for-drinking-volume",
       "title": "飲用牛乳向けの生乳の処理量",
       "href": "/ranking/raw-milk-for-drinking-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:raw-milk-processed-volume",
@@ -423,7 +431,7 @@
       "key": "raw-milk-processed-volume",
       "title": "工場で処理した生乳の量",
       "href": "/ranking/raw-milk-processed-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:raw-milk-production",
@@ -1135,6 +1143,14 @@
       "key": "recycled-toilet-paper-special-sale-price",
       "title": "再生紙トイレットペーパーの特売価格",
       "href": "/ranking/recycled-toilet-paper-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:red-black-pine-timber-output-value",
+      "kind": "ranking",
+      "key": "red-black-pine-timber-output-value",
+      "title": "あかまつ・くろまつの木材産出額",
+      "href": "/ranking/red-black-pine-timber-output-value",
       "published": false
     },
     {
@@ -2383,6 +2399,14 @@
       "key": "religious-organization-employed-persons",
       "title": "宗教団体で働く人の数",
       "href": "/ranking/religious-organization-employed-persons",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-teacher-count",
+      "kind": "ranking",
+      "key": "religious-teacher-count",
+      "title": "宗教教師の数",
+      "href": "/ranking/religious-teacher-count",
       "published": false
     },
     {
@@ -4050,6 +4074,14 @@
       "published": false
     },
     {
+      "id": "ranking:rice-cooker-former-spec-price",
+      "kind": "ranking",
+      "key": "rice-cooker-former-spec-price",
+      "title": "電気炊飯器の価格",
+      "href": "/ranking/rice-cooker-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:rice-cooker-price",
       "kind": "ranking",
       "key": "rice-cooker-price",
@@ -4087,6 +4119,14 @@
       "key": "rice-cracker-shipment-value",
       "title": "せんべい・あられなど米菓の出荷額",
       "href": "/ranking/rice-cracker-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-crop-situation-index",
+      "kind": "ranking",
+      "key": "rice-crop-situation-index",
+      "title": "水稲の作況指数",
+      "href": "/ranking/rice-crop-situation-index",
       "published": false
     },
     {
@@ -4431,6 +4471,14 @@
       "key": "rice-mutual-aid-yield-loss",
       "title": "水稲共済の対象になった被害で減った収穫量",
       "href": "/ranking/rice-mutual-aid-yield-loss",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-normal-yield-per-10a",
+      "kind": "ranking",
+      "key": "rice-normal-yield-per-10a",
+      "title": "水稲の10a当たり平年収量",
+      "href": "/ranking/rice-normal-yield-per-10a",
       "published": false
     },
     {
@@ -5122,6 +5170,22 @@
       "published": false
     },
     {
+      "id": "ranking:room-air-conditioner-former-spec-2-price",
+      "kind": "ranking",
+      "key": "room-air-conditioner-former-spec-2-price",
+      "title": "ルームエアコンの価格",
+      "href": "/ranking/room-air-conditioner-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:room-air-conditioner-former-spec-price",
+      "kind": "ranking",
+      "key": "room-air-conditioner-former-spec-price",
+      "title": "ルームエアコンの価格",
+      "href": "/ranking/room-air-conditioner-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:room-air-conditioner-household-ownership-rate",
       "kind": "ranking",
       "key": "room-air-conditioner-household-ownership-rate",
@@ -5730,6 +5794,14 @@
       "published": false
     },
     {
+      "id": "ranking:rural-settlement-beautification-activity-count",
+      "kind": "ranking",
+      "key": "rural-settlement-beautification-activity-count",
+      "title": "環境美化の活動をする農業集落の数",
+      "href": "/ranking/rural-settlement-beautification-activity-count",
+      "published": false
+    },
+    {
       "id": "ranking:rural-settlement-bus-stop-walk-15min-share",
       "kind": "ranking",
       "key": "rural-settlement-bus-stop-walk-15min-share",
@@ -5783,6 +5855,14 @@
       "key": "rural-settlement-environment-care-activity-share",
       "title": "環境美化の活動をする農業集落の割合",
       "href": "/ranking/rural-settlement-environment-care-activity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rural-settlement-event-activity-count",
+      "kind": "ranking",
+      "key": "rural-settlement-event-activity-count",
+      "title": "祭りやイベントを開く農業集落の数",
+      "href": "/ranking/rural-settlement-event-activity-count",
       "published": false
     },
     {
@@ -5871,6 +5951,14 @@
       "key": "rural-settlement-local-event-activity-share",
       "title": "イベントを開く農業集落の割合",
       "href": "/ranking/rural-settlement-local-event-activity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rural-settlement-low-farmland-share",
+      "kind": "ranking",
+      "key": "rural-settlement-low-farmland-share",
+      "title": "耕地が少ない農業集落の割合",
+      "href": "/ranking/rural-settlement-low-farmland-share",
       "published": false
     },
     {
@@ -6183,6 +6271,30 @@
       "key": "rural-settlement-without-community-function-share",
       "title": "集落としての活動がない農業集落の割合",
       "href": "/ranking/rural-settlement-without-community-function-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-harvest-volume",
+      "kind": "ranking",
+      "key": "rush-harvest-volume",
+      "title": "い草の収穫量",
+      "href": "/ranking/rush-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-planted-area",
+      "kind": "ranking",
+      "key": "rush-planted-area",
+      "title": "い草の作付面積",
+      "href": "/ranking/rush-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-yield-per-10a",
+      "kind": "ranking",
+      "key": "rush-yield-per-10a",
+      "title": "い草の10a当たり収量",
+      "href": "/ranking/rush-yield-per-10a",
       "published": false
     },
     {

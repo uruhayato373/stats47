@@ -312,14 +312,26 @@ test('develop への push で起動したときだけ、派生 snapshot から p
 // 市区町村だけの指標 (都道府県の値を持たない) で公開中のもの。taxable-income-total は 2026-12-08 に都道府県の値を持ったので差し替えた
 const cityKeys = 'fiscal-strength-index,real-balance-ratio-city';
 const citySequence = [validate, batch, observations, municipality].map(entry => entry.run).join('\n');
+const statsPrefix = path.posix.dirname(path.posix.dirname(statsR2Key(cityKeys.split(',')[0], 'city'))) + '/';
+const citySequenceValuesOnly = [validate, batch, observations].map(entry => entry.run).join('\n');
+// 市区町村の値を取るが、市区町村ランキングとしては公開していない指標
+const unpublishedCityKeys = (() => {
+  const found = spawnSync(process.execPath, [...tsxNodeArgs, '-e', `
+    const { listAllMetrics } = require('@stats47/data-configs');
+    const { KNOWN_MUNICIPALITY_RANKING_KEYS } = require('@stats47/data-configs/geo-scope');
+    const keys = listAllMetrics().filter(c => c.isActive && c.source.kind === 'estat' && c.entities.includes('city') && !KNOWN_MUNICIPALITY_RANKING_KEYS.has(c.key));
+    process.stdout.write(keys.slice(0, 2).map(c => c.key).join(','));
+  `], { cwd: root, encoding: 'utf8' });
+  assert.equal(found.status, 0, found.stderr);
+  return found.stdout;
+})();
 const cityEnv = { SNAPSHOT_SCOPE: 'municipality', REFRESH_METRIC: cityKeys };
 
 test('municipality scope fetches city observations, then publishes only those rankings and the databooks', () => {
   const result = run(citySequence, cityEnv);
   assert.equal(result.status, 0, result.stderr);
   assert.deepEqual(puts(result).map(args => args.slice(-2)), [
-    ['--prefix', 'app/stats/fiscal-strength-index/'],
-    ['--prefix', 'app/stats/real-balance-ratio-city/'],
+    ['--prefix', statsPrefix],
     ['--prefix', 'app/municipalities/'],
     ['--prefix', 'app/areas/'],
   ]);
@@ -353,6 +365,28 @@ for (const fixture of [{ municipalityFails: true }, { databookFails: true }, { e
     const result = run(citySequence, cityEnv, fixture);
     assert.notEqual(result.status, 0);
     assert.ok(puts(result).every(args => args.at(-1).startsWith('app/stats/')));
+  });
+}
+
+test('city-values は未公開の市区町村の値だけを、上書きを許さずに 1 回で入れる', () => {
+  const env = { SNAPSHOT_SCOPE: 'city-values', REFRESH_METRIC: unpublishedCityKeys, SOURCE_REF: 'develop' };
+  const result = run(citySequenceValuesOnly, env);
+  assert.equal(result.status, 0, result.stderr);
+  assert.deepEqual(puts(result).map(args => args.slice(-2)), [['--prefix', statsPrefix]]);
+  assert.equal(puts(result)[0].includes('--allow-authoritative-overwrite'), false);
+  const fetched = result.calls.find(args => args.some(arg => arg.endsWith('page-data-batch.ts')));
+  assert.deepEqual(fetched.slice(-4), ['--metric', unpublishedCityKeys, '--kind', 'city']);
+  // 都道府県の「新しい指標だけ」の判定は通さない (都道府県の値は既にある)
+  assert.equal(result.calls.some(args => args.includes('assert-new')), false);
+  for (const step of [ranking, municipality]) assert.doesNotMatch(step.if, /city-values/);
+});
+
+for (const metric of ['', 'fiscal-strength-index', 'annual-clear-days', 'unknown-key']) {
+  test(`city-values は公開中・市区町村の無い指標を取得の前に断る: ${metric}`, () => {
+    const result = run(citySequenceValuesOnly, { SNAPSHOT_SCOPE: 'city-values', REFRESH_METRIC: metric, SOURCE_REF: 'develop' });
+    assert.notEqual(result.status, 0);
+    assert.equal(puts(result).length, 0);
+    assert.equal(result.calls.some(args => args.some(arg => arg.endsWith('page-data-batch.ts'))), false);
   });
 }
 
@@ -438,10 +472,12 @@ test('source_ref は main が既定で、develop のときだけ develop を che
   assert.equal(workflow.env.R2_AUTHORITATIVE_GUARD, "${{ inputs.source_ref == 'develop' && 'enforce' || '' }}");
 });
 
-test('source_ref=develop は ranking の範囲だけを受け付け、push の起動では develop の指定を読まない', () => {
-  const ok = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_SOURCE_REF: 'develop', INPUT_DRY_RUN: 'false' });
-  assert.equal(ok.status, 0, ok.stderr);
-  assert.match(ok.outputs, /^source_ref=develop$/m);
+test('source_ref=develop は ranking と city-values の範囲だけを受け付け、push の起動では develop の指定を読まない', () => {
+  for (const scope of ['ranking', 'city-values']) {
+    const ok = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: scope, INPUT_SOURCE_REF: 'develop', INPUT_DRY_RUN: 'false' });
+    assert.equal(ok.status, 0, ok.stderr);
+    assert.match(ok.outputs, /^source_ref=develop$/m);
+  }
   for (const scope of ['auto', 'all', 'municipality']) {
     const rejected = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: scope, INPUT_SOURCE_REF: 'develop' });
     assert.notEqual(rejected.status, 0, scope);

@@ -121,13 +121,37 @@ export const commuterHouseholdsOnlyElderlyLeft: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000033241"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032443",
+        "cdCat02": "007",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "002",
+            "003",
+            "004",
+            "005"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032443"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1995,
       2000,
       2005,
       2010,

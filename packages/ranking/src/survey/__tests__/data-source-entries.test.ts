@@ -119,7 +119,11 @@ describe('resolveMetricDataSources', () => {
     if (metric.source.kind !== 'estat') throw new Error('estat 指標ではない');
     expect(metric.source.cdCat01).toBeUndefined();
     expect(resolveMetricDataSources(metric, METRICS_REGISTRY).some(({ label }) => label.includes('国勢調査'))).toBe(true);
-    expect(metric.supplementalSources?.flatMap(({ years }) => years)).toEqual([2015, 2020, 2025]);
+    // 県は 3 回とも補完から、市区町村は主出典 (2025 年) と過去の 2 回から作る
+    const yearsOf = (entity: 'prefecture' | 'city') =>
+      metric.supplementalSources?.filter(({ entities }) => entities?.includes(entity)).flatMap(({ years }) => years).sort();
+    expect(yearsOf('prefecture')).toEqual([2015, 2020, 2025]);
+    expect(yearsOf('city')).toEqual([2015, 2020]);
   });
 
   it('calculated 指標は分子・分母の出典をたどって統合する', () => {

@@ -5,7 +5,7 @@ export const homeownershipRateEmployeeHead: MetricConfig = {
   "key": "homeownership-rate-employee-head",
   "title": "会社員など雇われて働く世帯の持ち家率",
   "description": "住宅・土地統計調査の主世帯のうち、家計を主に支える人が雇用者 (会社員、公務員、パートなど)の世帯で持ち家に住む割合。",
-  "note": "標本調査の推計値。持ち家と借家の合計に占める持ち家の割合で、住宅の所有の関係が分からない世帯は分母に含めない。",
+  "note": "標本調査の推計値。持ち家と借家の合計に占める持ち家の割合で、住宅の所有の関係が分からない世帯は分母に含めない。2003年は、住宅以外の建物に住む世帯なども含む「普通世帯」の値。",
   "unit": "％",
   "category": "construction",
   "source": {
@@ -80,6 +80,78 @@ export const homeownershipRateEmployeeHead: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003100930"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083598",
+        "cdCat01": "002",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "002",
+            "003"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083598"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080325",
+        "cdCat01": "002",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "002",
+            "003"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080325"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081781",
+        "cdCat01": "002",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "003"
+          ],
+          "denominatorCodes": [
+            "003",
+            "004"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081781"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -87,6 +159,9 @@ export const homeownershipRateEmployeeHead: MetricConfig = {
   ],
   "years": {
     "years": [
+      1988,
+      1998,
+      2003,
       2013,
       2018,
       2023

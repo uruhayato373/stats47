@@ -39,6 +39,71 @@ export const monthlySpendingUnderwearNsfie: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003424741"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004000613",
+        "cdTab": "01-2019",
+        "cdCat01": "1",
+        "cdCat02": "0",
+        "cdCat03": "21010504",
+        "cdCat04": "000",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004000613"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003459753",
+        "cdTab": "01-2019",
+        "cdCat01": "1",
+        "cdCat02": "0",
+        "cdCat03": "21010504",
+        "cdCat04": "000",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003459753"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003424502",
+        "cdTab": "01-2019",
+        "cdCat01": "1",
+        "cdCat02": "0",
+        "cdCat03": "21010504",
+        "cdCat04": "000",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003424502"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000110279",
+        "cdCat01": "00212",
+        "cdCat02": "1",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000110279"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -46,6 +111,10 @@ export const monthlySpendingUnderwearNsfie: MetricConfig = {
   ],
   "years": {
     "years": [
+      1989,
+      2004,
+      2009,
+      2014,
       2019,
       2024
     ]

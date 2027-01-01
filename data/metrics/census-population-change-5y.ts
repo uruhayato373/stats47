@@ -16,6 +16,40 @@ export const censusPopulationChange5y: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004065882",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004031788",
+        "cdTab": "2020_34",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004031788"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003445099",
+        "cdTab": "2020_34",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445099"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "citySource": {
     "kind": "estat",
     "statsDataId": "0004065882",
@@ -29,8 +63,10 @@ export const censusPopulationChange5y: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2025,
-    "to": 2025,
+    "years": [
+      2020,
+      2025
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

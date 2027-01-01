@@ -5,7 +5,7 @@ export const businessCooperativeEmployeeCount: MetricConfig = {
   "key": "business-cooperative-employee-count",
   "title": "事業協同組合の従業者数",
   "description": "産業小分類「事業協同組合（他に分類されないもの）」の民営事業所で働く人の数。",
-  "note": "雇用者のいない個人経営の事業所は含まないため、一人や家族だけで営む事業所は数に入らない。働いている場所の都道府県で数える。",
+  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。働いている場所の都道府県で数える。",
   "unit": "人",
   "category": "economy",
   "source": {
@@ -15,14 +15,116 @@ export const businessCooperativeEmployeeCount: MetricConfig = {
     "displayName": "経済センサス-基礎調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004040102"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353919",
+        "cdTab": "189",
+        "cdCat01": "695",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353919"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture",
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090063",
+        "cdTab": "005",
+        "cdCat02": "20710",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090063"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture",
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdTab": "189",
+        "cdCat01": "6910",
+        "cdCat02": "001",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture",
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218645",
+        "cdTab": "833",
+        "cdCat03": "18460",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218645"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture",
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004005689",
+        "cdTab": "113-2021",
+        "cdCat01": "872",
+        "cdCat02": "1",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture",
+        "city"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2009,
+      2012,
+      2014,
+      2016,
+      2021,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

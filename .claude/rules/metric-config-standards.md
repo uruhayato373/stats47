@@ -209,6 +209,10 @@ ESTAT-YEAR-AVAILABILITY-01)。原因は `years` 1 つに「e-Stat にある年 (
   理由は読み手が年を戻すかを判断できる文にする (例: 「2015 年基準への切り替え前の旧系列。別 key で配信」)。
   「まだ判断していない」「念のため」は理由にならない。2026-10 の移行で当時の `years` から引き継いだ未判断の除外が
   421 指標・延べ 3,563 年を隠しており (テーマの数値タイルに 2 年の直線が並んで発覚)、2026-10-30 に全件外して年を戻した。
+- **過去の年を足す前に台帳を引く** (2027-01-01〜): 別の表の値・主な産地だけの年・定義違いなど、足さないと決めた年と理由、
+  作らない題材、表が見つからない年、取り違えやすい表、未判断の候補は `data/estat/year-decisions/decisions.json` にある
+  (候補の一覧は `npm run estat:year-decisions:check -- --pending`)。値の照合だけで足すと、以前に外した年を戻してしまう。
+  新しく外した年は `yearExclusions` (読者に断絶を示す年) かこの台帳のどちらか片方に書く。戻した年は PR CI が止める。
 - **検査**: PR CI (`Metric Years Gate`) が `sync:estat-years -- --check` で、台帳にある全県の年の入れ忘れと、
   除外した年の残りと、`kind` の無い・判断していない除外を止める (`yearExclusionProblems`)。`kind` は型でも必須。週次レビューの `npm run weekly:audits` (estat-year-coverage) が台帳を取り直して新しい年を足し、
   R2 の値は毎月の `data-refresh.yml` で増える。

@@ -16,10 +16,29 @@ export const greenhouseInsuranceLossRatio: MetricConfig = {
     "displayName": "園芸施設共済統計表",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003364503"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002009619",
+        "cdCat02": "1005",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "園芸施設共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002009619"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "greenhouse-mutual-aid-statistics",
   "seriesEnd": {
-    "lastYear": 2017,
+    "lastYear": 2018,
     "reason": "e-Stat のデータベースの時系列の表に、より後の年度の県別の値が無い"
   },
   "entities": [
@@ -27,7 +46,7 @@ export const greenhouseInsuranceLossRatio: MetricConfig = {
   ],
   "years": {
     "from": 2010,
-    "to": 2017
+    "to": 2018
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -74,6 +74,55 @@ export const threeStoryOrHigherShareOfDetachedHouses: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003101014"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083322",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "004"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083322"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009777",
+        "cdCat01": "02",
+        "cdTab": "01",
+        "cdCat02": "00",
+        "cdCat04": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "03"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009777"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -81,6 +130,8 @@ export const threeStoryOrHigherShareOfDetachedHouses: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2008,
       2013,
       2018,
       2023

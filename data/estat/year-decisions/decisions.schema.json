@@ -1,0 +1,198 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "e-Stat の年と題材の採否 (data/estat/year-decisions/decisions.json)",
+  "description": "指標へ足さないと決めた年と理由、作らない題材、表が見つからない年、取り違えやすい表、まだ決めていない候補。過去の年を足す前に引く。指標の中で系列の断絶を読者に示す年は指標の yearExclusions に書き、ここへは重ねない。検査は npm run estat:year-decisions:check。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "observedAt",
+    "excluded",
+    "notAdopted",
+    "noTable",
+    "falseMatches",
+    "confirmed",
+    "pending"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "observedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "excluded": {
+      "type": "array",
+      "description": "指標へ足さないと決めた年。理由が同じものを1つの束にする",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "reason",
+          "metrics"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "kind": {
+            "enum": [
+              "partial-prefectures",
+              "different-definition",
+              "value-mismatch",
+              "partial-scope",
+              "wrong-table",
+              "empty",
+              "reason-not-recorded"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 5
+          },
+          "recheck": {
+            "const": true,
+            "description": "根拠が弱いか残っていない。測り直して、戻すか理由を書く"
+          },
+          "metrics": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "integer",
+                "minimum": 1868,
+                "maximum": 2100
+              }
+            }
+          }
+        }
+      }
+    },
+    "notAdopted": {
+      "type": "array",
+      "description": "指標にしないと決めた題材・区分",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "area",
+          "what",
+          "reason"
+        ],
+        "properties": {
+          "area": {
+            "type": "string",
+            "minLength": 1
+          },
+          "what": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      }
+    },
+    "noTable": {
+      "type": "array",
+      "description": "データベースに表が見つからなかった調査の年。表が後から入ることがあるので、調べ直してよい",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "survey",
+          "years"
+        ],
+        "properties": {
+          "survey": {
+            "type": "string",
+            "minLength": 1
+          },
+          "years": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    },
+    "falseMatches": {
+      "type": "array",
+      "description": "名前や値が似ていて取り違えた組。table の項目を target の指標へ当てない",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "table",
+          "target"
+        ],
+        "properties": {
+          "table": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "confirmed": {
+      "type": "array",
+      "description": "前後の年に段差があるが、原表や公表値で正しいと確かめたもの。同じ点検をやり直さない",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      }
+    },
+    "pending": {
+      "type": "array",
+      "description": "まだ決めていない候補。決めたら行を消し、足さないと決めたものは excluded か notAdopted へ移す",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "next"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "next": {
+            "type": "string",
+            "minLength": 5
+          },
+          "metricKeys": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "tables": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^\\d{10}$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

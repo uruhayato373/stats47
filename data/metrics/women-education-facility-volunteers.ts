@@ -23,6 +23,29 @@ export const womenEducationFacilityVolunteers: MetricConfig = {
     "displayName": "社会教育調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003348676"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079939",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "170",
+            "180",
+            "230",
+            "240"
+          ]
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079939"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-education-survey",
   "seriesEnd": {
@@ -33,8 +56,10 @@ export const womenEducationFacilityVolunteers: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2015,
-    "to": 2015
+    "years": [
+      2011,
+      2015
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

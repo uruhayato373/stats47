@@ -22,7 +22,7 @@ import { isPrefectureAreaCode } from "../../../../packages/area/mirror/prefectur
  *   /areas/<code>  … 01000-47000 以外なら 410
  *   /themes/<slug> … ThemeCatalog から生成した IndicatorSet の theme key 外なら 410
  *   /municipalities/ranking/<key>[/<県コード>]
- *                  … 生成索引 data/content/pages/municipality-ranking.json の published 外なら 404。
+ *                  … 生成索引 data/content/pages/municipality-ranking-*.json の published 外なら 404。
  *                    県別は MUNICIPALITY_PREFECTURE_RANKING_KEYS 外の key・47 県外のコードなら 404
  *   /correlation    … 廃止したページ (apps/web/src/lib/retired-path.ts) なので必ず 410
  * **blog 記事の実在** と tag / survey は ② に委ねる (公開 slug 集合が repo に無く R2 参照が要るため)。
@@ -74,7 +74,6 @@ const SOURCES = {
   // 県ランキングの索引は key の頭文字で分かれている (ranking-a.json など)。置き場ごと渡して全部読む
   rankingPagesDir: datasetDir("content.pages"),
   rankingRedirects: datasetPath("site.ranking-redirects"),
-  municipalityRankingPages: path.join(datasetDir("content.pages"), "municipality-ranking.json"),
   municipalityPrefectureRankingKeys: datasetPath("municipalities.prefecture-ranking"),
 };
 
@@ -112,6 +111,13 @@ function readRequired(relPath) {
     throw new Error(`internal-link-lint: 参照元が見つかりません: ${relPath}`);
   }
   return fs.readFileSync(abs, "utf8");
+}
+
+/** ページの索引 (data/content/pages/) のうち、名前が合うファイルを全部読む */
+function readPages(pattern) {
+  return fs.readdirSync(path.join(ROOT, SOURCES.rankingPagesDir))
+    .filter((name) => pattern.test(name)).sort()
+    .flatMap((name) => JSON.parse(readRequired(path.join(SOURCES.rankingPagesDir, name))).pages);
 }
 
 let cache = null;
@@ -152,16 +158,14 @@ function loadKeySets() {
   if (!geoDatasetIds.size) throw new Error('internal-link-lint: Geo 原典ページ集合が空です');
 
   const municipalityRanking = new Set(
-    JSON.parse(readRequired(SOURCES.municipalityRankingPages))
-      .pages.filter((page) => page.kind === "municipality-ranking" && page.published === true)
+    readPages(/^municipality-ranking-[a-z]\.json$/)
+      .filter((page) => page.kind === "municipality-ranking" && page.published === true)
       .map((page) => page.key),
   );
   if (!municipalityRanking.size) throw new Error("internal-link-lint: 市区町村ランキング集合が空です");
   // 定義 (data/metrics) があっても非公開なら 410。転送のある旧 key は現行ページへ着地するので除く
   const rankingRedirected = readLedgerSet(SOURCES.rankingRedirects, "redirects", "from");
-  const rankingPages = fs.readdirSync(path.join(ROOT, SOURCES.rankingPagesDir))
-    .filter((name) => /^ranking-[a-z]\.json$/.test(name)).sort()
-    .flatMap((name) => JSON.parse(readRequired(path.join(SOURCES.rankingPagesDir, name))).pages);
+  const rankingPages = readPages(/^ranking-[a-z]\.json$/);
   if (!rankingPages.some((page) => page.published === true)) {
     throw new Error("internal-link-lint: 公開中のランキング集合が空です");
   }

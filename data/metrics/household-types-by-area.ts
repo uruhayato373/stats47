@@ -16,6 +16,15 @@ export const householdTypesByArea: MetricConfig = {
     "displayName": "家族類型別普通世帯数（総数, 2018年）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003355518",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003413719",
+    "cdCat01": "0",
+    "cdCat02": "0",
+    "cdTab": "13-2018",
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003413719"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -31,7 +40,10 @@ export const householdTypesByArea: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003108580"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -47,7 +59,10 @@ export const householdTypesByArea: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003009959"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -62,7 +77,10 @@ export const householdTypesByArea: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000083586"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -77,7 +95,10 @@ export const householdTypesByArea: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000081786"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -91,7 +112,10 @@ export const householdTypesByArea: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000080762"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -105,11 +129,15 @@ export const householdTypesByArea: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0000080284"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [
