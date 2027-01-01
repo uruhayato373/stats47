@@ -11737,7 +11737,7 @@
     },
     {
       "metricKey": "public-hall-kitchen-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-kitchen-rate",
       "title": "調理室がある公民館の割合",
       "sources": [
         {
@@ -11777,7 +11777,7 @@
     },
     {
       "metricKey": "public-sports-accessible-bath-facility-count",
-      "pageId": null,
+      "pageId": "ranking:public-sports-accessible-bath-facility-count",
       "title": "障害者も使える浴室がある公共スポーツ施設の数",
       "sources": [
         {
@@ -11853,7 +11853,7 @@
     },
     {
       "metricKey": "public-sports-facility-tournament-count",
-      "pageId": null,
+      "pageId": "ranking:public-sports-facility-tournament-count",
       "title": "公共スポーツ施設のスポーツ大会の件数",
       "sources": [
         {

@@ -13500,7 +13500,7 @@
     },
     {
       "metricKey": "public-hall-group-users",
-      "pageId": null,
+      "pageId": "ranking:public-hall-group-users",
       "title": "公民館の団体利用者数",
       "sources": [
         {
@@ -13578,7 +13578,7 @@
     },
     {
       "metricKey": "public-hall-volunteer-group-count",
-      "pageId": null,
+      "pageId": "ranking:public-hall-volunteer-group-count",
       "title": "公民館の登録ボランティア団体数",
       "sources": [
         {

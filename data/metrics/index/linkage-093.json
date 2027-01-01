@@ -10752,7 +10752,7 @@
     },
     {
       "metricKey": "public-hall-expenditure-per-capita",
-      "pageId": null,
+      "pageId": "ranking:public-hall-expenditure-per-capita",
       "title": "人口1人当たりの公民館費",
       "sources": [
         {
@@ -10918,7 +10918,7 @@
     },
     {
       "metricKey": "public-hall-youth-group-users",
-      "pageId": null,
+      "pageId": "ranking:public-hall-youth-group-users",
       "title": "公民館を利用した青少年団体の延べ人数",
       "sources": [
         {

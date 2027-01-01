@@ -13686,7 +13686,7 @@
     },
     {
       "metricKey": "public-hall-users",
-      "pageId": null,
+      "pageId": "ranking:public-hall-users",
       "title": "公民館の延べ利用者数",
       "sources": [
         {
@@ -13809,7 +13809,7 @@
     },
     {
       "metricKey": "public-pension-recipient-rate-age-65-plus",
-      "pageId": null,
+      "pageId": "ranking:public-pension-recipient-rate-age-65-plus",
       "title": "65歳以上で公的年金を受け取っている人の割合",
       "sources": [
         {
@@ -13854,7 +13854,7 @@
     },
     {
       "metricKey": "pulse-group-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:pulse-group-farm-entity-count",
       "title": "豆類を作る農業経営体の数",
       "sources": [
         {

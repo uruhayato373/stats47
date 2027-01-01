@@ -9967,7 +9967,7 @@
     },
     {
       "metricKey": "prosecution-disposition-over-6-months-rate",
-      "pageId": null,
+      "pageId": "ranking:prosecution-disposition-over-6-months-rate",
       "title": "刑法犯の処理に検察で6か月を超えてかかった人の割合",
       "sources": [
         {
@@ -10060,7 +10060,7 @@
     },
     {
       "metricKey": "public-elementary-school-teacher-graduate-school-rate",
-      "pageId": null,
+      "pageId": "ranking:public-elementary-school-teacher-graduate-school-rate",
       "title": "公立小学校の教員に占める大学院修了者の割合",
       "sources": [
         {
@@ -10198,7 +10198,7 @@
     },
     {
       "metricKey": "public-high-school-teacher-leavers",
-      "pageId": null,
+      "pageId": "ranking:public-high-school-teacher-leavers",
       "title": "公立高校の教員の離職数",
       "sources": [
         {

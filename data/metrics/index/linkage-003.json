@@ -11525,7 +11525,7 @@
     },
     {
       "metricKey": "public-hall-accessible-parking-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-accessible-parking-rate",
       "title": "障害者用駐車場がある公民館の割合",
       "sources": [
         {
@@ -11617,7 +11617,7 @@
     },
     {
       "metricKey": "public-hall-user-internet-computer-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-user-internet-computer-rate",
       "title": "利用者がネットを使えるパソコンがある公民館の割合",
       "sources": [
         {

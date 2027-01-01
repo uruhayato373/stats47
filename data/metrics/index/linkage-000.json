@@ -12338,7 +12338,7 @@
     },
     {
       "metricKey": "public-theater-staff",
-      "pageId": null,
+      "pageId": "ranking:public-theater-staff",
       "title": "公立の劇場・音楽堂の職員数",
       "sources": [
         {
@@ -12412,7 +12412,7 @@
     },
     {
       "metricKey": "pumpkin-planted-area",
-      "pageId": null,
+      "pageId": "ranking:pumpkin-planted-area",
       "title": "かぼちゃの作付面積",
       "sources": [
         {
@@ -12563,7 +12563,7 @@
     },
     {
       "metricKey": "raw-milk-for-dairy-products-volume",
-      "pageId": null,
+      "pageId": "ranking:raw-milk-for-dairy-products-volume",
       "title": "乳製品向けの生乳の処理量",
       "sources": [
         {

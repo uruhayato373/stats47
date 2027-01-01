@@ -10509,7 +10509,7 @@
     },
     {
       "metricKey": "public-ball-game-field-count",
-      "pageId": null,
+      "pageId": "ranking:public-ball-game-field-count",
       "title": "公共の球技場の数",
       "sources": [
         {
@@ -10585,7 +10585,7 @@
     },
     {
       "metricKey": "public-hall-learning-consultation-information-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-learning-consultation-information-rate",
       "title": "学習相談で情報を出す公民館の割合",
       "sources": [
         {

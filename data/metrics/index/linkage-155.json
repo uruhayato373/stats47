@@ -11048,7 +11048,7 @@
     },
     {
       "metricKey": "public-hall-senior-class-count",
-      "pageId": null,
+      "pageId": "ranking:public-hall-senior-class-count",
       "title": "公民館の高齢者向け学級・講座数",
       "sources": [
         {
@@ -11143,7 +11143,7 @@
     },
     {
       "metricKey": "public-hall-volunteer-cleaning-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-volunteer-cleaning-rate",
       "title": "館内の美化などを担うボランティアがいる公民館の割合",
       "sources": [
         {

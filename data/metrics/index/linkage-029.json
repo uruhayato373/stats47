@@ -9753,7 +9753,7 @@
     },
     {
       "metricKey": "public-hall-exhibition-room-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-exhibition-room-rate",
       "title": "展示室がある公民館の割合",
       "sources": [
         {
@@ -9845,7 +9845,7 @@
     },
     {
       "metricKey": "public-hall-hobby-class-count",
-      "pageId": null,
+      "pageId": "ranking:public-hall-hobby-class-count",
       "title": "公民館が開いた趣味・けいこごとの講座数",
       "sources": [
         {

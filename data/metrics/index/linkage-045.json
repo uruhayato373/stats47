@@ -14850,7 +14850,7 @@
     },
     {
       "metricKey": "poison-general-sales-count",
-      "pageId": null,
+      "pageId": "ranking:poison-general-sales-count",
       "title": "毒物や劇物を売る店(一般販売業)の数",
       "sources": [
         {
@@ -15529,7 +15529,7 @@
     },
     {
       "metricKey": "property-management-employee-count",
-      "pageId": null,
+      "pageId": "ranking:property-management-employee-count",
       "title": "不動産管理業の従業者数",
       "sources": [
         {
@@ -15935,7 +15935,7 @@
     },
     {
       "metricKey": "public-elementary-school-teacher-under-30-rate",
-      "pageId": null,
+      "pageId": "ranking:public-elementary-school-teacher-under-30-rate",
       "title": "公立小学校の教員に占める30歳未満の割合",
       "sources": [
         {
@@ -16108,7 +16108,7 @@
     },
     {
       "metricKey": "public-japanese-archery-range-count",
-      "pageId": null,
+      "pageId": "ranking:public-japanese-archery-range-count",
       "title": "公共の弓道場の数",
       "sources": [
         {
@@ -16216,7 +16216,7 @@
     },
     {
       "metricKey": "public-kindergarten-teacher-transfers-in",
-      "pageId": null,
+      "pageId": "ranking:public-kindergarten-teacher-transfers-in",
       "title": "公立幼稚園への教員の転入数",
       "sources": [
         {
@@ -16321,7 +16321,7 @@
     },
     {
       "metricKey": "pump-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:pump-part-producer-establishment-count",
       "title": "ポンプの部分品の生産事業所数",
       "sources": [
         {

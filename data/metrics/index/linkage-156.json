@@ -13733,7 +13733,7 @@
     },
     {
       "metricKey": "public-health-doctor-count",
-      "pageId": null,
+      "pageId": "ranking:public-health-doctor-count",
       "title": "保健所と市区町村で働く常勤の医師の数",
       "sources": [
         {
@@ -13813,7 +13813,7 @@
     },
     {
       "metricKey": "public-junior-high-school-teacher-transfers-from-other-prefectures",
-      "pageId": null,
+      "pageId": "ranking:public-junior-high-school-teacher-transfers-from-other-prefectures",
       "title": "他の都道府県から公立中学校へ転入した教員の数",
       "sources": [
         {
@@ -13899,7 +13899,7 @@
     },
     {
       "metricKey": "public-sports-facility-consultation-count",
-      "pageId": null,
+      "pageId": "ranking:public-sports-facility-consultation-count",
       "title": "公共スポーツ施設のスポーツ相談の件数",
       "sources": [
         {
@@ -13991,7 +13991,7 @@
     },
     {
       "metricKey": "public-wireless-lan-experience-rate",
-      "pageId": null,
+      "pageId": "ranking:public-wireless-lan-experience-rate",
       "title": "公共の場の無線LANを使ったことがある人の割合",
       "sources": [
         {
@@ -14514,7 +14514,7 @@
     },
     {
       "metricKey": "pulse-output-national-share",
-      "pageId": null,
+      "pageId": "ranking:pulse-output-national-share",
       "title": "豆類の産出額の全国シェア",
       "sources": [
         {

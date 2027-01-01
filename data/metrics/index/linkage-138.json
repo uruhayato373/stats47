@@ -11652,7 +11652,7 @@
     },
     {
       "metricKey": "public-service-employed-ratio",
-      "pageId": null,
+      "pageId": "ranking:public-service-employed-ratio",
       "title": "公務で働く人の割合",
       "sources": [
         {
@@ -11933,7 +11933,7 @@
     },
     {
       "metricKey": "public-sports-barrier-free-facility-count",
-      "pageId": null,
+      "pageId": "ranking:public-sports-barrier-free-facility-count",
       "title": "バリアフリー設備がある公共スポーツ施設の数",
       "sources": [
         {
@@ -12009,7 +12009,7 @@
     },
     {
       "metricKey": "public-sports-facility-sports-class-count",
-      "pageId": null,
+      "pageId": "ranking:public-sports-facility-sports-class-count",
       "title": "公共スポーツ施設のスポーツ教室の件数",
       "sources": [
         {

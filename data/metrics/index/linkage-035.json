@@ -12405,7 +12405,7 @@
     },
     {
       "metricKey": "public-hall-consultation-room-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-consultation-room-rate",
       "title": "相談室がある公民館の割合",
       "sources": [
         {
@@ -12497,7 +12497,7 @@
     },
     {
       "metricKey": "public-research-institute-external-research-funds-paid",
-      "pageId": null,
+      "pageId": "ranking:public-research-institute-external-research-funds-paid",
       "title": "自治体の研究機関が外部に出した研究費",
       "sources": [
         {
@@ -12535,7 +12535,7 @@
     },
     {
       "metricKey": "rape-recognized-count",
-      "pageId": null,
+      "pageId": "ranking:rape-recognized-count",
       "title": "強姦の認知件数",
       "sources": [
         {

@@ -10084,7 +10084,7 @@
     },
     {
       "metricKey": "public-hall-class-count",
-      "pageId": null,
+      "pageId": "ranking:public-hall-class-count",
       "title": "公民館の学級・講座数",
       "sources": [
         {
@@ -10179,7 +10179,7 @@
     },
     {
       "metricKey": "public-hall-elevator-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-elevator-rate",
       "title": "エレベーターがある公民館の割合",
       "sources": [
         {
@@ -10271,7 +10271,7 @@
     },
     {
       "metricKey": "public-pension-enrolled-rate-age-60-64",
-      "pageId": null,
+      "pageId": "ranking:public-pension-enrolled-rate-age-60-64",
       "title": "60〜64歳で公的年金に加入している人の割合",
       "sources": [
         {
@@ -10316,7 +10316,7 @@
     },
     {
       "metricKey": "pulse-share-of-agricultural-output",
-      "pageId": null,
+      "pageId": "ranking:pulse-share-of-agricultural-output",
       "title": "農業産出額に占める豆類の割合",
       "sources": [
         {

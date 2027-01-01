@@ -13198,7 +13198,7 @@
     },
     {
       "metricKey": "public-hall-individual-users",
-      "pageId": null,
+      "pageId": "ranking:public-hall-individual-users",
       "title": "公民館の個人利用者数",
       "sources": [
         {
@@ -13276,7 +13276,7 @@
     },
     {
       "metricKey": "pulp-paper-manufacturing-cash-wages",
-      "pageId": null,
+      "pageId": "ranking:pulp-paper-manufacturing-cash-wages",
       "title": "紙・パルプ製造業の現金給与総額",
       "sources": [
         {

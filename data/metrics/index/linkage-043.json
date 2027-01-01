@@ -11068,7 +11068,7 @@
     },
     {
       "metricKey": "public-hall-volunteers",
-      "pageId": null,
+      "pageId": "ranking:public-hall-volunteers",
       "title": "公民館の登録ボランティア数",
       "sources": [
         {
@@ -11162,7 +11162,7 @@
     },
     {
       "metricKey": "public-race-track-employee-count",
-      "pageId": null,
+      "pageId": "ranking:public-race-track-employee-count",
       "title": "競輪場・競馬場などの競走場・競技団の従業者数",
       "sources": [
         {
@@ -11423,7 +11423,7 @@
     },
     {
       "metricKey": "public-special-needs-school-teacher-weekly-teaching-hours",
-      "pageId": null,
+      "pageId": "ranking:public-special-needs-school-teacher-weekly-teaching-hours",
       "title": "公立特別支援学校の教員の週の担当授業時数",
       "sources": [
         {

@@ -13973,7 +13973,7 @@
     },
     {
       "metricKey": "prostate-cancer-patient-count",
-      "pageId": null,
+      "pageId": "ranking:prostate-cancer-patient-count",
       "title": "前立腺がんの患者数",
       "sources": [
         {
@@ -14218,7 +14218,7 @@
     },
     {
       "metricKey": "railway-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:railway-industry-employee-count",
       "title": "鉄道業の従業者数",
       "sources": [
         {

@@ -14452,7 +14452,7 @@
     },
     {
       "metricKey": "purchased-bread-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:purchased-bread-retail-goods-seller-count",
       "title": "仕入れたパンを売る店の数",
       "sources": [
         {
@@ -14568,7 +14568,7 @@
     },
     {
       "metricKey": "railway-vehicle-part-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:railway-vehicle-part-manufacturing-industry-employee-count",
       "title": "鉄道車両用部分品製造業の従業者数",
       "sources": [
         {

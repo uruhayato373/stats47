@@ -11422,7 +11422,7 @@
     },
     {
       "metricKey": "public-hall-evaluation-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-evaluation-rate",
       "title": "運営状況の評価を行う公民館の割合",
       "sources": [
         {
@@ -11462,7 +11462,7 @@
     },
     {
       "metricKey": "public-office-employee-rate",
-      "pageId": null,
+      "pageId": "ranking:public-office-employee-rate",
       "title": "官公庁で働く人の割合",
       "sources": [
         {
@@ -11769,7 +11769,7 @@
     },
     {
       "metricKey": "public-theater-class-count",
-      "pageId": null,
+      "pageId": "ranking:public-theater-class-count",
       "title": "公立の劇場・音楽堂の学級・講座の件数",
       "sources": [
         {

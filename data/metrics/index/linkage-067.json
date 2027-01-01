@@ -9471,7 +9471,7 @@
     },
     {
       "metricKey": "public-indoor-tennis-court-count",
-      "pageId": null,
+      "pageId": "ranking:public-indoor-tennis-court-count",
       "title": "公共の屋内テニスコートの数",
       "sources": [
         {
@@ -9547,7 +9547,7 @@
     },
     {
       "metricKey": "public-kindergarten-teacher-under-30-rate",
-      "pageId": null,
+      "pageId": "ranking:public-kindergarten-teacher-under-30-rate",
       "title": "公立幼稚園の教員に占める30歳未満の割合",
       "sources": [
         {

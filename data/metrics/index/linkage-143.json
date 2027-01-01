@@ -9780,7 +9780,7 @@
     },
     {
       "metricKey": "public-hall-adult-group-users",
-      "pageId": null,
+      "pageId": "ranking:public-hall-adult-group-users",
       "title": "公民館を利用した成人団体の延べ人数",
       "sources": [
         {
@@ -9900,7 +9900,7 @@
     },
     {
       "metricKey": "public-theater-performance-visitors",
-      "pageId": null,
+      "pageId": "ranking:public-theater-performance-visitors",
       "title": "公立の劇場・音楽堂の舞台公演の入場者数",
       "sources": [
         {

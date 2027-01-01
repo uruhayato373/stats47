@@ -14063,7 +14063,7 @@
     },
     {
       "metricKey": "property-operation-income-prefecture",
-      "pageId": null,
+      "pageId": "ranking:property-operation-income-prefecture",
       "title": "財産運用収入",
       "sources": [
         {
@@ -14099,7 +14099,7 @@
     },
     {
       "metricKey": "property-sales-income-prefecture",
-      "pageId": null,
+      "pageId": "ranking:property-sales-income-prefecture",
       "title": "財産売払収入",
       "sources": [
         {
@@ -14135,7 +14135,7 @@
     },
     {
       "metricKey": "protected-horticulture-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:protected-horticulture-farm-entity-count",
       "title": "ハウスや温室で栽培する農業経営体の数",
       "sources": [
         {
@@ -14215,7 +14215,7 @@
     },
     {
       "metricKey": "public-research-institute-count",
-      "pageId": null,
+      "pageId": "ranking:public-research-institute-count",
       "title": "自治体が運営する研究機関の数",
       "sources": [
         {
@@ -14607,7 +14607,7 @@
     },
     {
       "metricKey": "public-research-institute-technician-count",
-      "pageId": null,
+      "pageId": "ranking:public-research-institute-technician-count",
       "title": "自治体の研究機関の技能者数",
       "sources": [
         {
