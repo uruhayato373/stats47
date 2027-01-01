@@ -15179,7 +15179,7 @@
     },
     {
       "metricKey": "public-hospital-delivery-stay-fee",
-      "pageId": null,
+      "pageId": "ranking:public-hospital-delivery-stay-fee",
       "title": "公立病院の出産費用",
       "sources": [
         {
@@ -15277,7 +15277,7 @@
     },
     {
       "metricKey": "public-pension-recipient-rate-age-60-64",
-      "pageId": null,
+      "pageId": "ranking:public-pension-recipient-rate-age-60-64",
       "title": "60〜64歳で公的年金を受け取っている人の割合",
       "sources": [
         {

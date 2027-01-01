@@ -13026,7 +13026,7 @@
     },
     {
       "metricKey": "public-client-floor-area-share",
-      "pageId": null,
+      "pageId": "ranking:public-client-floor-area-share",
       "title": "着工床面積に占める公共建築の割合",
       "sources": [
         {
@@ -13135,7 +13135,7 @@
     },
     {
       "metricKey": "public-research-institute-external-research-funds-received",
-      "pageId": null,
+      "pageId": "ranking:public-research-institute-external-research-funds-received",
       "title": "自治体の研究機関が外部から受け入れた研究費",
       "sources": [
         {
@@ -13173,7 +13173,7 @@
     },
     {
       "metricKey": "public-research-institute-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:public-research-institute-researcher-count",
       "title": "自治体の研究機関の研究者数",
       "sources": [
         {

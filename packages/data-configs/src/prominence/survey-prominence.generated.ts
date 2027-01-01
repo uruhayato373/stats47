@@ -3593,6 +3593,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "public-pension-enrollment-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "public-pension-category2-share",
+        "title": "公的年金加入者に占める会社員・公務員の割合",
+        "readerLabel": "公的年金加入者に占める会社員・公務員の割合"
+      },
+      {
+        "rankingKey": "public-pension-enrolled-rate-age-60-64",
+        "title": "60〜64歳で公的年金に加入している人の割合",
+        "readerLabel": "60〜64歳で公的年金に加入している人の割合"
+      },
+      {
+        "rankingKey": "public-pension-recipient-rate-age-65-plus",
+        "title": "65歳以上で公的年金を受け取っている人の割合",
+        "readerLabel": "65歳以上で公的年金を受け取っている人の割合"
+      }
+    ]
+  },
   "public-works-disaster-statistics": {
     "categoryKey": "safetyenvironment",
     "representatives": [
@@ -3930,6 +3950,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "private-high-school-teacher-average-years-of-service",
         "title": "私立高校の教員の平均勤務年数",
         "readerLabel": "私立高校の教員の平均勤務年数"
+      }
+    ]
+  },
+  "science-technology-research-survey": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "public-research-institute-assistant-count",
+        "title": "自治体の研究機関の研究補助者数",
+        "readerLabel": "自治体の研究機関の研究補助者数"
+      },
+      {
+        "rankingKey": "public-research-institute-count",
+        "title": "自治体が運営する研究機関の数",
+        "readerLabel": "自治体が運営する研究機関の数"
+      },
+      {
+        "rankingKey": "public-research-institute-employee-count",
+        "title": "自治体の研究機関の従業者数",
+        "readerLabel": "自治体の研究機関の従業者数"
       }
     ]
   },

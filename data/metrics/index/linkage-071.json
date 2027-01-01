@@ -12177,7 +12177,7 @@
     },
     {
       "metricKey": "public-hall-barrier-free-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-barrier-free-rate",
       "title": "バリアフリー設備がある公民館の割合",
       "sources": [
         {
@@ -12269,7 +12269,7 @@
     },
     {
       "metricKey": "public-hall-children-room-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-children-room-rate",
       "title": "児童室がある公民館の割合",
       "sources": [
         {
@@ -12361,7 +12361,7 @@
     },
     {
       "metricKey": "public-hall-class-female-participant-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-class-female-participant-rate",
       "title": "公民館の学級・講座の受講者に占める女性の割合",
       "sources": [
         {
@@ -12490,7 +12490,7 @@
     },
     {
       "metricKey": "public-hall-external-evaluation-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-external-evaluation-rate",
       "title": "運営の外部評価を行う公民館の割合",
       "sources": [
         {
@@ -12530,7 +12530,7 @@
     },
     {
       "metricKey": "public-wifi-unused-unknown-rate",
-      "pageId": null,
+      "pageId": "ranking:public-wifi-unused-unknown-rate",
       "title": "公衆無線LANが何か分からず使わない人の割合",
       "sources": [
         {

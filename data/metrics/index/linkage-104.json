@@ -8357,7 +8357,7 @@
     },
     {
       "metricKey": "public-forest-area",
-      "pageId": null,
+      "pageId": "ranking:public-forest-area",
       "title": "公有林の面積",
       "sources": [
         {
@@ -8458,7 +8458,7 @@
     },
     {
       "metricKey": "public-hall-performance-hall-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-performance-hall-rate",
       "title": "ホールがある公民館の割合",
       "sources": [
         {
@@ -8550,7 +8550,7 @@
     },
     {
       "metricKey": "public-hall-seismic-diagnosis-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-seismic-diagnosis-rate",
       "title": "旧耐震基準の公民館の耐震診断実施率",
       "sources": [
         {
@@ -8840,7 +8840,7 @@
     },
     {
       "metricKey": "public-sports-ramp-facility-count",
-      "pageId": null,
+      "pageId": "ranking:public-sports-ramp-facility-count",
       "title": "スロープがある公共スポーツ施設の数",
       "sources": [
         {
@@ -8916,7 +8916,7 @@
     },
     {
       "metricKey": "purchased-confectionery-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:purchased-confectionery-retail-goods-seller-count",
       "title": "仕入れた菓子を売る店の数",
       "sources": [
         {

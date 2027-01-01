@@ -13615,7 +13615,7 @@
     },
     {
       "metricKey": "psychiatric-dischargeable-inpatient-rate",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-dischargeable-inpatient-rate",
       "title": "精神病床で受け入れ先が整えば退院できる患者の割合",
       "sources": [
         {
@@ -13809,7 +13809,7 @@
     },
     {
       "metricKey": "public-bath-adult-fee",
-      "pageId": null,
+      "pageId": "ranking:public-bath-adult-fee",
       "title": "銭湯の入浴料",
       "sources": [
         {
@@ -13848,7 +13848,7 @@
     },
     {
       "metricKey": "public-sports-facility-volunteers",
-      "pageId": null,
+      "pageId": "ranking:public-sports-facility-volunteers",
       "title": "公共スポーツ施設の登録ボランティア数",
       "sources": [
         {

@@ -13475,7 +13475,7 @@
     },
     {
       "metricKey": "powder-charcoal-worker-count",
-      "pageId": null,
+      "pageId": "ranking:powder-charcoal-worker-count",
       "title": "粉炭を作る人の数",
       "sources": [
         {
@@ -14601,7 +14601,7 @@
     },
     {
       "metricKey": "public-high-school-teacher-average-monthly-salary",
-      "pageId": null,
+      "pageId": "ranking:public-high-school-teacher-average-monthly-salary",
       "title": "公立高校の教員の平均給料月額",
       "sources": [
         {
@@ -14716,7 +14716,7 @@
     },
     {
       "metricKey": "public-high-school-teacher-female-hire-rate",
-      "pageId": null,
+      "pageId": "ranking:public-high-school-teacher-female-hire-rate",
       "title": "公立高校の採用教員に占める女性の割合",
       "sources": [
         {

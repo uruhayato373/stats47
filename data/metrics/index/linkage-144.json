@@ -11307,7 +11307,7 @@
     },
     {
       "metricKey": "propane-gas-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:propane-gas-retail-item-sales",
       "title": "プロパンガスの小売販売額",
       "sources": [
         {
@@ -11399,7 +11399,7 @@
     },
     {
       "metricKey": "public-hall-stair-lift-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-stair-lift-rate",
       "title": "簡易昇降機がある公民館の割合",
       "sources": [
         {
@@ -11758,7 +11758,7 @@
     },
     {
       "metricKey": "railway-vehicle-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:railway-vehicle-manufacturing-employee-count",
       "title": "鉄道車両と部品の製造業の従業者数",
       "sources": [
         {

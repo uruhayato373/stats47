@@ -12350,7 +12350,7 @@
     },
     {
       "metricKey": "public-hall-designated-manager-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-designated-manager-rate",
       "title": "指定管理者が運営する公民館の割合",
       "sources": [
         {
@@ -12455,7 +12455,7 @@
     },
     {
       "metricKey": "public-theater-performance-count",
-      "pageId": null,
+      "pageId": "ranking:public-theater-performance-count",
       "title": "公立の劇場・音楽堂の舞台公演の件数",
       "sources": [
         {

@@ -12807,7 +12807,7 @@
     },
     {
       "metricKey": "public-hall-braille-guide-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-braille-guide-rate",
       "title": "点字の案内がある公民館の割合",
       "sources": [
         {
@@ -12899,7 +12899,7 @@
     },
     {
       "metricKey": "public-hall-childcare-meeting-count",
-      "pageId": null,
+      "pageId": "ranking:public-hall-childcare-meeting-count",
       "title": "公民館の託児サービス付き集会や行事の件数",
       "sources": [
         {
@@ -12975,7 +12975,7 @@
     },
     {
       "metricKey": "public-wifi-unused-paid-rate",
-      "pageId": null,
+      "pageId": "ranking:public-wifi-unused-paid-rate",
       "title": "有料なので公衆無線LANを使わない人の割合",
       "sources": [
         {

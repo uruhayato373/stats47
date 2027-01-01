@@ -11513,7 +11513,7 @@
     },
     {
       "metricKey": "public-hall-computer-rate",
-      "pageId": null,
+      "pageId": "ranking:public-hall-computer-rate",
       "title": "コンピュータを置く公民館の割合",
       "sources": [
         {
@@ -11605,7 +11605,7 @@
     },
     {
       "metricKey": "public-kindergarten-teacher-average-age",
-      "pageId": null,
+      "pageId": "ranking:public-kindergarten-teacher-average-age",
       "title": "公立幼稚園の教員の平均年齢",
       "sources": [
         {
@@ -11687,7 +11687,7 @@
     },
     {
       "metricKey": "public-service-education-use-building-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:public-service-education-use-building-floor-area-starts",
       "title": "公務・文教用建築物の着工床面積",
       "sources": [
         {

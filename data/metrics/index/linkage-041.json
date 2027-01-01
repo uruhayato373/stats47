@@ -11299,7 +11299,7 @@
     },
     {
       "metricKey": "public-hall-senior-group-users",
-      "pageId": null,
+      "pageId": "ranking:public-hall-senior-group-users",
       "title": "公民館を利用した高齢者団体の延べ人数",
       "sources": [
         {
@@ -11377,7 +11377,7 @@
     },
     {
       "metricKey": "public-high-school-teacher-average-years-of-service",
-      "pageId": null,
+      "pageId": "ranking:public-high-school-teacher-average-years-of-service",
       "title": "公立高校の教員の平均勤務年数",
       "sources": [
         {
@@ -11492,7 +11492,7 @@
     },
     {
       "metricKey": "raw-milk-farm-gate-price",
-      "pageId": null,
+      "pageId": "ranking:raw-milk-farm-gate-price",
       "title": "生乳の農家の販売価格",
       "sources": [
         {
