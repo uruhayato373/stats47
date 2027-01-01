@@ -13738,7 +13738,6 @@ export const SITEMAP_RANKING_LASTMOD: ReadonlyMap<string, string> = new Map<stri
   ["preschool-child-household-income-under-5m-yen-rate", "2026-12-31"],
   ["preschool-child-mothers-employment-rate", "2026-12-31"],
   ["preschool-fee-consumption-expenditure", "2026-11-15"],
-  ["prescription-drug-production-value", "2026-12-31"],
   ["prescription-drug-retail-goods-seller-count", "2026-12-31"],
   ["prescription-medicine-retail-item-sales", "2026-12-31"],
   ["press-die-producer-establishment-count", "2026-12-31"],

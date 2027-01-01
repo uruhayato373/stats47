@@ -232,6 +232,22 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [ESTAT-EXPANSION-FINISH-01] e-Stat の展開の仕上げ: 取り込み・市区町村の公開・画像・未判断の候補を終わらせる
+タグ: [インフラ・計測] [種類:制作] [実行:対話] [起票:2027-01-01] [領域:データ]
+
+市区町村を含む e-Stat の展開の仕上げ。2027-01-01 に別の Mac へ引き継いだ。定義・検査・push までは済み (develop 206c210d02)。足さないと決めた年・作らない題材・未判断の候補は `data/estat/year-decisions/decisions.json` にある。
+
+- **担当工程** [M] `data-ingester` 1→6 の順に進める。R2 への書き込みは CI だけで行い、同時に 1 本までにする。
+  1. `gh run list --workflow ingest-new-metrics.yml --limit 3` で起動役を見る。350 分で時間切れ (cancelled) になったら、動いている data-refresh が終わってから `gh workflow run ingest-new-metrics.yml --ref develop` で再開する。公開の一覧 (`packages/ranking/src/config/known-ranking-keys.ts`) に無い有効な指標は、push 時点で 4,452 件。
+  2. 起動役が終わったら、市区町村の値を `gh workflow run data-refresh.yml --ref develop -f snapshot_scope=city-values -f source_ref=develop -f dry_run=false -f metric=<カンマ区切り・1,500 件まで>` で入れる。対象は `data/municipalities/catalog/survey-expansion.json` の `same-table-2027-01-01` (930 件) と、`agricultural-management-entity-count`・`core-farm-worker-aged-65-plus-rate`。
+  3. 3 つの束の全指標で `https://storage.stats47.jp/app/stats/<key>/cities.json` が 200 かを数える (User-Agent を付ける)。そろった束だけ status を published にする。市区町村の公開キー数を固定した `municipality-catalog.test.ts` も直す。
+  4. 画像の欠けを `node packages/ops/src/ogp/pending-ranking-ogp.mjs <develop の known-ranking-keys.ts> <main の同ファイル>` で数え、欠けた分を `generate-ogp-images.yml` (type=ranking・500 件まで・apply=true) で作る。
+  5. 公開の一覧が増えると `survey-portfolio` の S8 (読者の問いの不足) が落ちる。`data/surveys/editorial/editorial.json` に足し、`npm run metrics:regen-derived` で作り直す。
+  6. `npm run estat:year-decisions:check -- --pending` の候補と、`recheck` の印が付いた 286 年分を判断する。決めたら台帳の行を消すか理由を書く。
+- **停止条件** 表計算ファイルなどのダウンロードは、オーナーの許可を得てから行う。本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。Worker の容量が警告線 61,440 KiB に近づいたら止める (前回の実測 51,045 KiB)。
+- **完了条件** 有効な指標がすべて公開の一覧にあり、県の値・宣言した市区町村の値・画像の欠けが 0。台帳の未判断が 0。分析記録 `data/reviews/analyses/2026-12-31-estat-old-tables.md` の件数を最終値に直した。
+- **注意** 既存の指標に足した年と市区町村の値は、本番反映の後に `deploy-workers.yml` の `ingest-changed-metrics` が取り込む。それまで R2 の値は古いままで正しい。
+
 ### [METRIC-DATA-FOLLOWUP-01] 指標の取り込みの部品・重複・更新できる年・注記に残る不具合 (e-Stat の漏れの照合で見つけた分)
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-30] [領域:データ]
 
@@ -1950,6 +1966,7 @@ updated: 2026-12-15
 - **観測 (2026-12-29)** develop の 0fa53920c2 から Catalog Gates の area-year-entrypoint が落ちている (run 52413038410)。apps/remotion/scripts/pipeline/finance-explainer.ts の padStart(2) 2 か所と県コード '12' の直書きが原因。再現: node packages/area/scripts/check-area-year-entrypoint.mjs。このファイルは feat/sns-formats-0118 で編集中なので、その枝で packages/area の関数へ置き換える
 - **観測 (2027-01-01)** 2027-01-01 develop の Catalog Gates (preflight:pr) が、CI の同時実行を 8 本に絞った 0a5ff8b12f の後も終了コード 143 で途中で打ち切られる (run 52931224905 と run 53051101580 の 1 回目。後者は開始 43 秒で結果が 1 つも出ず、再実行では合格)。原因は未確定。手元の Mac で CI=1 (8 本) の使用メモリを 0.4 秒おきに測ると最大 3.4GB で、実行機 16GB の不足という見立ては裏付けられていない。次に起きたら、検査の開始と終了を 1 本ずつログに出し、実行機の空きメモリも記録して、止まった時点の検査を特定する。再現: gh run view 53051101580 --attempt 1 --log-failed
 - **観測 (2027-01-01)** 2027-01-01 Catalog Gates の打ち切り (143) の 3 回目: run 53065051124 の 1 回目 (開始 57 秒で停止)。再実行の結果は success。3 回とも開始 43〜58 秒で止まり、成功した回は 2〜3 分走る。preflight-commit.mjs は全検査が終わるまで途中経過を出さないので、止まった検査がログに残らない。次: 検査ごとの開始・終了と空きメモリをログに出す
+- **観測 (2027-01-01)** 2027-01-01 Catalog Gates の打ち切り (143) の4回目: run 53068118756。preflight-commit.mjs が CI で検査ごとの開始・終了と空きメモリを出すようにした。次に止まったら、ログで開始だけ出ている検査と空きメモリを読む
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -2356,6 +2373,7 @@ updated: 2026-12-15
 - **観測 (2026-12-30)** covered で metricKeys の無い42規則を e-Stat の表の軸と値で照合した。24調査に未公開の値があり、18調査には見つからなかった。最大は小売物価統計 0003420453 で、2025年に県庁所在市47市がそろう511銘柄。候補・表番号・県数・着手順は data/reviews/analyses/2026-12-30-estat-covered-rules.md。指標は未作成で、規則の metricKeys と理由の是正も未着手
 - **観測 (2026-12-31)** オーナーの方針: 最新の年が古いだけで展開から外さない。採否の台帳の stale (2020年より前) は中を見ずに外していた。12-03 の目録で数えると、題かメタ情報に都道府県の印がある古い系列は約17,700 (掛け合わせの内訳を含む)、うち調査が終わったものは51調査・約3,500。検索語の少なさで外した19調査・1,146表と、照合していない農林業センサス807表も見直しの対象。先に Worker を軽くする (BLOG-GROWTH-2026-01 の観測)。
 - **観測 (2026-12-31)** 2026-12-31: 最新の年が古い表・検索の少なさで外した調査・農林業センサスをすべて採否し、未判定は0。11,624指標を新設し、公開中の549指標に過去の年を足した。分類の道具が最新の回だけを残すため落ちていた過去の回も、値がつながる年は足した。百貨店・スーパー販売額が1か月分・スーパーだけの値だった誤りも直した。**残り**: 本番反映の後、過去の年を足した公開中の指標の取り込み (deploy-workers の ingest-changed-metrics)、全件が200を返すかの確認、AI解説。記録は data/reviews/analyses/2026-12-31-estat-old-tables.md
+- **観測 (2027-01-01)** 2027-01-01 年と題材の採否・未判断の候補は data/estat/year-decisions/decisions.json へ移した (npm run estat:year-decisions:check -- --pending)。残る作業は ESTAT-EXPANSION-FINISH-01
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
@@ -2391,6 +2409,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 正規の関数 (collectReferences) で数えると、使っている表は 216、写しの無い表は 51。内訳: いま取り込める主な出典の表 18 (港湾 4・意匠と特許 3・人口移動 2・給与と勤続 2・ジニ係数 2・負債・公民館・中絶・乳牛・フェリー)、前の年を継ぎ足す表 22 (2025 年国勢調査など。公開中の値が次のリリースと data-refresh の後に変わるので、照合はその後)、調査の固有の取得を通る表と目録の無い表 11。写しの書き込み先 estat-tables/ は正本の区分 (authoritative) の非公開 R2
 - **変更 (2026-12-17)** 残る 51 表の写しは、非公開 R2 の正本 (estat-tables/) への書き込みが要る。22 表は次のリリースと指標の取り直しの後でないと照合できない
 - **観測 (2026-12-19)** 2026-12-19 週次監査 estat-ssds が ❌。a6032246e (#1382・12-17) で監査に足した audit-ssds-observations.mjs が非公開 R2 の表の写しを読むが、Mac の週次監査の専用 clone (/Users/mini/stats47-measurement) には wrangler のログイン (~/.wrangler・~/Library/Preferences/.wrangler とも無し) も S3 の鍵の環境変数も無く 'R2 authentication unavailable' で落ちた。12-12 は段が無かったので通っていた。直すには clone に R2 の読み取り権限を渡す (オーナーの作業) か、この段を R2 secrets のある CI に移す。ログ .local/weekly-audits/2026-12-19/estat-ssds.log
+- **観測 (2027-01-01)** 2027-01-01 後から入った年や直された値が写しに無い22表を data/estat/table-snapshots.json で verified から pushed に戻した。pushed は e-Stat を直接読む。CI で写しを取り直す
 
 ### [YEARS-DOWNSTREAM-FOLLOW-01] 指標の年が増えたあと、AI 解説・ブログ・計算型 metric・年固定の比較カードが古い年のまま残るのを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-07] [領域:サイト] [待ち:承認]

@@ -42,6 +42,7 @@
  */
 import { execFile } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
@@ -574,7 +575,13 @@ async function main() {
   // CI は 8 本ずつ。指標が 1.9 万件になり 1 本が 0.5GB 近く使うので、72 本を同時に走らせると
   // 実行機 (16GB) に途中で止められた (2026-12-31 run 52908033401、exit 143)。
   const concurrency = process.env.CI && !commitStatic ? 8 : 2;
-  const results = await runGates(gates, all, concurrency);
+  // CI の実行機が途中で止まると (exit 143) 結果が 1 つも残らないので、どの検査の途中だったかと空きメモリを先に出す
+  const trace = (mark, gate) => console.log(`${DIM}${mark} ${gate.name} (${Math.round((Date.now() - started) / 1000)}s・空き ${(os.freemem() / 2 ** 30).toFixed(1)}GB)${NC}`);
+  const traced = !process.env.CI ? gates : gates.map((gate) => ({ ...gate, run: async (a) => {
+    trace("開始", gate);
+    try { return await gate.run(a); } finally { trace("終了", gate); }
+  } }));
+  const results = await runGates(traced, all, concurrency);
 
   const failed = [];
   for (const { gate, result } of results) {
