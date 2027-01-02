@@ -207,7 +207,7 @@ export async function buildRows(ledgers, read) {
 
 const yearsOf = (rows) => [...new Set(rows.map((r) => Number(r.yearCode)))].sort((a, b) => a - b);
 
-/** 値の年が指標定義の年と一致し、0 でない県が 5 つ以上あること */
+/** 値の年が指標定義の年と一致し、0 でない県が 1 つ以上あること (値のある県の少なさは外す理由にしない) */
 export function assertMetric(metric, config, rows) {
   const years = yearsOf(rows);
   if (metric.mode === 'add-years') {
@@ -222,7 +222,7 @@ export function assertMetric(metric, config, rows) {
   for (const year of years) {
     const values = rows.filter((r) => Number(r.yearCode) === year);
     assert.equal(new Set(values.map((r) => r.areaName)).size, values.length, `${metric.key} ${year}: duplicate prefecture`);
-    assert.ok(values.filter((r) => r.value !== 0).length >= 5, `${metric.key} ${year}: fewer than 5 prefectures have a non-zero value`);
+    assert.ok(values.filter((r) => r.value !== 0).length >= 1, `${metric.key} ${year}: every prefecture is zero`);
   }
 }
 

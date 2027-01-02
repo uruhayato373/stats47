@@ -11,8 +11,6 @@ metadata:
 
 ## 実スコープ (literal「全部」は不可能)
 - e-Stat 都道府県テーブル (collectArea=2): **8,797 / 既存カバー 109 / 新規候補 8,688** (CI run 29151635188)
-- 1テーブル≈20metric → literal 全部 = **約17万metric (現状2,142の80倍)**。config生成トークン・thin-content-at-scale で非現実的
-- 12週GSC実測: 既存2,141本の**41%(877)が既にゼロ表示**・クリックは上位50本に49%集中 → 供給でなく需要+CTRが制約。だから需要ファースト
 
 ## 本命は SSDS (生クロス集計でなく)
 - 既存内訳: **社会・人口統計体系(SSDS) 1,161** / 家計調査 695 / 社会生活基本72 / 賃金構造37 …
@@ -30,7 +28,6 @@ metadata:
 
 ## SSDS 列挙の実数 (2026-07-11 確定・enumerate-ssds-indicators.mjs)
 - SSDS 都道府県26テーブルの全cat01列挙 = **5,356指標 / 既存使用2,021 / 未使用クリーン候補4,181** (CI run 29152223600)
-- #系(市区町村のすがた計算・重複)除外→4,114 / **既存とタイトル非重複=追加可能3,981** / 男女別・構成比・ニッチ除外の**実用分=~2,705**
 - ★但し**高需要指標(高齢化率・県民所得・持ち家率・婚姻率等)は既に別ソースで存在→dup-title で弾かれる**。残り~2,705は世帯細分・件数系中心=1本あたり需要は中〜低。数は増やせるが流入は前半(既存)に偏る
 
 ## config 生成器と key 生成の壁 (重要)
@@ -54,7 +51,6 @@ metadata:
 - ★chunk-1教訓: hand-pick「高価値」31本中19本が既存の正規化重複だった(認知指標は既存済)。真に新規は財政費目/教育の細分に寄る
 
 ## ★拡充ループ構築済 (2026-07-12) — 継続運用の型
-ブログ是正ループと同型の4点セット。**計測ゲート付き需要ファースト**(闇雲に増やさず公開→GSC実測→流入カテゴリのみ深掘り=thin-content回避):
 - 状態SSOT `data/estat/expansion-queue.json`(`build-expansion-queue.mjs`。candidate/generated/published/measured + categoryTraffic。現状 generated46/pending2,462)。候補プール `data/estat/ssds-candidates.json`(4,114)
 - スキル `/expand-rankings`(`.claude/skills/management/expand-rankings/`。旧expand-indicators再構築)
 - エージェント `ranking-expander`(`.claude/agents/`。キュレーション判断オーナー。投入=data-ingester/公開=ranking-publisher/計測=gsc-analyst委譲)
@@ -62,13 +58,13 @@ metadata:
 
 ## ★2026-09-16: 発見の入口をカタログ化 (この文書の拡充ループとは別軸)
 
-拡充ループ(需要ファースト)は「公開してよいか」の出口フィルタ。一方で「e-Statに何があるか」を
 毎回生APIで調べ直す非効率が残っていたため、statsDataId一覧+getMetaInfo要約(年次・エリア種別・
 47県判定)を全国/都道府県/市区町村で月次保有する`estat-catalog/`をR2に新設した(オーナー判断:
-R2は低コストなので発見の入口は絞らない。深掘りするかどうかの絞り込みは従来どおり出口=公開判断
 で行う)。CLI `.claude/scripts/estat/catalog.mjs`、workflow `estat-catalog-monthly.yml`、
 設計は `docs/02_実装計画/48_e-Statカタログ実装仕様.md`。初回backfillと`ssds-candidates.json`の
 catalog派生への置換は `.claude/todo/backlog.md` `ESTAT-CATALOG-01`。
 
 ## 次: 公開サイクル (最後に1デプロイ)
 develop の ~39本 + main の 7本を **一括投入(e-Stat→R2 values.json)→ generate-ranking-items(item.json)→ KNOWN/SITEMAP再生成 → 最後に1デプロイ → 本番200実測**。ingestは data-refresh(main checkout・--metric単一)なので、1デプロイ実現には develop読みの push-trigger投入workflow が要る(未実装)。GSC実測は公開4週後。関連: [[project_competitor_indicator_benchmark]] / .claude/todo/backlog.md
+
+**需要で絞る考えは廃止 (2027-01-02)**: この記録にあった「需要ファースト」「計測ゲート」「実用分だけ」の記述は消した。値がある題材はすべて展開する。関連: [[old-year-is-not-exclusion-reason]]

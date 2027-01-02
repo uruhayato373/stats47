@@ -25,7 +25,7 @@ export const smallEstablishmentDailyWorkingHours: MetricConfig = {
         "valueColumn": "TL 調査産業計/第9表都道府県、産業、性別常用労働者数、一人平均月間出勤日数、/及び一人平均過去1年間特別に/(事業所規模1~4人/一人平均通常日の1日の/Hours/計Total/時間/(hours)",
         "dataYear": "2002〜2020年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450071.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450071 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric small-establishment-daily-working-hours --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric small-establishment-daily-working-hours --src-dir /tmp/stats47-estat-files --write-local --out /tmp/small-establishment-daily-working-hours.json"
       }

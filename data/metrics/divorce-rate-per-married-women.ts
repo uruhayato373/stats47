@@ -27,7 +27,7 @@ export const divorceRatePerMarriedWomen: MetricConfig = {
         "valueColumn": "離婚に関する統計(人口動態統計特殊報告)/-昭和25・30・35・40・45・50・55・60・平成2・7年-",
         "dataYear": "1950〜1995年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450013.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450013 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric divorce-rate-per-married-women --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric divorce-rate-per-married-women --src-dir /tmp/stats47-estat-files --write-local --out /tmp/divorce-rate-per-married-women.json"
       }

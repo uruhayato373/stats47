@@ -25,7 +25,7 @@ export const fisheryOffshoreDeepSeaWorkerCount: MetricConfig = {
         "valueColumn": "3漁業就業者数/(9)沿岸、沖合・遠洋別/漁業就業者数/単位:人/沖合・遠洋漁業",
         "dataYear": "2001〜2002年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00500213.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00500213 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric fishery-offshore-deep-sea-worker-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric fishery-offshore-deep-sea-worker-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/fishery-offshore-deep-sea-worker-count.json"
       }

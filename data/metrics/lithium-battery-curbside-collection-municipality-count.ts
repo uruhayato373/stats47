@@ -25,7 +25,7 @@ export const lithiumBatteryCurbsideCollectionMunicipalityCount: MetricConfig = {
         "valueColumn": "1(1)回収の実施状況/iリチウムイオン電池等/定日回収を実施している(1~8のいずれか)",
         "dataYear": "2024年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00200709.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00200709 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric lithium-battery-curbside-collection-municipality-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric lithium-battery-curbside-collection-municipality-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/lithium-battery-curbside-collection-municipality-count.json"
       }

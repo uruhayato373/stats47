@@ -25,7 +25,7 @@ export const homeBasedWorkerFullTimeCount: MetricConfig = {
         "valueColumn": "都道府県別、性及び類型別家内労働者数/別/専業/人",
         "dataYear": "2003年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450292.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450292 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric home-based-worker-full-time-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric home-based-worker-full-time-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/home-based-worker-full-time-count.json"
       }

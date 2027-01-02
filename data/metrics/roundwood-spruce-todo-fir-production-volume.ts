@@ -25,7 +25,7 @@ export const roundwoodSpruceTodoFirProductionVolume: MetricConfig = {
         "valueColumn": "針葉樹/えぞまつ・とどまつ/千m3",
         "dataYear": "1979〜2000年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00500219.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00500219 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric roundwood-spruce-todo-fir-production-volume --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric roundwood-spruce-todo-fir-production-volume --src-dir /tmp/stats47-estat-files --write-local --out /tmp/roundwood-spruce-todo-fir-production-volume.json"
       }

@@ -25,7 +25,7 @@ export const dentistlessDistrictDistanceToDentist: MetricConfig = {
         "valueColumn": "平均距離(km)",
         "dataYear": "2014年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450132.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450132 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric dentistless-district-distance-to-dentist --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric dentistless-district-distance-to-dentist --src-dir /tmp/stats47-estat-files --write-local --out /tmp/dentistless-district-distance-to-dentist.json"
       }

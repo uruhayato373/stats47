@@ -25,7 +25,7 @@ export const farmlandOwningHouseholdCount: MetricConfig = {
         "valueColumn": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)(農地または山林)農地2)/TenureStateofLand(14Groups)",
         "dataYear": "2018〜2023年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00600475.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00600475 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric farmland-owning-household-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric farmland-owning-household-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/farmland-owning-household-count.json"
       }

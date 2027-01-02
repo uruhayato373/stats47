@@ -565,27 +565,33 @@
   "notAdopted": [
     {
       "what": "うるち米だけの表",
-      "reason": "うるち米ともち米の合計とほぼ同じ並びになる"
+      "reason": "うるち米ともち米の合計とほぼ同じ並びになる",
+      "status": "pending"
     },
     {
       "what": "月別の月末在庫量",
-      "reason": "月ごとの値"
+      "reason": "月ごとの値",
+      "status": "pending"
     },
     {
       "what": "年度始めの在庫量",
-      "reason": "前の年度の年度末の在庫量と同じ"
+      "reason": "前の年度の年度末の在庫量と同じ",
+      "status": "pending"
     },
     {
       "what": "供給量の小計",
-      "reason": "脱穀量とほぼ同じ値"
+      "reason": "脱穀量とほぼ同じ値",
+      "status": "pending"
     },
     {
       "what": "飼料用・加工用・その他・消失等",
-      "reason": "1戸当たり数kgで0の県が多い"
+      "reason": "1戸当たり数kgで0の県が多い",
+      "status": "pending"
     },
     {
       "what": "もち米の購入量・飯用・は種用・在庫量",
-      "reason": "1戸当たり十数kg以下で、公開中の指標も採っていない"
+      "reason": "1戸当たり十数kg以下で、公開中の指標も採っていない",
+      "status": "pending"
     }
   ]
 }

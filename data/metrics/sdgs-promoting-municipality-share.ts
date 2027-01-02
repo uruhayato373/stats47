@@ -25,7 +25,7 @@ export const sdgsPromotingMunicipalityShare: MetricConfig = {
         "valueColumn": "都道府県別推進自治体割合/2026年度/推進している自治体数及び割合/割合",
         "dataYear": "2020〜2026年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00100502.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00100502 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric sdgs-promoting-municipality-share --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric sdgs-promoting-municipality-share --src-dir /tmp/stats47-estat-files --write-local --out /tmp/sdgs-promoting-municipality-share.json"
       }

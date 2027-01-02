@@ -25,7 +25,7 @@ export const prefecturalGovernmentRetirementAllowanceProvision: MetricConfig = {
         "valueColumn": "(単位:百万円)/退職手当引当金",
         "dataYear": "2016〜2023年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00200253.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00200253 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric prefectural-government-retirement-allowance-provision --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric prefectural-government-retirement-allowance-provision --src-dir /tmp/stats47-estat-files --write-local --out /tmp/prefectural-government-retirement-allowance-provision.json"
       }

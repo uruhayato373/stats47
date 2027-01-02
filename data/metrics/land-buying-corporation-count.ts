@@ -25,7 +25,7 @@ export const landBuyingCorporationCount: MetricConfig = {
         "valueColumn": "法人数〔法人買主〕/総計1)/法人",
         "dataYear": "2019〜2025年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00600980.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00600980 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric land-buying-corporation-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric land-buying-corporation-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/land-buying-corporation-count.json"
       }

@@ -87,6 +87,7 @@
     "estat:coverage": "node --import tsx .claude/scripts/estat/audit-indicator-expansion.mjs",
     "estat:ssds-cities": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-cities.mjs",
     "estat:ssds-observations": "node --env-file-if-exists=.env.local --import tsx .claude/scripts/estat/audit-ssds-observations.mjs",
+    "estat:pending": "node .claude/scripts/estat/check-expansion-pending.mjs",
     "estat:year-decisions:check": "node .claude/scripts/estat/check-year-decisions.mjs",
     "estat:year-decisions:test": "node --test packages/ops/src/estat/__tests__/year-decisions.test.mjs",
     "estat:ssds-exceptions:check": "node .claude/scripts/estat/check-ssds-level-exceptions.mjs",

@@ -25,7 +25,7 @@ export const marriageDurationAtFirstBirth: MetricConfig = {
         "valueColumn": "出生に関する統計(人口動態統計特殊報告)/平均結婚期間/第1子",
         "dataYear": "1990〜2019年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450013.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450013 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric marriage-duration-at-first-birth --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric marriage-duration-at-first-birth --src-dir /tmp/stats47-estat-files --write-local --out /tmp/marriage-duration-at-first-birth.json"
       }

@@ -25,7 +25,7 @@ export const reusedSoilUseRate: MetricConfig = {
         "valueColumn": "表5(2)/資材利用量及び再生資源利用率総括表(品目:土砂単位:千m3)/【現場内利用を除く】/合計/計/うち再利用材/利用率/都道府県",
         "dataYear": "2018〜2024年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00600010.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00600010 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric reused-soil-use-rate --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric reused-soil-use-rate --src-dir /tmp/stats47-estat-files --write-local --out /tmp/reused-soil-use-rate.json"
       }

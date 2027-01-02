@@ -26,7 +26,7 @@ export const workInjuryLongTermPatients: MetricConfig = {
         "valueColumn": "推移状況報告(都道府県別)(続き)/(令和6年度)/合計/療養開始後1年以上経過した者の推移/本年度末療養中/人",
         "dataYear": "2018〜2024年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450582.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450582 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric work-injury-long-term-patients --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric work-injury-long-term-patients --src-dir /tmp/stats47-estat-files --write-local --out /tmp/work-injury-long-term-patients.json"
       }

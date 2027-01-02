@@ -6,6 +6,20 @@ paths:
   - "data/estat/**"
   - ".claude/agents/{estat-researcher,data-ingester,ranking-expander,theme-researcher,gis-curator}.md"
 ---
+
+## 展開の採否 (2027-01-02 オーナー決定)
+
+e-Stat に値がある題材は、都道府県も市区町村もすべて展開する。採るかどうかを、価値や見やすさで決めない。
+
+- 外してよい理由は 3 つだけで、台帳の `kind` に書く。`different-definition` (定義が違い、ほかの年や指標とつなげられない)・`value-error` (原表の値が誤っている)・`no-value` (県の値も市区町村の値も無い)。
+- 公開中の指標に同じ値があるときは `covered` と書く。まだ展開していないものは `pending` と書き、`excluded` にしない。
+- 次は外す理由にならない。年が古い。年・県・市がそろわない。値のある県が少ない。検索が少ない。区分の掛け合わせである。内訳が細かい。題が伝わりにくい。標本や件数が少ない。順位が年で入れ替わる。総数と順位が似る。本社の所在地で数えている。行政の内部の数である。表の形が読みにくい。件数が多い。
+- 読むときに注意が要る値 (標本が小さい・本社でまとめて数える・一部の県だけ、など) は、外さずに指標の `note` に書く。
+- 市区町村の表を「県の値が無い」で外さない。市区町村の指標にする。
+- 掛け合わせと内訳は、親の指標の `series` に `label` を付けて足す (`metric-config-standards.md`「見方」)。
+- 新しい基準が要ると思ったら、自分で足さずにオーナーに聞く。
+
+守らせるのは台帳の Schema (`excluded` は `kind` が必須) と `npm run estat:pending` (展開待ちの件数。`--strict` で 0 を確かめる)。
 # e-Stat API データ取得規約
 
 既存の e-Stat カタログ (R2 `estat-catalog/`) と表の写し (非公開 R2 `estat-tables/`・台帳 `data/estat/table-snapshots.json`・`estat-table-snapshot.ts --check-updates`) を、新しい取得を作る前に先に引く。 e-Stat の取得は Mac と CI の両方でできる (2026-11-14 オーナー決定。app ID は公開の値で `apps/web/.env.development`)。呼び出しは共通の入口 (`check-estat-entrypoint.mjs` が直書きを止める) を使う。

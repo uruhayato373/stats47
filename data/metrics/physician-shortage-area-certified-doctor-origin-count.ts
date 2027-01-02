@@ -26,7 +26,7 @@ export const physicianShortageAreaCertifiedDoctorOriginCount: MetricConfig = {
         "valueColumn": "医師少数区域経験認定医師の認定に必要な業務を行った主な勤務地/総数",
         "dataYear": "2020〜2024年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450127.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450127 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric physician-shortage-area-certified-doctor-origin-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric physician-shortage-area-certified-doctor-origin-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/physician-shortage-area-certified-doctor-origin-count.json"
       }

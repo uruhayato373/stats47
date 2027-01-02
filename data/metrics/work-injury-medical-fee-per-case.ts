@@ -25,7 +25,7 @@ export const workInjuryMedicalFeePerCase: MetricConfig = {
         "valueColumn": "計/1件当たり診療費/円",
         "dataYear": "2019〜2024年度",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00450582.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00450582 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric work-injury-medical-fee-per-case --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric work-injury-medical-fee-per-case --src-dir /tmp/stats47-estat-files --write-local --out /tmp/work-injury-medical-fee-per-case.json"
       }

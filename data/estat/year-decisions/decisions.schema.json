@@ -77,14 +77,15 @@
     },
     "notAdopted": {
       "type": "array",
-      "description": "指標にしないと決めた題材・区分",
+      "description": "指標にしていない題材。外してよい理由は kind の3つだけで、それ以外は pending (展開待ち) と書く",
       "items": {
         "type": "object",
         "additionalProperties": false,
         "required": [
           "area",
-          "what",
-          "reason"
+          "reason",
+          "status",
+          "what"
         ],
         "properties": {
           "area": {
@@ -98,8 +99,50 @@
           "reason": {
             "type": "string",
             "minLength": 5
+          },
+          "status": {
+            "enum": [
+              "covered",
+              "excluded",
+              "pending"
+            ],
+            "description": "covered = 公開中の指標に同じ値がある / excluded = kind の3つのどれか / pending = まだ展開していない"
+          },
+          "kind": {
+            "enum": [
+              "different-definition",
+              "value-error",
+              "no-value"
+            ],
+            "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "excluded"
+                }
+              },
+              "required": [
+                "status"
+              ]
+            },
+            "then": {
+              "required": [
+                "kind"
+              ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "kind"
+                ]
+              }
+            }
+          }
+        ]
       }
     },
     "noTable": {

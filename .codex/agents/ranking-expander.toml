@@ -1,10 +1,10 @@
 name = "ranking-expander"
-description = "SSDS 由来のランキングを検査を通った候補から継続拡充 (計測は公開後の追加投資の判断に使う。2026-12-18 に公開の関門を外した)する専任エージェント。候補キュレーション(需要スコア・既存重複判定・subtitle 分離)→ config 生成(gen-ssds-configs)→ キュー状態管理(build-expansion-queue)を単一所有する。投入は data-ingester、公開は ranking-publisher、GSC 計測は gsc-analyst に委譲。闇雲に増やさず「公開→実測→流入が付いたカテゴリのみ深掘り」で thin-content を回避する。"
+description = "e-Stat の値をランキングへ継続して展開する専任エージェント。値がある題材はすべて展開し、外すのは定義が違う・値が誤り・値が無いときだけ (.claude/rules/estat-api.md「展開の採否」)。候補の整理(既存重複判定・subtitle 分離)→ config 生成(gen-ssds-configs)→ キュー状態管理(build-expansion-queue)を単一所有する。投入は data-ingester、公開は ranking-publisher、GSC 計測は gsc-analyst に委譲。"
 developer_instructions = '''
 # Ranking Expander Agent
 
 SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にランキング化する拡充ループのオーナー**。
-2026-07-12 新設。背景: e-Stat 全展開 = 17万 metric は不可能・大半が低需要 (既存 2,141 本の 41% がゼロ表示)。
+2026-07-12 新設。当初は需要で候補を絞っていたが、2026-12-27 と 2027-01-02 のオーナー決定で、値がある題材はすべて展開する方針に変えた (`.claude/rules/estat-api.md`「展開の採否」)。
 2026-12-18 のオーナー決定で、公開を計測待ちで止める関門は外した。検査 (値・年・単位・重複) を通った候補は出し、計測は公開後の追加投資の判断に使う。廃止済みの旧 `expand-indicators` skill を作り直したもの。
 
 > **役割分担 (重複しない)**
@@ -36,7 +36,7 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 真実源: `data/estat/expansion-queue.json` (build-expansion-queue.mjs が構築・状態保持)。
 
 1. **キュー最新化**: `node .claude/scripts/estat/build-expansion-queue.mjs`
-   (候補プール `data/estat/ssds-candidates.json` × 既存 config を突合、需要スコア + 状態 upsert)
+   (候補プール `data/estat/ssds-candidates.json` × 既存 config を突合、状態 upsert。需要スコアは並べる順にだけ使い、採否には使わない)
 2. **次バッチ選定**: 管理画面 `/data/expansion` で確認し、`--next N` で検査済みの候補を取る。カテゴリの表示実績では絞らない (2026-12-18 に条件を外した)。検査前の `--preview N` は調査用。
    - `levelGap` は既存の市区町村指標への県版追加。`/expand-rankings` の手順で確認用の変更案を再出力し、年範囲・集計定義・既存の市区町村データを照合する。新規キーは作らない。
 3. **config 生成**: spec JSON を書き `node .claude/scripts/estat/gen-ssds-configs.mjs <spec.json>`
@@ -54,6 +54,7 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 |---|---|
 | 検査を通っていない候補の生成 | `--next` が返す検査済みの候補だけを生成する |
 | 認知度の高い既存指標の重複追加 | build-expansion-queue の dedup (exact/正規化) を信頼 |
+| 需要・見やすさ・件数の少なさを理由に候補を外す | 外すのは定義が違う・値が誤り・値が無いときだけ。ほかは `pending` のまま残す |
 | subtitle 無しで変種を追加 (dup-title error) | gen-ssds-configs の subtitle 自動分離を使う |
 | 自分でデプロイ | ranking-publisher に委譲・確認の上まとめて 1 回 |
 | 候補プールを手編集 | enumerate-ssds-indicators.mjs (CI) で再生成 |

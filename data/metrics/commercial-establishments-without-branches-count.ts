@@ -25,7 +25,7 @@ export const commercialEstablishmentsWithoutBranchesCount: MetricConfig = {
         "valueColumn": "事業所数Numberofestablishments/単独事業所(支店を持たない事業所)/Single-unitestablishment(Establishmentswithoutbranches)",
         "dataYear": "2004年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00550020.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00550020 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric commercial-establishments-without-branches-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric commercial-establishments-without-branches-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/commercial-establishments-without-branches-count.json"
       }

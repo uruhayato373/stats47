@@ -26,7 +26,7 @@ export const privateStandingTimberAssetValue: MetricConfig = {
         "valueColumn": "平成10暦年末(1998)/合計/森林/立木",
         "dataYear": "1969〜1998年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00100409.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00100409 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric private-standing-timber-asset-value --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric private-standing-timber-asset-value --src-dir /tmp/stats47-estat-files --write-local --out /tmp/private-standing-timber-asset-value.json"
       }

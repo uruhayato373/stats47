@@ -52,7 +52,9 @@
   "notAdopted": [
     {
       "what": "新規就農者・農業経営体の全国・地域別の表",
-      "reason": "県の値が無い"
+      "reason": "県の値が無い",
+      "status": "excluded",
+      "kind": "no-value"
     }
   ]
 }

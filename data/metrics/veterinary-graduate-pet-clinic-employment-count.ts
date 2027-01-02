@@ -25,7 +25,7 @@ export const veterinaryGraduatePetClinicEmploymentCount: MetricConfig = {
         "valueColumn": "動物診療施設/愛玩動物関係/人",
         "dataYear": "2026年",
         "accessedAt": "2027-01-02",
-        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00500907.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00500907 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
         "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric veterinary-graduate-pet-clinic-employment-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric veterinary-graduate-pet-clinic-employment-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/veterinary-graduate-pet-clinic-employment-count.json"
       }

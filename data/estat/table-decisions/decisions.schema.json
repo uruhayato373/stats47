@@ -111,17 +111,14 @@
           },
           "decision": {
             "enum": [
+              "implemented",
               "covered",
               "excluded",
-              "hold",
-              "implemented"
-            ]
+              "pending"
+            ],
+            "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
           },
           "reason": {
-            "type": "string",
-            "minLength": 1
-          },
-          "recheck": {
             "type": "string",
             "minLength": 1
           },
@@ -131,6 +128,14 @@
             "items": {
               "type": "string"
             }
+          },
+          "kind": {
+            "enum": [
+              "different-definition",
+              "value-error",
+              "no-value"
+            ],
+            "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
           }
         },
         "allOf": [
@@ -138,14 +143,24 @@
             "if": {
               "properties": {
                 "decision": {
-                  "const": "hold"
+                  "const": "excluded"
                 }
-              }
+              },
+              "required": [
+                "decision"
+              ]
             },
             "then": {
               "required": [
-                "recheck"
+                "kind"
               ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "kind"
+                ]
+              }
             }
           }
         ]
@@ -183,17 +198,14 @@
           },
           "decision": {
             "enum": [
+              "implemented",
               "covered",
               "excluded",
-              "hold",
-              "implemented"
-            ]
+              "pending"
+            ],
+            "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
           },
           "reason": {
-            "type": "string",
-            "minLength": 1
-          },
-          "recheck": {
             "type": "string",
             "minLength": 1
           },
@@ -203,6 +215,14 @@
             "items": {
               "type": "string"
             }
+          },
+          "kind": {
+            "enum": [
+              "different-definition",
+              "value-error",
+              "no-value"
+            ],
+            "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
           }
         },
         "allOf": [
@@ -210,14 +230,24 @@
             "if": {
               "properties": {
                 "decision": {
-                  "const": "hold"
+                  "const": "excluded"
                 }
-              }
+              },
+              "required": [
+                "decision"
+              ]
             },
             "then": {
               "required": [
-                "recheck"
+                "kind"
               ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "kind"
+                ]
+              }
             }
           }
         ]
@@ -264,19 +294,24 @@
           },
           "decision": {
             "enum": [
+              "implemented",
               "covered",
               "excluded",
-              "hold",
-              "implemented"
-            ]
+              "pending"
+            ],
+            "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
           },
           "reason": {
             "type": "string",
             "minLength": 1
           },
-          "recheck": {
-            "type": "string",
-            "minLength": 1
+          "kind": {
+            "enum": [
+              "different-definition",
+              "value-error",
+              "no-value"
+            ],
+            "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
           }
         },
         "allOf": [
@@ -284,14 +319,24 @@
             "if": {
               "properties": {
                 "decision": {
-                  "const": "hold"
+                  "const": "excluded"
                 }
-              }
+              },
+              "required": [
+                "decision"
+              ]
             },
             "then": {
               "required": [
-                "recheck"
+                "kind"
               ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "kind"
+                ]
+              }
             }
           }
         ]
@@ -316,10 +361,10 @@
             "enum": [
               "implemented",
               "covered",
-              "hold",
-              "excluded"
+              "excluded",
+              "pending"
             ],
-            "description": "implemented = 指標にした / covered = 公開中の指標で同じ内容が見られる / hold = 理由が解けたら採れる / excluded = 使わない"
+            "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
           },
           "reason": {
             "type": "string",
@@ -332,8 +377,42 @@
             },
             "uniqueItems": true,
             "minItems": 1
+          },
+          "kind": {
+            "enum": [
+              "different-definition",
+              "value-error",
+              "no-value"
+            ],
+            "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "excluded"
+                }
+              },
+              "required": [
+                "decision"
+              ]
+            },
+            "then": {
+              "required": [
+                "kind"
+              ]
+            },
+            "else": {
+              "not": {
+                "required": [
+                  "kind"
+                ]
+              }
+            }
+          }
+        ]
       }
     },
     "files": {
@@ -373,17 +452,14 @@
               },
               "decision": {
                 "enum": [
+                  "implemented",
                   "covered",
                   "excluded",
-                  "hold",
-                  "implemented"
-                ]
+                  "pending"
+                ],
+                "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
               },
               "reason": {
-                "type": "string",
-                "minLength": 1
-              },
-              "recheck": {
                 "type": "string",
                 "minLength": 1
               },
@@ -394,6 +470,14 @@
                   "pattern": "^\\d{8}$"
                 },
                 "uniqueItems": true
+              },
+              "kind": {
+                "enum": [
+                  "different-definition",
+                  "value-error",
+                  "no-value"
+                ],
+                "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
               }
             },
             "allOf": [
@@ -401,14 +485,24 @@
                 "if": {
                   "properties": {
                     "decision": {
-                      "const": "hold"
+                      "const": "excluded"
                     }
-                  }
+                  },
+                  "required": [
+                    "decision"
+                  ]
                 },
                 "then": {
                   "required": [
-                    "recheck"
+                    "kind"
                   ]
+                },
+                "else": {
+                  "not": {
+                    "required": [
+                      "kind"
+                    ]
+                  }
                 }
               }
             ]
@@ -436,19 +530,24 @@
               },
               "decision": {
                 "enum": [
+                  "implemented",
                   "covered",
                   "excluded",
-                  "hold",
-                  "implemented"
-                ]
+                  "pending"
+                ],
+                "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
               },
               "reason": {
                 "type": "string",
                 "minLength": 1
               },
-              "recheck": {
-                "type": "string",
-                "minLength": 1
+              "kind": {
+                "enum": [
+                  "different-definition",
+                  "value-error",
+                  "no-value"
+                ],
+                "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
               }
             },
             "allOf": [
@@ -456,14 +555,24 @@
                 "if": {
                   "properties": {
                     "decision": {
-                      "const": "hold"
+                      "const": "excluded"
                     }
-                  }
+                  },
+                  "required": [
+                    "decision"
+                  ]
                 },
                 "then": {
                   "required": [
-                    "recheck"
+                    "kind"
                   ]
+                },
+                "else": {
+                  "not": {
+                    "required": [
+                      "kind"
+                    ]
+                  }
                 }
               }
             ]
