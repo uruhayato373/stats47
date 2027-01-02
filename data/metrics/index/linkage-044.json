@@ -2328,10 +2328,24 @@
                 "cdTab": "130"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a40726bae35d5af9"
+        "configHash": "58bab2dd5c58c23a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8102,6 +8116,30 @@
       "themes": []
     },
     {
+      "metricKey": "local-japanese-education-coordinator-count",
+      "pageId": null,
+      "title": "地域日本語教育コーディネーターの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-japanese-education-coordinator-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "malaria-patients",
       "pageId": null,
       "title": "マラリアの患者数",
@@ -10108,10 +10146,39 @@
             "denominatorCodes": [
               "0300"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e559294e84220f5d"
+        "configHash": "f6b4c7f02545f383"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11072,6 +11139,78 @@
         },
         {
           "pageId": "ranking:population-age-95-99-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-chrysanthemum-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えの菊1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-chrysanthemum-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-cineraria-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのサイネリア1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cineraria-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-cymbidium-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのシンビジウムの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cymbidium-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -13845,8 +13984,23 @@
           "cdCat02": "120",
           "cdTab": "1500"
         },
-        "derived": false,
-        "configHash": "9cbbd2a7c088d5ae"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「水質汚濁物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650203"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3ecdb2959b3a1570"
       },
       "dependencies": [],
       "normalizationDependencies": [

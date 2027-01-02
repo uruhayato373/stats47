@@ -621,10 +621,26 @@
                 "cdTab": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "858e3c53804b0852"
+        "configHash": "4b7b3d03e46c677e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2803,6 +2819,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-wood-waste-generation",
+      "pageId": null,
+      "title": "建設発生木材の発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-wood-waste-generation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumer-price-difference-index-overall",
       "pageId": "ranking:consumer-price-difference-index-overall",
       "title": "消費者物価地域差指数",
@@ -4176,6 +4216,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-newborn-congenital",
+      "pageId": null,
+      "title": "新生児の病気と生まれつきの病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-newborn-congenital",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "education-expenditure-municipal-funding-share",
       "pageId": "ranking:education-expenditure-municipal-funding-share",
       "title": "地方の教育費に占める市町村の負担の割合",
@@ -4903,7 +4967,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4915,7 +4990,7 @@
           ]
         },
         "derived": true,
-        "configHash": "c24d335f9792493c"
+        "configHash": "1a3a9c0a6960a9f1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4959,7 +5034,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4971,7 +5057,7 @@
           ]
         },
         "derived": true,
-        "configHash": "bc27cf48af76d47b"
+        "configHash": "62332b9bf48c0d16"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7753,6 +7839,30 @@
       "themes": []
     },
     {
+      "metricKey": "hosui-japanese-pear-cultivated-area",
+      "pageId": null,
+      "title": "豊水(日本なし)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426391"
+        },
+        "fetcherKey": "manual",
+        "configHash": "143749d1cc010950"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hosui-japanese-pear-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hydroelectric-power-plant-count",
       "pageId": null,
       "title": "水力発電所数",
@@ -9084,10 +9194,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6203b517e0d4e1d8"
+        "configHash": "6ec6b7276974fc50"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13633,6 +13756,30 @@
       "themes": []
     },
     {
+      "metricKey": "sansho-pepper-harvest-volume",
+      "pageId": null,
+      "title": "さんしょうの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sansho-pepper-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sausage-consumption-expenditure",
       "pageId": "ranking:sausage-consumption-expenditure",
       "title": "ソーセージ消費支出額",
@@ -14512,10 +14659,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2f55bc7d756b7722"
+        "configHash": "df7cac2b067d9712"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15706,7 +15866,11 @@
             {
               "years": [
                 2007,
-                2008
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
               ],
               "ingest": "estat-files",
               "source": {
@@ -15718,7 +15882,7 @@
           ]
         },
         "derived": true,
-        "configHash": "048b5828ff8333ab"
+        "configHash": "ff698863399ade7c"
       },
       "dependencies": [],
       "normalizationDependencies": [],

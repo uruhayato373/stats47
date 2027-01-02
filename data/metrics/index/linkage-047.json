@@ -422,10 +422,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "43fa996b2933267e"
+        "configHash": "222ea2c918d38892"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1552,10 +1570,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6a6e65719b4164e0"
+        "configHash": "e329354512db21d6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6722,6 +6758,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-respiratory",
+      "pageId": null,
+      "title": "肺や気管支の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-respiratory",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dryer-nitrogen-oxide-emissions",
       "pageId": "ranking:dryer-nitrogen-oxide-emissions",
       "title": "乾燥炉から出る窒素酸化物の量",
@@ -6742,8 +6802,27 @@
           "cdCat01": "220",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "aa9775e3698a1434"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ea18c6df681dfae0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9809,10 +9888,44 @@
           "cdCat02": "1003"
         },
         "ops": {
-          "areaTables": "crop-harvest-forage-oat"
+          "areaTables": "crop-harvest-forage-oat",
+          "retained": [
+            {
+              "years": [
+                1979,
+                1980,
+                1982,
+                1983,
+                1985,
+                1986,
+                1988,
+                1989,
+                1991,
+                1992,
+                1993,
+                1995,
+                1996,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d4c9c31407462477"
+        "configHash": "8e7ec0ee23e08131"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14614,6 +14727,30 @@
       "themes": []
     },
     {
+      "metricKey": "murcott-citrus-harvest-volume",
+      "pageId": null,
+      "title": "マーコット(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031912758"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eae00b0cad36a5c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:murcott-citrus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-like-facility-social-media-information-rate",
       "pageId": "ranking:museum-like-facility-social-media-information-rate",
       "title": "SNSで情報を出す博物館類似施設の割合",
@@ -14875,8 +15012,39 @@
           "cdCat02": "200",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "1cbb6bf82c039583"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2b4dd805c99a3d64"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19806,6 +19974,30 @@
       "themes": []
     },
     {
+      "metricKey": "summer-angel-japanese-plum-cultivated-area",
+      "pageId": null,
+      "title": "サマーエンジェル(すもも)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426396"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e453f742609dc491"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:summer-angel-japanese-plum-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tatami-daily-goods-maker-establishments",
       "pageId": "ranking:tatami-daily-goods-maker-establishments",
       "title": "畳やうちわなど生活雑貨の製造所の数",
@@ -20074,8 +20266,26 @@
           "cdCat01": "110",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "6e2967e76756f96c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8e0fed442a1f2ed7"
       },
       "dependencies": [],
       "normalizationDependencies": [

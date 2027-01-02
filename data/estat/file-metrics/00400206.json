@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00400206",
+  "survey": "日本語教育実態調査",
+  "readerQuestions": [
+    {
+      "question": "日本語を学ぶ人が多い都道府県は？",
+      "rankingKey": "japanese-language-learner-count"
+    },
+    {
+      "question": "日本語教室がある市区町村の割合が高い都道府県は？",
+      "rankingKey": "municipalities-with-japanese-class-share"
+    },
+    {
+      "question": "日本語を教える機関と団体の数が多い都道府県は？",
+      "rankingKey": "japanese-language-institution-count"
+    }
+  ],
+  "files": {
+    "000040365062": {
+      "sha256": "dab3eae4bf341d33d18aff06098602240e3791411d21fcd51f0d0aba560fe0aa",
+      "table": "国内の日本語教育の概要（報告書データ）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "japanese-language-institution-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p21_Ⅰ-6日本語教育実施機関等_表(1)",
+          "column": 2,
+          "header": "機関・施設等数"
+        }
+      ]
+    },
+    {
+      "key": "japanese-language-teacher-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p21_Ⅰ-6日本語教育実施機関等_表(1)",
+          "column": 6,
+          "header": "日本語教師等の数/合計"
+        }
+      ]
+    },
+    {
+      "key": "japanese-language-volunteer-teacher-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p21_Ⅰ-6日本語教育実施機関等_表(1)",
+          "column": 5,
+          "header": "日本語教師等の数/ボランティア"
+        }
+      ]
+    },
+    {
+      "key": "japanese-language-learner-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p21_Ⅰ-6日本語教育実施機関等_表(1)",
+          "column": 7,
+          "header": "日本語学習者数"
+        }
+      ]
+    },
+    {
+      "key": "japanese-language-learner-count-university",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p22_Ⅰ-6日本語教育実施機関等_表(2)",
+          "column": 7,
+          "header": "日本語学習者数"
+        }
+      ]
+    },
+    {
+      "key": "local-japanese-class-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p25_Ⅰ-7空白地域",
+          "column": 3,
+          "header": "日本語教室の数"
+        }
+      ]
+    },
+    {
+      "key": "municipalities-with-japanese-class-share",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2022,
+          "file": "000040365062",
+          "sheet": "p26_Ⅰ-8教室のある地方公共団体",
+          "column": 4,
+          "header": "令和4年度/Aに占めるBの割合"
+        },
+        {
+          "year": 2023,
+          "file": "000040365062",
+          "sheet": "p26_Ⅰ-8教室のある地方公共団体",
+          "column": 7,
+          "header": "令和5年度/Aに占めるBの割合"
+        },
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p26_Ⅰ-8教室のある地方公共団体",
+          "column": 10,
+          "header": "令和6年度/Aに占めるBの割合"
+        }
+      ]
+    },
+    {
+      "key": "foreign-residents-without-japanese-class-nearby",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p25_Ⅰ-7空白地域",
+          "column": 7,
+          "header": "空白地域に住む在留外国人数"
+        }
+      ]
+    },
+    {
+      "key": "japanese-teacher-trainee-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p38_Ⅱ-6日本語教師等の養成・研修機関等(1)_表",
+          "column": 7,
+          "header": "受講者数"
+        }
+      ]
+    },
+    {
+      "key": "local-japanese-education-coordinator-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040365062",
+          "sheet": "p46_Ⅲ-6 コーディネーター配置機関・施設数等_表",
+          "column": 9,
+          "header": "地域日本語教育コーディネーター数/合計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "一般の施設・団体の機関数・教師数・学習者数（全体と、法務省告示機関を除いた分）",
+      "reason": "全体と大学等の差から分かり、教室の数で地域の様子を示せる"
+    },
+    {
+      "what": "機関・教師の常勤と非常勤の内訳、養成・研修の機関数と担当教師の数",
+      "reason": "総数の内訳で順位がほぼ同じになり、読者に新しい情報を足さない"
+    },
+    {
+      "what": "空白地域の数と割合",
+      "reason": "日本語教室がある市区町村の割合の裏返しで同じ内容"
+    },
+    {
+      "what": "空白地域のうち外国人比率が平均以上の地域数",
+      "reason": "2つの条件を掛け合わせた数で題が伝わらない"
+    },
+    {
+      "what": "コーディネーターの勤務形態と対象言語の内訳",
+      "reason": "勤務形態と仕事の種類を掛け合わせた区分で、値が0の県が多い"
+    }
+  ]
+}

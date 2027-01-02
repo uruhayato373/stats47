@@ -19,15 +19,15 @@ export const uplandRiceHarvestVolume: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2006,
-    "reason": "e-Stat の県ごとの累年の表に、2006年より後の比べられる値が無い"
+    "lastYear": 2017,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2017年が最後"
   },
   "entities": [
     "prefecture"
   ],
   "supplementalSources": [
     {
-      "years": [2007, 2008],
+      "years": [2007, 2008, 2009, 2010, 2011, 2012],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -39,7 +39,9 @@ export const uplandRiceHarvestVolume: MetricConfig = {
     },
     {"years": [2017], "source": {"kind": "estat", "statsDataId": "0003318528", "cdCat01": "0510", "areaAxis": {"axis": "cat02", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003318528"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"}
   ],
-  "years": {"years": [1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2017]},
+  "years": {
+    "years": [1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2017]
+  },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

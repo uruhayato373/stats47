@@ -4898,8 +4898,26 @@
           "cdCat01": "190",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "092682d820110bf3"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cc3299ccc3e88a4f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9089,8 +9107,27 @@
           "cdCat01": "140",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "9846641bee431b7c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7f15e04fd26a2be4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10098,10 +10135,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b3f19d35e347422e"
+        "configHash": "acbc649970462cfa"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10532,6 +10582,30 @@
       "consumers": [
         {
           "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nectarine-cultivated-area",
+      "pageId": null,
+      "title": "ネクタリンの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nectarine-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -12291,6 +12365,30 @@
         },
         {
           "pageId": "ranking:private-university-student-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-playground-area",
+      "pageId": null,
+      "title": "公立小学校の運動場の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426139"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e542b5e9ecf4f2f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-playground-area",
           "kind": "ranking"
         }
       ],

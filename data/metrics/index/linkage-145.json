@@ -2731,10 +2731,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ba0916e66839ac61"
+        "configHash": "7c5a6bb9c6ba6efc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5028,10 +5042,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698843"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040414265"
         },
         "fetcherKey": "manual",
-        "configHash": "f6943187a0006402"
+        "configHash": "4a48a1fc7975fb3f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5072,10 +5086,29 @@
               "100"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0d249162e0b50fa5"
+        "configHash": "ebf60b95c9bb9d28"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6648,8 +6681,27 @@
           "cdCat01": "230",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "1c427b81ab76f09e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "339dd3913544f9fe"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8356,10 +8408,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「経済産業省生産動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d0add2b10e6a8f64"
+        "configHash": "e51495bdc78d9e1c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10290,10 +10357,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808495"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434465"
         },
         "fetcherKey": "manual",
-        "configHash": "5481498e9dbaf441"
+        "configHash": "3d636be0b31be78b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10657,6 +10724,30 @@
       "consumers": [
         {
           "pageId": "ranking:major-theft-clearance-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "marumero-quince-harvest-volume",
+      "pageId": null,
+      "title": "マルメロの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031364806"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ae1663b58ff388ac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marumero-quince-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -12171,8 +12262,33 @@
           "cdCat02": "100",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "3daa30926d19878d"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6b5270525e25d979"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13154,6 +13270,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-dracaena-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのドラセナ類1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-dracaena-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefectural-dx-applicable-procedure-count",
       "pageId": "ranking:prefectural-dx-applicable-procedure-count",
       "title": "都道府県行政のオンライン化対象手続数",
@@ -13374,6 +13514,30 @@
       "themes": [
         "local-government-digital"
       ]
+    },
+    {
+      "metricKey": "prefectural-government-infrastructure-assets",
+      "pageId": null,
+      "title": "県庁が持つ道路や河川などのインフラ資産の額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040412481"
+        },
+        "fetcherKey": "manual",
+        "configHash": "76fbe13a439891b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-government-infrastructure-assets",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "prepared-foods-group-consumption-expenditure",
@@ -13950,6 +14114,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-kendo-hall-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-river-works-contract-amount",
+      "pageId": null,
+      "title": "河川工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456405"
+        },
+        "fetcherKey": "manual",
+        "configHash": "594933beb14a5071"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-river-works-contract-amount",
           "kind": "ranking"
         }
       ],
@@ -16940,6 +17128,30 @@
       "themes": [
         "education-culture"
       ]
+    },
+    {
+      "metricKey": "tamaryokucha-crude-tea-production-volume",
+      "pageId": null,
+      "title": "玉緑茶の荒茶の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000012198283"
+        },
+        "fetcherKey": "manual",
+        "configHash": "12da7e1a241512dd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tamaryokucha-crude-tea-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "tatami-per-owner-occupied-dwelling",

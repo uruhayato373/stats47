@@ -74,10 +74,39 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0ed5edfd91c97b52"
+        "configHash": "12672cc72d1611f0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -872,10 +901,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e95c5fc9b98f413e"
+        "configHash": "39cebdd1373887ea"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6966,10 +7008,32 @@
           "cdCat01": "240"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "2cf1137e3415a761"
+        "configHash": "ee8f94b2311f4709"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7002,8 +7066,27 @@
           "cdCat01": "400",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "08ab314969db7b3a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "9efec3ddf5dfe346"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9250,10 +9333,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031984919"
         },
         "fetcherKey": "manual",
-        "configHash": "8f99fead8cbf5fd0"
+        "configHash": "0a7f4bb09fbe807b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14646,6 +14729,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-port-works-contract-amount",
+      "pageId": null,
+      "title": "港湾の公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456405"
+        },
+        "fetcherKey": "manual",
+        "configHash": "594933beb14a5071"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-port-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pumpkin-consumption-quantity",
       "pageId": "ranking:pumpkin-consumption-quantity",
       "title": "かぼちゃ消費量",
@@ -18975,6 +19082,30 @@
       "themes": []
     },
     {
+      "metricKey": "work-injury-insurance-special-small-business-owners",
+      "pageId": null,
+      "title": "労災保険に特別に加入した中小企業の事業主などの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270695"
+        },
+        "fetcherKey": "manual",
+        "configHash": "47271f65a9c69fb4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-insurance-special-small-business-owners",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "working-caregiver-rate",
       "pageId": "ranking:working-caregiver-rate",
       "title": "働く人のうち介護をしている人の割合",
@@ -19089,6 +19220,30 @@
       "consumers": [
         {
           "pageId": "ranking:working-caregiver-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yamamomo-cultivated-area",
+      "pageId": null,
+      "title": "やまももの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008563287"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa1318ed3116e8a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yamamomo-cultivated-area",
           "kind": "ranking"
         }
       ],

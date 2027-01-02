@@ -3691,6 +3691,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-easter-lily-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花の鉄砲ゆり1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-easter-lily-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cut-foliage-grower-count",
       "pageId": "ranking:cut-foliage-grower-count",
       "title": "生け花などに使う切り葉を栽培する農家の数",
@@ -6581,6 +6605,30 @@
       ]
     },
     {
+      "metricKey": "inherited-home-site-household-count",
+      "pageId": null,
+      "title": "相続や贈与で自宅の敷地を得た世帯の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349103"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0365f0677ac32582"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inherited-home-site-household-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "inpatients-treated-outside-prefecture-rate",
       "pageId": "ranking:inpatients-treated-outside-prefecture-rate",
       "title": "県外の病院や診療所に入院している患者の割合",
@@ -7550,8 +7598,27 @@
           "cdCat01": "310",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "8258114b2eb5ebd0"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7c04a75bdd69bfe4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8034,10 +8101,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "19d8c53afa9a1385"
+        "configHash": "4dfa1e70e085c59b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8410,10 +8490,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "bc94be373a99d594"
+        "configHash": "895ff227bed8f0e2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9876,6 +9970,30 @@
       "themes": []
     },
     {
+      "metricKey": "nankou-citrus-cultivated-area",
+      "pageId": null,
+      "title": "南香(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nankou-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-forest-natural-park-area",
       "pageId": "ranking:national-forest-natural-park-area",
       "title": "国有林のうち自然公園に指定された面積",
@@ -10926,10 +11044,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fb02c102051ba369"
+        "configHash": "e65fcece48546559"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11897,10 +12028,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "32a006cddbc3030c"
+        "configHash": "e0a39705628c3c04"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17133,8 +17277,27 @@
           "cdCat01": "150",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "c22b95f645baa179"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bb52ceb0e76e8593"
       },
       "dependencies": [],
       "normalizationDependencies": [],

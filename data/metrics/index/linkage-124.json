@@ -117,6 +117,30 @@
       "themes": []
     },
     {
+      "metricKey": "apricot-harvest-volume",
+      "pageId": null,
+      "title": "あんずの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apricot-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "architect-office-establishments",
       "pageId": "ranking:architect-office-establishments",
       "title": "建築設計事務所の数",
@@ -2190,8 +2214,27 @@
           "cdCat01": "270",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "adda6089b5fd5fa6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a8cfa5915f6c0206"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2853,10 +2896,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f21265e2e7343701"
+        "configHash": "167b00beefbc0729"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4301,10 +4357,23 @@
                 "cdCat02": "15000"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3b0a7df96498de26"
+        "configHash": "1620d601656c23f8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8090,10 +8159,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "010b8c4dba8b483c"
+        "configHash": "da5bf715a3328fd4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8106,6 +8188,30 @@
         },
         {
           "pageId": "ranking:goods-rental-leasing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gyokuro-crude-tea-production-volume",
+      "pageId": null,
+      "title": "玉露の荒茶の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007520079"
+        },
+        "fetcherKey": "manual",
+        "configHash": "927175be020dd7b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gyokuro-crude-tea-production-volume",
           "kind": "ranking"
         }
       ],
@@ -10668,6 +10774,30 @@
       "themes": []
     },
     {
+      "metricKey": "mango-harvest-volume",
+      "pageId": null,
+      "title": "マンゴーの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mango-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "marine-aquaculture-harvest-red-seabream",
       "pageId": "ranking:marine-aquaculture-harvest-red-seabream",
       "title": "養殖まだいの収獲量",
@@ -11642,6 +11772,30 @@
       "consumers": [
         {
           "pageId": "ranking:not-seeking-reason-illness-injury-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nurse-3year-graduates",
+      "pageId": null,
+      "title": "3年課程の看護師養成所の卒業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544187"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e352d63dc02ff060"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nurse-3year-graduates",
           "kind": "ranking"
         }
       ],
@@ -14424,6 +14578,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-elementary-school-librarian-placement-rate",
+      "pageId": null,
+      "title": "公立小学校で学校司書を置く学校の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032125093"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b5d2e55980244ccc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-librarian-placement-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-hall-individual-users",
       "pageId": "ranking:public-hall-individual-users",
       "title": "公民館の個人利用者数",
@@ -14974,6 +15152,30 @@
       "themes": []
     },
     {
+      "metricKey": "quarried-rubble-stone-production-weight",
+      "pageId": null,
+      "title": "割ぐり石の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040267427"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d298bd700e7299fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:quarried-rubble-stone-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rail-travel-time-to-tokyo",
       "pageId": null,
       "title": "鉄道で東京へ行くのにかかる時間",
@@ -14992,6 +15194,30 @@
       "consumers": [
         {
           "pageId": "ranking:rail-travel-time-to-tokyo",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-crushed-sand-consumption",
+      "pageId": null,
+      "title": "生コンクリートに使う砕いた砂の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-crushed-sand-consumption",
           "kind": "ranking"
         }
       ],
@@ -16099,10 +16325,24 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7c6e9f970686178e"
+        "configHash": "d96b02957f2f2602"
       },
       "dependencies": [],
       "normalizationDependencies": [],

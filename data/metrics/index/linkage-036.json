@@ -274,6 +274,30 @@
       ]
     },
     {
+      "metricKey": "annual-freight-import-weight",
+      "pageId": null,
+      "title": "事業所が海外から受け入れた荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041167"
+        },
+        "fetcherKey": "manual",
+        "configHash": "63f0856b377f2586"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-freight-import-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apple-jonagold-shipment-volume",
       "pageId": "ranking:apple-jonagold-shipment-volume",
       "title": "ジョナゴールド(りんご)の出荷量",
@@ -816,10 +840,39 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cdb7bfaf3410902c"
+        "configHash": "455b2611908190fa"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1250,10 +1303,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "85aa23ea0beaa485"
+        "configHash": "85cf33347b906f97"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1889,8 +1955,23 @@
           "statsDataId": "0000010206",
           "cdCat01": "#F08102"
         },
-        "derived": false,
-        "configHash": "e788611eeafec02d"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2024
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「労働者災害補償保険事業年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450582"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3a9a423b7dc0f8cc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3974,6 +4055,30 @@
       "themes": []
     },
     {
+      "metricKey": "corporate-housing-building-count",
+      "pageId": null,
+      "title": "法人が所有する住宅の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-housing-building-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-age-85-89-male",
       "pageId": "ranking:deaths-age-85-89-male",
       "title": "死亡数",
@@ -5613,8 +5718,29 @@
           "cdCat01": "00110",
           "cdCat02": "00110"
         },
-        "derived": false,
-        "configHash": "bcf440d9c11aa202"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1975,
+                1985,
+                1990,
+                1995,
+                2000,
+                2005,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e547e59381bb03c0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6991,8 +7117,25 @@
           "cdCat02": "100",
           "cdTab": "0400"
         },
-        "derived": false,
-        "configHash": "9a6e15edd9711e34"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6d6b4b1802cced0b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9904,8 +10047,27 @@
           "cdCat01": "340",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "86466911b94afdb6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3a2510b56e50a7c6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11572,14 +11734,58 @@
           "cdCat02": "120",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "1d7de6aacf5f2ba5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7ab9ad0145070f28"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:nanko-ume-pickling-use-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "natsumi-citrus-cultivated-area",
+      "pageId": null,
+      "title": "南津海(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:natsumi-citrus-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -12610,6 +12816,54 @@
         },
         {
           "pageId": "ranking:population-age-9-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-azalea-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのアザレアの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-azalea-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-primula-julian-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのプリムラ・ジュリアンの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-primula-julian-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -17057,10 +17311,26 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1969,
+                1970,
+                1974,
+                1977
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9836dadba4994ebe"
+        "configHash": "9b341c6fd9cb51fa"
       },
       "dependencies": [],
       "normalizationDependencies": [],

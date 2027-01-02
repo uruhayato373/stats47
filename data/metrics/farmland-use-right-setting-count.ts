@@ -21,15 +21,15 @@ export const farmlandUseRightSettingCount: MetricConfig = {
   "denominator": "none",
   "surveyId": "farmland-transfer-survey",
   "seriesEnd": {
-    "lastYear": 2016,
-    "reason": "e-Stat のデータベースに2016年より後の県別の表が無い"
+    "lastYear": 2023,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2023年が最後"
   },
   "entities": [
     "prefecture"
   ],
   "supplementalSources": [
     {
-      "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009],
+      "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -41,7 +41,8 @@ export const farmlandUseRightSettingCount: MetricConfig = {
     },
   ],
   "years": {
-    "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2014, 2015, 2016]
+    "from": 1997,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

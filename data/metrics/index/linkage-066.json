@@ -7876,8 +7876,23 @@
           "statsDataId": "0003187506",
           "cdTab": "530"
         },
-        "derived": false,
-        "configHash": "79ac231160aa9f9e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a5313935a4335752"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11735,8 +11750,26 @@
           "cdCat01": "00140",
           "cdCat02": "00110"
         },
-        "derived": false,
-        "configHash": "8614257fc3f6d51c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1990,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b80e21c1b9d260b0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13398,10 +13431,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3baa59bd563ffc4a"
+        "configHash": "780af343cb971186"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14967,6 +15018,30 @@
       "themes": []
     },
     {
+      "metricKey": "private-forest-land-asset-value",
+      "pageId": null,
+      "title": "林地の資産額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002031751"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a6f3625ff32ec7ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-forest-land-asset-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "psychiatric-inpatients-per-fulltime-physician-per-day",
       "pageId": "ranking:psychiatric-inpatients-per-fulltime-physician-per-day",
       "title": "精神科病院在院患者数",
@@ -15856,6 +15931,30 @@
       "consumers": [
         {
           "pageId": "ranking:rice-mutual-aid-amount-damage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "saijo-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "西条(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:saijo-persimmon-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -17655,10 +17754,24 @@
                 "cdTab": "813"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "313f1a45372af176"
+        "configHash": "681416d3244e15d8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18173,8 +18286,26 @@
           "cdCat01": "120",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "195e02a26d40d2f9"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ce34ffc5fad2c268"
       },
       "dependencies": [],
       "normalizationDependencies": [

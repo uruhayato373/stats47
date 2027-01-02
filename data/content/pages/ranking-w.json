@@ -170,6 +170,22 @@
       "published": true
     },
     {
+      "id": "ranking:walnut-cultivated-area",
+      "kind": "ranking",
+      "key": "walnut-cultivated-area",
+      "title": "くるみの栽培面積",
+      "href": "/ranking/walnut-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:walnut-harvest-volume",
+      "kind": "ranking",
+      "key": "walnut-harvest-volume",
+      "title": "くるみの収穫量",
+      "href": "/ranking/walnut-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:warabi-production",
       "kind": "ranking",
       "key": "warabi-production",
@@ -1392,6 +1408,14 @@
       "title": "溶接工の人数",
       "href": "/ranking/welder-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:welding-machines-installed",
+      "kind": "ranking",
+      "key": "welding-machines-installed",
+      "title": "工場にある溶接機・溶断機の台数",
+      "href": "/ranking/welding-machines-installed",
+      "published": false
     },
     {
       "id": "ranking:welfare-commissioner-consultation-count",
@@ -2794,6 +2818,22 @@
       "published": true
     },
     {
+      "id": "ranking:wild-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "wild-grape-cultivated-area",
+      "title": "やまぶどうの栽培面積",
+      "href": "/ranking/wild-grape-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:wild-grape-harvest-volume",
+      "kind": "ranking",
+      "key": "wild-grape-harvest-volume",
+      "title": "やまぶどうの収穫量",
+      "href": "/ranking/wild-grape-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:wild-kogomi-production",
       "kind": "ranking",
       "key": "wild-kogomi-production",
@@ -2960,6 +3000,14 @@
       "title": "ワイングラスの価格",
       "href": "/ranking/wine-glass-price",
       "published": true
+    },
+    {
+      "id": "ranking:wine-grape-variety-cultivated-area",
+      "kind": "ranking",
+      "key": "wine-grape-variety-cultivated-area",
+      "title": "ワインなど加工専用のぶどうの栽培面積",
+      "href": "/ranking/wine-grape-variety-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:winery-count",
@@ -4122,6 +4170,22 @@
       "published": true
     },
     {
+      "id": "ranking:wood-chip-from-demolition-waste-volume",
+      "kind": "ranking",
+      "key": "wood-chip-from-demolition-waste-volume",
+      "title": "建物の解体材や廃材からつくる木材チップの量",
+      "href": "/ranking/wood-chip-from-demolition-waste-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-chip-from-forest-residue-volume",
+      "kind": "ranking",
+      "key": "wood-chip-from-forest-residue-volume",
+      "title": "山に残った木材からつくる木材チップの量",
+      "href": "/ranking/wood-chip-from-forest-residue-volume",
+      "published": false
+    },
+    {
       "id": "ranking:wood-chip-from-logs-volume",
       "kind": "ranking",
       "key": "wood-chip-from-logs-volume",
@@ -4160,6 +4224,14 @@
       "title": "木材チップの生産事業所数",
       "href": "/ranking/wood-chip-producer-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:wood-chip-production-cubic-volume",
+      "kind": "ranking",
+      "key": "wood-chip-production-cubic-volume",
+      "title": "木材チップの生産量",
+      "href": "/ranking/wood-chip-production-cubic-volume",
+      "published": false
     },
     {
       "id": "ranking:wood-chip-production-volume",
@@ -4848,6 +4920,430 @@
       "title": "労働時間を減らしたい人の割合",
       "href": "/ranking/work-hours-reduction-wish-rate",
       "published": true
+    },
+    {
+      "id": "ranking:work-injury-aftercare-cases",
+      "kind": "ranking",
+      "key": "work-injury-aftercare-cases",
+      "title": "労災のアフターケアの実施件数",
+      "href": "/ranking/work-injury-aftercare-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-benefit-total-amount",
+      "kind": "ranking",
+      "key": "work-injury-benefit-total-amount",
+      "title": "労災保険が支払った給付の総額",
+      "href": "/ranking/work-injury-benefit-total-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-designated-acupuncture-clinics",
+      "kind": "ranking",
+      "key": "work-injury-designated-acupuncture-clinics",
+      "title": "労災保険を扱うはり・きゅう・マッサージの施術所の数",
+      "href": "/ranking/work-injury-designated-acupuncture-clinics",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-designated-home-nursing-stations",
+      "kind": "ranking",
+      "key": "work-injury-designated-home-nursing-stations",
+      "title": "労災保険の指定訪問看護ステーションの数",
+      "href": "/ranking/work-injury-designated-home-nursing-stations",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-designated-hospitals-clinics",
+      "kind": "ranking",
+      "key": "work-injury-designated-hospitals-clinics",
+      "title": "労災保険の指定病院・診療所の数",
+      "href": "/ranking/work-injury-designated-hospitals-clinics",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-designated-judo-therapists",
+      "kind": "ranking",
+      "key": "work-injury-designated-judo-therapists",
+      "title": "労災保険を扱う柔道整復師の数",
+      "href": "/ranking/work-injury-designated-judo-therapists",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-designated-pharmacies",
+      "kind": "ranking",
+      "key": "work-injury-designated-pharmacies",
+      "title": "労災保険の指定薬局の数",
+      "href": "/ranking/work-injury-designated-pharmacies",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-disability-lump-sum-cases",
+      "kind": "ranking",
+      "key": "work-injury-disability-lump-sum-cases",
+      "title": "労災保険の障害の一時金の支払件数",
+      "href": "/ranking/work-injury-disability-lump-sum-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-disability-pension-recipients",
+      "kind": "ranking",
+      "key": "work-injury-disability-pension-recipients",
+      "title": "労災保険の障害年金を受けている人の数",
+      "href": "/ranking/work-injury-disability-pension-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-education-support-recipients",
+      "kind": "ranking",
+      "key": "work-injury-education-support-recipients",
+      "title": "労災の遺児などの学費の支援を受けている人の数",
+      "href": "/ranking/work-injury-education-support-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-funeral-benefit-amount",
+      "kind": "ranking",
+      "key": "work-injury-funeral-benefit-amount",
+      "title": "労災保険が支払った葬儀の費用",
+      "href": "/ranking/work-injury-funeral-benefit-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-injury-pension-recipients",
+      "kind": "ranking",
+      "key": "work-injury-injury-pension-recipients",
+      "title": "労災保険の傷病年金を受けている人の数",
+      "href": "/ranking/work-injury-injury-pension-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-insurance-special-overseas-workers",
+      "kind": "ranking",
+      "key": "work-injury-insurance-special-overseas-workers",
+      "title": "労災保険に特別に加入した海外派遣者の数",
+      "href": "/ranking/work-injury-insurance-special-overseas-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-insurance-special-self-employed",
+      "kind": "ranking",
+      "key": "work-injury-insurance-special-self-employed",
+      "title": "労災保険に特別に加入した一人親方などの数",
+      "href": "/ranking/work-injury-insurance-special-self-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-insurance-special-small-business-owners",
+      "kind": "ranking",
+      "key": "work-injury-insurance-special-small-business-owners",
+      "title": "労災保険に特別に加入した中小企業の事業主などの数",
+      "href": "/ranking/work-injury-insurance-special-small-business-owners",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-insurance-special-specified-workers",
+      "kind": "ranking",
+      "key": "work-injury-insurance-special-specified-workers",
+      "title": "労災保険に特別に加入した農作業などの従事者の数",
+      "href": "/ranking/work-injury-insurance-special-specified-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-judo-therapy-cases",
+      "kind": "ranking",
+      "key": "work-injury-judo-therapy-cases",
+      "title": "労災保険の柔道整復師の施術の支払件数",
+      "href": "/ranking/work-injury-judo-therapy-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-leave-benefit-amount",
+      "kind": "ranking",
+      "key": "work-injury-leave-benefit-amount",
+      "title": "労災保険が支払った休業の給付の金額",
+      "href": "/ranking/work-injury-leave-benefit-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-leave-benefit-cases",
+      "kind": "ranking",
+      "key": "work-injury-leave-benefit-cases",
+      "title": "労災保険の休業の給付の支払件数",
+      "href": "/ranking/work-injury-leave-benefit-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-leave-benefit-days",
+      "kind": "ranking",
+      "key": "work-injury-leave-benefit-days",
+      "title": "労災保険の休業の給付の日数",
+      "href": "/ranking/work-injury-leave-benefit-days",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-leave-benefit-per-day",
+      "kind": "ranking",
+      "key": "work-injury-leave-benefit-per-day",
+      "title": "労災の休業1日当たりの給付額",
+      "href": "/ranking/work-injury-leave-benefit-per-day",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-leave-days-per-case",
+      "kind": "ranking",
+      "key": "work-injury-leave-days-per-case",
+      "title": "労災の休業の給付1件当たりの日数",
+      "href": "/ranking/work-injury-leave-days-per-case",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-long-term-patients",
+      "kind": "ranking",
+      "key": "work-injury-long-term-patients",
+      "title": "労災で1年以上治療を続けている人の数",
+      "href": "/ranking/work-injury-long-term-patients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-long-term-patients-asbestos-cancer",
+      "kind": "ranking",
+      "key": "work-injury-long-term-patients-asbestos-cancer",
+      "title": "労災で1年以上治療を続けている人の数",
+      "href": "/ranking/work-injury-long-term-patients-asbestos-cancer",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-long-term-patients-back-pain",
+      "kind": "ranking",
+      "key": "work-injury-long-term-patients-back-pain",
+      "title": "労災で1年以上治療を続けている人の数",
+      "href": "/ranking/work-injury-long-term-patients-back-pain",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-long-term-patients-mental",
+      "kind": "ranking",
+      "key": "work-injury-long-term-patients-mental",
+      "title": "労災で1年以上治療を続けている人の数",
+      "href": "/ranking/work-injury-long-term-patients-mental",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-long-term-patients-pneumoconiosis",
+      "kind": "ranking",
+      "key": "work-injury-long-term-patients-pneumoconiosis",
+      "title": "労災で1年以上治療を続けている人の数",
+      "href": "/ranking/work-injury-long-term-patients-pneumoconiosis",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-long-term-patients-vibration",
+      "kind": "ranking",
+      "key": "work-injury-long-term-patients-vibration",
+      "title": "労災で1年以上治療を続けている人の数",
+      "href": "/ranking/work-injury-long-term-patients-vibration",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-medical-benefit-per-day",
+      "kind": "ranking",
+      "key": "work-injury-medical-benefit-per-day",
+      "title": "労災の治療1日当たりの治療費",
+      "href": "/ranking/work-injury-medical-benefit-per-day",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-medical-fee-per-case",
+      "kind": "ranking",
+      "key": "work-injury-medical-fee-per-case",
+      "title": "労災の診療費1件当たりの金額",
+      "href": "/ranking/work-injury-medical-fee-per-case",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-agriculture",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-agriculture",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-agriculture",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-at-work",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-at-work",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-at-work",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-building-maintenance",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-building-maintenance",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-building-maintenance",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-cleaning-waste",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-cleaning-waste",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-cleaning-waste",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-commuting",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-commuting",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-commuting",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-construction",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-construction",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-fishery",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-fishery",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-fishery",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-food-manufacturing",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-food-manufacturing",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-food-manufacturing",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-forestry",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-forestry",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-forestry",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-freight",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-freight",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-freight",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-manufacturing",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-manufacturing",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-manufacturing",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-metal-products",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-metal-products",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-metal-products",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-retail-food-lodging",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-retail-food-lodging",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-retail-food-lodging",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-new-recipients-transport",
+      "kind": "ranking",
+      "key": "work-injury-new-recipients-transport",
+      "title": "労災保険の給付を新しく受けた人の数",
+      "href": "/ranking/work-injury-new-recipients-transport",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-nursing-care-benefit-cases",
+      "kind": "ranking",
+      "key": "work-injury-nursing-care-benefit-cases",
+      "title": "労災保険の介護の給付の支払件数",
+      "href": "/ranking/work-injury-nursing-care-benefit-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-pension-amount",
+      "kind": "ranking",
+      "key": "work-injury-pension-amount",
+      "title": "労災保険の年金の支払額",
+      "href": "/ranking/work-injury-pension-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-pneumoconiosis-pension-recipients",
+      "kind": "ranking",
+      "key": "work-injury-pneumoconiosis-pension-recipients",
+      "title": "じん肺で労災保険の傷病年金を受けている人の数",
+      "href": "/ranking/work-injury-pneumoconiosis-pension-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-secondary-checkup-cases",
+      "kind": "ranking",
+      "key": "work-injury-secondary-checkup-cases",
+      "title": "労災保険の二次健康診断の給付件数",
+      "href": "/ranking/work-injury-secondary-checkup-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-spinal-injury-pension-recipients",
+      "kind": "ranking",
+      "key": "work-injury-spinal-injury-pension-recipients",
+      "title": "せき髄の損傷で労災保険の傷病年金を受けている人の数",
+      "href": "/ranking/work-injury-spinal-injury-pension-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-survivor-lump-sum-cases",
+      "kind": "ranking",
+      "key": "work-injury-survivor-lump-sum-cases",
+      "title": "労災保険の遺族の一時金の支払件数",
+      "href": "/ranking/work-injury-survivor-lump-sum-cases",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-survivor-pension-recipients",
+      "kind": "ranking",
+      "key": "work-injury-survivor-pension-recipients",
+      "title": "労災保険の遺族年金を受けている人の数",
+      "href": "/ranking/work-injury-survivor-pension-recipients",
+      "published": false
+    },
+    {
+      "id": "ranking:work-injury-treatment-days-per-case",
+      "kind": "ranking",
+      "key": "work-injury-treatment-days-per-case",
+      "title": "労災の治療費1件当たりの治療日数",
+      "href": "/ranking/work-injury-treatment-days-per-case",
+      "published": false
     },
     {
       "id": "ranking:work-seekers",
@@ -5584,6 +6080,14 @@
       "title": "事業所の中にある診療所の数",
       "href": "/ranking/workplace-clinic-count",
       "published": true
+    },
+    {
+      "id": "ranking:workplace-consumer-coop-count",
+      "kind": "ranking",
+      "key": "workplace-consumer-coop-count",
+      "title": "職場や大学の生協の数",
+      "href": "/ranking/workplace-consumer-coop-count",
+      "published": false
     },
     {
       "id": "ranking:workplace-power-harassment-human-rights-consultation-count",

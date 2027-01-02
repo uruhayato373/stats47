@@ -1088,10 +1088,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9294ae9054e4c07b"
+        "configHash": "171bb17823530a73"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2624,10 +2637,26 @@
                 "cdTab": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fa93ddc9c175b034"
+        "configHash": "9e9493bd9deed428"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3707,10 +3736,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cda0a90ee177d035"
+        "configHash": "2c8160647879b63f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3797,6 +3840,30 @@
         },
         {
           "pageId": "ranking:core-farm-worker-average-age-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "corporate-religious-building-count",
+      "pageId": null,
+      "title": "法人が所有する宗教用施設の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-religious-building-count",
           "kind": "ranking"
         }
       ],
@@ -4854,10 +4921,41 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0945916458c9a047"
+        "configHash": "59dc248c8a2f657f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6014,7 +6112,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6026,7 +6135,7 @@
           ]
         },
         "derived": true,
-        "configHash": "70716a992d1f5bda"
+        "configHash": "09d03b38bb2b5e43"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7597,10 +7706,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7a1b10c19f32c3a2"
+        "configHash": "dbb4ccf77cfe11d2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10799,6 +10921,30 @@
       "consumers": [
         {
           "pageId": "ranking:jute-mallow-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "karin-quince-harvest-volume",
+      "pageId": null,
+      "title": "かりんの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040266889"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ac1c56b39f9fc12"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:karin-quince-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -14698,8 +14844,28 @@
           "cdCat02": "100",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "3a58fab1a00b7de0"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2e4ecea42efc9167"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16596,6 +16762,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-indoor-pool-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-school-staff-sick-leave-mental-illness-share",
+      "pageId": null,
+      "title": "病気休職した公立学校の教職員に占める精神疾患の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001199526"
+        },
+        "fetcherKey": "manual",
+        "configHash": "93c805659f666c58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-sick-leave-mental-illness-share",
           "kind": "ranking"
         }
       ],
@@ -20289,10 +20479,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "49955f8c9e4e040f"
+        "configHash": "34836b4a3e23e0b9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -20305,6 +20508,30 @@
         },
         {
           "pageId": "ranking:womens-childrens-clothing-store-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-long-term-patients-back-pain",
+      "pageId": null,
+      "title": "労災で1年以上治療を続けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270842"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33e6a1473db6abd2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-long-term-patients-back-pain",
           "kind": "ranking"
         }
       ],

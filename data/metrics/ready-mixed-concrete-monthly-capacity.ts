@@ -23,7 +23,7 @@ export const readyMixedConcreteMonthlyCapacity: MetricConfig = {
         "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738",
         "table": "平成30年 生コンクリート統計年報_調査結果",
         "valueColumn": "ミキサ容量別月産能力/合計",
-        "dataYear": "2017〜2018年",
+        "dataYear": "2007〜2018年",
         "accessedAt": "2027-01-02",
         "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00550610 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
@@ -41,7 +41,7 @@ export const readyMixedConcreteMonthlyCapacity: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2017,
+    "from": 2007,
     "to": 2018
   },
   "yearFormat": "calendar",

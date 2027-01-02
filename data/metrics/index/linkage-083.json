@@ -1030,10 +1030,39 @@
             "denominatorCodes": [
               "150"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "923f93dda9109492"
+        "configHash": "b3435ae7f7bba3f0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1845,10 +1874,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "00f302f33bb888f8"
+        "configHash": "b49c7b972af276bc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3245,10 +3287,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a61e8f77ede072c0"
+        "configHash": "0ff8acba25baaea9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3615,8 +3671,26 @@
           "cdCat01": "410",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "700c96e7699dec94"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "27039dceaa299c9d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10185,10 +10259,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cced2dd24de9631d"
+        "configHash": "081a816ec52176ed"
       },
       "dependencies": [],
       "normalizationDependencies": [

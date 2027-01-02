@@ -23,6 +23,17 @@ export const barleyAndWheatHarvestVolume: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
+      "years": [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2022
       ],
@@ -282,7 +293,7 @@ export const barleyAndWheatHarvestVolume: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
+    "from": 1995,
     "to": 2023
   },
   "yearFormat": "calendar",

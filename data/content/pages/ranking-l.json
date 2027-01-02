@@ -362,6 +362,14 @@
       "published": true
     },
     {
+      "id": "ranking:land-buying-corporation-count",
+      "kind": "ranking",
+      "key": "land-buying-corporation-count",
+      "title": "県内の土地を買った法人の数",
+      "href": "/ranking/land-buying-corporation-count",
+      "published": false
+    },
+    {
       "id": "ranking:land-category-change-registration-count",
       "kind": "ranking",
       "key": "land-category-change-registration-count",
@@ -400,6 +408,14 @@
       "title": "土地の贈与・遺贈による所有権移転登記の件数",
       "href": "/ranking/land-gift-transfer-registration-count",
       "published": true
+    },
+    {
+      "id": "ranking:land-gravel-sand-extraction-volume",
+      "kind": "ranking",
+      "key": "land-gravel-sand-extraction-volume",
+      "title": "陸の平地で採取した砂利・砂の量",
+      "href": "/ranking/land-gravel-sand-extraction-volume",
+      "published": false
     },
     {
       "id": "ranking:land-heir-declaration-registration-count",
@@ -546,6 +562,46 @@
       "published": false
     },
     {
+      "id": "ranking:land-purchase-area-by-corporations",
+      "kind": "ranking",
+      "key": "land-purchase-area-by-corporations",
+      "title": "法人が買った土地の面積",
+      "href": "/ranking/land-purchase-area-by-corporations",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-area-by-individuals",
+      "kind": "ranking",
+      "key": "land-purchase-area-by-individuals",
+      "title": "個人が買った土地の面積",
+      "href": "/ranking/land-purchase-area-by-individuals",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-area-by-public-bodies",
+      "kind": "ranking",
+      "key": "land-purchase-area-by-public-bodies",
+      "title": "国や自治体が買った土地の面積",
+      "href": "/ranking/land-purchase-area-by-public-bodies",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-count-by-corporations",
+      "kind": "ranking",
+      "key": "land-purchase-count-by-corporations",
+      "title": "法人が土地を買った件数",
+      "href": "/ranking/land-purchase-count-by-corporations",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-count-by-individuals",
+      "kind": "ranking",
+      "key": "land-purchase-count-by-individuals",
+      "title": "個人が土地を買った件数",
+      "href": "/ranking/land-purchase-count-by-individuals",
+      "published": false
+    },
+    {
       "id": "ranking:land-purchase-out-of-prefecture-buyer-share",
       "kind": "ranking",
       "key": "land-purchase-out-of-prefecture-buyer-share",
@@ -586,12 +642,68 @@
       "published": true
     },
     {
+      "id": "ranking:land-sale-amount-by-corporations",
+      "kind": "ranking",
+      "key": "land-sale-amount-by-corporations",
+      "title": "法人が売った土地の取引額",
+      "href": "/ranking/land-sale-amount-by-corporations",
+      "published": false
+    },
+    {
+      "id": "ranking:land-sale-amount-by-individuals",
+      "kind": "ranking",
+      "key": "land-sale-amount-by-individuals",
+      "title": "個人が売った土地の取引額",
+      "href": "/ranking/land-sale-amount-by-individuals",
+      "published": false
+    },
+    {
+      "id": "ranking:land-sale-area-by-corporations",
+      "kind": "ranking",
+      "key": "land-sale-area-by-corporations",
+      "title": "法人が売った土地の面積",
+      "href": "/ranking/land-sale-area-by-corporations",
+      "published": false
+    },
+    {
+      "id": "ranking:land-sale-area-by-individuals",
+      "kind": "ranking",
+      "key": "land-sale-area-by-individuals",
+      "title": "個人が売った土地の面積",
+      "href": "/ranking/land-sale-area-by-individuals",
+      "published": false
+    },
+    {
+      "id": "ranking:land-sale-transaction-area",
+      "kind": "ranking",
+      "key": "land-sale-transaction-area",
+      "title": "売買された土地の面積",
+      "href": "/ranking/land-sale-transaction-area",
+      "published": false
+    },
+    {
+      "id": "ranking:land-sale-transaction-count",
+      "kind": "ranking",
+      "key": "land-sale-transaction-count",
+      "title": "土地の売買の件数",
+      "href": "/ranking/land-sale-transaction-count",
+      "published": false
+    },
+    {
       "id": "ranking:land-sale-transfer-registration-count",
       "kind": "ranking",
       "key": "land-sale-transfer-registration-count",
       "title": "土地の売買による所有権移転登記の件数",
       "href": "/ranking/land-sale-transfer-registration-count",
       "published": true
+    },
+    {
+      "id": "ranking:land-selling-corporation-count",
+      "kind": "ranking",
+      "key": "land-selling-corporation-count",
+      "title": "県内の土地を売った法人の数",
+      "href": "/ranking/land-selling-corporation-count",
+      "published": false
     },
     {
       "id": "ranking:land-subdivision-registration-count",
@@ -1050,6 +1162,14 @@
       "published": true
     },
     {
+      "id": "ranking:large-poultry-processing-plant-count",
+      "kind": "ranking",
+      "key": "large-poultry-processing-plant-count",
+      "title": "大規模な食鳥処理場の数",
+      "href": "/ranking/large-poultry-processing-plant-count",
+      "published": false
+    },
+    {
       "id": "ranking:large-retail-accessory-sales",
       "kind": "ranking",
       "key": "large-retail-accessory-sales",
@@ -1234,6 +1354,14 @@
       "published": true
     },
     {
+      "id": "ranking:large-scale-retail-sales-per-floor-area",
+      "kind": "ranking",
+      "key": "large-scale-retail-sales-per-floor-area",
+      "title": "大規模小売店舗の売場1㎡当たりの年間販売額",
+      "href": "/ranking/large-scale-retail-sales-per-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:large-scale-retail-sales-share",
       "kind": "ranking",
       "key": "large-scale-retail-sales-share",
@@ -1296,6 +1424,14 @@
       "title": "喉頭がんによる死亡者数",
       "href": "/ranking/laryngeal-cancer-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:laser-processing-machines-installed",
+      "kind": "ranking",
+      "key": "laser-processing-machines-installed",
+      "title": "工場にあるレーザ加工機の台数",
+      "href": "/ranking/laser-processing-machines-installed",
+      "published": false
     },
     {
       "id": "ranking:laserdisc-player-household-ownership-rate",
@@ -1786,6 +1922,14 @@
       "published": true
     },
     {
+      "id": "ranking:layer-hen-inspection-bird-count",
+      "kind": "ranking",
+      "key": "layer-hen-inspection-bird-count",
+      "title": "食鳥検査を受けた成鶏の羽数",
+      "href": "/ranking/layer-hen-inspection-bird-count",
+      "published": false
+    },
+    {
       "id": "ranking:layer-hen-manure-output",
       "kind": "ranking",
       "key": "layer-hen-manure-output",
@@ -1840,6 +1984,14 @@
       "title": "液晶テレビの価格",
       "href": "/ranking/lcd-tv-price",
       "published": true
+    },
+    {
+      "id": "ranking:le-lectier-european-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "le-lectier-european-pear-cultivated-area",
+      "title": "ル・レクチェ(西洋なし)の栽培面積",
+      "href": "/ranking/le-lectier-european-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:leaf-ginger-harvest-volume",
@@ -2106,6 +2258,14 @@
       "published": true
     },
     {
+      "id": "ranking:leather-rendering-plant-count",
+      "kind": "ranking",
+      "key": "leather-rendering-plant-count",
+      "title": "皮革を作る化製場の数",
+      "href": "/ranking/leather-rendering-plant-count",
+      "published": false
+    },
+    {
       "id": "ranking:leather-shoe-maker-establishments",
       "kind": "ranking",
       "key": "leather-shoe-maker-establishments",
@@ -2208,6 +2368,22 @@
       "title": "プレイガイドなど娯楽を支えるサービス業で働く人の数",
       "href": "/ranking/leisure-support-business-workers",
       "published": true
+    },
+    {
+      "id": "ranking:lemon-cultivated-area",
+      "kind": "ranking",
+      "key": "lemon-cultivated-area",
+      "title": "レモンの栽培面積",
+      "href": "/ranking/lemon-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lemon-harvest-volume",
+      "kind": "ranking",
+      "key": "lemon-harvest-volume",
+      "title": "レモンの収穫量",
+      "href": "/ranking/lemon-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:lemon-price",
@@ -3498,6 +3674,22 @@
       "published": true
     },
     {
+      "id": "ranking:lime-cultivated-area",
+      "kind": "ranking",
+      "key": "lime-cultivated-area",
+      "title": "ライムの栽培面積",
+      "href": "/ranking/lime-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-harvest-volume",
+      "kind": "ranking",
+      "key": "lime-harvest-volume",
+      "title": "ライムの収穫量",
+      "href": "/ranking/lime-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:lime-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "lime-manufacturing-industry-employee-count",
@@ -3760,6 +3952,38 @@
       "title": "上場企業が所有する土地の面積",
       "href": "/ranking/listed-company-land-area",
       "published": true
+    },
+    {
+      "id": "ranking:lithium-battery-curbside-collection-municipality-count",
+      "kind": "ranking",
+      "key": "lithium-battery-curbside-collection-municipality-count",
+      "title": "リチウムイオン電池を決まった曜日に集める市区町村の数",
+      "href": "/ranking/lithium-battery-curbside-collection-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lithium-battery-dropoff-collection-municipality-count",
+      "kind": "ranking",
+      "key": "lithium-battery-dropoff-collection-municipality-count",
+      "title": "リチウムイオン電池を回収ボックスなどで集める市区町村の数",
+      "href": "/ranking/lithium-battery-dropoff-collection-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lithium-battery-landfill-incineration-municipality-count",
+      "kind": "ranking",
+      "key": "lithium-battery-landfill-incineration-municipality-count",
+      "title": "リチウムイオン電池を埋め立てや焼却で処分する市区町村の数",
+      "href": "/ranking/lithium-battery-landfill-incineration-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lithium-battery-no-collection-municipality-count",
+      "kind": "ranking",
+      "key": "lithium-battery-no-collection-municipality-count",
+      "title": "リチウムイオン電池を回収していない市区町村の数",
+      "href": "/ranking/lithium-battery-no-collection-municipality-count",
+      "published": false
     },
     {
       "id": "ranking:live-bait-anchovy-sales-volume",
@@ -4570,6 +4794,22 @@
       "published": false
     },
     {
+      "id": "ranking:local-japanese-class-count",
+      "kind": "ranking",
+      "key": "local-japanese-class-count",
+      "title": "地域の日本語教室の数",
+      "href": "/ranking/local-japanese-class-count",
+      "published": false
+    },
+    {
+      "id": "ranking:local-japanese-education-coordinator-count",
+      "kind": "ranking",
+      "key": "local-japanese-education-coordinator-count",
+      "title": "地域日本語教育コーディネーターの数",
+      "href": "/ranking/local-japanese-education-coordinator-count",
+      "published": false
+    },
+    {
       "id": "ranking:local-museum-admission-fee",
       "kind": "ranking",
       "key": "local-museum-admission-fee",
@@ -4935,6 +5175,14 @@
       "key": "long-term-care-children-consultation-persons",
       "title": "長く療養する子どもの相談などを受けた人の数",
       "href": "/ranking/long-term-care-children-consultation-persons",
+      "published": false
+    },
+    {
+      "id": "ranking:long-term-care-consumer-coop-count",
+      "kind": "ranking",
+      "key": "long-term-care-consumer-coop-count",
+      "title": "介護保険のサービスを行う生協の数",
+      "href": "/ranking/long-term-care-consumer-coop-count",
       "published": false
     },
     {

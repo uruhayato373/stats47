@@ -2337,6 +2337,30 @@
       ]
     },
     {
+      "metricKey": "cut-denphale-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のデンファレ1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-denphale-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cut-spray-chrysanthemum-wholesale-price",
       "pageId": null,
       "title": "卸売市場での切り花のスプレーぎく1本の価格",
@@ -2856,8 +2880,27 @@
           "cdCat01": "410",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "3efdb6be74fa6e4d"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fc6519d45d845957"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2902,6 +2945,54 @@
       "consumers": [
         {
           "pageId": "ranking:disaster-landslide-site-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dpc-discharged-patients-kidney-urinary",
+      "pageId": null,
+      "title": "腎臓・尿路・男性の生殖器の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-kidney-urinary",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dried-pea-planted-area",
+      "pageId": null,
+      "title": "乾燥えんどうの作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519130"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f4e7a36d4190c6d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-pea-planted-area",
           "kind": "ranking"
         }
       ],
@@ -3607,7 +3698,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -3619,7 +3721,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e23e449a65bf7795"
+        "configHash": "21924651bb434a3e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3663,7 +3765,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -3675,7 +3788,7 @@
           ]
         },
         "derived": true,
-        "configHash": "fc44c7c23c065485"
+        "configHash": "f4948ff92a696150"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3711,10 +3824,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cbe7c44df4d3daa6"
+        "configHash": "7433476a15dcc419"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4810,8 +4942,32 @@
           "statsDataId": "0003364042",
           "cdCat01": "370"
         },
-        "derived": false,
-        "configHash": "4072e12bb4676e48"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "66b1dae8c917da13"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11438,6 +11594,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-school-staff-disciplined-count",
+      "pageId": null,
+      "title": "懲戒処分を受けた公立学校の教職員の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001199518"
+        },
+        "fetcherKey": "manual",
+        "configHash": "37b6684ae1c1e171"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-disciplined-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-sports-accessible-toilet-facility-count",
       "pageId": "ranking:public-sports-accessible-toilet-facility-count",
       "title": "障害者用トイレがある公共スポーツ施設の数",
@@ -13347,10 +13527,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9e08989c7a03f93f"
+        "configHash": "6a105e60ebccf7cb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14166,10 +14359,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "98658a2e3b1737ed"
+        "configHash": "ccb435604ca729b3"
       },
       "dependencies": [],
       "normalizationDependencies": [

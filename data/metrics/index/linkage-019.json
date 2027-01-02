@@ -1782,10 +1782,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "566d2e2b9f690cb6"
+        "configHash": "ba5caf8ba79bffd6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2651,10 +2664,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5b6a970aaeea4405"
+        "configHash": "c6906eb4defeb4b7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3232,10 +3258,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bfa0928cd85f9c9f"
+        "configHash": "8149e9a7cccd7a44"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6352,7 +6392,9 @@
             {
               "years": [
                 2000,
-                2003
+                2003,
+                2006,
+                2008
               ],
               "ingest": "estat-files",
               "source": {
@@ -6364,7 +6406,7 @@
           ]
         },
         "derived": true,
-        "configHash": "1a5a0ea79ab80faa"
+        "configHash": "0319b915faeb9254"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7874,8 +7916,25 @@
           "cdCat01": "002100",
           "cdTab": "10350"
         },
-        "derived": false,
-        "configHash": "5201d67cb30654cf"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1995,
+                2000,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e4cd0692c603f7d5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8359,10 +8418,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f7b5d2e82fa1ddc3"
+        "configHash": "9881f7a68103544d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9212,8 +9284,25 @@
           "cdCat01": "310",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "205ca35c3aa952e7"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4eca0f250890965e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9588,6 +9677,30 @@
       "themes": []
     },
     {
+      "metricKey": "kumquat-harvest-volume",
+      "pageId": null,
+      "title": "きんかんの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kumquat-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "log-production-employee-count",
       "pageId": "ranking:log-production-employee-count",
       "title": "丸太を切り出す林業の従業者数",
@@ -9856,10 +9969,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6a3a6b94f798fc7f"
+        "configHash": "10a6355c61a7853f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11314,10 +11440,26 @@
                 "cdTab": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6d28823300e45216"
+        "configHash": "4a09e7b702b06da6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12071,8 +12213,39 @@
           "cdCat03": "100",
           "cdTab": "160"
         },
-        "derived": false,
-        "configHash": "7705361aa82846b9"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c0954e4fc17a7fbe"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18536,8 +18709,26 @@
           "cdCat01": "100",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "8dc2bfd0a7d8f553"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3206a4cbb9cb3aca"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -788,10 +788,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7734028c2ce0a4af"
+        "configHash": "a2fa9c22db374bf9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4052,10 +4065,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c2efb89829cc121b"
+        "configHash": "d0832ef05b1d7ccb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5510,10 +5536,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "26d627fdad34137a"
+        "configHash": "08aa2cdb65140e62"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5948,6 +5987,30 @@
       "themes": [
         "education-culture"
       ]
+    },
+    {
+      "metricKey": "hiratanenashi-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "平核無(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hiratanenashi-persimmon-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "hobby-annual-days-pachinko",
@@ -6654,6 +6717,30 @@
         },
         {
           "pageId": "ranking:housing-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "in-prefecture-household-outdoor-parking-area",
+      "pageId": null,
+      "title": "県内にある、世帯が持つ屋外駐車場の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349146"
+        },
+        "fetcherKey": "manual",
+        "configHash": "294fdc6e8eff3dbd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-household-outdoor-parking-area",
           "kind": "ranking"
         }
       ],
@@ -11440,6 +11527,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-sewerage-works-contract-amount",
+      "pageId": null,
+      "title": "下水道の公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456405"
+        },
+        "fetcherKey": "manual",
+        "configHash": "594933beb14a5071"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-sewerage-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pulse-group-planted-area",
       "pageId": "ranking:pulse-group-planted-area",
       "title": "豆類の作付面積",
@@ -13236,6 +13347,30 @@
       "themes": []
     },
     {
+      "metricKey": "tanaka-loquat-cultivated-area",
+      "pageId": null,
+      "title": "田中(びわ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426400"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e59fcf0cb9b3b90f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tanaka-loquat-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tea-coffee-manufacturer-establishments",
       "pageId": "ranking:tea-coffee-manufacturer-establishments",
       "title": "製茶・コーヒー焙煎の製造所の数",
@@ -13462,10 +13597,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "03d3dcfcb061a147"
+        "configHash": "e0143fe010d2db5b"
       },
       "dependencies": [],
       "normalizationDependencies": [

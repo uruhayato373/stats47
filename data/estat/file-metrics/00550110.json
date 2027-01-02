@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00550110",
+  "survey": "外資系企業動向調査",
+  "readerQuestions": [
+    {
+      "question": "外資系企業の事業所で働く人が多い都道府県は？",
+      "rankingKey": "foreign-affiliated-company-office-employee-count"
+    },
+    {
+      "question": "外資系企業の事業所がある会社が多い都道府県は？",
+      "rankingKey": "foreign-affiliated-company-with-office-count"
+    },
+    {
+      "question": "外資系企業の事業所で働く外国人の数が多い都道府県は？",
+      "rankingKey": "foreign-affiliated-company-foreign-employee-count"
+    }
+  ],
+  "files": {
+    "000031732511": {
+      "sha256": "b66620590e9b3d476ffd7f836a6cfd13dcd95ef46d11f292729b50fa16ba8de9",
+      "table": "７．従業者数_４－５（都道府県別（本社ベース、事業所ベース））"
+    },
+    "000031837076": {
+      "sha256": "d76db011280ccfe25761d2696def1f921497ed560a7c6ce701272eda19f93b76",
+      "table": "７．従業者数_４－５（都道府県別（本社ベース、事業所ベース））"
+    },
+    "000031959597": {
+      "sha256": "5d67bc515eff52efbdf74dfddef216ee5e3db5bb70e2cb8cf7cefeb854b439b6",
+      "table": "５．従業者数_４－５（都道府県別（本社ベース、事業所ベース））"
+    },
+    "000032102920": {
+      "sha256": "cb6cf756a9bf29a0005450e1142ac7003f4eba431cde333597ebc648a1fb4920",
+      "table": "５．従業者数_４－５（都道府県別（本社ベース、事業所ベース））"
+    }
+  },
+  "metrics": [
+    {
+      "key": "foreign-affiliated-company-with-office-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031732511",
+          "sheet": "７－５．従業者数（都道府県別・事業所ベース）",
+          "column": 2,
+          "header": "全産業/集計企業数"
+        },
+        {
+          "year": 2018,
+          "file": "000031837076",
+          "sheet": "７－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 2,
+          "header": "全産業/集計企業数"
+        },
+        {
+          "year": 2019,
+          "file": "000031959597",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 2,
+          "header": "全産業/集計企業数"
+        },
+        {
+          "year": 2020,
+          "file": "000032102920",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 2,
+          "header": "全産業/集計企業数"
+        }
+      ]
+    },
+    {
+      "key": "foreign-affiliated-company-office-employee-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031732511",
+          "sheet": "７－５．従業者数（都道府県別・事業所ベース）",
+          "column": 3,
+          "header": "全産業/常時従業者数"
+        },
+        {
+          "year": 2018,
+          "file": "000031837076",
+          "sheet": "７－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 3,
+          "header": "全産業/常時従業者数"
+        },
+        {
+          "year": 2019,
+          "file": "000031959597",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 3,
+          "header": "全産業/常時従業者数"
+        },
+        {
+          "year": 2020,
+          "file": "000032102920",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 3,
+          "header": "全産業/常時従業者数"
+        }
+      ]
+    },
+    {
+      "key": "foreign-affiliated-company-foreign-employee-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031732511",
+          "sheet": "７－５．従業者数（都道府県別・事業所ベース）",
+          "column": 4,
+          "header": "全産業/常時従業者数/うち外国人"
+        },
+        {
+          "year": 2018,
+          "file": "000031837076",
+          "sheet": "７－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 4,
+          "header": "全産業/常時従業者数/うち外国人"
+        },
+        {
+          "year": 2019,
+          "file": "000031959597",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 4,
+          "header": "全産業/常時従業者数/うち外国人"
+        },
+        {
+          "year": 2020,
+          "file": "000032102920",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 4,
+          "header": "全産業/常時従業者数/うち外国人"
+        }
+      ]
+    },
+    {
+      "key": "foreign-affiliated-manufacturer-office-employee-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031732511",
+          "sheet": "７－５．従業者数（都道府県別・事業所ベース）",
+          "column": 6,
+          "header": "全産業/製造業/常時従業者数/うち外国人"
+        },
+        {
+          "year": 2018,
+          "file": "000031837076",
+          "sheet": "７－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 6,
+          "header": "全産業/製造業/常時従業者数/うち外国人"
+        },
+        {
+          "year": 2019,
+          "file": "000031959597",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 6,
+          "header": "全産業/製造業/常時従業者数/うち外国人"
+        },
+        {
+          "year": 2020,
+          "file": "000032102920",
+          "sheet": "５－５．従業者数（都道府県別）（事業所ベース）",
+          "column": 6,
+          "header": "全産業/製造業/常時従業者数/うち外国人"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "集計企業数 (都道府県別)・本社ベースの従業者数",
+      "reason": "本社の所在地で数えていて、県の活動を表さない"
+    },
+    {
+      "what": "常用雇用者数が最も多い都道府県別の企業数",
+      "reason": "企業ごとに1つの県だけを選んで数えた値で、県内の事業所の数にも働く人の数にもならない"
+    },
+    {
+      "what": "国内に保有する事業所の機能別内訳",
+      "reason": "回答のあった企業の分を足しただけで、原表の注にも拠点や事業所の数ではないとある。DB形式の同じ題材も同じ理由で外してある"
+    },
+    {
+      "what": "非製造業の従業者数",
+      "reason": "全産業から製造業を引けば分かり、全産業と順位がほぼ同じ"
+    }
+  ]
+}

@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-acute-myocardial-infarction-death-rate-female",
+      "pageId": null,
+      "title": "急性心筋梗塞の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249585"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3a6d4962f7793d1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-acute-myocardial-infarction-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "age-adjusted-death-rate-female-h27-per-1000",
       "pageId": null,
       "title": "年齢調整死亡率",
@@ -387,10 +411,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1666d2f9b64e0358"
+        "configHash": "7312383d9628f898"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1587,6 +1624,30 @@
       "themes": []
     },
     {
+      "metricKey": "both-remarried-marriage-rate",
+      "pageId": null,
+      "title": "夫婦とも再婚の結婚の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000031521706"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0edd76f4235f1d87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:both-remarried-marriage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bread-retail-store-sales",
       "pageId": "ranking:bread-retail-store-sales",
       "title": "仕入れて売るパン屋の年間販売額",
@@ -1992,6 +2053,30 @@
       "consumers": [
         {
           "pageId": "ranking:breeding-sow-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "building-demolition-waste-generation",
+      "pageId": null,
+      "title": "建物の解体で出た廃棄物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556913"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b3abccd113d5d954"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:building-demolition-waste-generation",
           "kind": "ranking"
         }
       ],
@@ -4774,10 +4859,33 @@
                 "cdCat02": "13"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "内閣府「国民経済計算」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00100409"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1ff849abe4580ca4"
+        "configHash": "548734ea41356c45"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6085,6 +6193,30 @@
       "consumers": [
         {
           "pageId": "ranking:forestry-cooperative-ordinary-profit",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "free-low-cost-clinic-patient-count",
+      "pageId": null,
+      "title": "無料低額診療を利用した患者の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031816616"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0875dfb80f3c26fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:free-low-cost-clinic-patient-count",
           "kind": "ranking"
         }
       ],
@@ -10113,6 +10245,30 @@
       "themes": []
     },
     {
+      "metricKey": "okusankichi-japanese-pear-cultivated-area",
+      "pageId": null,
+      "title": "晩三吉(日本なし)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426391"
+        },
+        "fetcherKey": "manual",
+        "configHash": "143749d1cc010950"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:okusankichi-japanese-pear-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "peptic-ulcer-death-count",
       "pageId": "ranking:peptic-ulcer-death-count",
       "title": "胃潰瘍・十二指腸潰瘍による死亡者数",
@@ -10514,6 +10670,30 @@
       "themes": [
         "environmental-quality"
       ]
+    },
+    {
+      "metricKey": "potted-carnation-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのカーネーション1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-carnation-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "prefectural-tax-collected-amount",
@@ -10936,6 +11116,54 @@
       "consumers": [
         {
           "pageId": "ranking:public-high-school-teacher-graduate-school-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-junior-high-school-with-club-room-count",
+      "pageId": null,
+      "title": "部室がある公立中学校の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426148"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4c5a3e35d4b444d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-junior-high-school-with-club-room-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "quarried-building-stone-production-weight",
+      "pageId": null,
+      "title": "採石場の石材の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040267427"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d298bd700e7299fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:quarried-building-stone-production-weight",
           "kind": "ranking"
         }
       ],
@@ -11740,6 +11968,30 @@
         },
         {
           "pageId": "ranking:rooms-per-owner-occupied-dwelling",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sanbokan-harvest-volume",
+      "pageId": null,
+      "title": "三宝柑の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sanbokan-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -14570,6 +14822,30 @@
       "themes": []
     },
     {
+      "metricKey": "walnut-cultivated-area",
+      "pageId": null,
+      "title": "くるみの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032060694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2afe6ebcaeaa7b6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:walnut-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "watch-glasses-store-workers",
       "pageId": "ranking:watch-glasses-store-workers",
       "title": "時計店・眼鏡店で働く人の数",
@@ -14657,10 +14933,23 @@
                 "cdCat02": "6082"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fcc95851d9921616"
+        "configHash": "6524e7eb78c3ec5a"
       },
       "dependencies": [],
       "normalizationDependencies": [

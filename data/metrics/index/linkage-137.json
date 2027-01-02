@@ -55,14 +55,63 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A0521901"
         },
-        "derived": false,
-        "configHash": "8f29911f45501168"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1960,
+                1965,
+                1970,
+                1975,
+                1980,
+                1985,
+                1990,
+                1995,
+                2000,
+                2005,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3d987b1f459a3c98"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:age-adjusted-death-rate-male-s60-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-liver-cancer-death-rate-male",
+      "pageId": null,
+      "title": "肝臓がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249569"
+        },
+        "fetcherKey": "manual",
+        "configHash": "47bec23cedd9d44f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-liver-cancer-death-rate-male",
           "kind": "ranking"
         }
       ],
@@ -779,10 +828,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "eb214a3f979c2eda"
+        "configHash": "7a04ee5fb288e598"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2283,6 +2345,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-waste-final-disposal",
+      "pageId": null,
+      "title": "建設廃棄物の最終処分量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-waste-final-disposal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumer-price-index-food",
       "pageId": "ranking:consumer-price-index-food",
       "title": "消費者物価指数",
@@ -2841,6 +2927,30 @@
       "consumers": [
         {
           "pageId": "ranking:dedicated-tea-field-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dentistless-district-transit-time-to-dentist",
+      "pageId": null,
+      "title": "無歯科医地区から最寄りの歯科まで公共交通でかかる時間",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031950323"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3d896c04e1fa4267"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dentistless-district-transit-time-to-dentist",
           "kind": "ranking"
         }
       ],
@@ -4717,10 +4827,33 @@
               "180"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c59a2b989ac4b143"
+        "configHash": "6f39779ff28ab932"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7154,6 +7287,30 @@
       ]
     },
     {
+      "metricKey": "fuyu-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "富有(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fuyu-persimmon-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "game-meat-sales-share-to-direct",
       "pageId": "ranking:game-meat-sales-share-to-direct",
       "title": "ジビエの食肉販売に占める消費者向けの割合",
@@ -8059,6 +8216,30 @@
       "themes": []
     },
     {
+      "metricKey": "goat-meat-inspection-head-count",
+      "pageId": null,
+      "title": "と畜検査を受けたやぎの頭数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513213"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c901fe49c131d600"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:goat-meat-inspection-head-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "golf-course-employee-count-survey",
       "pageId": null,
       "title": "ゴルフ場の従業者数",
@@ -8139,10 +8320,23 @@
           "areaAxis": {
             "axis": "cat01",
             "scheme": "name"
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "9acb4983652b400a"
+        "configHash": "395440155ca8ffe2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8826,8 +9020,24 @@
           "statsDataId": "0003187523",
           "cdCat01": "120"
         },
-        "derived": false,
-        "configHash": "eb07d643f74bb68c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ef72fc50fb164483"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18905,10 +19115,31 @@
           "cdCat02": "1004"
         },
         "ops": {
-          "areaTables": "crop-harvest-wheat"
+          "areaTables": "crop-harvest-wheat",
+          "retained": [
+            {
+              "years": [
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "92fd920fda0f6780"
+        "configHash": "3aa18bf20d59f425"
       },
       "dependencies": [],
       "normalizationDependencies": [],

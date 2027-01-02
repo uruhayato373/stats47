@@ -5071,6 +5071,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishery-kelp-culture-entity-count",
+      "pageId": null,
+      "title": "こんぶの養殖を営む経営体数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007291752"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bdfa8c0580631d90"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-kelp-culture-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishery-method-catch-distant-tuna-longline",
       "pageId": "ranking:fishery-method-catch-distant-tuna-longline",
       "title": "遠洋まぐろはえ縄漁業の漁獲量",
@@ -7412,10 +7436,24 @@
           "cdCat01": "100"
         },
         "ops": {
-          "valueScale": 10
+          "valueScale": 10,
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "edcf85eb5fc8a59a"
+        "configHash": "dba11caf3a64cf2a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9181,6 +9219,30 @@
       "themes": []
     },
     {
+      "metricKey": "land-sale-amount-by-individuals",
+      "pageId": null,
+      "title": "個人が売った土地の取引額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434468"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c7d8bf05adf26b28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-sale-amount-by-individuals",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-stage-elderly-inpatient-musculoskeletal-cost-share",
       "pageId": "ranking:late-stage-elderly-inpatient-musculoskeletal-cost-share",
       "title": "後期高齢者の入院医療費のうち骨や関節などの病気の割合",
@@ -9210,10 +9272,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "03227dbf491ed702"
+        "configHash": "00f6b1bf70ebdb90"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9255,10 +9331,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5e3bfbfb3ac1dda6"
+        "configHash": "579877235e8eb1c0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10995,10 +11085,39 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5c529cb3e3eb2374"
+        "configHash": "ef638f35d035f2e2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11382,6 +11501,30 @@
         },
         {
           "pageId": "ranking:overtime-pay-admin-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "passion-fruit-harvest-volume",
+      "pageId": null,
+      "title": "パッションフルーツの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:passion-fruit-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -14013,6 +14156,30 @@
       "consumers": [
         {
           "pageId": "ranking:production-forestry-cooperative-worker-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-medical-outpatient-cost-per-claim",
+      "pageId": null,
+      "title": "生活保護の医療の通院1件当たりの医療費",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478354"
+        },
+        "fetcherKey": "manual",
+        "configHash": "939d13e33d759b7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-medical-outpatient-cost-per-claim",
           "kind": "ranking"
         }
       ],
@@ -18218,10 +18385,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "093a3f12d6d82a9d"
+        "configHash": "42b71c263c2d7c75"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18903,8 +19083,27 @@
           "cdCat01": "240",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "89afc4ecde36c83f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a35e4c6ad10e7fa9"
       },
       "dependencies": [],
       "normalizationDependencies": [],

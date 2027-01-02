@@ -20,6 +20,17 @@ export const advertisingProductionCompanyHeadquartersCount: MetricConfig = {
   "surveyId": "information-communications-industry-survey",
   "supplementalSources": [
     {
+      "years": [2018, 2019, 2020, 2021],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "総務省「情報通信業基本調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2016
       ],
@@ -122,16 +133,8 @@ export const advertisingProductionCompanyHeadquartersCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017
-    ]
+    "from": 2010,
+    "to": 2021
   },
   "yearFormat": "fiscal",
   "visualization": {

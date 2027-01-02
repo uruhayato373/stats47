@@ -2,6 +2,22 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:daidai-cultivated-area",
+      "kind": "ranking",
+      "key": "daidai-cultivated-area",
+      "title": "だいだいの栽培面積",
+      "href": "/ranking/daidai-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:daidai-harvest-volume",
+      "kind": "ranking",
+      "key": "daidai-harvest-volume",
+      "title": "だいだいの収穫量",
+      "href": "/ranking/daidai-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:daifuku-price",
       "kind": "ranking",
       "key": "daifuku-price",
@@ -626,6 +642,14 @@
       "published": true
     },
     {
+      "id": "ranking:damaged-mobile-battery-no-collection-municipality-count",
+      "kind": "ranking",
+      "key": "damaged-mobile-battery-no-collection-municipality-count",
+      "title": "壊れたモバイルバッテリーを回収していない市区町村の数",
+      "href": "/ranking/damaged-mobile-battery-no-collection-municipality-count",
+      "published": false
+    },
+    {
       "id": "ranking:damaged-owner-occupied-dwelling-rate",
       "kind": "ranking",
       "key": "damaged-owner-occupied-dwelling-rate",
@@ -1002,12 +1026,36 @@
       "published": false
     },
     {
+      "id": "ranking:dead-livestock-burial-site-count",
+      "kind": "ranking",
+      "key": "dead-livestock-burial-site-count",
+      "title": "死んだ家畜を埋める施設の数",
+      "href": "/ranking/dead-livestock-burial-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dead-livestock-dismantling-site-count",
+      "kind": "ranking",
+      "key": "dead-livestock-dismantling-site-count",
+      "title": "死んだ家畜を解体する施設の数",
+      "href": "/ranking/dead-livestock-dismantling-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:dead-livestock-facility-count",
       "kind": "ranking",
       "key": "dead-livestock-facility-count",
       "title": "死んだ家畜を処理する施設の数",
       "href": "/ranking/dead-livestock-facility-count",
       "published": true
+    },
+    {
+      "id": "ranking:dead-livestock-incineration-site-count",
+      "kind": "ranking",
+      "key": "dead-livestock-incineration-site-count",
+      "title": "死んだ家畜を焼却する施設の数",
+      "href": "/ranking/dead-livestock-incineration-site-count",
+      "published": false
     },
     {
       "id": "ranking:deaf-children-facility-count",
@@ -3170,6 +3218,70 @@
       "published": true
     },
     {
+      "id": "ranking:dentistless-and-semi-district-count",
+      "kind": "ranking",
+      "key": "dentistless-and-semi-district-count",
+      "title": "無歯科医地区とそれに準じる地区の数",
+      "href": "/ranking/dentistless-and-semi-district-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-count",
+      "kind": "ranking",
+      "key": "dentistless-district-count",
+      "title": "無歯科医地区の数",
+      "href": "/ranking/dentistless-district-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-distance-to-dentist",
+      "kind": "ranking",
+      "key": "dentistless-district-distance-to-dentist",
+      "title": "無歯科医地区から最寄りの歯科までの距離",
+      "href": "/ranking/dentistless-district-distance-to-dentist",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-drive-time-to-dentist",
+      "kind": "ranking",
+      "key": "dentistless-district-drive-time-to-dentist",
+      "title": "無歯科医地区から最寄りの歯科まで車でかかる時間",
+      "href": "/ranking/dentistless-district-drive-time-to-dentist",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-elderly-household-share",
+      "kind": "ranking",
+      "key": "dentistless-district-elderly-household-share",
+      "title": "無歯科医地区などの高齢者世帯の割合",
+      "href": "/ranking/dentistless-district-elderly-household-share",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-population",
+      "kind": "ranking",
+      "key": "dentistless-district-population",
+      "title": "無歯科医地区などに住む人の数",
+      "href": "/ranking/dentistless-district-population",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-population-age-70-plus",
+      "kind": "ranking",
+      "key": "dentistless-district-population-age-70-plus",
+      "title": "無歯科医地区などに住む70歳以上の人の数",
+      "href": "/ranking/dentistless-district-population-age-70-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:dentistless-district-transit-time-to-dentist",
+      "kind": "ranking",
+      "key": "dentistless-district-transit-time-to-dentist",
+      "title": "無歯科医地区から最寄りの歯科まで公共交通でかかる時間",
+      "href": "/ranking/dentistless-district-transit-time-to-dentist",
+      "published": false
+    },
+    {
       "id": "ranking:dentists-in-medical-facilities",
       "kind": "ranking",
       "key": "dentists-in-medical-facilities",
@@ -3776,6 +3888,14 @@
       "title": "デスクトップパソコンの価格",
       "href": "/ranking/desktop-pc-price",
       "published": true
+    },
+    {
+      "id": "ranking:detached-home-site-average-area",
+      "kind": "ranking",
+      "key": "detached-home-site-average-area",
+      "title": "一戸建て住宅の敷地の1世帯当たり面積",
+      "href": "/ranking/detached-home-site-average-area",
+      "published": false
     },
     {
       "id": "ranking:detached-house-building-area-per-dwelling",
@@ -5450,6 +5570,14 @@
       "published": true
     },
     {
+      "id": "ranking:divorce-rate-per-married-women",
+      "kind": "ranking",
+      "key": "divorce-rate-per-married-women",
+      "title": "結婚している女性の離婚率",
+      "href": "/ranking/divorce-rate-per-married-women",
+      "published": false
+    },
+    {
       "id": "ranking:divorce-rate-wife-under-30",
       "kind": "ranking",
       "key": "divorce-rate-wife-under-30",
@@ -6114,6 +6242,14 @@
       "published": true
     },
     {
+      "id": "ranking:domestic-vessel-cargo-shipped-tonnage",
+      "kind": "ranking",
+      "key": "domestic-vessel-cargo-shipped-tonnage",
+      "title": "船で国内に運び出された貨物の量",
+      "href": "/ranking/domestic-vessel-cargo-shipped-tonnage",
+      "published": false
+    },
+    {
       "id": "ranking:domestic-violence-consultations",
       "kind": "ranking",
       "key": "domestic-violence-consultations",
@@ -6274,12 +6410,156 @@
       "published": true
     },
     {
+      "id": "ranking:dpc-discharged-patients-blood-immune",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-blood-immune",
+      "title": "血液や免疫の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-blood-immune",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-breast",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-breast",
+      "title": "乳房の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-breast",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-child",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-child",
+      "title": "子どもに多い病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-child",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-circulatory",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-circulatory",
+      "title": "心臓や血管の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-circulatory",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-digestive",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-digestive",
+      "title": "胃腸・肝臓・すい臓などの病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-digestive",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-ear-nose-throat",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-ear-nose-throat",
+      "title": "耳・鼻・のどの病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-ear-nose-throat",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-endocrine",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-endocrine",
+      "title": "ホルモン・栄養・代謝の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-endocrine",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-eye",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-eye",
+      "title": "目の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-eye",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-gynecology-pregnancy",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-gynecology-pregnancy",
+      "title": "女性の生殖器の病気と妊娠・出産の異常で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-gynecology-pregnancy",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-injury-poisoning",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-injury-poisoning",
+      "title": "けが・やけど・中毒で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-injury-poisoning",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-kidney-urinary",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-kidney-urinary",
+      "title": "腎臓・尿路・男性の生殖器の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-kidney-urinary",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-mental",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-mental",
+      "title": "精神の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-mental",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-musculoskeletal",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-musculoskeletal",
+      "title": "骨や関節・筋肉の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-musculoskeletal",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-nervous-system",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-nervous-system",
+      "title": "脳や神経の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-nervous-system",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-newborn-congenital",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-newborn-congenital",
+      "title": "新生児の病気と生まれつきの病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-newborn-congenital",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-respiratory",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-respiratory",
+      "title": "肺や気管支の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-respiratory",
+      "published": false
+    },
+    {
+      "id": "ranking:dpc-discharged-patients-skin",
+      "kind": "ranking",
+      "key": "dpc-discharged-patients-skin",
+      "title": "皮膚の病気で入院し退院した患者の数",
+      "href": "/ranking/dpc-discharged-patients-skin",
+      "published": false
+    },
+    {
       "id": "ranking:drafting-production-support-worker-annual-income",
       "kind": "ranking",
       "key": "drafting-production-support-worker-annual-income",
       "title": "製図など生産に関わる仕事の平均年収",
       "href": "/ranking/drafting-production-support-worker-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:dragon-fruit-cultivated-area",
+      "kind": "ranking",
+      "key": "dragon-fruit-cultivated-area",
+      "title": "ドラゴンフルーツの栽培面積",
+      "href": "/ranking/dragon-fruit-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:dress-fall-winter-price",
@@ -6416,6 +6696,14 @@
       "title": "煮干し・素干しの出荷額",
       "href": "/ranking/dried-boiled-dried-fish-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:dried-broad-bean-planted-area",
+      "kind": "ranking",
+      "key": "dried-broad-bean-planted-area",
+      "title": "乾燥そらまめの作付面積",
+      "href": "/ranking/dried-broad-bean-planted-area",
+      "published": false
     },
     {
       "id": "ranking:dried-chinese-noodle-production-volume",
@@ -6616,6 +6904,22 @@
       "title": "干しのりの価格",
       "href": "/ranking/dried-nori-price",
       "published": true
+    },
+    {
+      "id": "ranking:dried-pea-harvest-volume",
+      "kind": "ranking",
+      "key": "dried-pea-harvest-volume",
+      "title": "乾燥えんどうの収穫量",
+      "href": "/ranking/dried-pea-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:dried-pea-planted-area",
+      "kind": "ranking",
+      "key": "dried-pea-planted-area",
+      "title": "乾燥えんどうの作付面積",
+      "href": "/ranking/dried-pea-planted-area",
+      "published": false
     },
     {
       "id": "ranking:dried-persimmon-production",
@@ -7152,6 +7456,14 @@
       "title": "畑の転用面積",
       "href": "/ranking/dry-field-conversion-area",
       "published": true
+    },
+    {
+      "id": "ranking:dry-field-lease-rent-per-10a",
+      "kind": "ranking",
+      "key": "dry-field-lease-rent-per-10a",
+      "title": "畑を借りるときの賃料(10a当たり)",
+      "href": "/ranking/dry-field-lease-rent-per-10a",
+      "published": false
     },
     {
       "id": "ranking:dryer-nitrogen-oxide-emissions",

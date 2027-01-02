@@ -6,6 +6,7 @@ export const workersCompensationInsuranceBenefitAmount: MetricConfig = {
   "key": "workers-compensation-insurance-benefit-amount",
   "title": "労働者災害補償保険給付支給額",
   "unit": "円",
+  "note": "値は治療費（療養補償給付）の分で、休業・障害・遺族・年金などの給付は含まない。",
   "category": "socialsecurity",
   "source": {
     "kind": "estat",
@@ -16,6 +17,19 @@ export const workersCompensationInsuranceBenefitAmount: MetricConfig = {
   },
   "entities": [
     "prefecture"
+  ],
+  "supplementalSources": [
+    {
+      "years": [2024],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「労働者災害補償保険事業年報」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450582",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
   ],
   "years": "all",
   "yearFormat": "fiscal",

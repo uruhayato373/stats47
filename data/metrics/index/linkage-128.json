@@ -4595,6 +4595,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishery-full-time-household-count",
+      "pageId": null,
+      "title": "漁業だけで暮らしを立てる個人経営の世帯数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001210383"
+        },
+        "fetcherKey": "manual",
+        "configHash": "61413efe1aafc881"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-full-time-household-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "flounder-consumption-expenditure",
       "pageId": "ranking:flounder-consumption-expenditure",
       "title": "かれい消費支出額",
@@ -8535,10 +8559,28 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fdb3db1faf8871e6"
+        "configHash": "9ed4b1dff7e8658e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9187,6 +9229,30 @@
       "consumers": [
         {
           "pageId": "ranking:large-dairy-farm-cattle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "large-scale-retail-sales-per-floor-area",
+      "pageId": null,
+      "title": "大規模小売店舗の売場1㎡当たりの年間販売額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002269942"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1a21717e78382515"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-scale-retail-sales-per-floor-area",
           "kind": "ranking"
         }
       ],
@@ -10131,6 +10197,30 @@
       "themes": []
     },
     {
+      "metricKey": "monozukuri-meister-building-sheet-metal-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-building-sheet-metal-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "monthly-rent-head-age-55-64",
       "pageId": "ranking:monthly-rent-head-age-55-64",
       "title": "55〜64歳の世帯の借家の家賃",
@@ -10802,8 +10892,27 @@
           "cdCat01": "320",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "55237efdea323b52"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "59dccbf11b1ec792"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13504,6 +13613,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-assistance-medical-outpatient-days-per-claim",
+      "pageId": null,
+      "title": "生活保護の医療の通院1件当たりの日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478354"
+        },
+        "fetcherKey": "manual",
+        "configHash": "939d13e33d759b7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-medical-outpatient-days-per-claim",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-hall-wooden-rate",
       "pageId": "ranking:public-hall-wooden-rate",
       "title": "木造の公民館の割合",
@@ -13599,6 +13732,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-hall-wooden-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-school-staff-sick-leave-count",
+      "pageId": null,
+      "title": "病気休職をした公立学校の教職員の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001199526"
+        },
+        "fetcherKey": "manual",
+        "configHash": "93c805659f666c58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-sick-leave-count",
           "kind": "ranking"
         }
       ],
@@ -13854,14 +14011,56 @@
           "cdCat01": "110",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "318eaee1a4eda0da"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3b6ecd6ddb3448d0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:restaurant-lodging-nitrogen-oxide-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-grain-count-per-square-meter",
+      "pageId": null,
+      "title": "水稲の1㎡当たりのもみの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000014311380"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33c11e7f4cd0829a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-grain-count-per-square-meter",
           "kind": "ranking"
         }
       ],
@@ -16630,10 +16829,28 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1994,
+                1995,
+                1997,
+                1998,
+                2000,
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3ce1b4af98950088"
+        "configHash": "970cfbb3d04a33e8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19553,6 +19770,30 @@
       "consumers": [
         {
           "pageId": "ranking:winter-spring-cucumber-yield-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-long-term-patients",
+      "pageId": null,
+      "title": "労災で1年以上治療を続けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270842"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33e6a1473db6abd2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-long-term-patients",
           "kind": "ranking"
         }
       ],

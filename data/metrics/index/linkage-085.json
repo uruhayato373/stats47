@@ -3052,7 +3052,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -3064,7 +3075,7 @@
           ]
         },
         "derived": true,
-        "configHash": "be559e5bb5956888"
+        "configHash": "99f715de607b9fa9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5403,10 +5414,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a07cf11223f4a8a5"
+        "configHash": "5480efbc2d9ea45f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5959,10 +5983,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b389a842191ea7cd"
+        "configHash": "62522e24fae40997"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7913,10 +7951,23 @@
                 "yearOffset": -5
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3fc5550bb5d7e1d4"
+        "configHash": "dd5696e7272524a8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16862,10 +16913,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "aea9f8053748af96"
+        "configHash": "0b7ae9cb63a50992"
       },
       "dependencies": [],
       "normalizationDependencies": [],

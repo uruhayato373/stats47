@@ -7028,10 +7028,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9ddba883078f5734"
+        "configHash": "2d62907b8a382e7a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7225,10 +7238,33 @@
               "180"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5f725bd7ff91a40e"
+        "configHash": "5763ff342c626727"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10534,6 +10570,30 @@
       "themes": []
     },
     {
+      "metricKey": "leather-rendering-plant-count",
+      "pageId": null,
+      "title": "皮革を作る化製場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513222"
+        },
+        "fetcherKey": "manual",
+        "configHash": "30198695e8620ec4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:leather-rendering-plant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "library-child-lending-books",
       "pageId": "ranking:library-child-lending-books",
       "title": "図書館の児童への貸出冊数",
@@ -11793,6 +11853,30 @@
       "themes": []
     },
     {
+      "metricKey": "mogi-loquat-cultivated-area",
+      "pageId": null,
+      "title": "茂木(びわ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426400"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e59fcf0cb9b3b90f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mogi-loquat-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "musical-instruments-retail-item-sales",
       "pageId": "ranking:musical-instruments-retail-item-sales",
       "title": "楽器の小売販売額",
@@ -11917,6 +12001,30 @@
         },
         {
           "pageId": "ranking:national-price-regional-difference-index-energy",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "natsumi-citrus-harvest-volume",
+      "pageId": null,
+      "title": "南津海(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:natsumi-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -12428,8 +12536,39 @@
           "cdCat02": "140",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "f96202e3ece07894"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fabfd40e48557365"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15343,6 +15482,30 @@
       "themes": [
         "forestry-timber"
       ]
+    },
+    {
+      "metricKey": "seminole-citrus-cultivated-area",
+      "pageId": null,
+      "title": "セミノール(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:seminole-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "single-mother-household-home-ownership-rate",

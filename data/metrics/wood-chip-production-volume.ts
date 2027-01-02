@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const woodChipProductionVolume: MetricConfig = {
   "key": "wood-chip-production-volume",
   "title": "木材チップの生産量",
+  "subtitle": "重さ",
   "description": "木材チップ工場が生産した木材チップの量。",
   "note": "木材チップ工場（製材工場などとの兼営を含む）が対象。",
   "unit": "千t",

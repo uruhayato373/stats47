@@ -3674,6 +3674,22 @@
       "published": true
     },
     {
+      "id": "ranking:ginkgo-nut-cultivated-area",
+      "kind": "ranking",
+      "key": "ginkgo-nut-cultivated-area",
+      "title": "ぎんなんの栽培面積",
+      "href": "/ranking/ginkgo-nut-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ginkgo-nut-harvest-volume",
+      "kind": "ranking",
+      "key": "ginkgo-nut-harvest-volume",
+      "title": "ぎんなんの収穫量",
+      "href": "/ranking/ginkgo-nut-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:ginyose-chestnut-cultivated-area",
       "kind": "ranking",
       "key": "ginyose-chestnut-cultivated-area",
@@ -3874,6 +3890,14 @@
       "published": true
     },
     {
+      "id": "ranking:goat-meat-inspection-head-count",
+      "kind": "ranking",
+      "key": "goat-meat-inspection-head-count",
+      "title": "と畜検査を受けたやぎの頭数",
+      "href": "/ranking/goat-meat-inspection-head-count",
+      "published": false
+    },
+    {
       "id": "ranking:goat-shipment-count",
       "kind": "ranking",
       "key": "goat-shipment-count",
@@ -3888,6 +3912,14 @@
       "title": "やぎのと畜頭数",
       "href": "/ranking/goat-slaughter-count",
       "published": true
+    },
+    {
+      "id": "ranking:gojiro-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "gojiro-ume-cultivated-area",
+      "title": "古城(梅)の栽培面積",
+      "href": "/ranking/gojiro-ume-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:gold-nijisseiki-japanese-pear-cultivated-area",
@@ -4970,6 +5002,22 @@
       "published": true
     },
     {
+      "id": "ranking:gravel-extraction-volume",
+      "kind": "ranking",
+      "key": "gravel-extraction-volume",
+      "title": "砂利の採取量",
+      "href": "/ranking/gravel-extraction-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:gravel-sand-extraction-volume",
+      "kind": "ranking",
+      "key": "gravel-sand-extraction-volume",
+      "title": "砂利・砂などの採取量",
+      "href": "/ranking/gravel-sand-extraction-volume",
+      "published": false
+    },
+    {
       "id": "ranking:gravel-sand-seaborne-cargo",
       "kind": "ranking",
       "key": "gravel-sand-seaborne-cargo",
@@ -5415,6 +5463,14 @@
       "key": "greenhouse-cucumber-cultivation-area",
       "title": "ハウスで育てるきゅうりの栽培面積",
       "href": "/ranking/greenhouse-cucumber-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-damaged-household-share",
+      "kind": "ranking",
+      "key": "greenhouse-damaged-household-share",
+      "title": "被害を受けた園芸施設の農家の割合",
+      "href": "/ranking/greenhouse-damaged-household-share",
       "published": false
     },
     {
@@ -6866,6 +6922,14 @@
       "published": true
     },
     {
+      "id": "ranking:gunma-meigetsu-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "gunma-meigetsu-apple-cultivated-area",
+      "title": "ぐんま名月(りんご)の栽培面積",
+      "href": "/ranking/gunma-meigetsu-apple-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:gymnasium-count-private",
       "kind": "ranking",
       "key": "gymnasium-count-private",
@@ -6880,6 +6944,14 @@
       "title": "体育館数",
       "href": "/ranking/gymnasium-count-public",
       "published": true
+    },
+    {
+      "id": "ranking:gyokuro-crude-tea-production-volume",
+      "kind": "ranking",
+      "key": "gyokuro-crude-tea-production-volume",
+      "title": "玉露の荒茶の生産量",
+      "href": "/ranking/gyokuro-crude-tea-production-volume",
+      "published": false
     },
     {
       "id": "ranking:gyoseishoshi-office-sales",

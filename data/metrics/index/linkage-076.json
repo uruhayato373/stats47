@@ -44,8 +44,33 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A0521902"
         },
-        "derived": false,
-        "configHash": "2f6fc7507078a70b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1960,
+                1965,
+                1970,
+                1975,
+                1980,
+                1985,
+                1990,
+                1995,
+                2000,
+                2005,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7d5c6fea0aeca665"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -885,10 +910,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bbd9b62a3d16669d"
+        "configHash": "4547388aea36bcc9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -927,8 +965,27 @@
           "cdCat01": "130",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "3279a546bb8004a9"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2c0db8f040f867e3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3066,6 +3123,30 @@
         },
         {
           "pageId": "ranking:domestic-sneakers-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dpc-discharged-patients-child",
+      "pageId": null,
+      "title": "子どもに多い病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-child",
           "kind": "ranking"
         }
       ],
@@ -9305,6 +9386,7 @@
           "retained": [
             {
               "years": [
+                2002,
                 2004
               ],
               "ingest": "estat-files",
@@ -9317,7 +9399,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b35bfa160026f5b9"
+        "configHash": "f1cad6b86e7a8dfb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9361,10 +9443,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "eb4f1f14c639e7cf"
+        "configHash": "759d0ce62f778e81"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10747,6 +10843,30 @@
       "themes": []
     },
     {
+      "metricKey": "odor-complaint-count",
+      "pageId": null,
+      "title": "悪臭の苦情の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040428958"
+        },
+        "fetcherKey": "manual",
+        "configHash": "af176dfcee9661c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:odor-complaint-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-tableware-consumption-expenditure",
       "pageId": "ranking:other-tableware-consumption-expenditure",
       "title": "他の食卓用品消費支出額",
@@ -10984,8 +11104,33 @@
           "cdCat02": "100",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "231119bbf02693f0"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "10fff1979b7b1a4e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12497,6 +12642,30 @@
       "themes": []
     },
     {
+      "metricKey": "prefectural-government-total-liabilities",
+      "pageId": null,
+      "title": "県庁の負債の額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040412481"
+        },
+        "fetcherKey": "manual",
+        "configHash": "76fbe13a439891b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-government-total-liabilities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-sports-facility-leader-training-participants",
       "pageId": "ranking:private-sports-facility-leader-training-participants",
       "title": "民間スポーツ施設のスポーツ指導者研修の参加者数",
@@ -13592,6 +13761,54 @@
       "themes": [
         "sports-participation"
       ]
+    },
+    {
+      "metricKey": "quarried-sandstone-production-weight",
+      "pageId": null,
+      "title": "砂岩の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040267427"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d298bd700e7299fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:quarried-sandstone-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-housing-shipment-volume",
+      "pageId": null,
+      "title": "住宅向けの生コンクリートの出荷量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-housing-shipment-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "recycled-aggregate-manufacturing-industry-employee-count",

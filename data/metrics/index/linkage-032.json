@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-cancer-death-rate-male",
+      "pageId": null,
+      "title": "がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249563"
+        },
+        "fetcherKey": "manual",
+        "configHash": "74c7cb5ac9f65cb5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-research-institute-dry-field-land-area",
       "pageId": "ranking:agri-research-institute-dry-field-land-area",
       "title": "農林水産の試験研究機関の試験用の畑の面積",
@@ -296,8 +320,39 @@
           "cdCat02": "170",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "25313eaea4eb07d9"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cd3343ab2b7835d2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2896,8 +2951,26 @@
           "cdCat01": "180",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "7a988d067f35db29"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ca374047e0065c56"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4323,6 +4396,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-endocrine",
+      "pageId": null,
+      "title": "ホルモン・栄養・代謝の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-endocrine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "edamame-former-spec-price",
       "pageId": "ranking:edamame-former-spec-price",
       "title": "えだまめの価格",
@@ -4824,7 +4921,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4836,7 +4944,7 @@
           ]
         },
         "derived": true,
-        "configHash": "4d2c0a8eb8023895"
+        "configHash": "5d3492dd5c333e40"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8789,8 +8897,24 @@
           "cdCat02": "100",
           "cdTab": "240"
         },
-        "derived": false,
-        "configHash": "052b410505b98046"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1dae30f2e727b36d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9166,10 +9290,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f39e91d0dd5cd9eb"
+        "configHash": "e22cd55875e794cb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9612,10 +9749,25 @@
               "150",
               "160"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "69623ce611c4a531"
+        "configHash": "a2fc5d493b87cd6e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14072,6 +14224,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-grains-per-panicle",
+      "pageId": null,
+      "title": "水稲の1本の穂につくもみの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000014311379"
+        },
+        "fetcherKey": "manual",
+        "configHash": "73a9e7d7f5aea64e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-grains-per-panicle",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "scaffolding-earthwork-concrete-employee-count",
       "pageId": "ranking:scaffolding-earthwork-concrete-employee-count",
       "title": "とび・土工・コンクリート工事業の従業者数",
@@ -17057,10 +17233,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9eb5356bf3ee3250"
+        "configHash": "3b8359cf30ee314e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17736,6 +17930,30 @@
       "consumers": [
         {
           "pageId": "ranking:wedding-ceremony-only-handled-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-leave-benefit-per-day",
+      "pageId": null,
+      "title": "労災の休業1日当たりの給付額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270718"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e6f135e54406f6ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-leave-benefit-per-day",
           "kind": "ranking"
         }
       ],

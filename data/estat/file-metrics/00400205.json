@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00400205",
+  "survey": "外国人の子供の就学状況等調査",
+  "readerQuestions": [
+    {
+      "question": "日本の小中学校に通う外国人の子供が多い都道府県は？",
+      "rankingKey": "foreign-children-in-japanese-schools-count"
+    },
+    {
+      "question": "外国人学校に通う子供が多い都道府県は？",
+      "rankingKey": "foreign-children-in-international-schools-count"
+    },
+    {
+      "question": "小中学生の年齢の外国人の子供の数が多い都道府県は？",
+      "rankingKey": "foreign-children-school-age-count"
+    }
+  ],
+  "files": {
+    "000040204807": {
+      "sha256": "1510fdbaeffeb734d95222dd8e2f8457e43de946100b5f120317bcae3b35f6f4",
+      "table": "8_1-2-2.学齢相当の外国人の子供の就学状況の把握状況"
+    },
+    "000040367660": {
+      "sha256": "3d8ec68893d4d7ccebaa97109bc64548ce8adaffd7290b50e994507b616254a0",
+      "table": "8_1-2-2.学齢相当の外国人の子供の就学状況の把握状況"
+    },
+    "000040478732": {
+      "sha256": "237088e5f69a448ba51ca5a7098c14d6e59285417bf4ff8c0c782917e877af62",
+      "table": "8_1-2-2.学齢相当の外国人の子供の就学状況の把握状況"
+    }
+  },
+  "metrics": [
+    {
+      "key": "foreign-children-school-age-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040204807",
+          "sheet": "1-2-2",
+          "column": 8,
+          "header": "1~6計"
+        },
+        {
+          "year": 2024,
+          "file": "000040367660",
+          "sheet": "1-2-2",
+          "column": 9,
+          "header": "1~6計"
+        },
+        {
+          "year": 2025,
+          "file": "000040478732",
+          "sheet": "1-2-2",
+          "column": 9,
+          "header": "1~6計"
+        }
+      ]
+    },
+    {
+      "key": "foreign-children-in-japanese-schools-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040204807",
+          "sheet": "1-2-2",
+          "column": 2,
+          "header": "就学/1義務教育諸学校"
+        },
+        {
+          "year": 2024,
+          "file": "000040367660",
+          "sheet": "1-2-2",
+          "column": 3,
+          "header": "就学/1義務教育諸学校"
+        },
+        {
+          "year": 2025,
+          "file": "000040478732",
+          "sheet": "1-2-2",
+          "column": 3,
+          "header": "就学/1義務教育諸学校"
+        }
+      ]
+    },
+    {
+      "key": "foreign-children-in-international-schools-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040204807",
+          "sheet": "1-2-2",
+          "column": 3,
+          "header": "就学/2外国人学校"
+        },
+        {
+          "year": 2024,
+          "file": "000040367660",
+          "sheet": "1-2-2",
+          "column": 4,
+          "header": "就学/2外国人学校"
+        },
+        {
+          "year": 2025,
+          "file": "000040478732",
+          "sheet": "1-2-2",
+          "column": 4,
+          "header": "就学/2外国人学校"
+        }
+      ]
+    },
+    {
+      "key": "foreign-children-schooling-unknown-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040204807",
+          "sheet": "1-2-2",
+          "column": 6,
+          "header": "5就学状況把握できず"
+        },
+        {
+          "year": 2024,
+          "file": "000040367660",
+          "sheet": "1-2-2",
+          "column": 7,
+          "header": "5就学状況把握できず"
+        },
+        {
+          "year": 2025,
+          "file": "000040478732",
+          "sheet": "1-2-2",
+          "column": 7,
+          "header": "5就学状況把握できず"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "不就学",
+      "reason": "全国で約1,000人と少なく、国籍で分けた子供の集団をおとしめる順位になりやすい"
+    },
+    {
+      "what": "転居・出国（予定含む）、その他、住民基本台帳の人数との差",
+      "reason": "調査の対象から外れる人や突き合わせの差で、読者に意味が伝わらない"
+    },
+    {
+      "what": "1_ 市区町村別データ（就学状況の把握）",
+      "reason": "市区町村の一覧で、県の合計は都道府県別の表と同じ内容"
+    },
+    {
+      "what": "2_ 市区町村別データ（就学促進の取組等）",
+      "reason": "市区町村ごとの取り組みの有無の一覧で、県の合計の値が無い"
+    }
+  ]
+}

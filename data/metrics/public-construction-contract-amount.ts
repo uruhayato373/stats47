@@ -24,9 +24,22 @@ export const publicConstructionContractAmount: MetricConfig = {
     "colorScheme": "interpolateBlues",
     "colorSchemeType": "sequential",
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "国土交通省「建設工事受注動態統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600130",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
     "from": 2014,
-    "to": 2024
+    "to": 2025
   },
   "yearFormat": "fiscal",
   "display": {

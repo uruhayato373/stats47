@@ -21,6 +21,17 @@ export const residentialLandAssetValue: MetricConfig = {
   "surveyId": "national-accounts",
   "supplementalSources": [
     {
+      "years": [1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "内閣府「国民経済計算」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00100409",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         1980,
         1981,
@@ -56,7 +67,7 @@ export const residentialLandAssetValue: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1980,
+    "from": 1969,
     "to": 2014
   },
   "yearFormat": "calendar",

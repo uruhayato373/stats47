@@ -891,10 +891,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "83411ce1f57e4206"
+        "configHash": "5247589d89c35fe4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2441,10 +2454,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "66f7da4dfe4ac8a4"
+        "configHash": "4dd70127457f89c0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7038,6 +7069,30 @@
       "themes": []
     },
     {
+      "metricKey": "gunma-meigetsu-apple-cultivated-area",
+      "pageId": null,
+      "title": "ぐんま名月(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gunma-meigetsu-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hair-conditioner-refill-price",
       "pageId": "ranking:hair-conditioner-refill-price",
       "title": "ヘアコンディショナーの価格",
@@ -9903,10 +9958,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9813585e551df745"
+        "configHash": "5da16c56edd5afe9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10601,10 +10669,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "615e6acf1481e96c"
+        "configHash": "c4d10d8f7bcd4e2e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10955,10 +11037,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0ba11bc6bf62a7f9"
+        "configHash": "008a5f0e4096986d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10997,8 +11092,27 @@
           "cdCat01": "320",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "bb0278bf689dd254"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f6b531f73e6b1800"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11655,6 +11769,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-primula-polyantha-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのプリムラ・ポリアンサ1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-primula-polyantha-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pottery-maker-establishments",
       "pageId": "ranking:pottery-maker-establishments",
       "title": "陶磁器の窯元・製造所の数",
@@ -11881,10 +12019,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e1a732f1de03e9c8"
+        "configHash": "68b51cd136339b30"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12845,6 +12996,30 @@
       "consumers": [
         {
           "pageId": "ranking:residential-burglary-arrestee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "retail-stores-open-24-hours-sales",
+      "pageId": null,
+      "title": "24時間営業の小売店の年間販売額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002266908"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8ecd3ee9c7df3280"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:retail-stores-open-24-hours-sales",
           "kind": "ranking"
         }
       ],
@@ -14755,6 +14930,30 @@
       "consumers": [
         {
           "pageId": "ranking:theater-mass-media-information-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "timber-dealer-plywood-sales-volume",
+      "pageId": null,
+      "title": "木材販売業者が売った普通合板の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006423855"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ede2f783b7fae4ce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:timber-dealer-plywood-sales-volume",
           "kind": "ranking"
         }
       ],

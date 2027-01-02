@@ -34,9 +34,21 @@ export const publicPensionRecipientRateAge65Plus: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2013, 2016],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「公的年金加入状況等調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450461",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2019,
-    "to": 2019
+    "years": [2013, 2016, 2019]
   },
   "yearFormat": "calendar",
   "visualization": {

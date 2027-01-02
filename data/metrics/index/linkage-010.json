@@ -8499,8 +8499,27 @@
           "cdCat01": "310",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "1cf59812767763ad"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4759cbd88eb3f28b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12691,6 +12710,30 @@
       "themes": []
     },
     {
+      "metricKey": "papaya-cultivated-area",
+      "pageId": null,
+      "title": "パパイヤの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001723458"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0bb372f0ffccfc6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:papaya-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "part-time-worker-share-wholesale-retail-eating-1999",
       "pageId": "ranking:part-time-worker-share-wholesale-retail-eating-1999",
       "title": "卸売・小売・飲食店で働く人に占めるパート・アルバイトの割合",
@@ -16003,8 +16046,27 @@
           "cdCat01": "240",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "4f5739b288353329"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "58e77754b99efbb7"
       },
       "dependencies": [],
       "normalizationDependencies": [],

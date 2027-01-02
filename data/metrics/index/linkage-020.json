@@ -231,8 +231,27 @@
           "cdCat01": "130",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "565340d485fb69df"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "20ecc4723399cc25"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1147,8 +1166,43 @@
           "statsDataId": "0003360892",
           "cdCat01": "110"
         },
-        "derived": false,
-        "configHash": "bd001bfaba60db5d"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「食肉検査等情報還元調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450192"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c805fde9c458ce6e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4151,7 +4205,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4163,7 +4228,7 @@
           ]
         },
         "derived": true,
-        "configHash": "68f10d1403a8b087"
+        "configHash": "5041ba7f866e80ea"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8737,6 +8802,30 @@
       "themes": []
     },
     {
+      "metricKey": "layer-hen-inspection-bird-count",
+      "pageId": null,
+      "title": "食鳥検査を受けた成鶏の羽数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513219"
+        },
+        "fetcherKey": "manual",
+        "configHash": "becdc4779033e8f2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:layer-hen-inspection-bird-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lifelong-learning-center-class-count",
       "pageId": "ranking:lifelong-learning-center-class-count",
       "title": "生涯学習センターの学級・講座数",
@@ -11944,10 +12033,38 @@
               "160",
               "170"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d33b7f29fbb4d192"
+        "configHash": "350ce1449cddb59f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12467,10 +12584,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ecfd01881ae673e3"
+        "configHash": "87f2edc21faaf419"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12911,10 +13046,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a09cc40d28bfc76e"
+        "configHash": "1750f4a9fc498308"
       },
       "dependencies": [],
       "normalizationDependencies": [],

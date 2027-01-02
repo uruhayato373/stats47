@@ -305,10 +305,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c03bc43d20f4d540"
+        "configHash": "8ba7b209e0225db4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -612,6 +625,30 @@
       "themes": []
     },
     {
+      "metricKey": "apricot-cultivated-area",
+      "pageId": null,
+      "title": "あんずの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apricot-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "architect-office-workers",
       "pageId": "ranking:architect-office-workers",
       "title": "建築設計事務所で働く人の数",
@@ -829,10 +866,39 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "6f0c463884a8e69b"
+        "configHash": "693a56122082df8d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -867,8 +933,39 @@
           "cdCat02": "170",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "5f40a1b43afd82df"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "72dba7b99d55107c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4100,10 +4197,23 @@
           "cdTab": "150"
         },
         "ops": {
-          "valueScale": 10
+          "valueScale": 10,
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "fd5e9d32c1e561fd"
+        "configHash": "3d263742375bdca9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4898,8 +5008,27 @@
           "cdCat01": "190",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "0f3000c91a374852"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6688c821cb595bee"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5975,10 +6104,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "8012d10c5771debf"
+        "configHash": "956e31fbaf27d3ec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6025,7 +6173,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6037,7 +6196,7 @@
           ]
         },
         "derived": true,
-        "configHash": "4fae1edf02e1a4a2"
+        "configHash": "d16f628abfa79bd5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6089,7 +6248,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6101,7 +6271,7 @@
           ]
         },
         "derived": true,
-        "configHash": "c65feb2e7e055db9"
+        "configHash": "1cc0cefd557eb0b4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6612,8 +6782,34 @@
           "cdCat01": "11",
           "cdCat02": "11"
         },
-        "derived": false,
-        "configHash": "756c8b67948ba608"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f99882523be627c5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9506,6 +9702,30 @@
       "themes": []
     },
     {
+      "metricKey": "iyokan-cultivated-area",
+      "pageId": null,
+      "title": "いよかんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:iyokan-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "izumo-chestnut-cultivated-area",
       "pageId": "ranking:izumo-chestnut-cultivated-area",
       "title": "出雲(栗)の栽培面積",
@@ -9864,10 +10084,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8d5367c47aae7abf"
+        "configHash": "68af90282bfa664b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10172,16 +10410,40 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808495"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434465"
         },
         "fetcherKey": "manual",
-        "configHash": "5481498e9dbaf441"
+        "configHash": "3d636be0b31be78b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:land-purchase-amount-by-individuals",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "land-sale-transaction-area",
+      "pageId": null,
+      "title": "売買された土地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434464"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4765a31160b86adc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-sale-transaction-area",
           "kind": "ranking"
         }
       ],
@@ -10258,6 +10520,30 @@
       "consumers": [
         {
           "pageId": "ranking:library-reading-group-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lithium-battery-curbside-collection-municipality-count",
+      "pageId": null,
+      "title": "リチウムイオン電池を決まった曜日に集める市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lithium-battery-curbside-collection-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -11614,6 +11900,30 @@
       "themes": []
     },
     {
+      "metricKey": "matsumoto-wase-fuyu-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "松本早生富有(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:matsumoto-wase-fuyu-persimmon-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mean-age-of-household-head",
       "pageId": "ranking:mean-age-of-household-head",
       "title": "家計を支える人の平均年齢",
@@ -12004,8 +12314,27 @@
           "cdCat01": "120",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "3c36df35616b4cce"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "20c2bbad3f943ff2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12219,6 +12548,30 @@
       "consumers": [
         {
           "pageId": "ranking:monthly-spending-vegetables-nsfie",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipality-public-works-contract-amount",
+      "pageId": null,
+      "title": "市区町村が発注した公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456398"
+        },
+        "fetcherKey": "manual",
+        "configHash": "56057847a1744aea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipality-public-works-contract-amount",
           "kind": "ranking"
         }
       ],
@@ -12818,6 +13171,30 @@
       "themes": [
         "living-housing"
       ]
+    },
+    {
+      "metricKey": "niitaka-japanese-pear-cultivated-area",
+      "pageId": null,
+      "title": "新高(日本なし)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426391"
+        },
+        "fetcherKey": "manual",
+        "configHash": "143749d1cc010950"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:niitaka-japanese-pear-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "nursery-type-ece-center-enrolled-children",
@@ -14733,6 +15110,30 @@
         },
         {
           "pageId": "ranking:resident-foreigner-korea",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sawmill-roundwood-consumption-volume",
+      "pageId": null,
+      "title": "製材工場が使った丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056887"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1a7519b2ca6775e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sawmill-roundwood-consumption-volume",
           "kind": "ranking"
         }
       ],
@@ -16742,8 +17143,28 @@
           "cdCat02": "110",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "ca6904f3fa60e63a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7c8b6ce206bb0c99"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17383,6 +17804,30 @@
       "consumers": [
         {
           "pageId": "ranking:wheat-barley-mutual-aid-coverage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-designated-acupuncture-clinics",
+      "pageId": null,
+      "title": "労災保険を扱うはり・きゅう・マッサージの施術所の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270840"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d8217be17e5773b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-designated-acupuncture-clinics",
           "kind": "ranking"
         }
       ],

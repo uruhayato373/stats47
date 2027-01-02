@@ -457,6 +457,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-gallbladder-bile-duct-cancer-death-rate-female",
+      "pageId": null,
+      "title": "胆のう・胆道がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249570"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0aa8ae463750097d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-gallbladder-bile-duct-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-subarachnoid-hemorrhage-death-rate-female",
+      "pageId": null,
+      "title": "くも膜下出血の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249589"
+        },
+        "fetcherKey": "manual",
+        "configHash": "526e301e42e88ae9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-subarachnoid-hemorrhage-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-forestry-fishery-worker-households-agri-owner",
       "pageId": "ranking:agri-forestry-fishery-worker-households-agri-owner",
       "title": "農林漁業就業者世帯数",
@@ -799,10 +847,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "435b8a1b964a01b2"
+        "configHash": "d808c4972d0f5d96"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1161,6 +1222,30 @@
       "consumers": [
         {
           "pageId": "ranking:anemia-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "annual-agri-fishery-freight-shipment-weight",
+      "pageId": null,
+      "title": "事業所から出荷された農水産品の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041164"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6f09f854bebfcfff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-agri-fishery-freight-shipment-weight",
           "kind": "ranking"
         }
       ],
@@ -6601,6 +6686,30 @@
       "themes": []
     },
     {
+      "metricKey": "fig-cultivated-area",
+      "pageId": null,
+      "title": "いちじくの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fig-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "final-education-population-compulsory-age-20-29-male",
       "pageId": "ranking:final-education-population-compulsory-age-20-29-male",
       "title": "最終学歴人口",
@@ -8616,6 +8725,30 @@
       ]
     },
     {
+      "metricKey": "kyokai-kenpo-insured-average-age-male",
+      "pageId": null,
+      "title": "協会けんぽに入る会社員の平均年齢",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040537563"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f2877f458385c19c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kyokai-kenpo-insured-average-age-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "large-beef-farm-cattle-count",
       "pageId": "ranking:large-beef-farm-cattle-count",
       "title": "肉用牛を200頭以上飼う農家の牛の頭数",
@@ -9215,6 +9348,30 @@
       "themes": [
         "local-finance"
       ]
+    },
+    {
+      "metricKey": "local-japanese-class-count",
+      "pageId": null,
+      "title": "地域の日本語教室の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-japanese-class-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "lung-screening-workplace-share",
@@ -12433,7 +12590,9 @@
             {
               "years": [
                 2000,
-                2003
+                2003,
+                2006,
+                2008
               ],
               "ingest": "estat-files",
               "source": {
@@ -12445,7 +12604,7 @@
           ]
         },
         "derived": true,
-        "configHash": "a2df59931a2ee742"
+        "configHash": "b0b148c5e6072064"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13892,6 +14051,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-fern-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのシダ類の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-fern-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "potting-soil-former-spec-price",
       "pageId": "ranking:potting-soil-former-spec-price",
       "title": "園芸用の培養土の価格",
@@ -15244,10 +15427,27 @@
                 "cdCat01": "012"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8cda76a43f267fef"
+        "configHash": "4afe49b9f6d0fcfe"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15314,6 +15514,30 @@
       "consumers": [
         {
           "pageId": "ranking:robbery-clearance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "roundwood-beech-production-volume",
+      "pageId": null,
+      "title": "ぶなの丸太の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "87d4c1c5a7b4812c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roundwood-beech-production-volume",
           "kind": "ranking"
         }
       ],
@@ -15438,6 +15662,30 @@
       "consumers": [
         {
           "pageId": "ranking:sea-bream-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sheep-meat-inspection-head-count",
+      "pageId": null,
+      "title": "と畜検査を受けた羊の頭数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513213"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c901fe49c131d600"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sheep-meat-inspection-head-count",
           "kind": "ranking"
         }
       ],
@@ -19271,6 +19519,30 @@
         },
         {
           "pageId": "ranking:widowed-population-female-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-designated-pharmacies",
+      "pageId": null,
+      "title": "労災保険の指定薬局の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270840"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d8217be17e5773b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-designated-pharmacies",
           "kind": "ranking"
         }
       ],

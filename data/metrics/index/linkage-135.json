@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-cancer-death-rate-female",
+      "pageId": null,
+      "title": "がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249563"
+        },
+        "fetcherKey": "manual",
+        "configHash": "74c7cb5ac9f65cb5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "asbestos-removal-work-notification-count",
       "pageId": "ranking:asbestos-removal-work-notification-count",
       "title": "アスベスト（石綿）の除去などの作業の届出件数",
@@ -1937,6 +1961,30 @@
       "themes": []
     },
     {
+      "metricKey": "damaged-mobile-battery-no-collection-municipality-count",
+      "pageId": null,
+      "title": "壊れたモバイルバッテリーを回収していない市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:damaged-mobile-battery-no-collection-municipality-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-tuberculosis-male",
       "pageId": "ranking:deaths-tuberculosis-male",
       "title": "男性の結核による死亡者数",
@@ -2187,10 +2235,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fb7b6c0268d7e925"
+        "configHash": "27b5bf7e649fa5ed"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2750,10 +2811,23 @@
                 "cdCat02": "17330"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d2e949bb648e6bdc"
+        "configHash": "e3c044154e19612c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4888,10 +4962,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "61335fc70a70e998"
+        "configHash": "e22c871fec5dd036"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8209,10 +8296,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1000bb83b89b84ea"
+        "configHash": "a729f14702cbf0e8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8493,6 +8598,30 @@
       "consumers": [
         {
           "pageId": "ranking:ja-fruit-sales-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "japanese-language-teacher-count",
+      "pageId": null,
+      "title": "日本語を教える人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japanese-language-teacher-count",
           "kind": "ranking"
         }
       ],
@@ -13910,6 +14039,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-primula-polyantha-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのプリムラ・ポリアンサの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-primula-polyantha-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primary-emergency-pediatric-hospital-count",
       "pageId": "ranking:primary-emergency-pediatric-hospital-count",
       "title": "夜間・休日に軽症の子どもを診る病院数",
@@ -14401,10 +14554,27 @@
                 "cdCat01": "011"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9bd8792729cb6682"
+        "configHash": "dbe7daf85a02a1c3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15143,8 +15313,28 @@
           "cdCat02": "110",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "1da3728d12439800"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6d0bd88c16031ebf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15612,6 +15802,30 @@
       "consumers": [
         {
           "pageId": "ranking:soccer-ball-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "soshu-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "早秋(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:soshu-persimmon-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -18779,6 +18993,30 @@
       "consumers": [
         {
           "pageId": "ranking:womens-clothing-store-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-aftercare-cases",
+      "pageId": null,
+      "title": "労災のアフターケアの実施件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270830"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c0dad82c667b7937"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-aftercare-cases",
           "kind": "ranking"
         }
       ],

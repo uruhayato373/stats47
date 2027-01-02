@@ -91,10 +91,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "adb7cea51fca56ae"
+        "configHash": "4970c2a7650c1a98"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -103,6 +117,30 @@
       "consumers": [
         {
           "pageId": "ranking:advertising-agency-annual-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-heart-disease-death-rate-female",
+      "pageId": null,
+      "title": "心疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249582"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6a522ef1172d4fc4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-heart-disease-death-rate-female",
           "kind": "ranking"
         }
       ],
@@ -467,10 +505,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ebb62f5fb2f8d256"
+        "configHash": "13b818d18245c8b2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1496,6 +1552,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-mineral-freight-shipment-weight",
+      "pageId": null,
+      "title": "事業所から出荷された鉱産品の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041164"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6f09f854bebfcfff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-mineral-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "arrivals-from-abroad-foreign",
       "pageId": null,
       "title": "国外からの転入者数",
@@ -2145,10 +2225,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6f51359a079468a1"
+        "configHash": "8474cefe785deda9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3378,8 +3471,26 @@
           "cdCat01": "200",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "40e766caacc7e399"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "33244e930659148a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6681,7 +6792,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6693,7 +6815,7 @@
           ]
         },
         "derived": true,
-        "configHash": "cc06c5a3b7f5a568"
+        "configHash": "bbdc7c06da8fa1dd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6727,10 +6849,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5e110f6fc640534c"
+        "configHash": "1001eef82c19f9db"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8544,10 +8685,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "33051b2d7f4aaccc"
+        "configHash": "7b95d3bb49a08348"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10546,6 +10705,30 @@
         },
         {
           "pageId": "ranking:interactive-whiteboard-classroom-rate-all",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "japanese-language-learner-count-university",
+      "pageId": null,
+      "title": "大学などで日本語を学ぶ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japanese-language-learner-count-university",
           "kind": "ranking"
         }
       ],
@@ -12579,6 +12762,30 @@
       "consumers": [
         {
           "pageId": "ranking:mutual-aid-ceremony-society-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nagasaki-wase-loquat-cultivated-area",
+      "pageId": null,
+      "title": "長崎早生(びわ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426400"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e59fcf0cb9b3b90f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nagasaki-wase-loquat-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -19732,6 +19939,54 @@
       "consumers": [
         {
           "pageId": "ranking:wood-pellet-energy-use",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-treatment-days-per-case",
+      "pageId": null,
+      "title": "労災の治療費1件当たりの治療日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270718"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e6f135e54406f6ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-treatment-days-per-case",
           "kind": "ranking"
         }
       ],

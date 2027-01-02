@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450303",
+  "survey": "無料低額診療事業等に係る実施状況の報告",
+  "readerQuestions": [
+    {
+      "question": "無料低額診療を行う施設が多い都道府県は？",
+      "rankingKey": "free-low-cost-clinic-count"
+    },
+    {
+      "question": "無料低額診療を利用した人が多い都道府県は？",
+      "rankingKey": "free-low-cost-clinic-patient-count"
+    },
+    {
+      "question": "利用料を減免する介護老人保健施設の数が多い都道府県は？",
+      "rankingKey": "free-low-cost-elderly-facility-count"
+    }
+  ],
+  "files": {
+    "000031631210": {
+      "sha256": "f3ccc39b6aec5f03991fd86c020038764ad913f8abe77c5813f92a216c263444",
+      "table": "平成28年度無料低額診療事業等に係る実施状況の報告（平成27年度実績）"
+    },
+    "000031688677": {
+      "sha256": "31cdc12e1b630a12a1ee7ab1ff9986cfe45b7cb219c8dfd6f34c922c594913d5",
+      "table": "平成29年度無料低額診療事業等に係る実施状況の報告（平成27年度実績）"
+    },
+    "000031816616": {
+      "sha256": "17a6eaa6334703d2d7b31c2c33d7ecb49160b75dd5583312a72b46cc78fd0720",
+      "table": "平成30年度無料低額診療事業等に係る実施状況の報告（平成29年度実績）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "free-low-cost-clinic-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031631210",
+          "sheet": "（診療）都道府県別",
+          "column": 1,
+          "header": "無料低額診療事業/実施/施設数"
+        },
+        {
+          "year": 2016,
+          "file": "000031688677",
+          "sheet": "都道府県別",
+          "column": 1,
+          "header": "無料低額診療事業/実施/施設数"
+        },
+        {
+          "year": 2017,
+          "file": "000031816616",
+          "sheet": "（診療・老健）都道府県別",
+          "column": 1,
+          "header": "無料低額診療事業/実施/施設数"
+        }
+      ]
+    },
+    {
+      "key": "free-low-cost-clinic-patient-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031631210",
+          "sheet": "（診療）都道府県別",
+          "column": 2,
+          "header": "無料低額診療事業/無料低額診療/患者数/人"
+        },
+        {
+          "year": 2016,
+          "file": "000031688677",
+          "sheet": "都道府県別",
+          "column": 2,
+          "header": "無料低額診療事業/無料低額診療/患者数/人"
+        },
+        {
+          "year": 2017,
+          "file": "000031816616",
+          "sheet": "（診療・老健）都道府県別",
+          "column": 2,
+          "header": "無料低額診療事業/無料低額診療/患者数/人"
+        }
+      ]
+    },
+    {
+      "key": "free-low-cost-elderly-facility-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031631210",
+          "sheet": "（診療）都道府県別",
+          "column": 3,
+          "header": "無料低額老健事業/実施/施設数/人"
+        },
+        {
+          "year": 2016,
+          "file": "000031688677",
+          "sheet": "都道府県別",
+          "column": 3,
+          "header": "無料低額老健事業/実施/施設数/人"
+        },
+        {
+          "year": 2017,
+          "file": "000031816616",
+          "sheet": "（診療・老健）都道府県別",
+          "column": 3,
+          "header": "無料低額老健事業/実施/施設数/人"
+        }
+      ]
+    },
+    {
+      "key": "free-low-cost-elderly-facility-resident-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031631210",
+          "sheet": "（診療）都道府県別",
+          "column": 4,
+          "header": "無料低額老健事業/無料低額/入所者数/人"
+        },
+        {
+          "year": 2016,
+          "file": "000031688677",
+          "sheet": "都道府県別",
+          "column": 4,
+          "header": "無料低額老健事業/無料低額/入所者数/人"
+        },
+        {
+          "year": 2017,
+          "file": "000031816616",
+          "sheet": "（診療・老健）都道府県別",
+          "column": 4,
+          "header": "無料低額老健事業/無料低額/入所者数/人"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "2018〜2023年度の実績（自治体別集計表）",
+      "reason": "県・指定都市・中核市を別々の行で数え、県の行が県全体を表さない"
+    }
+  ]
+}

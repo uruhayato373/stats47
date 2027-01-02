@@ -329,6 +329,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-warehouse-establishment-shipment-weight",
+      "pageId": null,
+      "title": "倉庫業の事業所から出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041160"
+        },
+        "fetcherKey": "manual",
+        "configHash": "57077e98d801a1f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-warehouse-establishment-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apple-bearing-tree-area",
       "pageId": "ranking:apple-bearing-tree-area",
       "title": "りんごの結果樹面積",
@@ -1306,8 +1330,23 @@
           "cdCat01": "100",
           "cdCat02": "120"
         },
-        "derived": false,
-        "configHash": "eb68fa5954a7356a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「水質汚濁物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650203"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "33cff04575cc52ae"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3294,8 +3333,23 @@
           "cdCat01": "110",
           "cdCat02": "120"
         },
-        "derived": false,
-        "configHash": "dad0a9b617ef2501"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「水質汚濁物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650203"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5bfd9828599eaaab"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6107,7 +6161,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6119,7 +6184,7 @@
           ]
         },
         "derived": true,
-        "configHash": "2e0c482afe7c4769"
+        "configHash": "5e4c9301c0012bc0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6154,8 +6219,33 @@
           "cdCat02": "100",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "bb5a17d5a81c286a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "df0ec7714262334c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7008,6 +7098,30 @@
       ]
     },
     {
+      "metricKey": "fruit-tree-mutual-aid-yield-damage-rate",
+      "pageId": null,
+      "title": "果樹共済に加入する園地で減った収穫量の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000030149399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "93991878622423ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-tree-mutual-aid-yield-damage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "furniture-maker-establishments",
       "pageId": "ranking:furniture-maker-establishments",
       "title": "家具の製造所の数",
@@ -7234,10 +7348,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "232e2f5a330c0679"
+        "configHash": "a1d91ff220370b0d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9630,6 +9757,30 @@
       "consumers": [
         {
           "pageId": "ranking:illegal-dumping-complaints-kitchen-garbage-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "in-prefecture-inherited-second-residential-parcel-count",
+      "pageId": null,
+      "title": "県内にある、相続や贈与で得た自宅以外の宅地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349121"
+        },
+        "fetcherKey": "manual",
+        "configHash": "084ee36b4a16cc7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-inherited-second-residential-parcel-count",
           "kind": "ranking"
         }
       ],
@@ -12504,8 +12655,26 @@
           "cdCat01": "120",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "9e37fce0e3c6e273"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6f5f0d24aa2df647"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14218,7 +14387,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -14230,7 +14410,7 @@
           ]
         },
         "derived": true,
-        "configHash": "94e5a49b1681970e"
+        "configHash": "e752e49ed73552dd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16282,6 +16462,54 @@
       "themes": []
     },
     {
+      "metricKey": "roundwood-other-prefecture-demand-volume",
+      "pageId": null,
+      "title": "工場に入る他県産の丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5eb5cfcd786b1fbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roundwood-other-prefecture-demand-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "roundwood-pulp-production-volume",
+      "pageId": null,
+      "title": "パルプ用の丸太の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056742"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7ccec899078df214"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roundwood-pulp-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sawtooth-oak-planted-forest-area",
       "pageId": "ranking:sawtooth-oak-planted-forest-area",
       "title": "クヌギの人工林の面積",
@@ -17513,10 +17741,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "eadd81463353d389"
+        "configHash": "f1b9cfc28f73e011"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -20075,8 +20316,27 @@
           "cdCat01": "150",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "79dc1904fff9324f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d766c232d7541e75"
       },
       "dependencies": [],
       "normalizationDependencies": [],

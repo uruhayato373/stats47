@@ -178,6 +178,14 @@
       "published": true
     },
     {
+      "id": "ranking:paddy-field-lease-rent-per-10a",
+      "kind": "ranking",
+      "key": "paddy-field-lease-rent-per-10a",
+      "title": "田を借りるときの賃料(10a当たり)",
+      "href": "/ranking/paddy-field-lease-rent-per-10a",
+      "published": false
+    },
+    {
       "id": "ranking:paddy-field-levee-area",
       "kind": "ranking",
       "key": "paddy-field-levee-area",
@@ -616,6 +624,22 @@
       "title": "女性用ストッキングの価格",
       "href": "/ranking/pantyhose-price",
       "published": true
+    },
+    {
+      "id": "ranking:papaya-cultivated-area",
+      "kind": "ranking",
+      "key": "papaya-cultivated-area",
+      "title": "パパイヤの栽培面積",
+      "href": "/ranking/papaya-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:papaya-harvest-volume",
+      "kind": "ranking",
+      "key": "papaya-harvest-volume",
+      "title": "パパイヤの収穫量",
+      "href": "/ranking/papaya-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:paper-box-manufacturing-industry-employee-count",
@@ -1280,6 +1304,22 @@
       "title": "旅客船輸送人員",
       "href": "/ranking/passenger-ship-transport",
       "published": true
+    },
+    {
+      "id": "ranking:passion-fruit-cultivated-area",
+      "kind": "ranking",
+      "key": "passion-fruit-cultivated-area",
+      "title": "パッションフルーツの栽培面積",
+      "href": "/ranking/passion-fruit-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:passion-fruit-harvest-volume",
+      "kind": "ranking",
+      "key": "passion-fruit-harvest-volume",
+      "title": "パッションフルーツの収穫量",
+      "href": "/ranking/passion-fruit-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:passport-issuance-count-age-20s",
@@ -2816,6 +2856,46 @@
       "title": "パーマネント代消費量",
       "href": "/ranking/perm-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:permitted-animal-shed-count-cattle",
+      "kind": "ranking",
+      "key": "permitted-animal-shed-count-cattle",
+      "title": "許可を受けた牛の飼育施設の数",
+      "href": "/ranking/permitted-animal-shed-count-cattle",
+      "published": false
+    },
+    {
+      "id": "ranking:permitted-animal-shed-count-chicken",
+      "kind": "ranking",
+      "key": "permitted-animal-shed-count-chicken",
+      "title": "許可を受けた鶏やあひるの飼育施設の数",
+      "href": "/ranking/permitted-animal-shed-count-chicken",
+      "published": false
+    },
+    {
+      "id": "ranking:permitted-animal-shed-count-dog",
+      "kind": "ranking",
+      "key": "permitted-animal-shed-count-dog",
+      "title": "許可を受けた犬の飼育施設の数",
+      "href": "/ranking/permitted-animal-shed-count-dog",
+      "published": false
+    },
+    {
+      "id": "ranking:permitted-animal-shed-count-horse",
+      "kind": "ranking",
+      "key": "permitted-animal-shed-count-horse",
+      "title": "許可を受けた馬の飼育施設の数",
+      "href": "/ranking/permitted-animal-shed-count-horse",
+      "published": false
+    },
+    {
+      "id": "ranking:permitted-animal-shed-count-pig",
+      "kind": "ranking",
+      "key": "permitted-animal-shed-count-pig",
+      "title": "許可を受けた豚の飼育施設の数",
+      "href": "/ranking/permitted-animal-shed-count-pig",
+      "published": false
     },
     {
       "id": "ranking:permitted-carry-forward-amount-prefecture",
@@ -4362,6 +4442,22 @@
       "published": true
     },
     {
+      "id": "ranking:physician-shortage-area-certified-doctor-origin-count",
+      "kind": "ranking",
+      "key": "physician-shortage-area-certified-doctor-origin-count",
+      "title": "医師の少ない地域で経験を積み認定された医師の数",
+      "href": "/ranking/physician-shortage-area-certified-doctor-origin-count",
+      "published": false
+    },
+    {
+      "id": "ranking:physician-shortage-area-certified-doctor-workplace-count",
+      "kind": "ranking",
+      "key": "physician-shortage-area-certified-doctor-workplace-count",
+      "title": "医師の少ない地域で経験を積み認定された医師の数",
+      "href": "/ranking/physician-shortage-area-certified-doctor-workplace-count",
+      "published": false
+    },
+    {
       "id": "ranking:physicians-in-medical-facilities",
       "kind": "ranking",
       "key": "physicians-in-medical-facilities",
@@ -4736,6 +4832,14 @@
       "title": "松くい虫の被害量",
       "href": "/ranking/pine-wilt-damage-volume",
       "published": true
+    },
+    {
+      "id": "ranking:pione-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "pione-grape-cultivated-area",
+      "title": "ピオーネ(ぶどう)の栽培面積",
+      "href": "/ranking/pione-grape-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:pipe-fitter-count",
@@ -6440,6 +6544,22 @@
       "title": "廃棄物の投棄の苦情件数",
       "href": "/ranking/pollution-complaints-waste-dumping-count",
       "published": true
+    },
+    {
+      "id": "ranking:ponkan-cultivated-area",
+      "kind": "ranking",
+      "key": "ponkan-cultivated-area",
+      "title": "ポンカンの栽培面積",
+      "href": "/ranking/ponkan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ponkan-harvest-volume",
+      "kind": "ranking",
+      "key": "ponkan-harvest-volume",
+      "title": "ポンカンの収穫量",
+      "href": "/ranking/ponkan-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:ponzu-sauce-price",
@@ -8506,6 +8626,54 @@
       "published": true
     },
     {
+      "id": "ranking:potted-azalea-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-azalea-wholesale-price",
+      "title": "卸売市場での鉢植えのアザレア1鉢の価格",
+      "href": "/ranking/potted-azalea-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-azalea-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-azalea-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのアザレアの数",
+      "href": "/ranking/potted-azalea-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-begonia-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-begonia-wholesale-price",
+      "title": "卸売市場での鉢植えのベゴニア類1鉢の価格",
+      "href": "/ranking/potted-begonia-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-begonia-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-begonia-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのベゴニア類の数",
+      "href": "/ranking/potted-begonia-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-benjamin-fig-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-benjamin-fig-wholesale-price",
+      "title": "卸売市場での鉢植えのベンジャミン1鉢の価格",
+      "href": "/ranking/potted-benjamin-fig-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-benjamin-fig-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-benjamin-fig-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのベンジャミンの数",
+      "href": "/ranking/potted-benjamin-fig-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:potted-cactus-succulent-wholesale-price",
       "kind": "ranking",
       "key": "potted-cactus-succulent-wholesale-price",
@@ -8519,6 +8687,54 @@
       "key": "potted-cactus-succulent-wholesale-volume",
       "title": "卸売市場で売られた鉢植えのサボテン・多肉植物の数",
       "href": "/ranking/potted-cactus-succulent-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-carnation-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-carnation-wholesale-price",
+      "title": "卸売市場での鉢植えのカーネーション1鉢の価格",
+      "href": "/ranking/potted-carnation-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-carnation-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-carnation-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのカーネーションの数",
+      "href": "/ranking/potted-carnation-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-chrysanthemum-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-chrysanthemum-wholesale-price",
+      "title": "卸売市場での鉢植えの菊1鉢の価格",
+      "href": "/ranking/potted-chrysanthemum-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-chrysanthemum-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-chrysanthemum-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えの菊の数",
+      "href": "/ranking/potted-chrysanthemum-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-cineraria-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-cineraria-wholesale-price",
+      "title": "卸売市場での鉢植えのサイネリア1鉢の価格",
+      "href": "/ranking/potted-cineraria-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-cineraria-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-cineraria-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのサイネリアの数",
+      "href": "/ranking/potted-cineraria-wholesale-volume",
       "published": false
     },
     {
@@ -8543,6 +8759,86 @@
       "key": "potted-cyclamen-wholesale-volume",
       "title": "卸売市場で売られた鉢植えのシクラメンの数",
       "href": "/ranking/potted-cyclamen-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-cymbidium-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-cymbidium-wholesale-price",
+      "title": "卸売市場での鉢植えのシンビジウム1鉢の価格",
+      "href": "/ranking/potted-cymbidium-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-cymbidium-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-cymbidium-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのシンビジウムの数",
+      "href": "/ranking/potted-cymbidium-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-dendrobium-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-dendrobium-wholesale-price",
+      "title": "卸売市場での鉢植えのデンドロビウム1鉢の価格",
+      "href": "/ranking/potted-dendrobium-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-dendrobium-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-dendrobium-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのデンドロビウムの数",
+      "href": "/ranking/potted-dendrobium-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-denphale-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-denphale-wholesale-price",
+      "title": "卸売市場での鉢植えのデンファレ1鉢の価格",
+      "href": "/ranking/potted-denphale-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-denphale-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-denphale-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのデンファレの数",
+      "href": "/ranking/potted-denphale-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-dracaena-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-dracaena-wholesale-price",
+      "title": "卸売市場での鉢植えのドラセナ類1鉢の価格",
+      "href": "/ranking/potted-dracaena-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-dracaena-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-dracaena-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのドラセナ類の数",
+      "href": "/ranking/potted-dracaena-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-fern-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-fern-wholesale-price",
+      "title": "卸売市場での鉢植えのシダ類1鉢の価格",
+      "href": "/ranking/potted-fern-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-fern-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-fern-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのシダ類の数",
+      "href": "/ranking/potted-fern-wholesale-volume",
       "published": false
     },
     {
@@ -8594,6 +8890,22 @@
       "published": true
     },
     {
+      "id": "ranking:potted-flowering-tree-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-flowering-tree-wholesale-price",
+      "title": "卸売市場での鉢植えの花木類1鉢の価格",
+      "href": "/ranking/potted-flowering-tree-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-flowering-tree-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-flowering-tree-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えの花木類の数",
+      "href": "/ranking/potted-flowering-tree-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:potted-foliage-plant-output-value",
       "kind": "ranking",
       "key": "potted-foliage-plant-output-value",
@@ -8618,6 +8930,54 @@
       "published": false
     },
     {
+      "id": "ranking:potted-gentian-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-gentian-wholesale-price",
+      "title": "卸売市場での鉢植えのりんどう1鉢の価格",
+      "href": "/ranking/potted-gentian-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-gentian-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-gentian-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのりんどうの数",
+      "href": "/ranking/potted-gentian-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-geranium-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-geranium-wholesale-price",
+      "title": "卸売市場での鉢植えのゼラニウム1鉢の価格",
+      "href": "/ranking/potted-geranium-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-geranium-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-geranium-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのゼラニウムの数",
+      "href": "/ranking/potted-geranium-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-hibiscus-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-hibiscus-wholesale-price",
+      "title": "卸売市場での鉢植えのハイビスカス1鉢の価格",
+      "href": "/ranking/potted-hibiscus-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-hibiscus-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-hibiscus-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのハイビスカスの数",
+      "href": "/ranking/potted-hibiscus-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:potted-hydrangea-wholesale-price",
       "kind": "ranking",
       "key": "potted-hydrangea-wholesale-price",
@@ -8634,6 +8994,22 @@
       "published": false
     },
     {
+      "id": "ranking:potted-kalanchoe-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-kalanchoe-wholesale-price",
+      "title": "卸売市場での鉢植えのカランコエ1鉢の価格",
+      "href": "/ranking/potted-kalanchoe-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-kalanchoe-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-kalanchoe-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのカランコエの数",
+      "href": "/ranking/potted-kalanchoe-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:potted-orchid-wholesale-price",
       "kind": "ranking",
       "key": "potted-orchid-wholesale-price",
@@ -8647,6 +9023,22 @@
       "key": "potted-orchid-wholesale-volume",
       "title": "卸売市場で売られた鉢植えの洋ランの数",
       "href": "/ranking/potted-orchid-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-phalaenopsis-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-phalaenopsis-wholesale-price",
+      "title": "卸売市場での鉢植えの胡蝶蘭1鉢の価格",
+      "href": "/ranking/potted-phalaenopsis-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-phalaenopsis-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-phalaenopsis-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えの胡蝶蘭の数",
+      "href": "/ranking/potted-phalaenopsis-wholesale-volume",
       "published": false
     },
     {
@@ -8728,6 +9120,118 @@
       "title": "鉢植えの観葉植物（ポトス）の価格",
       "href": "/ranking/potted-pothos-price",
       "published": true
+    },
+    {
+      "id": "ranking:potted-pothos-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-pothos-wholesale-price",
+      "title": "卸売市場での鉢植えのポトス1鉢の価格",
+      "href": "/ranking/potted-pothos-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-pothos-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-pothos-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのポトスの数",
+      "href": "/ranking/potted-pothos-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-primula-julian-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-primula-julian-wholesale-price",
+      "title": "卸売市場での鉢植えのプリムラ・ジュリアン1鉢の価格",
+      "href": "/ranking/potted-primula-julian-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-primula-julian-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-primula-julian-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのプリムラ・ジュリアンの数",
+      "href": "/ranking/potted-primula-julian-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-primula-polyantha-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-primula-polyantha-wholesale-price",
+      "title": "卸売市場での鉢植えのプリムラ・ポリアンサ1鉢の価格",
+      "href": "/ranking/potted-primula-polyantha-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-primula-polyantha-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-primula-polyantha-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのプリムラ・ポリアンサの数",
+      "href": "/ranking/potted-primula-polyantha-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-primula-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-primula-wholesale-price",
+      "title": "卸売市場での鉢植えのプリムラ類1鉢の価格",
+      "href": "/ranking/potted-primula-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-primula-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-primula-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのプリムラ類の数",
+      "href": "/ranking/potted-primula-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-rieger-begonia-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-rieger-begonia-wholesale-price",
+      "title": "卸売市場での鉢植えのリーガースベゴニア1鉢の価格",
+      "href": "/ranking/potted-rieger-begonia-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-rieger-begonia-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-rieger-begonia-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのリーガースベゴニアの数",
+      "href": "/ranking/potted-rieger-begonia-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-saintpaulia-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-saintpaulia-wholesale-price",
+      "title": "卸売市場での鉢植えのセントポーリア1鉢の価格",
+      "href": "/ranking/potted-saintpaulia-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-saintpaulia-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-saintpaulia-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのセントポーリアの数",
+      "href": "/ranking/potted-saintpaulia-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-vinca-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-vinca-wholesale-price",
+      "title": "卸売市場での鉢植えのにちにちそう1鉢の価格",
+      "href": "/ranking/potted-vinca-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-vinca-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-vinca-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのにちにちそうの数",
+      "href": "/ranking/potted-vinca-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:pottery-glassware-retail-goods-seller-count",
@@ -9650,6 +10154,62 @@
       "published": true
     },
     {
+      "id": "ranking:prefectural-government-depreciation-expense",
+      "kind": "ranking",
+      "key": "prefectural-government-depreciation-expense",
+      "title": "県庁の建物やインフラの減価償却費",
+      "href": "/ranking/prefectural-government-depreciation-expense",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-government-infrastructure-assets",
+      "kind": "ranking",
+      "key": "prefectural-government-infrastructure-assets",
+      "title": "県庁が持つ道路や河川などのインフラ資産の額",
+      "href": "/ranking/prefectural-government-infrastructure-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-government-net-administrative-cost",
+      "kind": "ranking",
+      "key": "prefectural-government-net-administrative-cost",
+      "title": "県庁の行政にかかる純コスト",
+      "href": "/ranking/prefectural-government-net-administrative-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-government-net-assets",
+      "kind": "ranking",
+      "key": "prefectural-government-net-assets",
+      "title": "県庁の資産から負債を引いた額",
+      "href": "/ranking/prefectural-government-net-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-government-retirement-allowance-provision",
+      "kind": "ranking",
+      "key": "prefectural-government-retirement-allowance-provision",
+      "title": "県庁が見込む職員の退職手当の額",
+      "href": "/ranking/prefectural-government-retirement-allowance-provision",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-government-total-assets",
+      "kind": "ranking",
+      "key": "prefectural-government-total-assets",
+      "title": "県庁が持つ資産の額",
+      "href": "/ranking/prefectural-government-total-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-government-total-liabilities",
+      "kind": "ranking",
+      "key": "prefectural-government-total-liabilities",
+      "title": "県庁の負債の額",
+      "href": "/ranking/prefectural-government-total-liabilities",
+      "published": false
+    },
+    {
       "id": "ranking:prefectural-high-school-spending-to-standard-need-ratio",
       "kind": "ranking",
       "key": "prefectural-high-school-spending-to-standard-need-ratio",
@@ -9938,6 +10498,14 @@
       "published": true
     },
     {
+      "id": "ranking:prefecture-public-works-contract-amount",
+      "kind": "ranking",
+      "key": "prefecture-public-works-contract-amount",
+      "title": "県や都・道・府が発注した公共工事の請負契約額",
+      "href": "/ranking/prefecture-public-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:prefecture-renewal-construction-cost",
       "kind": "ranking",
       "key": "prefecture-renewal-construction-cost",
@@ -9960,6 +10528,14 @@
       "title": "有形固定資産減価償却率",
       "href": "/ranking/prefecture-tangible-fixed-asset-depreciation-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:pregnancy-before-marriage-first-birth-rate",
+      "kind": "ranking",
+      "key": "pregnancy-before-marriage-first-birth-rate",
+      "title": "結婚より先に妊娠した第1子の割合",
+      "href": "/ranking/pregnancy-before-marriage-first-birth-rate",
+      "published": false
     },
     {
       "id": "ranking:pregnancy-childbirth-worry-person-count",
@@ -10946,6 +11522,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-building-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-building-works-contract-amount",
+      "title": "民間の大型建築工事の請負契約額",
+      "href": "/ranking/private-building-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:private-care-service-fee",
       "kind": "ranking",
       "key": "private-care-service-fee",
@@ -11048,6 +11632,14 @@
       "title": "私立こども園の教員に占める30歳未満の割合",
       "href": "/ranking/private-certified-childcare-center-teacher-under-30-rate",
       "published": true
+    },
+    {
+      "id": "ranking:private-civil-engineering-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-civil-engineering-works-contract-amount",
+      "title": "民間の土木工事の請負契約額",
+      "href": "/ranking/private-civil-engineering-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:private-commercial-high-school-admission-fee",
@@ -11322,6 +11914,22 @@
       "published": true
     },
     {
+      "id": "ranking:private-forest-asset-value",
+      "kind": "ranking",
+      "key": "private-forest-asset-value",
+      "title": "森林の資産額",
+      "href": "/ranking/private-forest-asset-value",
+      "published": false
+    },
+    {
+      "id": "ranking:private-forest-land-asset-value",
+      "kind": "ranking",
+      "key": "private-forest-land-asset-value",
+      "title": "林地の資産額",
+      "href": "/ranking/private-forest-land-asset-value",
+      "published": false
+    },
+    {
       "id": "ranking:private-forest-share",
       "kind": "ranking",
       "key": "private-forest-share",
@@ -11528,6 +12136,14 @@
       "title": "私立高校（普通科）の授業料",
       "href": "/ranking/private-high-school-tuition-former-spec-fee",
       "published": true
+    },
+    {
+      "id": "ranking:private-housing-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-housing-works-contract-amount",
+      "title": "民間の大型住宅工事の請負契約額",
+      "href": "/ranking/private-housing-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:private-indoor-pool-count",
@@ -11922,6 +12538,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-machinery-installation-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-machinery-installation-works-contract-amount",
+      "title": "民間の機械装置の工事の請負契約額",
+      "href": "/ranking/private-machinery-installation-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:private-music-teacher-count",
       "kind": "ranking",
       "key": "private-music-teacher-count",
@@ -11986,12 +12610,28 @@
       "published": true
     },
     {
+      "id": "ranking:private-power-line-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-power-line-works-contract-amount",
+      "title": "民間の電線路工事の請負契約額",
+      "href": "/ranking/private-power-line-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:private-railway-passenger-transport",
       "kind": "ranking",
       "key": "private-railway-passenger-transport",
       "title": "民鉄輸送人員",
       "href": "/ranking/private-railway-passenger-transport",
       "published": true
+    },
+    {
+      "id": "ranking:private-railway-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-railway-works-contract-amount",
+      "title": "民間の鉄道工事の請負契約額",
+      "href": "/ranking/private-railway-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:private-registered-designated-museum-count",
@@ -12354,6 +12994,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-standing-timber-asset-value",
+      "kind": "ranking",
+      "key": "private-standing-timber-asset-value",
+      "title": "立木の資産額",
+      "href": "/ranking/private-standing-timber-asset-value",
+      "published": false
+    },
+    {
       "id": "ranking:private-truck-driver-annual-income",
       "kind": "ranking",
       "key": "private-truck-driver-annual-income",
@@ -12466,6 +13114,14 @@
       "published": false
     },
     {
+      "id": "ranking:private-works-contract-amount",
+      "kind": "ranking",
+      "key": "private-works-contract-amount",
+      "title": "民間工事の請負契約額",
+      "href": "/ranking/private-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:prize-site-avoidance-household-rate",
       "kind": "ranking",
       "key": "prize-site-avoidance-household-rate",
@@ -12560,6 +13216,14 @@
       "title": "果物加工品消費支出額",
       "href": "/ranking/processed-fruits-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:processed-grape-volume",
+      "kind": "ranking",
+      "key": "processed-grape-volume",
+      "title": "ワインやジュースなどの加工に使われたぶどうの量",
+      "href": "/ranking/processed-grape-volume",
+      "published": false
     },
     {
       "id": "ranking:processed-industrial-plastic-producer-establishment-count",
@@ -13498,6 +14162,22 @@
       "published": true
     },
     {
+      "id": "ranking:prune-cultivated-area",
+      "kind": "ranking",
+      "key": "prune-cultivated-area",
+      "title": "プルーンの栽培面積",
+      "href": "/ranking/prune-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:prune-harvest-volume",
+      "kind": "ranking",
+      "key": "prune-harvest-volume",
+      "title": "プルーンの収穫量",
+      "href": "/ranking/prune-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:pruned-branch-fuel-chip-use",
       "kind": "ranking",
       "key": "pruned-branch-fuel-chip-use",
@@ -13720,6 +14400,14 @@
       "title": "公共の冒険遊具コースの数",
       "href": "/ranking/public-adventure-play-course-count",
       "published": true
+    },
+    {
+      "id": "ranking:public-agricultural-works-contract-amount",
+      "kind": "ranking",
+      "key": "public-agricultural-works-contract-amount",
+      "title": "農業のための公共工事の請負契約額",
+      "href": "/ranking/public-agricultural-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:public-and-ur-housing-rent-fee",
@@ -14050,6 +14738,46 @@
       "published": true
     },
     {
+      "id": "ranking:public-assistance-medical-generic-drug-share",
+      "kind": "ranking",
+      "key": "public-assistance-medical-generic-drug-share",
+      "title": "生活保護の医療で使う薬に占めるジェネリックの割合",
+      "href": "/ranking/public-assistance-medical-generic-drug-share",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-medical-inpatient-cost-per-claim",
+      "kind": "ranking",
+      "key": "public-assistance-medical-inpatient-cost-per-claim",
+      "title": "生活保護の医療の入院1件当たりの医療費",
+      "href": "/ranking/public-assistance-medical-inpatient-cost-per-claim",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-medical-inpatient-days-per-claim",
+      "kind": "ranking",
+      "key": "public-assistance-medical-inpatient-days-per-claim",
+      "title": "生活保護の医療の入院1件当たりの日数",
+      "href": "/ranking/public-assistance-medical-inpatient-days-per-claim",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-medical-outpatient-cost-per-claim",
+      "kind": "ranking",
+      "key": "public-assistance-medical-outpatient-cost-per-claim",
+      "title": "生活保護の医療の通院1件当たりの医療費",
+      "href": "/ranking/public-assistance-medical-outpatient-cost-per-claim",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-medical-outpatient-days-per-claim",
+      "kind": "ranking",
+      "key": "public-assistance-medical-outpatient-days-per-claim",
+      "title": "生活保護の医療の通院1件当たりの日数",
+      "href": "/ranking/public-assistance-medical-outpatient-days-per-claim",
+      "published": false
+    },
+    {
       "id": "ranking:public-assistance-nursing-beneficiaries-per-1000",
       "kind": "ranking",
       "key": "public-assistance-nursing-beneficiaries-per-1000",
@@ -14290,6 +15018,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-civil-engineering-waste-generation",
+      "kind": "ranking",
+      "key": "public-civil-engineering-waste-generation",
+      "title": "公共の土木工事で出た廃棄物の量",
+      "href": "/ranking/public-civil-engineering-waste-generation",
+      "published": false
+    },
+    {
       "id": "ranking:public-civil-works-disaster-recovery-cost",
       "kind": "ranking",
       "key": "public-civil-works-disaster-recovery-cost",
@@ -14346,6 +15082,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-education-facility-works-contract-amount",
+      "kind": "ranking",
+      "key": "public-education-facility-works-contract-amount",
+      "title": "学校や文化施設の公共工事の請負契約額",
+      "href": "/ranking/public-education-facility-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:public-elementary-school-building-floor-area",
       "kind": "ranking",
       "key": "public-elementary-school-building-floor-area",
@@ -14360,6 +15104,14 @@
       "title": "国公立小学校消費支出額",
       "href": "/ranking/public-elementary-school-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:public-elementary-school-dangerous-building-floor-area",
+      "kind": "ranking",
+      "key": "public-elementary-school-dangerous-building-floor-area",
+      "title": "公立小学校の危険校舎の面積",
+      "href": "/ranking/public-elementary-school-dangerous-building-floor-area",
+      "published": false
     },
     {
       "id": "ranking:public-elementary-school-gym-installation-rate",
@@ -14384,6 +15136,22 @@
       "title": "小学校屋内運動場面積",
       "href": "/ranking/public-elementary-school-gymnasium-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:public-elementary-school-librarian-placement-rate",
+      "kind": "ranking",
+      "key": "public-elementary-school-librarian-placement-rate",
+      "title": "公立小学校で学校司書を置く学校の割合",
+      "href": "/ranking/public-elementary-school-librarian-placement-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:public-elementary-school-playground-area",
+      "kind": "ranking",
+      "key": "public-elementary-school-playground-area",
+      "title": "公立小学校の運動場の面積",
+      "href": "/ranking/public-elementary-school-playground-area",
+      "published": false
     },
     {
       "id": "ranking:public-elementary-school-pool-count",
@@ -14466,6 +15234,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-elementary-school-teacher-librarian-small-school-rate",
+      "kind": "ranking",
+      "key": "public-elementary-school-teacher-librarian-small-school-rate",
+      "title": "小規模な公立小学校で司書教諭を置く学校の割合",
+      "href": "/ranking/public-elementary-school-teacher-librarian-small-school-rate",
+      "published": false
+    },
+    {
       "id": "ranking:public-elementary-school-teacher-teacher-training-program-rate",
       "kind": "ranking",
       "key": "public-elementary-school-teacher-teacher-training-program-rate",
@@ -14512,6 +15288,14 @@
       "title": "公立小学校の教員の週の担当授業時数",
       "href": "/ranking/public-elementary-school-teacher-weekly-teaching-hours",
       "published": true
+    },
+    {
+      "id": "ranking:public-elementary-school-with-multipurpose-space-count",
+      "kind": "ranking",
+      "key": "public-elementary-school-with-multipurpose-space-count",
+      "title": "多目的スペースがある公立小学校の数",
+      "href": "/ranking/public-elementary-school-with-multipurpose-space-count",
+      "published": false
     },
     {
       "id": "ranking:public-elementary-school-wooden-building-floor-area",
@@ -15402,6 +16186,14 @@
       "published": false
     },
     {
+      "id": "ranking:public-health-nurse-school-entrants",
+      "kind": "ranking",
+      "key": "public-health-nurse-school-entrants",
+      "title": "保健師の学校養成所の入学者数",
+      "href": "/ranking/public-health-nurse-school-entrants",
+      "published": false
+    },
+    {
       "id": "ranking:public-health-service-employee-count",
       "kind": "ranking",
       "key": "public-health-service-employee-count",
@@ -15440,6 +16232,30 @@
       "title": "国公立高校消費支出額",
       "href": "/ranking/public-high-school-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:public-high-school-gymnasium-floor-area",
+      "kind": "ranking",
+      "key": "public-high-school-gymnasium-floor-area",
+      "title": "公立高校の体育館の面積",
+      "href": "/ranking/public-high-school-gymnasium-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:public-high-school-librarian-placement-rate",
+      "kind": "ranking",
+      "key": "public-high-school-librarian-placement-rate",
+      "title": "公立高校で学校司書を置く学校の割合",
+      "href": "/ranking/public-high-school-librarian-placement-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:public-high-school-playground-area",
+      "kind": "ranking",
+      "key": "public-high-school-playground-area",
+      "title": "公立高校の運動場の面積",
+      "href": "/ranking/public-high-school-playground-area",
+      "published": false
     },
     {
       "id": "ranking:public-high-school-pool-count",
@@ -15538,6 +16354,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-high-school-teacher-librarian-small-school-rate",
+      "kind": "ranking",
+      "key": "public-high-school-teacher-librarian-small-school-rate",
+      "title": "小規模な公立高校で司書教諭を置く学校の割合",
+      "href": "/ranking/public-high-school-teacher-librarian-small-school-rate",
+      "published": false
+    },
+    {
       "id": "ranking:public-high-school-teacher-teacher-training-program-rate",
       "kind": "ranking",
       "key": "public-high-school-teacher-teacher-training-program-rate",
@@ -15584,6 +16408,14 @@
       "title": "公立高校の教員の週の担当授業時数",
       "href": "/ranking/public-high-school-teacher-weekly-teaching-hours",
       "published": true
+    },
+    {
+      "id": "ranking:public-high-school-wooden-building-floor-area",
+      "kind": "ranking",
+      "key": "public-high-school-wooden-building-floor-area",
+      "title": "公立高校の木造校舎の面積",
+      "href": "/ranking/public-high-school-wooden-building-floor-area",
+      "published": false
     },
     {
       "id": "ranking:public-hiking-course-count",
@@ -15698,6 +16530,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-junior-high-school-dangerous-building-floor-area",
+      "kind": "ranking",
+      "key": "public-junior-high-school-dangerous-building-floor-area",
+      "title": "公立中学校の危険校舎の面積",
+      "href": "/ranking/public-junior-high-school-dangerous-building-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:public-junior-high-school-gym-installation-rate",
       "kind": "ranking",
       "key": "public-junior-high-school-gym-installation-rate",
@@ -15720,6 +16560,22 @@
       "title": "中学校屋内運動場面積",
       "href": "/ranking/public-junior-high-school-gymnasium-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:public-junior-high-school-librarian-placement-rate",
+      "kind": "ranking",
+      "key": "public-junior-high-school-librarian-placement-rate",
+      "title": "公立中学校で学校司書を置く学校の割合",
+      "href": "/ranking/public-junior-high-school-librarian-placement-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:public-junior-high-school-playground-area",
+      "kind": "ranking",
+      "key": "public-junior-high-school-playground-area",
+      "title": "公立中学校の運動場の面積",
+      "href": "/ranking/public-junior-high-school-playground-area",
+      "published": false
     },
     {
       "id": "ranking:public-junior-high-school-pool-count",
@@ -15802,6 +16658,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-junior-high-school-teacher-librarian-small-school-rate",
+      "kind": "ranking",
+      "key": "public-junior-high-school-teacher-librarian-small-school-rate",
+      "title": "小規模な公立中学校で司書教諭を置く学校の割合",
+      "href": "/ranking/public-junior-high-school-teacher-librarian-small-school-rate",
+      "published": false
+    },
+    {
       "id": "ranking:public-junior-high-school-teacher-teacher-training-program-rate",
       "kind": "ranking",
       "key": "public-junior-high-school-teacher-teacher-training-program-rate",
@@ -15848,6 +16712,22 @@
       "title": "公立中学校の教員の週の担当授業時数",
       "href": "/ranking/public-junior-high-school-teacher-weekly-teaching-hours",
       "published": true
+    },
+    {
+      "id": "ranking:public-junior-high-school-with-club-room-count",
+      "kind": "ranking",
+      "key": "public-junior-high-school-with-club-room-count",
+      "title": "部室がある公立中学校の数",
+      "href": "/ranking/public-junior-high-school-with-club-room-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-junior-high-school-with-multipurpose-space-count",
+      "kind": "ranking",
+      "key": "public-junior-high-school-with-multipurpose-space-count",
+      "title": "多目的スペースがある公立中学校の数",
+      "href": "/ranking/public-junior-high-school-with-multipurpose-space-count",
+      "published": false
     },
     {
       "id": "ranking:public-junior-high-school-wooden-building-floor-area",
@@ -16114,6 +16994,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-pension-category2-insured-count",
+      "kind": "ranking",
+      "key": "public-pension-category2-insured-count",
+      "title": "会社員や公務員として年金に加入する人の数",
+      "href": "/ranking/public-pension-category2-insured-count",
+      "published": false
+    },
+    {
       "id": "ranking:public-pension-category2-share",
       "kind": "ranking",
       "key": "public-pension-category2-share",
@@ -16176,6 +17064,14 @@
       "title": "公営プールの使用料",
       "href": "/ranking/public-pool-fee",
       "published": true
+    },
+    {
+      "id": "ranking:public-port-works-contract-amount",
+      "kind": "ranking",
+      "key": "public-port-works-contract-amount",
+      "title": "港湾の公共工事の請負契約額",
+      "href": "/ranking/public-port-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:public-race-track-employee-count",
@@ -16362,6 +17258,22 @@
       "published": true
     },
     {
+      "id": "ranking:public-river-works-contract-amount",
+      "kind": "ranking",
+      "key": "public-river-works-contract-amount",
+      "title": "河川工事の請負契約額",
+      "href": "/ranking/public-river-works-contract-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:public-road-works-contract-amount",
+      "kind": "ranking",
+      "key": "public-road-works-contract-amount",
+      "title": "道路の公共工事の請負契約額",
+      "href": "/ranking/public-road-works-contract-amount",
+      "published": false
+    },
+    {
       "id": "ranking:public-running-course-count",
       "kind": "ranking",
       "key": "public-running-course-count",
@@ -16384,6 +17296,78 @@
       "title": "公立学校の廃校発生延べ数",
       "href": "/ranking/public-school-closures-cumulative",
       "published": true
+    },
+    {
+      "id": "ranking:public-school-community-collaboration-facility-count",
+      "kind": "ranking",
+      "key": "public-school-community-collaboration-facility-count",
+      "title": "地域と学校の連携施設がある公立小中学校の数",
+      "href": "/ranking/public-school-community-collaboration-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-administrative-lawsuit-count",
+      "kind": "ranking",
+      "key": "public-school-staff-administrative-lawsuit-count",
+      "title": "公立学校の教職員をめぐる係争中の行政訴訟の件数",
+      "href": "/ranking/public-school-staff-administrative-lawsuit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-admonished-count",
+      "kind": "ranking",
+      "key": "public-school-staff-admonished-count",
+      "title": "訓告などを受けた公立学校の教職員の数",
+      "href": "/ranking/public-school-staff-admonished-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-disciplinary-appeal-count",
+      "kind": "ranking",
+      "key": "public-school-staff-disciplinary-appeal-count",
+      "title": "公立学校の教職員による処分の審査請求の件数",
+      "href": "/ranking/public-school-staff-disciplinary-appeal-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-disciplined-count",
+      "kind": "ranking",
+      "key": "public-school-staff-disciplined-count",
+      "title": "懲戒処分を受けた公立学校の教職員の数",
+      "href": "/ranking/public-school-staff-disciplined-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-disciplined-traffic-accident-count",
+      "kind": "ranking",
+      "key": "public-school-staff-disciplined-traffic-accident-count",
+      "title": "交通事故で懲戒処分を受けた公立学校の教職員の数",
+      "href": "/ranking/public-school-staff-disciplined-traffic-accident-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-mental-illness-leave-count",
+      "kind": "ranking",
+      "key": "public-school-staff-mental-illness-leave-count",
+      "title": "精神疾患で休職した公立学校の教職員の数",
+      "href": "/ranking/public-school-staff-mental-illness-leave-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-sick-leave-count",
+      "kind": "ranking",
+      "key": "public-school-staff-sick-leave-count",
+      "title": "病気休職をした公立学校の教職員の数",
+      "href": "/ranking/public-school-staff-sick-leave-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-school-staff-sick-leave-mental-illness-share",
+      "kind": "ranking",
+      "key": "public-school-staff-sick-leave-mental-illness-share",
+      "title": "病気休職した公立学校の教職員に占める精神疾患の割合",
+      "href": "/ranking/public-school-staff-sick-leave-mental-illness-share",
+      "published": false
     },
     {
       "id": "ranking:public-service-building-floor-area-starts",
@@ -16415,6 +17399,14 @@
       "key": "public-sewer-housing-ratio",
       "title": "公共下水道のある住宅の割合",
       "href": "/ranking/public-sewer-housing-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:public-sewerage-works-contract-amount",
+      "kind": "ranking",
+      "key": "public-sewerage-works-contract-amount",
+      "title": "下水道の公共工事の請負契約額",
+      "href": "/ranking/public-sewerage-works-contract-amount",
       "published": false
     },
     {

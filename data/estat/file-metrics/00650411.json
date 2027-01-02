@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00650411",
+  "survey": "愛玩動物看護師就職状況等調査",
+  "readerQuestions": [
+    {
+      "question": "愛玩動物看護師の養成所で学ぶ学生が多い都道府県は？",
+      "rankingKey": "veterinary-nurse-student-count"
+    },
+    {
+      "question": "動物病院に就職した卒業者が多い都道府県は？",
+      "rankingKey": "veterinary-nurse-graduate-clinic-employment-count"
+    },
+    {
+      "question": "愛玩動物看護師の養成所の卒業者の数が多い都道府県は？",
+      "rankingKey": "veterinary-nurse-graduate-count"
+    }
+  ],
+  "files": {
+    "000040131889": {
+      "sha256": "78d93948844ddee304df39ac22dd4693e2f41b7f880dbf64769ad23c8d5f43ff",
+      "table": "全体版_調査結果（令和５年度愛玩動物看護師就職状況等調査）（環境省）"
+    },
+    "000040229413": {
+      "sha256": "5a29fa8826d4ae0986570e63edb5889897eae3ff34c16b23471f6ca00ea38ca0",
+      "table": "全体版_調査結果（令和６年度愛玩動物看護師就職状況等調査）（環境省）"
+    },
+    "000040370266": {
+      "sha256": "7f1b63bb431d119b348c60b4a6680923fbbb35f257c69eab15d8de5ecc766fdf",
+      "table": "全体版_調査結果（令和７年愛玩動物看護師就職状況等調査）（環境省）"
+    },
+    "000040533922": {
+      "sha256": "45293791223b0da926b76183588a1fe28c7a494353039e9f8cab2c57eff661f5",
+      "table": "全体版_調査結果（令和８年愛玩動物看護師就職状況等調査）（環境省）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "veterinary-nurse-student-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040131889",
+          "sheet": "第３表（全体）",
+          "column": 1,
+          "header": "全学年計"
+        },
+        {
+          "year": 2024,
+          "file": "000040229413",
+          "sheet": "第２表（全体）",
+          "column": 1,
+          "header": "全学年計"
+        },
+        {
+          "year": 2025,
+          "file": "000040370266",
+          "sheet": "第２表（全体）",
+          "column": 1,
+          "header": "全学年計"
+        },
+        {
+          "year": 2026,
+          "file": "000040533922",
+          "sheet": "第２表（全体）",
+          "column": 1,
+          "header": "全学年計"
+        }
+      ]
+    },
+    {
+      "key": "veterinary-nurse-graduate-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040131889",
+          "sheet": "第１－１表（全体）",
+          "column": 1,
+          "header": "計"
+        },
+        {
+          "year": 2024,
+          "file": "000040229413",
+          "sheet": "第１－１表（全体）",
+          "column": 1,
+          "header": "計"
+        },
+        {
+          "year": 2025,
+          "file": "000040370266",
+          "sheet": "第１－１表（全体）",
+          "column": 1,
+          "header": "計"
+        },
+        {
+          "year": 2026,
+          "file": "000040533922",
+          "sheet": "第１－１表（全体）",
+          "column": 1,
+          "header": "計"
+        }
+      ]
+    },
+    {
+      "key": "veterinary-nurse-graduate-clinic-employment-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040131889",
+          "sheet": "第１－１表（全体）",
+          "column": 2,
+          "header": "動物診療施設"
+        },
+        {
+          "year": 2024,
+          "file": "000040229413",
+          "sheet": "第１－１表（全体）",
+          "column": 2,
+          "header": "動物診療施設"
+        },
+        {
+          "year": 2025,
+          "file": "000040370266",
+          "sheet": "第１－１表（全体）",
+          "column": 2,
+          "header": "動物診療施設"
+        },
+        {
+          "year": 2026,
+          "file": "000040533922",
+          "sheet": "第１－１表（全体）",
+          "column": 2,
+          "header": "動物診療施設"
+        }
+      ]
+    },
+    {
+      "key": "veterinary-nurse-graduate-origin-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2023,
+          "file": "000040131889",
+          "sheet": "第１－２表（全体）",
+          "column": 1,
+          "header": "計"
+        },
+        {
+          "year": 2024,
+          "file": "000040229413",
+          "sheet": "第１－２表（全体）",
+          "column": 1,
+          "header": "計"
+        },
+        {
+          "year": 2025,
+          "file": "000040370266",
+          "sheet": "第１－２表（全体）",
+          "column": 1,
+          "header": "計"
+        },
+        {
+          "year": 2026,
+          "file": "000040533922",
+          "sheet": "第１－２表（全体）",
+          "column": 1,
+          "header": "計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "1-1 の養成校・公務員・企業・進学・未就職別の人数",
+      "reason": "動物診療施設のほかは人数が少なく、伏せられた県が多い"
+    },
+    {
+      "what": "1-2 の就職先の県ごとの列",
+      "reason": "2つの県の組み合わせの表で、1つの県の順位にならない"
+    },
+    {
+      "what": "2・3表の学年別の在籍者、留年者、特段の配慮を要する者",
+      "reason": "在籍者の総数の内訳で、留年者などは伏せられた県が多い"
+    },
+    {
+      "what": "男性の分の表",
+      "reason": "男性は全体の1割ほどと少なく、県別では数人になる"
+    }
+  ]
+}

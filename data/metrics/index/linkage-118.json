@@ -1126,6 +1126,30 @@
       "themes": []
     },
     {
+      "metricKey": "blueberry-cultivated-area",
+      "pageId": null,
+      "title": "ブルーベリーの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:blueberry-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "building-revolving-mortgage-registration-count",
       "pageId": "ranking:building-revolving-mortgage-registration-count",
       "title": "建物の根抵当権の設定登記の件数",
@@ -2388,10 +2412,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2d819544af4bddf7"
+        "configHash": "11c69d4024f8cd13"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4222,7 +4259,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4234,7 +4282,7 @@
           ]
         },
         "derived": true,
-        "configHash": "38ecac7c1b86bc0f"
+        "configHash": "6d26a1e73e462246"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7407,8 +7455,24 @@
           "statsDataId": "0003014427",
           "cdCat01": "050"
         },
-        "derived": false,
-        "configHash": "5b84c8399779d946"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d5cc781c69dc23a7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8141,6 +8205,30 @@
       "consumers": [
         {
           "pageId": "ranking:konjac-potato-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "koshu-koume-ume-cultivated-area",
+      "pageId": null,
+      "title": "甲州小梅(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:koshu-koume-ume-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -9452,6 +9540,30 @@
       "themes": []
     },
     {
+      "metricKey": "pione-grape-cultivated-area",
+      "pageId": null,
+      "title": "ピオーネ(ぶどう)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426390"
+        },
+        "fetcherKey": "manual",
+        "configHash": "07bc3ca010fdf00b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pione-grape-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "population-aged-4",
       "pageId": "ranking:population-aged-4",
       "title": "4歳人口",
@@ -10266,6 +10378,30 @@
       "themes": [
         "local-economy"
       ]
+    },
+    {
+      "metricKey": "private-railway-works-contract-amount",
+      "pageId": null,
+      "title": "民間の鉄道工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28b60959015c49b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-railway-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "private-specialized-training-college-teacher-average-monthly-salary",

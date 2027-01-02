@@ -23,11 +23,12 @@ const NATIONAL = /^(全国|総数|総計|合計|計|都道府県計|都府県計
 
 const NAMES = new Map(PREFECTURES.flatMap((p) => [[p.prefName, p], [shortName(p.prefName), p]]));
 const flat = (value) => String(value ?? '').normalize('NFKC').replace(/\s+/g, '');
+const NATIONAL_KEY = '計';
 
 /** 県名のセル。前の番号 (「01 北海道」「(1)北海道」) と後ろの注の記号は無視する。「京都市」「東京都区部」は県ではない */
 export function prefectureOf(value) {
   if (typeof value !== 'string' || value.length > 20) return null;
-  return NAMES.get(flat(value).replace(/^[\d.()]+/, '').replace(/[\d*※)]+$/, '')) ?? null;
+  return NAMES.get(flat(value).replace(/^[\d.()_]+/, '').replace(/[\d*※)]+$/, '')) ?? null;
 }
 
 /** 数値のセルは number、記号 (「-」「…」「x」など) は文字のまま、空は null */
@@ -140,13 +141,88 @@ function tableOf(rows, transposed) {
   }).filter((table) => table.columns.length > 0);
 }
 
+/** 県ごとの塊の見出し。「北海道 Hokkaido」と、題の終わりの「(1時間当たり)-北海道-」を読む */
+function headingOf(value) {
+  if (typeof value !== 'string') return null;
+  const text = flat(value);
+  return NAMES.get(text.replace(/[A-Za-z]+$/, '')) ?? NAMES.get(/[-―─]([^-―─]+)[-―─]$/.exec(text)?.[1]) ?? null;
+}
+
+/**
+ * 県名だけの行の下に、どの県も同じ並びの行 (産業別など) が続く表。県名の行から数えた行の位置を block にし、行の名前を見出しの先頭に付ける。
+ * 行の名前が県どうしでそろわない位置は返さない。
+ */
+function stackedTables(rows) {
+  const columns = new Map();
+  rows.forEach((row, r) => row.forEach((value, c) => {
+    const pref = row.some(isNumber) ? null : headingOf(value);
+    if (!pref) return;
+    if (!columns.has(c)) columns.set(c, new Map());
+    if (!columns.get(c).has(pref.prefCode)) columns.get(c).set(pref.prefCode, r);
+  }));
+  const found = [...columns].sort((a, b) => b[1].size - a[1].size || a[0] - b[0])[0];
+  if (!found || found[1].size < MIN_PREFECTURES) return [];
+  const headings = [...found[1]];
+  const starts = headings.map(([, r]) => r).sort((a, b) => a - b);
+  const gap = Math.min(...starts.slice(1).map((r, i) => r - starts[i]));
+  const first = starts[0];
+  const labelOf = (row) => { const end = (row ?? []).findIndex(isNumber); return (row ?? []).slice(0, end < 0 ? 2 : end).map(flat).filter((t) => t !== '').slice(0, 2).join(' '); };
+  const headerBottom = rows.findIndex((row, r) => r > first && row.some(isNumber));
+  const top = Math.max(0, first - HEADER_ROWS, rows.slice(0, first).findLastIndex((row) => row.some(isNumber)) + 1);
+  const tables = [];
+  for (let offset = 1; offset < gap; offset += 1) {
+    const prefRows = headings.map(([code, r]) => [code, r + offset]);
+    const label = labelOf(rows[first + offset]);
+    if (label === '' || !prefRows.every(([, r]) => { const other = labelOf(rows[r]); return other === label || other.startsWith(`${label} `); })) continue;
+    const width = Math.max(...prefRows.map(([, r]) => rows[r].length));
+    const list = [];
+    for (let c = 1; c < width; c += 1) {
+      const values = new Map(prefRows.map(([code, r]) => [code, numberOf(rows[r][c])]));
+      if ([...values.values()].filter((v) => typeof v === 'number').length < MIN_PREFECTURES) continue;
+      list.push({ column: c, header: `${label}/${headerOf(rows, top, headerBottom, 0, c)}`, national: null, values });
+    }
+    if (list.length > 0) tables.push({ block: offset, transposed: false, prefectures: prefRows.length, caption: [label], columns: list });
+  }
+  return tables;
+}
+
 const transpose = (rows) => Array.from({ length: Math.max(0, ...rows.map((r) => r.length)) }, (_, c) => rows.map((r) => r[c] ?? null));
 
 /** シートの中の県の表を全部返す。県が横に並ぶ表は縦横を入れ替えて読む */
 export function prefectureTables(rows) {
   const down = tableOf(rows, false);
-  if (down.length > 0 || rows.length > 600) return down;
-  return tableOf(transpose(rows), true);
+  if (down.length > 0) return down;
+  const across = rows.length > 600 ? [] : tableOf(transpose(rows), true);
+  return across.length > 0 ? across : stackedTables(rows);
+}
+
+/**
+ * 品目の名前の列と県の列が並び、品目ごとに一部の県だけの行と「計」の行が続く表 (特産果樹など)。
+ * 品目の名前は最初の行だけにあるので、次の名前が出るまでを同じ品目と読む。改ページで同じ名前が繰り返しても 1 つにまとめる。
+ */
+export function groupedTables(rows) {
+  const counts = new Map();
+  for (const row of rows) row.forEach((value, c) => { if (c > 0 && prefectureOf(value)) counts.set(c, (counts.get(c) ?? 0) + 1); });
+  const [prefColumn] = [...counts].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0] ?? [];
+  if (prefColumn === undefined) return [];
+  const first = rows.findIndex((row) => prefectureOf(row[prefColumn]));
+  const groups = new Map();
+  let name = '';
+  for (const row of rows.slice(first)) {
+    const label = flat(row[prefColumn - 1]);
+    const code = prefectureOf(row[prefColumn])?.prefCode ?? (flat(row[prefColumn]) === '計' ? NATIONAL_KEY : null);
+    if (label !== '') name = label;
+    if (!code) continue;
+    if (!groups.has(name)) groups.set(name, new Map());
+    if (groups.get(name).has(code)) throw new Error(`${name}: ${flat(row[prefColumn])} appears twice`);
+    groups.get(name).set(code, row);
+  }
+  const width = Math.max(...rows.map((row) => row.length));
+  const headers = Array.from({ length: width }, (_, c) => headerOf(rows, Math.max(0, first - HEADER_ROWS), first, prefColumn, c));
+  return [...groups].map(([group, byCode]) => ({ group, columns: Array.from({ length: width - prefColumn - 1 }, (_, i) => prefColumn + 1 + i).map((column) => ({
+    column, header: headers[column], national: byCode.has(NATIONAL_KEY) ? numberOf(byCode.get(NATIONAL_KEY)[column]) : null,
+    values: new Map([...byCode].filter(([code]) => code !== NATIONAL_KEY).map(([code, row]) => [code, numberOf(row[column])])),
+  })) }));
 }
 
 const YEAR = /\((\d{4})\)$/;
@@ -194,4 +270,72 @@ export function panelValues(rows, { offset, pick }) {
     });
   });
   return { header: flat(rows[head][rows[head].findIndex((v) => /^都道府/.test(flat(v))) + offset]), values };
+}
+
+/**
+ * 1 県 1 枚の表で、地域コードの列と行の名前の列が合う 1 行を読む。行の名前は labelColumns のセルを "/" でつないだもの。
+ * 見出しは、地域コードが最初に出る行より上にある、その列の文字をつないだもの。
+ */
+export function labelledRow(sheets, { areaColumn, areaCode, labelColumns, label, column }) {
+  const nameOf = (row) => labelColumns.map((c) => flat(row[c])).join('/');
+  const hits = sheets.flatMap(({ rows }) => {
+    const first = rows.findIndex((row) => /^\d{5}$/.test(flat(row[areaColumn])));
+    return rows.filter((row) => flat(row[areaColumn]) === areaCode && nameOf(row) === label).map((row) => ({
+      value: numberOf(row[column]) ?? row[column] ?? null,
+      header: rows.slice(0, first).map((row) => row[column]).filter((v) => typeof v === 'string').map(flat).filter(Boolean).join('/'),
+    }));
+  });
+  return hits.length === 1 ? hits[0] : null;
+}
+
+/**
+ * 県が何枚ものシートに分かれる表 (rows: 'one') と、1 県が医療圏などの複数の行に分かれる表 (rows: 'sum') の 1 列を読む。
+ * 県の列のセルが県名 (または全国の計) の行だけを使い、期・月の行は読まない。
+ */
+export function gatheredColumn(sheets, { sheets: names, prefectureColumn, rows: mode }, column) {
+  const values = new Map();
+  let national = null;
+  let header = null;
+  for (const name of names) {
+    const rows = sheets.find((s) => s.name === name)?.rows;
+    if (!rows) return null;
+    const keyOf = (row) => prefectureOf(row[prefectureColumn])?.prefCode ?? (/^(全国|合)?計$/.test(flat(row[prefectureColumn])) ? NATIONAL_KEY : null);
+    const first = rows.findIndex((row) => keyOf(row) !== null);
+    header ??= rows.slice(0, first).map((row) => flat(row[column])).filter(Boolean).join('/');
+    for (const row of rows) {
+      const key = keyOf(row);
+      const value = numberOf(row[column]);
+      if (key === null) continue;
+      if (key === NATIONAL_KEY) national ??= value;
+      else if (!values.has(key)) values.set(key, value);
+      else if (mode === 'sum' && isNumber(values.get(key)) && isNumber(value)) values.set(key, values.get(key) + value);
+      else return null;
+    }
+  }
+  return { column, header, national, values };
+}
+
+/**
+ * 分類 (業種など) が行、県が列で、1 県が複数の項目の列を持つ表から、1 つの分類の 1 つの項目を県ごとに読む。
+ * 県の名前は県の最初の列にだけ書かれていることがあるので、項目の列から左へ最も近い名前を、その列の県とする。
+ */
+export function crossColumn(rows, { row: label, item }) {
+  const countOf = (row) => new Set(row.map((v) => prefectureOf(v)?.prefCode).filter(Boolean)).size;
+  const head = rows.findIndex((row) => countOf(row) > 40);
+  if (head < 0) return null;
+  const lines = rows.slice(head + 1).filter((row) => row.some((v) => flat(v) === label));
+  if (lines.length !== 1) return null;
+  const values = new Map();
+  let national = null;
+  rows[head + 1].forEach((cell, c) => {
+    if (flat(cell) !== item) return;
+    const at = rows[head].slice(0, c + 1).findLastIndex((v) => flat(v) !== '');
+    // 「神 奈」「川」のように、県の名前が隣の列へ分かれていることがある
+    const [before, name, after] = [at - 1, at, at + 1].map((i) => flat(rows[head][i]));
+    const code = (prefectureOf(name) ?? prefectureOf(name + after) ?? prefectureOf(before + name))?.prefCode;
+    if (code && values.has(code)) throw new Error(`${label}: ${name} has two columns of ${item}`);
+    if (code) values.set(code, numberOf(lines[0][c]));
+    else if (NATIONAL.test(name)) national = numberOf(lines[0][c]);
+  });
+  return { header: item, national, values };
 }

@@ -43,6 +43,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-heart-failure-death-rate-male",
+      "pageId": null,
+      "title": "心不全の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3d67a0bc0f044a4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-heart-failure-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "alcohol-sales-per-adult-beer",
       "pageId": "ranking:alcohol-sales-per-adult-beer",
       "title": "成人1人あたり酒類販売(消費)数量",
@@ -483,6 +507,30 @@
       ]
     },
     {
+      "metricKey": "annual-manufacturing-establishment-shipment-weight",
+      "pageId": null,
+      "title": "製造業の事業所から出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041160"
+        },
+        "fetcherKey": "manual",
+        "configHash": "57077e98d801a1f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-manufacturing-establishment-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-time-hobbies-age-15-over-female",
       "pageId": "ranking:average-time-hobbies-age-15-over-female",
       "title": "趣味・娯楽の平均時間",
@@ -509,6 +557,30 @@
       "consumers": [
         {
           "pageId": "ranking:average-time-hobbies-age-15-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "banpeiyu-cultivated-area",
+      "pageId": null,
+      "title": "晩白柚の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:banpeiyu-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -3826,6 +3898,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-part-time-average-standard-monthly-pay",
+      "pageId": null,
+      "title": "厚生年金に加入する短時間労働者の平均月収",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440463"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9f8429f546a04400"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-part-time-average-standard-monthly-pay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "farmland-promotion-act-gratuitous-transfer-area",
       "pageId": "ranking:farmland-promotion-act-gratuitous-transfer-area",
       "title": "市町村の計画で無償譲渡された農地の面積",
@@ -3849,10 +3945,33 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cd5ef7f7ebf7ab28"
+        "configHash": "03ca8e140cb5774f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5347,10 +5466,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c8adfbe0220ee343"
+        "configHash": "9f5c8de6c9c7e9bd"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6683,10 +6815,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "13380e70003a0fc3"
+        "configHash": "93914c764e3ef655"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7216,8 +7366,24 @@
           "cdCat03": "100",
           "cdTab": "240"
         },
-        "derived": false,
-        "configHash": "72d1eea8f61154e3"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "508ccd376a36d416"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10115,6 +10281,30 @@
       "consumers": [
         {
           "pageId": "ranking:large-scale-park-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "le-lectier-european-pear-cultivated-area",
+      "pageId": null,
+      "title": "ル・レクチェ(西洋なし)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426392"
+        },
+        "fetcherKey": "manual",
+        "configHash": "073c4e464c924f45"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:le-lectier-european-pear-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -16293,8 +16483,24 @@
           "cdCat02": "120",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "89c16dcca8339627"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "abca550fc0642a9a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16368,8 +16574,33 @@
           "cdCat02": "E",
           "cdTab": "3058"
         },
-        "derived": false,
-        "configHash": "38da2fc4d4ee181f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "eff11989334086bc"
       },
       "dependencies": [],
       "normalizationDependencies": [],

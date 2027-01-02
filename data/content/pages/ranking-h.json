@@ -498,12 +498,68 @@
       "published": true
     },
     {
+      "id": "ranking:harehime-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "harehime-citrus-cultivated-area",
+      "title": "はれひめ(かんきつ)の栽培面積",
+      "href": "/ranking/harehime-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:harehime-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "harehime-citrus-harvest-volume",
+      "title": "はれひめ(かんきつ)の収穫量",
+      "href": "/ranking/harehime-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:harmful-information-concern-household-rate",
       "kind": "ranking",
       "key": "harmful-information-concern-household-rate",
       "title": "ネットの違法・有害情報に不安がある世帯の割合",
       "href": "/ranking/harmful-information-concern-household-rate",
       "published": true
+    },
+    {
+      "id": "ranking:haruka-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "haruka-apple-cultivated-area",
+      "title": "りんごの品種「はるか」の栽培面積",
+      "href": "/ranking/haruka-apple-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:haruka-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "haruka-citrus-cultivated-area",
+      "title": "かんきつの品種「はるか」の栽培面積",
+      "href": "/ranking/haruka-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:haruka-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "haruka-citrus-harvest-volume",
+      "title": "はるか(かんきつ)の収穫量",
+      "href": "/ranking/haruka-citrus-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:harumi-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "harumi-citrus-cultivated-area",
+      "title": "はるみ(かんきつ)の栽培面積",
+      "href": "/ranking/harumi-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:harumi-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "harumi-citrus-harvest-volume",
+      "title": "はるみ(かんきつ)の収穫量",
+      "href": "/ranking/harumi-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:hassaku-bearing-tree-area",
@@ -528,6 +584,22 @@
       "title": "はっさくの栽培面積",
       "href": "/ranking/hassaku-orchard-area",
       "published": true
+    },
+    {
+      "id": "ranking:hassaku-prefecture-report-cultivated-area",
+      "kind": "ranking",
+      "key": "hassaku-prefecture-report-cultivated-area",
+      "title": "県の報告によるはっさくの栽培面積",
+      "href": "/ranking/hassaku-prefecture-report-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:hassaku-prefecture-report-harvest-volume",
+      "kind": "ranking",
+      "key": "hassaku-prefecture-report-harvest-volume",
+      "title": "県の報告によるはっさくの収穫量",
+      "href": "/ranking/hassaku-prefecture-report-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:hassaku-shipment-volume",
@@ -592,6 +664,22 @@
       "title": "はたけしめじの生産量",
       "href": "/ranking/hatakeshimeji-mushroom-production-volume",
       "published": true
+    },
+    {
+      "id": "ranking:hayaka-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "hayaka-citrus-cultivated-area",
+      "title": "早香(かんきつ)の栽培面積",
+      "href": "/ranking/hayaka-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:hayaka-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "hayaka-citrus-harvest-volume",
+      "title": "早香(かんきつ)の収穫量",
+      "href": "/ranking/hayaka-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:hayashi-satsuma-mandarin-cultivated-area",
@@ -1384,6 +1472,22 @@
       "title": "暖房付きのハウスを使う農業経営体の数",
       "href": "/ranking/heated-greenhouse-farm-entity-count",
       "published": true
+    },
+    {
+      "id": "ranking:heated-tobacco-device-landfill-incineration-municipality-count",
+      "kind": "ranking",
+      "key": "heated-tobacco-device-landfill-incineration-municipality-count",
+      "title": "加熱式たばこの機器を埋め立てや焼却で処分する市区町村の数",
+      "href": "/ranking/heated-tobacco-device-landfill-incineration-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:heated-tobacco-device-no-collection-municipality-count",
+      "kind": "ranking",
+      "key": "heated-tobacco-device-no-collection-municipality-count",
+      "title": "加熱式たばこの機器を回収していない市区町村の数",
+      "href": "/ranking/heated-tobacco-device-no-collection-municipality-count",
+      "published": false
     },
     {
       "id": "ranking:heater-consumption-expenditure",
@@ -3058,6 +3162,14 @@
       "published": true
     },
     {
+      "id": "ranking:hikawa-hakuho-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "hikawa-hakuho-peach-cultivated-area",
+      "title": "日川白鳳(桃)の栽培面積",
+      "href": "/ranking/hikawa-hakuho-peach-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:hiking-boots-price",
       "kind": "ranking",
       "key": "hiking-boots-price",
@@ -3122,6 +3234,14 @@
       "published": true
     },
     {
+      "id": "ranking:hiratanenashi-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "hiratanenashi-persimmon-cultivated-area",
+      "title": "平核無(柿)の栽培面積",
+      "href": "/ranking/hiratanenashi-persimmon-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:hire-taxi-operators",
       "kind": "ranking",
       "key": "hire-taxi-operators",
@@ -3152,6 +3272,14 @@
       "title": "栄養教諭の採用数",
       "href": "/ranking/hired-nutrition-teacher-count",
       "published": true
+    },
+    {
+      "id": "ranking:hirosaki-fuji-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "hirosaki-fuji-apple-cultivated-area",
+      "title": "弘前ふじ(りんご)の栽培面積",
+      "href": "/ranking/hirosaki-fuji-apple-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:historic-site-count",
@@ -3954,6 +4082,14 @@
       "published": true
     },
     {
+      "id": "ranking:hokuto-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "hokuto-apple-cultivated-area",
+      "title": "北斗(りんご)の栽培面積",
+      "href": "/ranking/hokuto-apple-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:holiday-dental-clinic-count",
       "kind": "ranking",
       "key": "holiday-dental-clinic-count",
@@ -4032,6 +4168,46 @@
       "title": "内職をしている人の平均年齢",
       "href": "/ranking/home-based-pieceworker-average-age",
       "published": true
+    },
+    {
+      "id": "ranking:home-based-work-assistant-count",
+      "kind": "ranking",
+      "key": "home-based-work-assistant-count",
+      "title": "家内労働者を手伝う補助者の数",
+      "href": "/ranking/home-based-work-assistant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-based-work-contractor-count",
+      "kind": "ranking",
+      "key": "home-based-work-contractor-count",
+      "title": "家内労働を委託する業者の数",
+      "href": "/ranking/home-based-work-contractor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-based-worker-count",
+      "kind": "ranking",
+      "key": "home-based-worker-count",
+      "title": "家内労働者の数",
+      "href": "/ranking/home-based-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-based-worker-full-time-count",
+      "kind": "ranking",
+      "key": "home-based-worker-full-time-count",
+      "title": "家内労働を専業とする人の数",
+      "href": "/ranking/home-based-worker-full-time-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-based-worker-male-count",
+      "kind": "ranking",
+      "key": "home-based-worker-male-count",
+      "title": "男性の家内労働者の数",
+      "href": "/ranking/home-based-worker-male-count",
+      "published": false
     },
     {
       "id": "ranking:home-based-worker-share",
@@ -4208,6 +4384,14 @@
       "title": "宅配の瓶牛乳の価格",
       "href": "/ranking/home-delivery-bottled-milk-price",
       "published": true
+    },
+    {
+      "id": "ranking:home-delivery-consumer-coop-count",
+      "kind": "ranking",
+      "key": "home-delivery-consumer-coop-count",
+      "title": "宅配をする生協の数",
+      "href": "/ranking/home-delivery-consumer-coop-count",
+      "published": false
     },
     {
       "id": "ranking:home-end-of-life-care-case-count",
@@ -4456,6 +4640,14 @@
       "title": "自宅の敷地を個人から取得した世帯の割合",
       "href": "/ranking/home-site-acquired-from-individual-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:home-site-bought-from-company-household-count",
+      "kind": "ranking",
+      "key": "home-site-bought-from-company-household-count",
+      "title": "自宅の敷地を会社から買った世帯の数",
+      "href": "/ranking/home-site-bought-from-company-household-count",
+      "published": false
     },
     {
       "id": "ranking:home-site-bought-from-company-ratio",
@@ -4960,6 +5152,14 @@
       "title": "あじの価格",
       "href": "/ranking/horse-mackerel-price",
       "published": true
+    },
+    {
+      "id": "ranking:horse-meat-inspection-head-count",
+      "kind": "ranking",
+      "key": "horse-meat-inspection-head-count",
+      "title": "と畜検査を受けた馬の頭数",
+      "href": "/ranking/horse-meat-inspection-head-count",
+      "published": false
     },
     {
       "id": "ranking:horse-shipment-count",
@@ -6040,6 +6240,14 @@
       "title": "療養病床を有する病院数",
       "href": "/ranking/hospitals-with-long-term-care-beds",
       "published": true
+    },
+    {
+      "id": "ranking:hosui-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "hosui-japanese-pear-cultivated-area",
+      "title": "豊水(日本なし)の栽培面積",
+      "href": "/ranking/hosui-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:hot-dip-galvanizing-manufacturing-industry-employee-count",
@@ -7736,6 +7944,22 @@
       "title": "下垂体前葉機能低下症の受給者数",
       "href": "/ranking/hypopituitarism-recipient-count",
       "published": true
+    },
+    {
+      "id": "ranking:hyuganatsu-cultivated-area",
+      "kind": "ranking",
+      "key": "hyuganatsu-cultivated-area",
+      "title": "日向夏の栽培面積",
+      "href": "/ranking/hyuganatsu-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:hyuganatsu-harvest-volume",
+      "kind": "ranking",
+      "key": "hyuganatsu-harvest-volume",
+      "title": "日向夏の収穫量",
+      "href": "/ranking/hyuganatsu-harvest-volume",
+      "published": false
     }
   ]
 }

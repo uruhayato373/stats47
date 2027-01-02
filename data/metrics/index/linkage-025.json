@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-copd-death-rate-female",
+      "pageId": null,
+      "title": "慢性閉塞性肺疾患（COPD）の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249593"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a44d266735993922"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-copd-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-working-population-female",
       "pageId": "ranking:agricultural-working-population-female",
       "title": "女性・販売農家の農業就業人口",
@@ -1178,10 +1202,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "32efd87f4948d86a"
+        "configHash": "8a2b334bdbbd4d22"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2100,10 +2137,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4a0d127daed92f2a"
+        "configHash": "114972d98a4fc802"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3364,10 +3414,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b2fbd2a792fc6e34"
+        "configHash": "396cea7bdaf3e7e2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3409,10 +3472,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "a2937deb15522cf8"
+        "configHash": "f651c2f027a0e7eb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5456,10 +5542,26 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "155ce8419149b36c"
+        "configHash": "4afdf804f9be2897"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7462,6 +7564,30 @@
       "themes": []
     },
     {
+      "metricKey": "land-purchase-area-by-corporations",
+      "pageId": null,
+      "title": "法人が買った土地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434464"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4765a31160b86adc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-purchase-area-by-corporations",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "layer-farm-count",
       "pageId": "ranking:layer-farm-count",
       "title": "採卵鶏の飼養戸数",
@@ -9458,10 +9584,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "195f20ea5ebdd601"
+        "configHash": "b7e06b52f24ff5cd"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9749,10 +9888,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0dfbce3afd15f4e9"
+        "configHash": "6e3ddc96d368ece1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10597,10 +10749,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d8779864ab7ae057"
+        "configHash": "fed1e3769f96896d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11097,6 +11263,30 @@
       "consumers": [
         {
           "pageId": "ranking:potted-plant-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-rieger-begonia-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのリーガースベゴニアの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-rieger-begonia-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -11694,6 +11884,30 @@
       "consumers": [
         {
           "pageId": "ranking:rice-farm-glutinous-food-consumption-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sanbokan-cultivated-area",
+      "pageId": null,
+      "title": "三宝柑の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sanbokan-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -13753,8 +13967,27 @@
           "cdCat01": "240",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "068f045996fd03ae"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1befe781cdcccde6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14735,6 +14968,78 @@
       "consumers": [
         {
           "pageId": "ranking:wheat-flour-former-spec-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-benefit-total-amount",
+      "pageId": null,
+      "title": "労災保険が支払った給付の総額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-benefit-total-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-leave-benefit-cases",
+      "pageId": null,
+      "title": "労災保険の休業の給付の支払件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-leave-benefit-cases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-metal-products",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-metal-products",
           "kind": "ranking"
         }
       ],

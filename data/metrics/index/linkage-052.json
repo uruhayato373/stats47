@@ -617,8 +617,27 @@
           "cdCat01": "130",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "0b40d2cabc1d1975"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "afeba1947551f97f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6778,6 +6797,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishery-employee-household-count",
+      "pageId": null,
+      "title": "雇われて漁業で働く人がいる世帯数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001210383"
+        },
+        "fetcherKey": "manual",
+        "configHash": "61413efe1aafc881"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-employee-household-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishery-side-job-main-household-share",
       "pageId": "ranking:fishery-side-job-main-household-share",
       "title": "漁業以外の収入が多い個人漁業経営体の割合",
@@ -8815,10 +8858,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9e594dc72eb066ce"
+        "configHash": "56420a730e39fedc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9916,10 +9977,24 @@
                 "cdTab": "813"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "82ac287d52a94086"
+        "configHash": "17ebe7e3762f6284"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10983,10 +11058,49 @@
           "cdCat02": "1002"
         },
         "ops": {
-          "areaTables": "crop-harvest-konjac"
+          "areaTables": "crop-harvest-konjac",
+          "retained": [
+            {
+              "years": [
+                1964,
+                1965,
+                1966,
+                1967,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "135ff53e6bef4711"
+        "configHash": "6993c31ce53f639f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11624,10 +11738,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "4ee3e6227ff6277d"
+        "configHash": "d04c1f4043371f23"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11679,6 +11807,30 @@
       "consumers": [
         {
           "pageId": "ranking:national-health-insurance-premium-cap-household-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "olive-cultivated-area",
+      "pageId": null,
+      "title": "オリーブの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:olive-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -14409,10 +14561,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "639089d5be9344ac"
+        "configHash": "aa7a2fe593dc2f1c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14896,10 +15061,23 @@
                 "cdCat02": "5896"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0744b19dd74b6976"
+        "configHash": "4c8cbae16b630470"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16339,10 +16517,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bc1807d3eca1e4ce"
+        "configHash": "fbe1c0b750efb440"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17222,10 +17418,30 @@
                 "cdTab": "3054"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "371b97861276154d"
+        "configHash": "7b8b2e117c497fb0"
       },
       "dependencies": [],
       "normalizationDependencies": [],

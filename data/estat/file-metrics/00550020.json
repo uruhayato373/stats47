@@ -11,6 +11,14 @@
       "sha256": "8762003ad87f470ea7ab10fa05eb301e7a1a4744fa8699ed7831c7fbd49ad378",
       "table": "データ_1_統計表"
     },
+    "000002266908": {
+      "sha256": "893d56a8d1f000f58c9b37c83606174b9a03b1cb5e882c4d5f6442ceada01d9c",
+      "table": "統計表_11_第2巻 産業編（都道府県表）"
+    },
+    "000002266909": {
+      "sha256": "d2e4ac6d1dbdf6a45d35aae600ad879e2a6452e30c843af43b034157d99e58b4",
+      "table": "統計表_12_第3巻 産業編（市区町村表）"
+    },
     "000002266930": {
       "sha256": "93c5fa305b9dad988dafb896c7e57847d157f8a04b6f88442a929fd85a37c33a",
       "table": "立地環境特性別統計編（小売業）_9_立地環境特性別統計編"
@@ -22,6 +30,10 @@
     "000002269927": {
       "sha256": "fc86ec244e606a6fe97478ba6cee644d8b72211e142bd3e530ad0ac45e187586",
       "table": "概況_9_品目編"
+    },
+    "000002269942": {
+      "sha256": "6c8e2bd409a8030bb580d40a7707951de5c74efdc4b7bd0c58973dcae0c38dba",
+      "table": "立地環境特性別統計編(小売業)_5_統計表"
     }
   },
   "metrics": [
@@ -3047,6 +3059,13 @@
       "national": "none",
       "points": [
         {
+          "year": 2002,
+          "file": "000002269942",
+          "sheet": "第４表",
+          "column": 3,
+          "header": "大規模小売店舗/大店舗数(注1)"
+        },
+        {
           "year": 2004,
           "file": "000002266930",
           "sheet": "第９表",
@@ -3062,6 +3081,13 @@
       "national": "none",
       "points": [
         {
+          "year": 2002,
+          "file": "000002269942",
+          "sheet": "第４表",
+          "column": 4,
+          "header": "大規模小売店舗/大店舗内事業所数"
+        },
+        {
           "year": 2004,
           "file": "000002266930",
           "sheet": "第９表",
@@ -3076,6 +3102,13 @@
       "dash": "missing",
       "national": "none",
       "points": [
+        {
+          "year": 2002,
+          "file": "000002269942",
+          "sheet": "第４表",
+          "column": 9,
+          "header": "大規模小売店舗/売場面積/(m2)"
+        },
         {
           "year": 2004,
           "file": "000002266930",
@@ -3143,6 +3176,1656 @@
           "header": "概況第3表都道府県別、産業分類中分類別の事業所数、従業者数、年間商品販売額、商品手持額及び売場面積/小売業計/商品手持額/(百万円)"
         }
       ]
+    },
+    {
+      "key": "textile-material-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 17,
+          "header": "501繊維品卸売業(衣服,身の回り品を除く)/TEXSTILEPRODUCTS(EXCEPTAPPARELACCESSORIESANDNOTIONS)/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "textile-material-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 18,
+          "header": "501繊維品卸売業(衣服,身の回り品を除く)/TEXSTILEPRODUCTS(EXCEPTAPPARELACCESSORIESANDNOTIONS)/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "textile-material-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 19,
+          "header": "501繊維品卸売業(衣服,身の回り品を除く)/TEXSTILEPRODUCTS(EXCEPTAPPARELACCESSORIESANDNOTIONS)/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "farm-fishery-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 26,
+          "header": "511農畜産物・水産物卸売業/AGRICULTURAL,ANIMALANDPOULTRYFARMANDAQUATICPRODUCTS/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "farm-fishery-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 27,
+          "header": "511農畜産物・水産物卸売業/AGRICULTURAL,ANIMALANDPOULTRYFARMANDAQUATICPRODUCTS/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "farm-fishery-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 28,
+          "header": "511農畜産物・水産物卸売業/AGRICULTURAL,ANIMALANDPOULTRYFARMANDAQUATICPRODUCTS/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "processed-food-beverage-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 29,
+          "header": "512食料・飲料卸売業/FOODANDBEVERAGES/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "processed-food-beverage-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 30,
+          "header": "512食料・飲料卸売業/FOODANDBEVERAGES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "processed-food-beverage-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 31,
+          "header": "512食料・飲料卸売業/FOODANDBEVERAGES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "building-material-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 35,
+          "header": "521建築材料卸売業/BUILDINGMATERIALS/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "building-material-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 36,
+          "header": "521建築材料卸売業/BUILDINGMATERIALS/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "building-material-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 37,
+          "header": "521建築材料卸売業/BUILDINGMATERIALS/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "chemical-product-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 38,
+          "header": "522化学製品卸売業/CHEMICALSANDRELATEDPRODUCTS/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "chemical-product-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 39,
+          "header": "522化学製品卸売業/CHEMICALSANDRELATEDPRODUCTS/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "chemical-product-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 40,
+          "header": "522化学製品卸売業/CHEMICALSANDRELATEDPRODUCTS/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "recycled-resource-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 44,
+          "header": "524再生資源卸売業/RECOVEREDMATERIAL/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "recycled-resource-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 45,
+          "header": "524再生資源卸売業/RECOVEREDMATERIAL/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "recycled-resource-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 46,
+          "header": "524再生資源卸売業/RECOVEREDMATERIAL/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "automobile-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 53,
+          "header": "532自動車卸売業/MOTORVEHICLES/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "automobile-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 54,
+          "header": "532自動車卸売業/MOTORVEHICLES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "automobile-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 55,
+          "header": "532自動車卸売業/MOTORVEHICLES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "electrical-equipment-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 56,
+          "header": "533電気機械器具卸売業/ELECTRICALMACHINERY,EQUIPMENTANDSUPLLIES/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "electrical-equipment-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 57,
+          "header": "533電気機械器具卸売業/ELECTRICALMACHINERY,EQUIPMENTANDSUPLLIES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "electrical-equipment-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 58,
+          "header": "533電気機械器具卸売業/ELECTRICALMACHINERY,EQUIPMENTANDSUPLLIES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "furniture-household-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 65,
+          "header": "541家具・建具・じゅう器等卸売業/FURNITURE,FIXTURESANDHOUSEFURNISHINGS/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "furniture-household-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 66,
+          "header": "541家具・建具・じゅう器等卸売業/FURNITURE,FIXTURESANDHOUSEFURNISHINGS/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "furniture-household-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 67,
+          "header": "541家具・建具・じゅう器等卸売業/FURNITURE,FIXTURESANDHOUSEFURNISHINGS/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "medicine-cosmetics-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 68,
+          "header": "542医薬品・化粧品等卸売業/DRUGSANDTOILETRIES/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "medicine-cosmetics-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 69,
+          "header": "542医薬品・化粧品等卸売業/DRUGSANDTOILETRIES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "medicine-cosmetics-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 70,
+          "header": "542医薬品・化粧品等卸売業/DRUGSANDTOILETRIES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "kimono-bedding-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 94,
+          "header": "561呉服・服地・寝具小売業/DRYGOODS,CLOTHANDBEDDINGSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "kimono-bedding-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 95,
+          "header": "561呉服・服地・寝具小売業/DRYGOODS,CLOTHANDBEDDINGSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "kimono-bedding-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 96,
+          "header": "561呉服・服地・寝具小売業/DRYGOODS,CLOTHANDBEDDINGSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "kimono-bedding-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 97,
+          "header": "561呉服・服地・寝具小売業/DRYGOODS,CLOTHANDBEDDINGSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "mens-clothing-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 98,
+          "header": "562男子服小売業/MEN’SCLOTHINGSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "mens-clothing-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 99,
+          "header": "562男子服小売業/MEN’SCLOTHINGSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "mens-clothing-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 100,
+          "header": "562男子服小売業/MEN’SCLOTHINGSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "mens-clothing-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 101,
+          "header": "562男子服小売業/MEN’SCLOTHINGSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "womens-childrens-clothing-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 102,
+          "header": "563婦人・子供服小売業/LADIES’ANDCHILDREN'SCLOTHINGSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "womens-childrens-clothing-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 103,
+          "header": "563婦人・子供服小売業/LADIES’ANDCHILDREN'SCLOTHINGSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "womens-childrens-clothing-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 104,
+          "header": "563婦人・子供服小売業/LADIES’ANDCHILDREN'SCLOTHINGSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "womens-childrens-clothing-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 105,
+          "header": "563婦人・子供服小売業/LADIES’ANDCHILDREN'SCLOTHINGSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "shoe-footwear-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 106,
+          "header": "564靴・履物小売業/FOOTWARESTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "shoe-footwear-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 107,
+          "header": "564靴・履物小売業/FOOTWARESTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "shoe-footwear-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 108,
+          "header": "564靴・履物小売業/FOOTWARESTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "shoe-footwear-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 109,
+          "header": "564靴・履物小売業/FOOTWARESTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "general-food-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 118,
+          "header": "571各種食料品小売業/GROCERYSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "general-food-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 119,
+          "header": "571各種食料品小売業/GROCERYSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "general-food-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 120,
+          "header": "571各種食料品小売業/GROCERYSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "general-food-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 121,
+          "header": "571各種食料品小売業/GROCERYSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "liquor-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 122,
+          "header": "572酒小売業/LIQUORSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "liquor-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 123,
+          "header": "572酒小売業/LIQUORSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "liquor-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 124,
+          "header": "572酒小売業/LIQUORSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "liquor-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 125,
+          "header": "572酒小売業/LIQUORSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "meat-egg-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 126,
+          "header": "573食肉小売業/MEATANDPOULTRYSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "meat-egg-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 127,
+          "header": "573食肉小売業/MEATANDPOULTRYSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "meat-egg-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 128,
+          "header": "573食肉小売業/MEATANDPOULTRYSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "meat-egg-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 129,
+          "header": "573食肉小売業/MEATANDPOULTRYSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "greengrocer-fruit-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 134,
+          "header": "575野菜・果実小売業/VEGETABLEANDFRUITSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "greengrocer-fruit-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 135,
+          "header": "575野菜・果実小売業/VEGETABLEANDFRUITSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "greengrocer-fruit-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 136,
+          "header": "575野菜・果実小売業/VEGETABLEANDFRUITSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "greengrocer-fruit-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 137,
+          "header": "575野菜・果実小売業/VEGETABLEANDFRUITSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "confectionery-bakery-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 138,
+          "header": "576菓子・パン小売業/CONFECTIONERIESANDBAKERIES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "confectionery-bakery-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 139,
+          "header": "576菓子・パン小売業/CONFECTIONERIESANDBAKERIES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "confectionery-bakery-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 140,
+          "header": "576菓子・パン小売業/CONFECTIONERIESANDBAKERIES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "confectionery-bakery-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 141,
+          "header": "576菓子・パン小売業/CONFECTIONERIESANDBAKERIES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "rice-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 142,
+          "header": "577米穀類小売業/RICE,BARLEYANDOTHERCEREALSSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "rice-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 143,
+          "header": "577米穀類小売業/RICE,BARLEYANDOTHERCEREALSSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "rice-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 144,
+          "header": "577米穀類小売業/RICE,BARLEYANDOTHERCEREALSSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "rice-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 145,
+          "header": "577米穀類小売業/RICE,BARLEYANDOTHERCEREALSSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "car-dealer-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 154,
+          "header": "581自動車小売業/MOTORVEHICLESTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "car-dealer-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 155,
+          "header": "581自動車小売業/MOTORVEHICLESTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "car-dealer-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 156,
+          "header": "581自動車小売業/MOTORVEHICLESTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 158,
+          "header": "582自転車小売業/BICYCLESTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 159,
+          "header": "582自転車小売業/BICYCLESTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 160,
+          "header": "582自転車小売業/BICYCLESTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 161,
+          "header": "582自転車小売業/BICYCLESTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "furniture-fittings-tatami-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 166,
+          "header": "591家具・建具・畳小売業/FURNITURE,FIXTUREAND“TATAMI”MATSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "furniture-fittings-tatami-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 167,
+          "header": "591家具・建具・畳小売業/FURNITURE,FIXTUREAND“TATAMI”MATSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "furniture-fittings-tatami-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 168,
+          "header": "591家具・建具・畳小売業/FURNITURE,FIXTUREAND“TATAMI”MATSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "furniture-fittings-tatami-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 169,
+          "header": "591家具・建具・畳小売業/FURNITURE,FIXTUREAND“TATAMI”MATSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "drug-cosmetics-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 182,
+          "header": "601医薬品・化粧品小売業/DRUGANDTOILETRYSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "drug-cosmetics-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 183,
+          "header": "601医薬品・化粧品小売業/DRUGANDTOILETRYSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "drug-cosmetics-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 184,
+          "header": "601医薬品・化粧品小売業/DRUGANDTOILETRYSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "drug-cosmetics-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 185,
+          "header": "601医薬品・化粧品小売業/DRUGANDTOILETRYSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "farm-supply-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 186,
+          "header": "602農耕用品小売業/FARMINGANDGARDENINGSUPPLYSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "farm-supply-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 187,
+          "header": "602農耕用品小売業/FARMINGANDGARDENINGSUPPLYSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "farm-supply-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 188,
+          "header": "602農耕用品小売業/FARMINGANDGARDENINGSUPPLYSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "farm-supply-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 189,
+          "header": "602農耕用品小売業/FARMINGANDGARDENINGSUPPLYSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "fuel-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 190,
+          "header": "603燃料小売業/FUELSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "fuel-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 191,
+          "header": "603燃料小売業/FUELSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "fuel-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 192,
+          "header": "603燃料小売業/FUELSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "book-stationery-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 195,
+          "header": "604書籍・文房具小売業/BOOKANDSTATIONERYSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "book-stationery-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 197,
+          "header": "604書籍・文房具小売業/BOOKANDSTATIONERYSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "sports-toy-instrument-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 198,
+          "header": "605スポーツ用品・がん具・娯楽用品・楽器小売業/SPORTINGGOODS,TOY,AMUSEMENTGOODSANDMUSICALINSTRUMENTSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "sports-toy-instrument-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 199,
+          "header": "605スポーツ用品・がん具・娯楽用品・楽器小売業/SPORTINGGOODS,TOY,AMUSEMENTGOODSANDMUSICALINSTRUMENTSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "sports-toy-instrument-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 200,
+          "header": "605スポーツ用品・がん具・娯楽用品・楽器小売業/SPORTINGGOODS,TOY,AMUSEMENTGOODSANDMUSICALINSTRUMENTSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "sports-toy-instrument-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 201,
+          "header": "605スポーツ用品・がん具・娯楽用品・楽器小売業/SPORTINGGOODS,TOY,AMUSEMENTGOODSANDMUSICALINSTRUMENTSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "watch-glasses-store-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 206,
+          "header": "607時計・眼鏡・光学機械小売業/WATCH,SPECTACLESANDOPTICALINSTRUMENTSSTORES/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "watch-glasses-store-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 207,
+          "header": "607時計・眼鏡・光学機械小売業/WATCH,SPECTACLESANDOPTICALINSTRUMENTSSTORES/従業者数/Numberofemployees/人"
+        }
+      ]
+    },
+    {
+      "key": "watch-glasses-store-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 208,
+          "header": "607時計・眼鏡・光学機械小売業/WATCH,SPECTACLESANDOPTICALINSTRUMENTSSTORES/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "watch-glasses-store-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266909",
+          "sheet": "301",
+          "column": 209,
+          "header": "607時計・眼鏡・光学機械小売業/WATCH,SPECTACLESANDOPTICALINSTRUMENTSSTORES/売場面積/Salesfloorspace(m2)/m2"
+        }
+      ]
+    },
+    {
+      "key": "all-night-retail-establishment-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "206",
+          "column": 28,
+          "header": "終日営業/Wholedayoperation/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "retail-stores-open-24-hours-sales",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "206",
+          "column": 30,
+          "header": "終日営業/Wholedayoperation/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "retail-stores-under-8-hours-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "206",
+          "column": 8,
+          "header": "8時間未満/Under8hours/事業所数/Numberofestablishments/m2"
+        }
+      ]
+    },
+    {
+      "key": "retail-stores-6000sqm-or-more-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "205",
+          "column": 40,
+          "header": "6000m2以上/6000m2andover/事業所数/Numberofestablishments/百万円"
+        }
+      ]
+    },
+    {
+      "key": "retail-stores-6000sqm-or-more-sales",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "205",
+          "column": 42,
+          "header": "6000m2以上/6000m2andover/年間商品販売額/Annualsalesofgoods(Millionyen)/百万円"
+        }
+      ]
+    },
+    {
+      "key": "commercial-establishments-two-or-fewer-workers-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "202",
+          "column": 5,
+          "header": "事業所数Numberofestablishments/従業者規模numberofemployees/2人以下/2orless"
+        }
+      ]
+    },
+    {
+      "key": "commercial-establishments-without-branches-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266908",
+          "sheet": "204",
+          "column": 5,
+          "header": "事業所数Numberofestablishments/単独事業所(支店を持たない事業所)/Single-unitestablishment(Establishmentswithoutbranches)"
+        }
+      ]
+    },
+    {
+      "key": "large-scale-retail-sales-per-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269942",
+          "sheet": "第４表",
+          "column": 13,
+          "header": "大規模小売店舗/販売効率/売場面積1m2当たり年間商品販売額/(万円)"
+        }
+      ]
     }
   ],
   "notAdopted": [
@@ -3173,6 +4856,26 @@
     {
       "what": "品目別の販売額と店の数の2002年の値 (antiques-retail-item-sales・butane-gas-retail-item-sales・crude-oil-wholesale-goods-sales・diesel-oil-wholesale-goods-sales・dried-food-retail-item-sales・fittings-retail-item-sales・footwear-excluding-shoes-retail-item-sales・heavy-oil-retail-item-sales・kimono-fabric-retail-item-sales・musical-instrument-retail-goods-seller-count・musical-instruments-retail-item-sales・new-truck-retail-item-sales・tanned-leather-wholesale-goods-seller-count・textile-machinery-wholesale-goods-sales)",
       "reason": "公開中の2014年か2021年の値と、水準が3倍以上違うか県の並びの相関が0.75に届かず、品目の範囲が同じと確かめられない"
+    },
+    {
+      "what": "2014年の速報 (第3表・第10表)",
+      "reason": "同じ2014年の確報の値を既存の指標が持っている"
+    },
+    {
+      "what": "2002年の業態別統計編 (1999年と2002年)",
+      "reason": "業態別の事業所数・従業者数・販売額・売場面積は、既存の指標が1999年と2002年をすでに持っている"
+    },
+    {
+      "what": "2002年の流通経路別統計編",
+      "reason": "卸売の流通段階の区分が2014年の既存の指標と違い、つながらない。段階別の数は卸売業の内部の分類で、読者が県を比べる題材になりにくい"
+    },
+    {
+      "what": "2002年の立地環境特性別の第3表",
+      "reason": "既存の指標は地区別の割合で、この表には割合の列が無い。地区別の実数は小売業全体の大きさとほぼ同じ並びになる"
+    },
+    {
+      "what": "男女別・雇用形態別の従業者数、規模別と営業時間別の残りの階級",
+      "reason": "2つ以上の区分の掛け合わせか、細かい階級である"
     }
   ]
 }

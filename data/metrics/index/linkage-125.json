@@ -5072,10 +5072,33 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "4517a69c47b73187"
+        "configHash": "6250eacb0d25f6fc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8258,8 +8281,33 @@
           "cdCat02": "100",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "7b738f068db993cd"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a9433b16e6b8cbe1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14156,8 +14204,39 @@
           "cdCat02": "200",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "c13beb52b13ac599"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bac60e67333f20d6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14198,6 +14277,30 @@
       "consumers": [
         {
           "pageId": "ranking:occupation-farmers-foresters-fishers-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "odor-assessor-license-holder-count",
+      "pageId": null,
+      "title": "臭気判定士の人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040428967"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bf73cfb629689429"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:odor-assessor-license-holder-count",
           "kind": "ranking"
         }
       ],
@@ -15697,6 +15800,30 @@
         },
         {
           "pageId": "ranking:population-aged-under-15-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-geranium-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのゼラニウム1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-geranium-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -17486,10 +17613,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3d5144d166d3ea3c"
+        "configHash": "f16db8b5f3432948"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18395,10 +18535,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3a375ac5c561dcaa"
+        "configHash": "dd62a1d5adba7f32"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -20057,6 +20210,30 @@
       "themes": []
     },
     {
+      "metricKey": "work-injury-survivor-pension-recipients",
+      "pageId": null,
+      "title": "労災保険の遺族年金を受けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270760"
+        },
+        "fetcherKey": "manual",
+        "configHash": "80bee6b06b090cdb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-survivor-pension-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "yura-wase-satsuma-mandarin-cultivated-area",
       "pageId": "ranking:yura-wase-satsuma-mandarin-cultivated-area",
       "title": "ゆら早生(みかん)の栽培面積",
@@ -20310,10 +20487,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fcc3ee79d6ab469c"
+        "configHash": "a801bd2d2e5e77e6"
       },
       "dependencies": [],
       "normalizationDependencies": [],

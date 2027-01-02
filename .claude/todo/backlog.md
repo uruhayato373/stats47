@@ -247,18 +247,17 @@ updated: 2026-12-15
 - **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。
 - **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。
 
-### [ESTAT-EXPANSION-FINISH-01] e-Stat の展開の残り: 本番反映の後の取り込みと公開、許可待ちの67調査
+### [ESTAT-EXPANSION-FINISH-01] e-Stat の展開の残り: 本番反映の後の取り込みと公開
 タグ: [インフラ・計測] [種類:制作] [実行:対話] [起票:2027-01-01] [領域:データ]
 
-県の値・市区町村の値・画像・測り直しは 2027-01-01 に終わった。2027-01-02 に表計算ファイルだけの187調査を見直し、指標699件 (isActive:false) と公開中の320指標の過去の年を develop に入れた。e-Stat 以外の5題材は公開済みだった。
+県の値・市区町村の値・画像・測り直しは 2027-01-01 に終わった。2027-01-02 に表計算ファイルだけの254調査を見直し、指標1,446件 (isActive:false) と公開中の1,268指標の年を develop に入れた。採否の台帳の未判断は0。
 
-- **担当工程** [M] `data-ingester` 1〜3 はこの順で、本番反映の後に進める。4 は別に進めてよい。
-  1. 本番反映の後、`deploy-workers.yml` の `ingest-changed-metrics` が、年を足した指標と、市区町村の不詳補完の年を差し替えた 21 指標を R2 に上書きしたかを、値で確かめる。それまで R2 の値が古いのは正しい。
-  2. 1 が終わってから `gh workflow run external-metric-ingest.yml --ref main -f ingest=estat-files -f dry_run=false` で、1,019指標の値を上げる。取り込みは main の定義で動くので、反映の前には上げられない。上げるまで、320指標の足した年は画面に出ない。
-  3. 値が入ったら699指標の `isActive` を true にし、台帳 `data/estat/file-metrics/<統計コード>.json` の `readerQuestions` を `data/surveys/editorial/editorial.json` の同じ調査へ写す。派生物を作り直し、公開の一覧・画像を作って、欠けが 0 と確かめる。
-  4. 未判断 `file-surveys-after-2020` の67調査を、ファイルを取得して採否を決める。
-- **停止条件** 4 のファイルのダウンロードは、オーナーの許可を得てから行う。本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。
-- **完了条件** 台帳の未判断が 0。R2 の値が定義の年とそろい、699指標が公開の一覧にあって、県の値と画像の欠けが 0。
+- **担当工程** [M] `data-ingester` 1〜3 をこの順で、本番反映の後に進める。
+  1. 本番反映の後、`deploy-workers.yml` の `ingest-changed-metrics` が、年を足した指標と、市区町村の不詳補完の年を差し替えた 21 指標を R2 に上書きしたかを、値で確かめる。定義の誤りを直した看護師の定員 (別の項目を足していた) の値も上書きされたか見る。それまで R2 の値が古いのは正しい。
+  2. 1 が終わってから `gh workflow run external-metric-ingest.yml --ref main -f ingest=estat-files -f dry_run=false` で、2,714指標の値を上げる。取り込みは main の定義で動くので、反映の前には上げられない。上げるまで、足した年は画面に出ない。
+  3. 値が入ったら、`data/estat/file-metrics/` で `mode` が `new` の1,446指標の `isActive` を true にする。昭和60年基準の年齢調整死亡率の2指標も、値を確かめて true にする。台帳の `readerQuestions` を `data/surveys/editorial/editorial.json` の同じ調査へ写す。派生物を作り直し、公開の一覧・画像を作って、欠けが 0 と確かめる。
+- **停止条件** 本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。Worker の大きさが 61,440 KiB に近づいたら止める (前回の測定は 51,045 KiB。1,446指標を足した後は未測定)。
+- **完了条件** R2 の値が定義の年とそろい、1,446指標が公開の一覧にあって、県の値と画像の欠けが 0。
 
 ### [METRIC-DATA-FOLLOWUP-01] 指標の取り込みの部品・重複・更新できる年・注記に残る不具合 (e-Stat の漏れの照合で見つけた分)
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-30] [領域:データ]
@@ -288,6 +287,7 @@ updated: 2026-12-15
 - **観測 (2026-12-31)** 2026-12-31 e-Stat の7指標 (acupuncturist-rate・judo-therapist-rate・designated-difficult-disease・dog-registration-count・manufacturing-gross-value-added・manufacturing-value-added-ratio・sixth-industry-agriculture-sales) は R2 へ書かずに止めた。新しい年の定義は develop だけにあり、規約 (metric-config-standards.md の取り込みの5段) は値のある指標を develop のコードで取り直すことを禁じている。待っているのは承認ではなく main への反映で、反映後に deploy-workers.yml の ingest-changed-metrics が取り込む。npm run data:check は7件とも合格 (各47県、製造業2件は市区町村1,897も)、反映の差分の対象と設定の記録の違いも7件とも該当。反映後に観測値とページの年を確かめ、年が変わって隠れる解説を作り直す
 - **観測 (2027-01-01)** 2027-01-01 取得元と年がともに同じ公開中の指標が3組ある: retail-store-count と -alt、welfare-expenditure と welfare-expenses-prefecture、convenience-store-sales と -monthly。片方へ転送してまとめる (転送先と、参照している記事・テーマの差し替えが要る)
 - **観測 (2027-01-01)** 2027-01-01 e-Stat が市区町村でも集計している表 (getStatsList collectArea=3、4,151表) を使いながら、市区町村の値を宣言していない県の指標が1,348件ある (工業統計350・就業構造基本調査289・国勢調査211・人口動態110・住宅・土地統計92・経済構造実態調査89・経済センサス100 など)。値のある市区町村が少ない抽出調査や細かい業種が多いとみられるが、件数は表ごとに未確認。市区町村の公開の目安 (値150以上・種類25以上) を県と同じように外すかは、オーナーの判断が要る
+- **観測 (2027-01-02)** 2027-01-02 e-Stat の表計算ファイルの照合で見つけた分 (未修正)。重複: 平成27年基準の年齢調整死亡率が2組ある (`age-adjusted-death-rate-*-h27-per-1000` 非公開、`age-adjusted-mortality-*` 公開中)。原本か取り込みの誤りの疑い: 00450391 の2010年の被扶養者の平均年齢 30.85歳、00450192 の沖縄 2002年度の畜舎 6,483、00450013 の1990年「夫初婚・妻再婚」、大気汚染の1県だけの跳ね (2014年の農林漁業のNOx 石川、浴場業のSOx 京都)、水質汚濁の2024年度のファイルが2021年度と同じ値。年か県のずれ: 素材生産のまつ・広葉樹の徳島、material-production の徳島2004〜2007年と茨城1994年、六条大麦の長野2006年、tea-field-area の大分1973年と滋賀1985年。fishery-wakame-culture-entity-count は2008年の定義が未確認。年の欠け: 農地の権利移動の14指標で2014〜2016年の北海道、commercial-farm-households の宣言年 (1999〜2019) に値の無い年、米の流通2指標は更新終了2006年に対し値が2003年まで。説明: diesel-oil-sales-volume-refiners の注記と公開値の年、土地の取引額は調査の前年の取引だと書いていない
 
 ### [SNS-MOTION-47-01] 予約した「高校卒業後」47本に県別ページの数字を合わせ、「年代の流れ」47本を作り直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-29] [期日:2027-02-26] [領域:チャネル]

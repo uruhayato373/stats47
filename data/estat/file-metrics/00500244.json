@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500244",
+  "survey": "生産者の米穀在庫等調査",
+  "files": {
+    "000012668320": {
+      "sha256": "6f62cc25a60d7490aa11aa8389f0e44070f4395de87aedc6c0f218fd1a838a03",
+      "table": "生産者の米穀在庫等調査_4_１戸当たり年間供給量、消費量、販売量等（都道府県別）_水稲うるち米・もち米計"
+    },
+    "000012668322": {
+      "sha256": "dccf5d620de2244573617a063b7a07db29fc2f6775dc47ed4fbb839df728c559",
+      "table": "生産者の米穀在庫等調査_4_１戸当たり年間供給量、消費量、販売量等（都道府県別）_水稲もち米"
+    },
+    "000014900791": {
+      "sha256": "dba6388377b7e22746587c313c252d457de9d3156dd914827fa22ad8b8229d06",
+      "table": "生産者の米穀在庫等調査_5_１戸当たり年間供給量、消費量、販売量等（都道府県別）_水稲うるち米・もち米計"
+    },
+    "000014900793": {
+      "sha256": "9c481471ef110ed05aac2dd0079852da5f010c5c461e11eb862cd25c8f57ea23",
+      "table": "生産者の米穀在庫等調査_5_１戸当たり年間供給量、消費量、販売量等（都道府県別）_水稲もち米"
+    },
+    "000023581174": {
+      "sha256": "f6a957b1246efee5cb77facf46d8b5e06f91feb25ecdaae0787cf3d1e3e89add",
+      "table": "生産者の米穀在庫等調査_5_販売農家１戸当たり年間供給量、消費量、販売量等（都道府県別）_水稲うるち米・もち米計"
+    },
+    "000023581176": {
+      "sha256": "1be6354d9e9e343eb515c892057944866c9e191bbb3e0fb39f928cd1e33373a6",
+      "table": "生産者の米穀在庫等調査_5_販売農家１戸当たり年間供給量、消費量、販売量等（都道府県別）_水稲もち米"
+    },
+    "000027245186": {
+      "sha256": "810d2030bce9b95f3c96cd930a86b2e21f2542f48a613afa9c464a226cd8a3e1",
+      "table": "生産者の米穀在庫等調査_5_販売農家1戸当たり年間供給量、消費量、販売量等(都道府県別）_水稲うるち米・もち米計"
+    },
+    "000027245188": {
+      "sha256": "e9ac8ca58cd0925a2f4e4390148e5ad538d2f05a8939584ef4912e90cb0b8150",
+      "table": "生産者の米穀在庫等調査_5_販売農家1戸当たり年間供給量、消費量、販売量等(都道府県別）_水稲もち米"
+    },
+    "000031403008": {
+      "sha256": "6a4b29ab3ca96c021c081ea8e4914e4e0941c309f33d68595ce0c038dbfbc8b1",
+      "table": "生産者の米穀在庫等調査_5_販売農家1戸当たり年間供給量、消費量、販売量、在庫量等(都道府県別）_水稲うるち米・もち米計"
+    },
+    "000031403010": {
+      "sha256": "05ac015ffefffaa2d99072b82c6b0c7267d17887fbb62d0c395cfb2c8a477355",
+      "table": "生産者の米穀在庫等調査_5_販売農家1戸当たり年間供給量、消費量、販売量、在庫量等(都道府県別）_水稲もち米"
+    }
+  },
+  "metrics": [
+    {
+      "key": "rice-farm-household-harvest",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 10,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 5,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 9,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 9,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 9,
+          "header": "供給量/脱穀量/(3)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-purchase-volume",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 11,
+          "header": "供給量/購入量/(4)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 6,
+          "header": "供給量/購入量/(4)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 10,
+          "header": "供給量/購入量/(4)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 10,
+          "header": "供給量/購入量/(4)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 10,
+          "header": "供給量/購入量/(4)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-consumption",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 12,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 7,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 11,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 11,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 11,
+          "header": "消費量/小計/(5)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-table-rice-consumption",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 13,
+          "header": "消費量/飯用/(6)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 8,
+          "header": "消費量/飯用/(6)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 12,
+          "header": "消費量/飯用/(6)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 12,
+          "header": "消費量/飯用/(6)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 12,
+          "header": "消費量/飯用/(6)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-seed-rice-use",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 15,
+          "header": "消費量/は種用/(8)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 10,
+          "header": "消費量/は種用/(8)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 14,
+          "header": "消費量/は種用/(8)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 14,
+          "header": "消費量/は種用/(8)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 14,
+          "header": "消費量/は種用/(8)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-sales-volume",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 18,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 13,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 17,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 17,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 17,
+          "header": "販売量/その他/(11)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-giveaway",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 19,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 14,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 18,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 18,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 18,
+          "header": "無償譲渡/その他/(12)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-year-end-stock",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668320",
+          "sheet": "4-(1)",
+          "column": 21,
+          "header": "年度末在庫量/その他/(14)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900791",
+          "sheet": "5-(1)",
+          "column": 16,
+          "header": "年度末在庫量/その他/(14)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581174",
+          "sheet": "5-(1)",
+          "column": 20,
+          "header": "年度末在庫量/その他/(14)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245186",
+          "sheet": "5-(1)",
+          "column": 20,
+          "header": "年度末在庫量/その他/(14)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403008",
+          "sheet": "5-(1)",
+          "column": 20,
+          "header": "年度末在庫量/その他/(14)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-glutinous-rice-harvest",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668322",
+          "sheet": "4-(3)",
+          "column": 10,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900793",
+          "sheet": "5-(3)",
+          "column": 5,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581176",
+          "sheet": "5-(3)",
+          "column": 9,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245188",
+          "sheet": "5-(3)",
+          "column": 9,
+          "header": "供給量/脱穀量/(3)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403010",
+          "sheet": "5-(3)",
+          "column": 9,
+          "header": "供給量/脱穀量/(3)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-glutinous-rice-consumption",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668322",
+          "sheet": "4-(3)",
+          "column": 12,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900793",
+          "sheet": "5-(3)",
+          "column": 7,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581176",
+          "sheet": "5-(3)",
+          "column": 11,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245188",
+          "sheet": "5-(3)",
+          "column": 11,
+          "header": "消費量/小計/(5)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403010",
+          "sheet": "5-(3)",
+          "column": 11,
+          "header": "消費量/小計/(5)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-glutinous-rice-sales-volume",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668322",
+          "sheet": "4-(3)",
+          "column": 18,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900793",
+          "sheet": "5-(3)",
+          "column": 13,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581176",
+          "sheet": "5-(3)",
+          "column": 17,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245188",
+          "sheet": "5-(3)",
+          "column": 17,
+          "header": "販売量/その他/(11)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403010",
+          "sheet": "5-(3)",
+          "column": 17,
+          "header": "販売量/その他/(11)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-household-glutinous-rice-giveaway",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000012668322",
+          "sheet": "4-(3)",
+          "column": 19,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2011,
+          "file": "000014900793",
+          "sheet": "5-(3)",
+          "column": 14,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2012,
+          "file": "000023581176",
+          "sheet": "5-(3)",
+          "column": 18,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2013,
+          "file": "000027245188",
+          "sheet": "5-(3)",
+          "column": 18,
+          "header": "無償譲渡/その他/(12)"
+        },
+        {
+          "year": 2014,
+          "file": "000031403010",
+          "sheet": "5-(3)",
+          "column": 18,
+          "header": "無償譲渡/その他/(12)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "うるち米だけの表",
+      "reason": "うるち米ともち米の合計とほぼ同じ並びになる"
+    },
+    {
+      "what": "月別の月末在庫量",
+      "reason": "月ごとの値"
+    },
+    {
+      "what": "年度始めの在庫量",
+      "reason": "前の年度の年度末の在庫量と同じ"
+    },
+    {
+      "what": "供給量の小計",
+      "reason": "脱穀量とほぼ同じ値"
+    },
+    {
+      "what": "飼料用・加工用・その他・消失等",
+      "reason": "1戸当たり数kgで0の県が多い"
+    },
+    {
+      "what": "もち米の購入量・飯用・は種用・在庫量",
+      "reason": "1戸当たり十数kg以下で、公開中の指標も採っていない"
+    }
+  ]
+}

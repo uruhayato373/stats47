@@ -279,8 +279,27 @@
           "cdCat01": "160",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "84534d299c0e068a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fde667197efea05e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -654,10 +673,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b928499bdd43df4a"
+        "configHash": "dcd14667634a8c62"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3142,6 +3174,30 @@
       "themes": []
     },
     {
+      "metricKey": "commercial-establishments-without-branches-count",
+      "pageId": null,
+      "title": "支店を持たない卸売・小売の事業所の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002266908"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8ecd3ee9c7df3280"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:commercial-establishments-without-branches-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "conger-eel-fishery-output-value",
       "pageId": "ranking:conger-eel-fishery-output-value",
       "title": "あなご類の漁業産出額",
@@ -4972,6 +5028,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-cymbidium-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のシンビジウム1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-cymbidium-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "damaged-owner-occupied-dwelling-rate",
       "pageId": "ranking:damaged-owner-occupied-dwelling-rate",
       "title": "腐朽・破損のある持ち家の割合",
@@ -5260,10 +5340,28 @@
                 "cdTab": "160"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8d805540ea46bb43"
+        "configHash": "8f36744c4bc0bca7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6120,10 +6218,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6d76ecff86d07f38"
+        "configHash": "cf6d605736693336"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6529,8 +6640,29 @@
           "cdCat01": "100",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "236ef1ff90ed344c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8343a15b227d4086"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6566,10 +6698,33 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "1ce473515254a1ba"
+        "configHash": "6600bf1a789023c9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7121,10 +7276,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "94003ed1166b974e"
+        "configHash": "f139ea05ecfab82e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7396,10 +7564,44 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3f06fb6a14723f75"
+        "configHash": "a0a94b7ae32b3515"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7715,8 +7917,25 @@
           "cdCat02": "100",
           "cdTab": "0360"
         },
-        "derived": false,
-        "configHash": "28dd3174583c8e7f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "10d1ca6f696cd64a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10299,10 +10518,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4aaf4ec3fa22b0d6"
+        "configHash": "01b84db97d981fba"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11536,6 +11773,30 @@
       "consumers": [
         {
           "pageId": "ranking:medical-visit-days",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "midwife-graduates-employed-in-prefecture",
+      "pageId": null,
+      "title": "助産師養成所を出て県内で働く助産師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544183"
+        },
+        "fetcherKey": "manual",
+        "configHash": "03c0c4415e8964cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:midwife-graduates-employed-in-prefecture",
           "kind": "ranking"
         }
       ],
@@ -19279,10 +19540,26 @@
                 ]
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004,
+                2005,
+                2006,
+                2007
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「木材需給報告書」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500219"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b518d94e2d143139"
+        "configHash": "43837cff9c593614"
       },
       "dependencies": [],
       "normalizationDependencies": [],

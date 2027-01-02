@@ -1,0 +1,1531 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450389",
+  "survey": "医療給付実態調査",
+  "files": {
+    "000013164432": {
+      "sha256": "274985e32b8e15a7e466aac4a09f4111df325facbeae67cacc4f92a8862061c9",
+      "table": "4_統計表 第７表-１ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 市町村国保・計"
+    },
+    "000013164433": {
+      "sha256": "c977b32c46fc8d1b00221e11699a37051adeabd2dbb02ad69b23ac442c963bbc",
+      "table": "4_統計表 第７表-２ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 後期高齢者医療制度・計"
+    },
+    "000013164439": {
+      "sha256": "1710ede592d8afff00e147ef4a55fd511976f41cb7909ac5f6bc0d3ef6818a29",
+      "table": "4_統計表 第８表-５ 都道府県別入院外医療給付対象者の受診動向"
+    },
+    "000020961498": {
+      "sha256": "86df53635399cce8470b69f6ff8fcc9a403fda1e8aa17ef7cffb352c23d45dfd",
+      "table": "5_統計表 第７表-１ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 市町村国保・計"
+    },
+    "000020961499": {
+      "sha256": "0fe523ed63920539da207cb1abaa125056fa0d5bb3f2d3413a905118b864b736",
+      "table": "5_統計表 第７表-２ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 後期高齢者医療制度・計"
+    },
+    "000020961505": {
+      "sha256": "1477decb525b567265d82d07246c53901c735f2b7dffe3500cafc95a43388d29",
+      "table": "5_統計表 第８表-５ 都道府県別入院外医療給付対象者の受診動向"
+    },
+    "000020961512": {
+      "sha256": "5e2eab3c0fc465c9d6c0763c8972a139eddde577ee351b9221cf3528c0ded854",
+      "table": "7_データベース５ 都道府県別、年齢階級別、疾病分類別、診療種類別、件数、日数、医療費 （市町村国保）"
+    },
+    "000020961513": {
+      "sha256": "c2f23b95371a7536b8b2e775f5082a21f85cf2253941512c6f3a36fa797f0f33",
+      "table": "7_データベース６ 都道府県別、年齢階級別、疾病分類別、診療種類別、件数、日数、医療費 （後期高齢者医療制度）"
+    },
+    "000020962115": {
+      "sha256": "aa11d7bf1921ff305c0b32f0b95ef42a0e5df7b69e17cdc60b4b9742eb8099a0",
+      "table": "40_第７表-１ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 市町村国保・計"
+    },
+    "000020962116": {
+      "sha256": "e0b52690b30f2c79b0e70ea497117bca1bbfeb974f0145bd52c2e7aef93c6fd2",
+      "table": "41_第７表-２ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 後期高齢者医療制度・計"
+    },
+    "000024427904": {
+      "sha256": "8924409db52e174b2bf37d5ea52bbce9876054bb4a257b30649fa785b37ea4ab",
+      "table": "5_統計表 第７表-１ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 市町村国保・計"
+    },
+    "000024427905": {
+      "sha256": "158f7fc6d318612fe3fa3d0a7a9f712d2dba1758ebdf61a011a78f2bdaf030cf",
+      "table": "5_統計表 第７表-２ 都道府県別、年齢階級別、診療種類別、件数、日数（回数）、点数（金額） 後期高齢者医療制度・計"
+    },
+    "000024427911": {
+      "sha256": "72e424692783dbadac3f50a3dc3ecfb286179ea3bcc7a3537496eba6e41559dc",
+      "table": "5_統計表 第８表-５ 都道府県別入院外医療給付対象者の受診動向"
+    },
+    "000024427918": {
+      "sha256": "af4a6bd3c3796bda6c4dee0065617b8c27657228ebe2c2d0518834e88d715f38",
+      "table": "7_データベース５ 都道府県別、年齢階級別、疾病分類別、診療種類別、件数、日数、医療費 （市町村国保）"
+    },
+    "000024427919": {
+      "sha256": "1804889798a908b33587bc2568f615001f3d9f2140e7d80145a8a291bedb4ede",
+      "table": "7_データベース６ 都道府県別、年齢階級別、疾病分類別、診療種類別、件数、日数、医療費 （後期高齢者医療制度）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "national-health-insurance-inpatient-medical-cost",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2009,
+          "file": "000020962115",
+          "sheet": "入院＋食事・生活療養",
+          "column": 3,
+          "header": "平成21年度/総数/金額"
+        },
+        {
+          "year": 2010,
+          "file": "000013164432",
+          "sheet": "第７表－１入院＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2011,
+          "file": "000020961498",
+          "sheet": "第７表－１入院＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2012,
+          "file": "000024427904",
+          "sheet": "第７表－１入院＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-dental-medical-cost",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2009,
+          "file": "000020962115",
+          "sheet": "歯科＋食事・生活療養",
+          "column": 3,
+          "header": "平成21年度/総数/金額"
+        },
+        {
+          "year": 2010,
+          "file": "000013164432",
+          "sheet": "第７表－１歯科＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2011,
+          "file": "000020961498",
+          "sheet": "第７表－１歯科＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2012,
+          "file": "000024427904",
+          "sheet": "第７表－１歯科＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-total-medical-cost",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000013164432",
+          "sheet": "第７表－１総計",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/平成22年度/総数/金額"
+        },
+        {
+          "year": 2011,
+          "file": "000020961498",
+          "sheet": "第７表－１総計",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/平成23年度/総数/金額"
+        },
+        {
+          "year": 2012,
+          "file": "000024427904",
+          "sheet": "第７表－１総計",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/平成24年度/総数/金額"
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-medical-cost",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2009,
+          "file": "000020962116",
+          "sheet": "入院＋食事・生活療養",
+          "column": 3,
+          "header": "平成21年度/総数/金額"
+        },
+        {
+          "year": 2010,
+          "file": "000013164433",
+          "sheet": "第７表－２入院＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2011,
+          "file": "000020961499",
+          "sheet": "第７表－２入院＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2012,
+          "file": "000024427905",
+          "sheet": "第７表－２入院＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-dental-medical-cost",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2009,
+          "file": "000020962116",
+          "sheet": "歯科＋食事・生活療養",
+          "column": 3,
+          "header": "平成21年度/総数/金額"
+        },
+        {
+          "year": 2010,
+          "file": "000013164433",
+          "sheet": "第７表－２歯科＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2011,
+          "file": "000020961499",
+          "sheet": "第７表－２歯科＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        },
+        {
+          "year": 2012,
+          "file": "000024427905",
+          "sheet": "第７表－２歯科＋食事・生活療養",
+          "column": 3,
+          "header": "都道府県別、診療種類別、年齢階級別、件数、日数(回数)、点数(金額)/総数/金額"
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-inpatient-neoplasm-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院＋食事、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院＋食事、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-inpatient-metabolic-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院＋食事、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院＋食事、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-inpatient-mental-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院＋食事、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院＋食事、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-inpatient-circulatory-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院＋食事、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院＋食事、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-inpatient-musculoskeletal-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院＋食事、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院＋食事、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-inpatient-genitourinary-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院＋食事、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院＋食事、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-outpatient-neoplasm-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院外、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院外、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-outpatient-metabolic-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院外、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院外、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-outpatient-mental-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院外、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院外、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-outpatient-circulatory-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院外、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院外、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-outpatient-musculoskeletal-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院外、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院外、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-outpatient-genitourinary-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961512",
+          "sheet": "入院外、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961512",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427918",
+          "sheet": "市町村国保、入院外、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427918",
+              "sheet": "市町村国保、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-neoplasm-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院＋食事、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-metabolic-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院＋食事、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-mental-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院＋食事、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-circulatory-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院＋食事、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-musculoskeletal-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院＋食事、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-inpatient-genitourinary-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院＋食事、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院＋食事、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院＋食事、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-outpatient-neoplasm-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院外、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院外、医療費",
+          "block": 2,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-outpatient-metabolic-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院外、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院外、医療費",
+          "block": 4,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-outpatient-mental-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院外、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院外、医療費",
+          "block": 5,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-outpatient-circulatory-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院外、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院外、医療費",
+          "block": 9,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-outpatient-musculoskeletal-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院外、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院外、医療費",
+          "block": 13,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-outpatient-genitourinary-cost-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2011,
+          "file": "000020961513",
+          "sheet": "入院外、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000020961513",
+              "sheet": "入院外、医療費",
+              "column": 2,
+              "header": "平成23年度/総数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427919",
+          "sheet": "後期高齢者医療制度、入院外、医療費",
+          "block": 14,
+          "column": 2,
+          "header": "総数",
+          "combine": [
+            {
+              "op": "divide",
+              "file": "000024427919",
+              "sheet": "後期高齢者医療制度、入院外、医療費",
+              "column": 2,
+              "header": "平成24年度/総数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-three-or-more-providers-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000013164439",
+          "sheet": "第８表－５－１",
+          "block": 8,
+          "column": 6,
+          "header": "総計/受診した医療機関の数",
+          "combine": [
+            {
+              "op": "add",
+              "file": "000013164439",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 7,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "add",
+              "file": "000013164439",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 8,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "divide",
+              "file": "000013164439",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 3,
+              "header": "総計/受診した医療機関の数"
+            }
+          ]
+        },
+        {
+          "year": 2011,
+          "file": "000020961505",
+          "sheet": "第８表－５－１",
+          "block": 8,
+          "column": 6,
+          "header": "総計/受診した医療機関の数",
+          "combine": [
+            {
+              "op": "add",
+              "file": "000020961505",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 7,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "add",
+              "file": "000020961505",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 8,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "divide",
+              "file": "000020961505",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 3,
+              "header": "総計/受診した医療機関の数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427911",
+          "sheet": "第８表－５－１",
+          "block": 8,
+          "column": 6,
+          "header": "総計/受診した医療機関の数",
+          "combine": [
+            {
+              "op": "add",
+              "file": "000024427911",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 7,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "add",
+              "file": "000024427911",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 8,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "divide",
+              "file": "000024427911",
+              "sheet": "第８表－５－１",
+              "block": 8,
+              "column": 3,
+              "header": "総計/受診した医療機関の数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late-stage-elderly-three-or-more-providers-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000013164439",
+          "sheet": "第８表－５－２",
+          "block": 8,
+          "column": 6,
+          "header": "総計/受診した医療機関の数",
+          "combine": [
+            {
+              "op": "add",
+              "file": "000013164439",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 7,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "add",
+              "file": "000013164439",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 8,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "divide",
+              "file": "000013164439",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 3,
+              "header": "総計/受診した医療機関の数"
+            }
+          ]
+        },
+        {
+          "year": 2011,
+          "file": "000020961505",
+          "sheet": "第８表－５－２",
+          "block": 8,
+          "column": 6,
+          "header": "総計/受診した医療機関の数",
+          "combine": [
+            {
+              "op": "add",
+              "file": "000020961505",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 7,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "add",
+              "file": "000020961505",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 8,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "divide",
+              "file": "000020961505",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 3,
+              "header": "総計/受診した医療機関の数"
+            }
+          ]
+        },
+        {
+          "year": 2012,
+          "file": "000024427911",
+          "sheet": "第８表－５－２",
+          "block": 8,
+          "column": 6,
+          "header": "総計/受診した医療機関の数",
+          "combine": [
+            {
+              "op": "add",
+              "file": "000024427911",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 7,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "add",
+              "file": "000024427911",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 8,
+              "header": "総計/受診した医療機関の数"
+            },
+            {
+              "op": "divide",
+              "file": "000024427911",
+              "sheet": "第８表－５－２",
+              "block": 8,
+              "column": 3,
+              "header": "総計/受診した医療機関の数"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "第7表の年齢階級別の件数・日数・点数",
+      "reason": "年齢と診療の種類の掛け合わせで、総数の医療費と順位が重なる"
+    },
+    {
+      "what": "第7表の件数・日数、調剤・通院・食事療養の点数",
+      "reason": "社会・人口統計体系の受診率と1人当たり医療費、医療費の総額の指標と内容が重なる"
+    },
+    {
+      "what": "第7表の後期高齢者医療の総計",
+      "reason": "社会・人口統計体系に後期高齢者医療費の総数と1人当たりの指標がある"
+    },
+    {
+      "what": "第7表の総計の2009年度",
+      "reason": "2009年度の表には総計の金額の列が無い。診療の種類別の表は円と点数が混じり、そのまま足すと誤った値になる"
+    },
+    {
+      "what": "データベース5・6の採った6つ以外の病気（2011・2012年度）",
+      "reason": "既存の指標が無い病気の分け方で、2年だけの古い値になる。循環器・新生物・精神・内分泌・筋骨格・腎尿路は既存の割合に年を足した"
+    },
+    {
+      "what": "第8表-5 の受診日数別の割合",
+      "reason": "受診日数と医療機関の数の掛け合わせになる"
+    },
+    {
+      "what": "参考2 市町村国保と後期高齢者医療の加入者数",
+      "reason": "社会・人口統計体系に国民健康保険と後期高齢者医療の被保険者数の指標がある"
+    }
+  ]
+}

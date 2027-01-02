@@ -1,0 +1,960 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00400101",
+  "survey": "公立学校施設の実態調査",
+  "readerQuestions": [
+    {
+      "question": "公立高校の木造校舎が広い都道府県は？",
+      "rankingKey": "public-high-school-wooden-building-floor-area"
+    },
+    {
+      "question": "公立中学校の運動場が広い都道府県は？",
+      "rankingKey": "public-junior-high-school-playground-area"
+    },
+    {
+      "question": "公立小学校の危険校舎の面積が広い都道府県は？",
+      "rankingKey": "public-elementary-school-dangerous-building-floor-area"
+    }
+  ],
+  "files": {
+    "000032179216": {
+      "sha256": "080247246bb5b5a2af8902b891b1c21b304eae5f31af4cd494739d1a16e67cac",
+      "table": "12_都道府県別建物の実態_小学校"
+    },
+    "000032179217": {
+      "sha256": "944f182ad6aaa35203c02c9250dcbbf6cad6568e109ad09369fe605c36bc550f",
+      "table": "12_都道府県別建物の実態_中学校"
+    },
+    "000032179218": {
+      "sha256": "0af54ca5b6d498d4708570971fdcec14ef69deebff802177be70ad2f050a3402",
+      "table": "12_都道府県別建物の実態_高等学校"
+    },
+    "000032179223": {
+      "sha256": "7195ab556d3be6589590c7a36a4d8dd82eeb7334596af08d83cc9e00dc0b5c13",
+      "table": "13_小中地域・学校連携施設の保有状況（都道府県別）"
+    },
+    "000032179225": {
+      "sha256": "c6efbe128836daa4ecf91f1d60d136c68b1967dc396583da68f6a2055fc7a22b",
+      "table": "15_部室の保有状況（都道府県別）"
+    },
+    "000032179226": {
+      "sha256": "84b776b707399b85304c1edcd64bbbcefb6bda9e55bac5c15b1fcc833869aec7",
+      "table": "16_多目的スペースの保有状況（都道府県別）"
+    },
+    "000040028152": {
+      "sha256": "24167b978ea402c7bd2204709426005c8db9035be3b7161f796674701874ce61",
+      "table": "12_都道府県別建物の実態_小学校"
+    },
+    "000040028153": {
+      "sha256": "584efec810383c578bff64251846985b032565ee546af8feb9a9f84b9f2709ba",
+      "table": "12_都道府県別建物の実態_中学校"
+    },
+    "000040028154": {
+      "sha256": "6c2c8aa3d8f2a7afbd9a0af9172ed1150ef45993cb6c2933516c9a7237c28db9",
+      "table": "12_都道府県別建物の実態_高等学校"
+    },
+    "000040028159": {
+      "sha256": "543e7396f37e688b3b57687f1b7f7036fbb27d0036b6cce315e3fb830038bad6",
+      "table": "13_小中地域・学校連携施設の保有状況（都道府県別）"
+    },
+    "000040028161": {
+      "sha256": "8c6bceb6100353cfc1c9bb45f4edcfd5f32474f4885ba474a119fdf960c9d1f9",
+      "table": "15_部室の保有状況（都道府県別）"
+    },
+    "000040028162": {
+      "sha256": "11a2584f0e5d81e245b4a5a4569148953f71a2868c75dfabbb3e316daa6477e1",
+      "table": "16_多目的スペースの保有状況（都道府県別）"
+    },
+    "000040156612": {
+      "sha256": "558b732c824a9b679e188b95847ef44672af059bfb1850a48eb14010b90dc152",
+      "table": "12_都道府県別建物の実態_小学校"
+    },
+    "000040156613": {
+      "sha256": "3869501a5c52b5bda7aefea11147969a3250da1eaafbb8e72b7054f6c83075bf",
+      "table": "12_都道府県別建物の実態_中学校"
+    },
+    "000040156614": {
+      "sha256": "0ffc008c8f0c6ba1dd39eb99ffb20f773b3fff643c63f1a3feabbf69c9bfd6e8",
+      "table": "12_都道府県別建物の実態_高等学校"
+    },
+    "000040156619": {
+      "sha256": "477b85d055cb4ee6ca7f2f4772b5bc2bbb27abaf6074dffa13b6ac3ffa5c298d",
+      "table": "13_小中地域・学校連携施設の保有状況（都道府県別）"
+    },
+    "000040156621": {
+      "sha256": "2a0d1dd196c2a0ee47ee5a1007dab709057da195c08ac4e54b80f13012b13208",
+      "table": "15_部室の保有状況（都道府県別）"
+    },
+    "000040156622": {
+      "sha256": "7424d8cb04ac1b5b8bdad70b226940593dbc2f6275d3e68d0d53c2b217667159",
+      "table": "16_多目的スペースの保有状況（都道府県別）"
+    },
+    "000040262998": {
+      "sha256": "a2bd5e4397c6c14a851570c758c76f9f8a0fda734357b7096ed6b814d068b473",
+      "table": "12_都道府県別建物の実態_小学校"
+    },
+    "000040262999": {
+      "sha256": "9f6ddf50170d669474878288335428eeeeb206de7b35a13d24c532fce99013ee",
+      "table": "12_都道府県別建物の実態_中学校"
+    },
+    "000040263000": {
+      "sha256": "9c434328d3168effbd424ab4d329fcf112d662bb728f89d10cf6018fe2467897",
+      "table": "12_都道府県別建物の実態_高等学校"
+    },
+    "000040263005": {
+      "sha256": "e1c5224d428749c01aa38458910677d5b873ee99f155b2d09eb587739d00f5cd",
+      "table": "13_小中地域・学校連携施設の保有状況（都道府県別）"
+    },
+    "000040263007": {
+      "sha256": "6d004270b885298fa41a13aa7565e7e2333dd97e370163cd0a280fe810380d5f",
+      "table": "15_部室の保有状況（都道府県別）"
+    },
+    "000040263008": {
+      "sha256": "ae5f1a578e9169d606a5ac4e1f814b2734cfd5284231bc4ec39ed2778e14eeba",
+      "table": "16_多目的スペースの保有状況（都道府県別）"
+    },
+    "000040426139": {
+      "sha256": "546091d50e33c54f4efcf612cc63a69c598ec2243ebae770bb2cd642c60ea200",
+      "table": "12_都道府県別建物の実態_小学校"
+    },
+    "000040426140": {
+      "sha256": "cfac9804a9e7ba33c60dff77042b8e931c3677e9163072fafffa4773409d2d7c",
+      "table": "12_都道府県別建物の実態_中学校"
+    },
+    "000040426141": {
+      "sha256": "4ab524a6477b1b520a26ab54c393aa48c95b37ee892422e0f41eafcd2bd42edf",
+      "table": "12_都道府県別建物の実態_高等学校"
+    },
+    "000040426146": {
+      "sha256": "df9f7c6566fba45776c30aac386262e586c145653d3976c087d75ca687d89434",
+      "table": "13_小中地域・学校連携施設の保有状況（都道府県別）"
+    },
+    "000040426148": {
+      "sha256": "59d0b83bbefaf2e87b972f2960142661942651f579b794862d939604ce9acb0f",
+      "table": "15_部室の保有状況（都道府県別）"
+    },
+    "000040426149": {
+      "sha256": "cfb699830d4264cc5e5472ee82ca8c002ae1562371fb4ae97d5b8ddbf774401e",
+      "table": "16_多目的スペースの保有状況（都道府県別）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "public-elementary-school-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179216",
+          "sheet": "P15",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028152",
+          "sheet": "P15",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156612",
+          "sheet": "P15",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262998",
+          "sheet": "P15",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426139",
+          "sheet": "P15",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-elementary-school-wooden-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179216",
+          "sheet": "P15",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028152",
+          "sheet": "P15",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156612",
+          "sheet": "P15",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262998",
+          "sheet": "P15",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426139",
+          "sheet": "P15",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-elementary-school-gymnasium-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179216",
+          "sheet": "P15",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028152",
+          "sheet": "P15",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156612",
+          "sheet": "P15",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262998",
+          "sheet": "P15",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426139",
+          "sheet": "P15",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-elementary-school-dangerous-building-floor-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179216",
+          "sheet": "P15",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028152",
+          "sheet": "P15",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156612",
+          "sheet": "P15",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262998",
+          "sheet": "P15",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426139",
+          "sheet": "P15",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-elementary-school-playground-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "scale": 0.0001,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179216",
+          "sheet": "P15",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028152",
+          "sheet": "P15",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156612",
+          "sheet": "P15",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262998",
+          "sheet": "P15",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426139",
+          "sheet": "P15",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179217",
+          "sheet": "P16",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028153",
+          "sheet": "P16",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156613",
+          "sheet": "P16",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262999",
+          "sheet": "P16",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426140",
+          "sheet": "P16",
+          "column": 9,
+          "header": "都道府県別建物の実態/保有面積/校舎/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-wooden-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179217",
+          "sheet": "P16",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028153",
+          "sheet": "P16",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156613",
+          "sheet": "P16",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262999",
+          "sheet": "P16",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426140",
+          "sheet": "P16",
+          "column": 8,
+          "header": "都道府県別建物の実態/保有面積/校舎/W/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-gymnasium-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179217",
+          "sheet": "P16",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028153",
+          "sheet": "P16",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156613",
+          "sheet": "P16",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262999",
+          "sheet": "P16",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426140",
+          "sheet": "P16",
+          "column": 13,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-dangerous-building-floor-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179217",
+          "sheet": "P16",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028153",
+          "sheet": "P16",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156613",
+          "sheet": "P16",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262999",
+          "sheet": "P16",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426140",
+          "sheet": "P16",
+          "column": 21,
+          "header": "都道府県別建物の実態/危険面積/校舎/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-playground-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "scale": 0.0001,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179217",
+          "sheet": "P16",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028153",
+          "sheet": "P16",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156613",
+          "sheet": "P16",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040262999",
+          "sheet": "P16",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426140",
+          "sheet": "P16",
+          "column": 28,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-high-school-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179218",
+          "sheet": "P17",
+          "column": 19,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028154",
+          "sheet": "P17",
+          "column": 19,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156614",
+          "sheet": "P17",
+          "column": 18,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040263000",
+          "sheet": "P17",
+          "column": 18,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426141",
+          "sheet": "P17",
+          "column": 18,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-high-school-wooden-building-floor-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179218",
+          "sheet": "P17",
+          "column": 18,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/W/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028154",
+          "sheet": "P17",
+          "column": 18,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/W/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156614",
+          "sheet": "P17",
+          "column": 17,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/W/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040263000",
+          "sheet": "P17",
+          "column": 17,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/W/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426141",
+          "sheet": "P17",
+          "column": 17,
+          "header": "都道府県別建物の実態/保有面積/校舎/校舎計/W/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-high-school-gymnasium-floor-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179218",
+          "sheet": "P17",
+          "column": 23,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028154",
+          "sheet": "P17",
+          "column": 23,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156614",
+          "sheet": "P17",
+          "column": 22,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040263000",
+          "sheet": "P17",
+          "column": 22,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426141",
+          "sheet": "P17",
+          "column": 22,
+          "header": "都道府県別建物の実態/保有面積/屋内運動場/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-high-school-playground-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3,
+      "scale": 0.0001,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179218",
+          "sheet": "P17",
+          "column": 40,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/校舎計/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028154",
+          "sheet": "P17",
+          "column": 40,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/校舎計/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156614",
+          "sheet": "P17",
+          "column": 39,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/校舎計/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040263000",
+          "sheet": "P17",
+          "column": 39,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/校舎計/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426141",
+          "sheet": "P17",
+          "column": 39,
+          "header": "都道府県別建物の実態/保有校地面積/運動場/校舎計/計/m2"
+        }
+      ]
+    },
+    {
+      "key": "public-elementary-school-with-multipurpose-space-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179226",
+          "sheet": "P27",
+          "column": 3,
+          "header": "小学校/保有学校数/校"
+        },
+        {
+          "year": 2022,
+          "file": "000040028162",
+          "sheet": "P27",
+          "column": 3,
+          "header": "小学校/保有学校数/校"
+        },
+        {
+          "year": 2023,
+          "file": "000040156622",
+          "sheet": "P27",
+          "column": 3,
+          "header": "小学校/保有学校数/校"
+        },
+        {
+          "year": 2024,
+          "file": "000040263008",
+          "sheet": "P27",
+          "column": 3,
+          "header": "小学校/保有学校数/校"
+        },
+        {
+          "year": 2025,
+          "file": "000040426149",
+          "sheet": "P27",
+          "column": 3,
+          "header": "小学校/保有学校数/校"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-with-multipurpose-space-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179226",
+          "sheet": "P27",
+          "column": 6,
+          "header": "都道府県別建物の実態/中学校/保有学校数/校"
+        },
+        {
+          "year": 2022,
+          "file": "000040028162",
+          "sheet": "P27",
+          "column": 6,
+          "header": "都道府県別建物の実態/中学校/保有学校数/校"
+        },
+        {
+          "year": 2023,
+          "file": "000040156622",
+          "sheet": "P27",
+          "column": 6,
+          "header": "都道府県別建物の実態/中学校/保有学校数/校"
+        },
+        {
+          "year": 2024,
+          "file": "000040263008",
+          "sheet": "P27",
+          "column": 6,
+          "header": "都道府県別建物の実態/中学校/保有学校数/校"
+        },
+        {
+          "year": 2025,
+          "file": "000040426149",
+          "sheet": "P27",
+          "column": 6,
+          "header": "都道府県別建物の実態/中学校/保有学校数/校"
+        }
+      ]
+    },
+    {
+      "key": "public-school-community-collaboration-facility-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179223",
+          "sheet": "P22",
+          "column": 13,
+          "header": "都道府県別建物の実態/小中計/保有学校数/計/校"
+        },
+        {
+          "year": 2022,
+          "file": "000040028159",
+          "sheet": "P22",
+          "column": 13,
+          "header": "都道府県別建物の実態/小中計/保有学校数/計/校"
+        },
+        {
+          "year": 2023,
+          "file": "000040156619",
+          "sheet": "P22",
+          "column": 12,
+          "header": "都道府県別建物の実態/小中計/保有学校数/計/校"
+        },
+        {
+          "year": 2024,
+          "file": "000040263005",
+          "sheet": "P22",
+          "column": 12,
+          "header": "都道府県別建物の実態/小中計/保有学校数/計/校"
+        },
+        {
+          "year": 2025,
+          "file": "000040426146",
+          "sheet": "P22",
+          "column": 12,
+          "header": "都道府県別建物の実態/小中計/保有学校数/計/校"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-with-club-room-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032179225",
+          "sheet": "P24",
+          "column": 8,
+          "header": "中学校/保有学校数/計/m2"
+        },
+        {
+          "year": 2022,
+          "file": "000040028161",
+          "sheet": "P24",
+          "column": 8,
+          "header": "中学校/保有学校数/計/m2"
+        },
+        {
+          "year": 2023,
+          "file": "000040156621",
+          "sheet": "P24",
+          "column": 7,
+          "header": "中学校/保有学校数/計/m2"
+        },
+        {
+          "year": 2024,
+          "file": "000040263007",
+          "sheet": "P24",
+          "column": 7,
+          "header": "中学校/保有学校数/計/m2"
+        },
+        {
+          "year": 2025,
+          "file": "000040426148",
+          "sheet": "P24",
+          "column": 7,
+          "header": "中学校/保有学校数/計/m2"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "必要面積・整備資格面積・要改築面積",
+      "reason": "国の補助の計算に使う基準の面積で、読者に意味が伝わらない"
+    },
+    {
+      "what": "校舎・体育館の鉄筋と鉄骨の別、寄宿舎、校地のうち建物敷地・実験実習地・借用校地",
+      "reason": "合計の内訳で、総数と順位がほぼ同じか値のある県が限られる"
+    },
+    {
+      "what": "幼稚園の建物の実態",
+      "reason": "公立幼稚園の数が少なく、園の数の指標で地域の違いが分かる"
+    },
+    {
+      "what": "特別支援学校（旧盲・旧ろう・旧養護学校）の建物の実態、部室の保有状況",
+      "reason": "学校が県に1〜数校の区分で、面積が学校の数だけで決まる"
+    },
+    {
+      "what": "高校の危険面積",
+      "reason": "多くの県が0で、値のある県も1〜2校の分だけになる"
+    },
+    {
+      "what": "児童生徒地域交流施設等、高校・小学校の部室、保有面積",
+      "reason": "保有する学校が少ないか、保有する学校数と同じ内容になる"
+    }
+  ]
+}

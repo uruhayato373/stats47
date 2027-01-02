@@ -890,6 +890,30 @@
       ]
     },
     {
+      "metricKey": "age-adjusted-hypertensive-disease-death-rate-male",
+      "pageId": null,
+      "title": "高血圧性疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249581"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e9fbfae6861ade71"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-hypertensive-disease-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "alstroemeria-cut-flower-grower-count",
       "pageId": "ranking:alstroemeria-cut-flower-grower-count",
       "title": "アルストロメリア(切り花)を栽培する農家の数",
@@ -921,6 +945,30 @@
       "consumers": [
         {
           "pageId": "ranking:alstroemeria-cut-flower-grower-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "amakusa-citrus-harvest-volume",
+      "pageId": null,
+      "title": "天草(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:amakusa-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -1823,14 +1871,57 @@
           "cdCat01": "110",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "05e99a14bf1c489f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "74259192db855c7d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:boiler-soot-dust-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "buntan-harvest-volume",
+      "pageId": null,
+      "title": "文旦の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:buntan-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -2434,8 +2525,27 @@
           "cdCat01": "270",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "f48dcb0783c2dd00"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2f396d8b7d8a638c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8234,6 +8344,54 @@
       "themes": []
     },
     {
+      "metricKey": "kiyomi-citrus-harvest-volume",
+      "pageId": null,
+      "title": "清見(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kiyomi-citrus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kogyoku-apple-cultivated-area",
+      "pageId": null,
+      "title": "紅玉(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kogyoku-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "larch-planted-forest-area",
       "pageId": "ranking:larch-planted-forest-area",
       "title": "カラマツの人工林の面積",
@@ -9942,6 +10100,30 @@
       "consumers": [
         {
           "pageId": "ranking:medicine-wholesale-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "monozukuri-meister-seal-engraving-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-seal-engraving-count",
           "kind": "ranking"
         }
       ],
@@ -13009,6 +13191,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-gentian-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのりんどうの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-gentian-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "power-sprayer-count-on-farms",
       "pageId": "ranking:power-sprayer-count-on-farms",
       "title": "農薬などをまく動力防除機の台数",
@@ -15738,10 +15944,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "916a8f71e10ba528"
+        "configHash": "d8f7b8dd5bd8b91c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17015,8 +17234,28 @@
           "cdCat02": "R",
           "cdTab": "3058"
         },
-        "derived": false,
-        "configHash": "721cbd89fcc1fb40"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b118863e84c38541"
       },
       "dependencies": [],
       "normalizationDependencies": [],

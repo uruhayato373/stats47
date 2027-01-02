@@ -36,6 +36,54 @@
       "themes": []
     },
     {
+      "metricKey": "annual-misc-industrial-freight-shipment-weight",
+      "pageId": null,
+      "title": "事業所から出荷された日用品など（雑工業品）の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041164"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6f09f854bebfcfff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-misc-industrial-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "banpeiyu-harvest-volume",
+      "pageId": null,
+      "title": "晩白柚の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:banpeiyu-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bath-soap-consumption-expenditure",
       "pageId": "ranking:bath-soap-consumption-expenditure",
       "title": "浴用・洗顔石けん消費支出額",
@@ -1153,8 +1201,26 @@
           "cdCat01": "001200",
           "cdTab": "10350"
         },
-        "derived": false,
-        "configHash": "02bcafb999c6f964"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1975,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a0c0cafc7483f64f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1192,8 +1258,25 @@
           "statsDataId": "0000010103",
           "cdCat01": "C310201"
         },
-        "derived": false,
-        "configHash": "f81ae6f2e81b167d"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2006,
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500236"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8b9b8fe290881b15"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4501,7 +4584,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4513,7 +4607,7 @@
           ]
         },
         "derived": true,
-        "configHash": "bdfb2ab69999e6fd"
+        "configHash": "37bed7e583b136c8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9624,10 +9718,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5349a5616f0ac17e"
+        "configHash": "7897de812004fb82"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10588,10 +10695,39 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "1fa0015d717ef46e"
+        "configHash": "6986056716a84adc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11935,6 +12071,30 @@
       "themes": []
     },
     {
+      "metricKey": "prefectural-government-depreciation-expense",
+      "pageId": null,
+      "title": "県庁の建物やインフラの減価償却費",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040412481"
+        },
+        "fetcherKey": "manual",
+        "configHash": "76fbe13a439891b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-government-depreciation-expense",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primary-activity-avg-time-female-nonworking",
       "pageId": null,
       "title": "1次活動の平均時間",
@@ -13128,8 +13288,24 @@
           "statsDataId": "0003014396",
           "cdCat01": "040"
         },
-        "derived": false,
-        "configHash": "c24fb23fe0ece5e0"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "de51b4bec06679b1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15810,6 +15986,30 @@
       "themes": []
     },
     {
+      "metricKey": "timber-dealer-sawnwood-sales-volume",
+      "pageId": null,
+      "title": "木材販売業者が売った製材品の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006423827"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3993b824e321f33f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:timber-dealer-sawnwood-sales-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tinnitus-symptom-person-count",
       "pageId": "ranking:tinnitus-symptom-person-count",
       "title": "耳鳴りの自覚症状がある人の数",
@@ -17248,8 +17448,27 @@
           "cdCat01": "240",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "5e3674a5b710ced2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "96141f758fd295a2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18249,8 +18468,27 @@
           "cdCat01": "250",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "494c5c16451d63b5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ba234050ce09c6bb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18464,10 +18702,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "616007360d9631e1"
+        "configHash": "6976a618cf1cbb6b"
       },
       "dependencies": [],
       "normalizationDependencies": [

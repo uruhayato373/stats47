@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450386",
+  "survey": "DPC導入の影響評価に係る調査",
+  "readerQuestions": [
+    {
+      "question": "脳や神経の病気で入院し退院した患者の数が多い都道府県は？",
+      "rankingKey": "dpc-discharged-patients-nervous-system"
+    },
+    {
+      "question": "胃腸・肝臓・すい臓などの病気で入院し退院した患者の数が多い都道府県は？",
+      "rankingKey": "dpc-discharged-patients-digestive"
+    },
+    {
+      "question": "腎臓・尿路・男性の生殖器の病気で入院し退院した患者の数が多い都道府県は？",
+      "rankingKey": "dpc-discharged-patients-kidney-urinary"
+    }
+  ],
+  "files": {
+    "000031355387": {
+      "sha256": "e253d6f8b39677297ba3cf092084d77e08ce46d57c32e79adf5527ae72d55f9f",
+      "table": "資料１_（１８）医療圏別MDC患者数"
+    },
+    "000031565248": {
+      "sha256": "028eea354e1ae9b0a2fd2660e66be1730d7cdf195c5b785bc8819f17556451f4",
+      "table": "資料１_（１８）医療圏別MDC患者数"
+    },
+    "000031682825": {
+      "sha256": "bbb7fb8a005aa27708240633baa81d144235ab4893f3b2fff015c79d128259d7",
+      "table": "資料１_（１８）医療圏別MDC患者数"
+    },
+    "000032089324": {
+      "sha256": "9fb835f46ce1c74b78e7c44acebb4ebcf67c82ba282a10769e689a7bf27cad8a",
+      "table": "資料１_（１８）医療圏別MDC患者数"
+    },
+    "000032089427": {
+      "sha256": "42ca9122a9d250db551c1402deff68c504fe462f98c7e3722944a64e9bdf345d",
+      "table": "資料１_（１８）医療圏別MDC患者数"
+    },
+    "000032089517": {
+      "sha256": "6777300a4a16068270493bd357c1de9826dce5a73e9584b254414997253f424a",
+      "table": "資料１_（１８）医療圏別MDC患者数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "dpc-discharged-patients-nervous-system",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 2,
+          "header": "件数(12カ月)/MDC01"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 2,
+          "header": "件数/MDC01"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 2,
+          "header": "件数/MDC01"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 2,
+          "header": "件数/MDC01"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 2,
+          "header": "件数/MDC01"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 2,
+          "header": "件数/MDC01"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-eye",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 3,
+          "header": "MDC02"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 3,
+          "header": "MDC02"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 3,
+          "header": "MDC02"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 3,
+          "header": "MDC02"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 3,
+          "header": "件数/MDC02"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 3,
+          "header": "件数/MDC02"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-ear-nose-throat",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 4,
+          "header": "MDC03"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 4,
+          "header": "MDC03"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 4,
+          "header": "MDC03"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 4,
+          "header": "MDC03"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 4,
+          "header": "件数/MDC03"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 4,
+          "header": "件数/MDC03"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-respiratory",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 5,
+          "header": "MDC04"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 5,
+          "header": "MDC04"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 5,
+          "header": "MDC04"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 5,
+          "header": "MDC04"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 5,
+          "header": "件数/MDC04"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 5,
+          "header": "件数/MDC04"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-circulatory",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 6,
+          "header": "MDC05"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 6,
+          "header": "MDC05"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 6,
+          "header": "MDC05"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 6,
+          "header": "MDC05"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 6,
+          "header": "件数/MDC05"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 6,
+          "header": "件数/MDC05"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-digestive",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 7,
+          "header": "MDC06"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 7,
+          "header": "MDC06"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 7,
+          "header": "MDC06"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 7,
+          "header": "MDC06"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 7,
+          "header": "件数/MDC06"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 7,
+          "header": "件数/MDC06"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-musculoskeletal",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 8,
+          "header": "MDC07"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 8,
+          "header": "MDC07"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 8,
+          "header": "MDC07"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 8,
+          "header": "MDC07"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 8,
+          "header": "件数/MDC07"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 8,
+          "header": "件数/MDC07"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-skin",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 9,
+          "header": "MDC08"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 9,
+          "header": "MDC08"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 9,
+          "header": "MDC08"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 9,
+          "header": "MDC08"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 9,
+          "header": "件数/MDC08"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 9,
+          "header": "件数/MDC08"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-breast",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 10,
+          "header": "MDC09"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 10,
+          "header": "MDC09"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 10,
+          "header": "MDC09"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 10,
+          "header": "MDC09"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 10,
+          "header": "件数/MDC09"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 10,
+          "header": "件数/MDC09"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-endocrine",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 11,
+          "header": "MDC10"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 11,
+          "header": "MDC10"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 11,
+          "header": "MDC10"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 11,
+          "header": "MDC10"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 11,
+          "header": "件数/MDC10"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 11,
+          "header": "件数/MDC10"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-kidney-urinary",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 12,
+          "header": "MDC11"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 12,
+          "header": "MDC11"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 12,
+          "header": "MDC11"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 12,
+          "header": "MDC11"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 12,
+          "header": "件数/MDC11"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 12,
+          "header": "件数/MDC11"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-gynecology-pregnancy",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 13,
+          "header": "MDC12"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 13,
+          "header": "MDC12"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 13,
+          "header": "MDC12"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 13,
+          "header": "MDC12"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 13,
+          "header": "件数/MDC12"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 13,
+          "header": "件数/MDC12"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-blood-immune",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 14,
+          "header": "MDC13"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 14,
+          "header": "MDC13"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 14,
+          "header": "MDC13"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 14,
+          "header": "MDC13"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 14,
+          "header": "件数/MDC13"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 14,
+          "header": "件数/MDC13"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-newborn-congenital",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 15,
+          "header": "MDC14"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 15,
+          "header": "MDC14"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 15,
+          "header": "MDC14"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 15,
+          "header": "MDC14"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 15,
+          "header": "件数/MDC14"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 15,
+          "header": "件数/MDC14"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-child",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 16,
+          "header": "件数/MDC15"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 16,
+          "header": "件数/MDC15"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-injury-poisoning",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 17,
+          "header": "MDC16"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 17,
+          "header": "MDC16"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 17,
+          "header": "MDC16"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 17,
+          "header": "MDC16"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 17,
+          "header": "件数/MDC16"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 17,
+          "header": "件数/MDC16"
+        }
+      ]
+    },
+    {
+      "key": "dpc-discharged-patients-mental",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031355387",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 18,
+          "header": "MDC17"
+        },
+        {
+          "year": 2015,
+          "file": "000031565248",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 18,
+          "header": "MDC17"
+        },
+        {
+          "year": 2016,
+          "file": "000031682825",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 18,
+          "header": "MDC17"
+        },
+        {
+          "year": 2017,
+          "file": "000032089324",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 18,
+          "header": "MDC17"
+        },
+        {
+          "year": 2018,
+          "file": "000032089427",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 18,
+          "header": "件数/MDC17"
+        },
+        {
+          "year": 2019,
+          "file": "000032089517",
+          "gather": {
+            "sheets": [
+              "三次医療圏_MDC別"
+            ],
+            "prefectureColumn": 0,
+            "rows": "sum"
+          },
+          "column": 18,
+          "header": "件数/MDC17"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "分類18（その他の病気）の退院患者の数",
+      "reason": "ほかに当てはまらない病気の集まりで、県の特徴を表さない"
+    },
+    {
+      "what": "病院ごとの在院日数・救急搬送・再入院などの表",
+      "reason": "病院ごとの一覧で、県の値が無い"
+    }
+  ]
+}

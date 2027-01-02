@@ -2973,10 +2973,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "23010ae35da0dcf2"
+        "configHash": "28556eef7162ed76"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5555,8 +5568,33 @@
           "cdCat01": "100",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "d4e20b8f3a25c8b4"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "54d28963f0ad456a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8102,10 +8140,24 @@
           "cdCat01": "100"
         },
         "ops": {
-          "valueScale": 10
+          "valueScale": 10,
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c33edfdb81fafb9a"
+        "configHash": "295dc75f266f27aa"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10724,8 +10776,27 @@
           "cdCat01": "120",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "9f58b2f1568171d2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5bd0cc191d67e0e6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13933,6 +14004,54 @@
       "themes": []
     },
     {
+      "metricKey": "potted-dendrobium-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのデンドロビウム1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-dendrobium-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-rieger-begonia-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのリーガースベゴニア1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-rieger-begonia-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pouch-handbag-maker-workers",
       "pageId": "ranking:pouch-handbag-maker-workers",
       "title": "袋物・ハンドバッグの製造所で働く人の数",
@@ -14159,10 +14278,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "67054f99187e2d74"
+        "configHash": "b42ce30519f69788"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15214,6 +15346,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-education-facility-works-contract-amount",
+      "pageId": null,
+      "title": "学校や文化施設の公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456405"
+        },
+        "fetcherKey": "manual",
+        "configHash": "594933beb14a5071"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-education-facility-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-hall-book-room-rate",
       "pageId": "ranking:public-hall-book-room-rate",
       "title": "図書室がある公民館の割合",
@@ -15300,6 +15456,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-hall-book-room-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-junior-high-school-dangerous-building-floor-area",
+      "pageId": null,
+      "title": "公立中学校の危険校舎の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426140"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1ed2d9bd57afcb80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-junior-high-school-dangerous-building-floor-area",
           "kind": "ranking"
         }
       ],
@@ -16083,10 +16263,23 @@
           "cdCat02": "1002"
         },
         "ops": {
-          "areaTables": "crop-harvest-rush"
+          "areaTables": "crop-harvest-rush",
+          "retained": [
+            {
+              "years": [
+                1993
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "44cfb6eeb152ed99"
+        "configHash": "e1694b95703ac676"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17548,10 +17741,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2d270e68cde96b6b"
+        "configHash": "19504e404c7a9433"
       },
       "dependencies": [],
       "normalizationDependencies": [

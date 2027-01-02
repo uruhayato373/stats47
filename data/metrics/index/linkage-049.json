@@ -5123,10 +5123,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6b7fdd34a10cb067"
+        "configHash": "13b2d50a0f1a39a9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7634,6 +7651,30 @@
       "themes": []
     },
     {
+      "metricKey": "heated-tobacco-device-landfill-incineration-municipality-count",
+      "pageId": null,
+      "title": "加熱式たばこの機器を埋め立てや焼却で処分する市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:heated-tobacco-device-landfill-incineration-municipality-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-dropout-reason-financial-share",
       "pageId": "ranking:high-school-dropout-reason-financial-share",
       "title": "高校の中途退学理由で経済的な理由が占める割合",
@@ -8975,10 +9016,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "503c8cb93b7cb634"
+        "configHash": "39325b532015635a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11328,8 +11383,28 @@
           "cdCat01": "320",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "b24426122c4b0339"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "05a5c597dd88b08c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16085,6 +16160,30 @@
       ]
     },
     {
+      "metricKey": "ready-mixed-concrete-port-airport-shipment-volume",
+      "pageId": null,
+      "title": "港と空港の工事向けの生コンクリートの出荷量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-port-airport-shipment-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "registered-foreign-population-korea",
       "pageId": "ranking:registered-foreign-population-korea",
       "title": "外国人登録人口",
@@ -17729,10 +17828,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7d6910d726021e96"
+        "configHash": "054b36739d2d816a"
       },
       "dependencies": [],
       "normalizationDependencies": [

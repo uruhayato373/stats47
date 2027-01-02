@@ -2,6 +2,20 @@
   "schemaVersion": 1,
   "statCode": "00500505",
   "survey": "特産農作物の生産実績調査",
+  "readerQuestions": [
+    {
+      "question": "男爵いもの作付面積が広い都道府県は？",
+      "rankingKey": "potato-danshaku-planted-area"
+    },
+    {
+      "question": "コガネセンガンの作付面積が広い都道府県は？",
+      "rankingKey": "sweet-potato-koganesengan-planted-area"
+    },
+    {
+      "question": "在来種のこんにゃくいもの栽培面積が広い都道府県は？",
+      "rankingKey": "konjac-native-variety-cultivated-area"
+    }
+  ],
   "files": {
     "000001692938": {
       "sha256": "fbf157e1353d1aa855969931f12b377da883d5f9a2db656e363b5c92ed4339e1",
@@ -19,9 +33,21 @@
       "sha256": "fd83cb4a4fa7a378abc1f641b4306c1e7b1f1aff6cb1006bba0066c1a5fe830a",
       "table": "工芸作物の作付面積及び生産量_1_藍"
     },
+    "000001692956": {
+      "sha256": "1a1baebbf47da6203f7c96323a162183d7886ef3c370cfe62a1e4c0d986d68e6",
+      "table": "豆類の作付面積及び生産量_2_えんどう_都道府県別生産状況"
+    },
     "000001692958": {
       "sha256": "4d0eff45d99f92ad99871995df441917d84dcab628e97ce026a27f16f4e77217",
       "table": "豆類の作付面積及び生産量_2_ささげ_都道府県別生産状況"
+    },
+    "000001692960": {
+      "sha256": "7880d0a8d0ec479793faad3e8dbb2944a9e9f36d0a8386377e22ca16c0d9da2a",
+      "table": "豆類の作付面積及び生産量_2_そらまめ_都道府県別生産状況"
+    },
+    "000001692962": {
+      "sha256": "d90aa4f0b23f380aa94008e690c1f1706093d6e552319daea0916331465e2a91",
+      "table": "なたねの作付面積及び生産量_3_都道府県別生産状況"
     },
     "000001692966": {
       "sha256": "e477ac35f2c652ff6315bf94663df3fa44f0365f0f1042b4afc5db333e2ef040",
@@ -67,9 +93,21 @@
       "sha256": "ac02873fd4cf348ef75d1f6c1ad2ff70a301f3df5992abc4fe60d2769071f733",
       "table": "特産農作物の生産実績_1-12_工芸作物の作付面積及び生産量_染料作物_藍"
     },
+    "000002224370": {
+      "sha256": "2fbe3fcd5e0bf4f1eba7e72f0bae4fd67ad499a4b3cad998e0db448c05e723c9",
+      "table": "特産農作物の生産実績_2-4_豆類の作付面積及び生産量_えんどう_都道府県別生産状況"
+    },
     "000002224372": {
       "sha256": "a1e70e9816417c1e8ce4afbe93a09d6e743162127073764976d6b50604372c00",
       "table": "特産農作物の生産実績_2-5_豆類の作付面積及び生産量_ささげ_都道府県別生産状況"
+    },
+    "000002224374": {
+      "sha256": "9c210ea6fef51bf631fc73f412a6f1662cde32023ccc495bfa4ae784032c50e8",
+      "table": "特産農作物の生産実績_2-6_豆類の作付面積及び生産量_そらまめ_都道府県別生産状況"
+    },
+    "000002224376": {
+      "sha256": "002346ad4b331e19f5d57127e7e6133cb890ab6d71afbcb3ed4930827bdc2fb4",
+      "table": "特産農作物の生産実績_3-1_なたねの作付面積及び生産量_都道府県別生産状況"
     },
     "000002224380": {
       "sha256": "8be1c96233b04b28e069afb23c3a6b94eac23553a5deec6e6a63a6b77c79fbec",
@@ -95,9 +133,21 @@
       "sha256": "66da22fd1949922a76f07424c54b6070057c11b048e8dec6a603576a29706cb4",
       "table": "特産農作物の生産実績_8-1_い草の作付面積及び生産量_都道府県別生産状況"
     },
+    "000006098747": {
+      "sha256": "0f043d650dff8b8c6e6a8db587c71bdacd07e313be8c4423b342cac379063441",
+      "table": "統計表_1-2-4-1_特産農作物の生産実績_豆類の品種別作付面積及び生産量_えんどう_全品種計"
+    },
     "000006098749": {
       "sha256": "25b521d1f7345b2b7f6822610eae94a018f4f30a75d75aa9bb2fe347d4bcdc4d",
       "table": "統計表_1-2-5-1_特産農作物の生産実績_豆類の品種別作付面積及び生産量_ささげ_全品種計"
+    },
+    "000006098751": {
+      "sha256": "1f70adebe0888e54702cde9d0ba1b2f9490ce28c7865f7dfae6382661fe8ffbc",
+      "table": "統計表_1-2-6-1_特産農作物の生産実績_豆類の品種別作付面積及び生産量_そら豆_全品種計"
+    },
+    "000006098753": {
+      "sha256": "1641b4af555f391e5bbf6dd623ae2fe54a8ae01fb0e550df1a63a01fb107b25d",
+      "table": "統計表_1-3-1_特産農作物の生産実績_なたねの品種別作付面積及び生産量_全品種計"
     },
     "000006098758": {
       "sha256": "8a841485f8ed0a2a827e5c08b16a4388692bf3209fb2fe28fb9af0c5b63f94e2",
@@ -139,6 +189,18 @@
       "sha256": "a426b9abaefa743e0d14c9a8f967f8e99bcf4b062d31d9db708fd46517b248d2",
       "table": "統計表_1-1-8_特産農作物の生産実績_工芸作物の作付面積及び生産量_ひまわり"
     },
+    "000006099102": {
+      "sha256": "b389efb9cd27018cfcea184aaa7bac767198fecf400623644feb600ab9d3fb8c",
+      "table": "統計表_1-2-4-1_特産農作物の生産実績_豆類の品種別作付面積及び生産量_えんどう_都道府県別生産状況"
+    },
+    "000006099106": {
+      "sha256": "2f0bbf31dd92ecb3e31481932884c975e2538bb53056daab1cd43850ca187f0b",
+      "table": "統計表_1-2-6-1_特産農作物の生産実績_豆類の品種別作付面積及び生産量_そらまめ_都道府県別生産状況"
+    },
+    "000006099108": {
+      "sha256": "32299bb0f706856f6d2d45317e34acc694a17e35a7061af22e272f32ba6dbe64",
+      "table": "統計表_1-3-1_特産農作物の生産実績_なたねの品種別作付面積及び生産量_都道府県別生産状況"
+    },
     "000006099112": {
       "sha256": "553a8fae3c39b3aee60648fd0bdcdc454a7589b46760a4f07777b91b7ecab4b1",
       "table": "統計表_1-4-2-2_特産農作物の生産実績_こんにゃくいもの品種別、栽培方法別、年生別生産状況_こんにゃくいも_品種別生産状況 あかぎおおだま"
@@ -170,6 +232,10 @@
     "000006270150": {
       "sha256": "3fa1bfcf2464faf6957b703edc9f19b9a49a09680fb6bc5bbc2e0af75b0db699",
       "table": "統計表_1-2-5_特産農作物の生産実績_豆類の品種別作付面積及び生産量_ささげ"
+    },
+    "000006270152": {
+      "sha256": "2e7a724cf107513a791662164bb93823f0da0e0f75dda916ccea3668b06c2e37",
+      "table": "統計表_1-3-1_特産農作物の生産実績_なたねの品種別作付面積及び生産量_全品種"
     },
     "000006270157": {
       "sha256": "c9d3511545d2212ec780e287135e971be7004c46cba89f9edbbcd697fbc8b6e1",
@@ -211,9 +277,21 @@
       "sha256": "8987c42c96b09ef504905d48ba39b17a7d232b9146750bc4b44304ea00c7d5ff",
       "table": "特産農作物の生産実績_1-1-11_工芸作物の作付面積及び生産量_藍"
     },
+    "000007519130": {
+      "sha256": "908228bb1f7d3fb0986cae571d9a50fefe9811ef2cace2d922b418727baf25dd",
+      "table": "特産農作物の生産実績_1-2-4-1_豆類の作付面積及び生産量_えんどう_都道府県別生産状況"
+    },
     "000007519132": {
       "sha256": "0369ef07639dff7bd540fea0ab0c843df2e4267d763a3914e534b2d03b220e3d",
       "table": "特産農作物の生産実績_1-2-5-1_豆類の作付面積及び生産量_ささげ_都道府県別生産状況"
+    },
+    "000007519134": {
+      "sha256": "db2265157a426f8504a7d33bd95523f1693bfdcdd8f204d44fd20d923cdf44b8",
+      "table": "特産農作物の生産実績_1-2-6-1_豆類の作付面積及び生産量_そらまめ_都道府県別生産状況"
+    },
+    "000007519136": {
+      "sha256": "514356b8377f531f5663cfbefd6efa231fc3a00719677f8a95a810bf88f4ee41",
+      "table": "特産農作物の生産実績_1-3-1_なたねの作付面積及び生産量_都道府県別生産状況"
     },
     "000007519140": {
       "sha256": "9eac57bf369ee58984ae68a6ea369066cf16dd0be94a95f7247e7849284e5968",
@@ -1735,25 +1813,331 @@
           "header": "収穫量/(t)"
         }
       ]
+    },
+    {
+      "key": "rapeseed-planted-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270152",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098753",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099108",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692962",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224376",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519136",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        }
+      ]
+    },
+    {
+      "key": "rapeseed-harvest-volume",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270152",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "収穫量/(トン)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098753",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "収穫量/(トン)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099108",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量(トン)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692962",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量(トン)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224376",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519136",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量(トン)"
+        }
+      ]
+    },
+    {
+      "key": "rapeseed-yield-per-10a",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270152",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "10a当たり収量/(kg)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098753",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "10a当たり収量/(kg)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099108",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収量(kg/10a)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692962",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収量(kg/10a)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224376",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収量(kg/10a)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519136",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収量(kg/10a)"
+        }
+      ]
+    },
+    {
+      "key": "dried-pea-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006098747",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099102",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692956",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224370",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519130",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "dried-pea-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006098747",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099102",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692956",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224370",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519130",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量/(t)"
+        }
+      ]
+    },
+    {
+      "key": "cowpea-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270150",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098749",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692958",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224372",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519132",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量/(t)"
+        }
+      ]
+    },
+    {
+      "key": "dried-broad-bean-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006098751",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099106",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692960",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224374",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519134",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        }
+      ]
     }
   ],
   "notAdopted": [
-    {
-      "what": "小豆・落花生・いんげんの県別の作付面積と収穫量",
-      "reason": "国の作物統計の指標と同じ内容で、こちらの表では北海道の値が読み取れない"
-    },
-    {
-      "what": "小豆・落花生・いんげん・えんどう・ささげ・そらまめ・なたね・い草の品種別の面積",
-      "reason": "県ごとに違う品種名が書かれていて、県どうしを比べられない"
-    },
-    {
-      "what": "なたねの作付面積と収穫量",
-      "reason": "最も多い北海道の値が表の並びの違いで読み取れず、順位が誤る"
-    },
-    {
-      "what": "えんどう・そらまめの乾いた豆の面積",
-      "reason": "作る県が年ごとに5〜10県と変わり、北海道の値が読み取れない年がある"
-    },
     {
       "what": "こんにゃくいもの合計の面積・収穫量",
       "reason": "国の作物統計の指標と同じ内容で、値が一致しないため年を足していない"
@@ -1785,20 +2169,14 @@
     {
       "what": "菊いも・レッドキャベツ",
       "reason": "作る県が5県前後で、面積も数haしか無い"
-    }
-  ],
-  "readerQuestions": [
-    {
-      "question": "男爵いもの作付面積が広い都道府県は？",
-      "rankingKey": "potato-danshaku-planted-area"
     },
     {
-      "question": "コガネセンガンの作付面積が広い都道府県は？",
-      "rankingKey": "sweet-potato-koganesengan-planted-area"
+      "what": "小豆・落花生・いんげんの県別の作付面積と収穫量",
+      "reason": "国の作物統計の公開中の指標が同じ年の値を持つ"
     },
     {
-      "question": "在来種のこんにゃくいもの栽培面積が広い都道府県は？",
-      "rankingKey": "konjac-native-variety-cultivated-area"
+      "what": "乾燥そらまめの収穫量",
+      "reason": "2006年産は35haで2,159t、2007年産は30haで321tとあり、乾いた豆の重さとしてはけた違いに多く、値を信頼できない"
     }
   ]
 }

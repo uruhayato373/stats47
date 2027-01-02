@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00200253",
+  "survey": "統一的な基準による財務書類から得られる情報に関する調査",
+  "readerQuestions": [
+    {
+      "question": "県庁が持つ資産が多い都道府県は？",
+      "rankingKey": "prefectural-government-total-assets"
+    },
+    {
+      "question": "県庁の負債が多い都道府県は？",
+      "rankingKey": "prefectural-government-total-liabilities"
+    },
+    {
+      "question": "県庁の資産から負債を引いた額が多い都道府県は？",
+      "rankingKey": "prefectural-government-net-assets"
+    }
+  ],
+  "files": {
+    "000040412481": {
+      "sha256": "24a7074ef1ee516b8990d8bf3e5cdfbd37ca6cc36568c1450e4401fec2c27fc7",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040412601": {
+      "sha256": "933d49959513c2c380fa00e95693385df2725eeb8385a8855c3cf27848263d19",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040412613": {
+      "sha256": "c1611e795d6cf17d73985e513d6de946f49d8a730b61c852a0beea5ee9a6f1ce",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040413045": {
+      "sha256": "e77f33231cd7e183f0d9aea69817bdae00b79b59e76623321723d6d7be72060e",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040413254": {
+      "sha256": "e48ef9005bd229e0cbb5f9185bfd469845cf5d17812db4863a7e1638ca9e6b7a",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040413928": {
+      "sha256": "299083ff9fcd3df1386936042c5ad82928179501dc138e81b6f7bf486b5a58b4",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040413964": {
+      "sha256": "74f5f9d5a1575246498f5428b02ae67777f9af3be84aa8325e4721f188365bef",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    },
+    "000040413974": {
+      "sha256": "b665beb4302073e8b8e6d003bef81d3ae9067ef28b9d53a6e9e27ce49660197b",
+      "table": "【都道府県】統一的な基準による財務書類に関する情報（詳細版）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "prefectural-government-total-assets",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "BS",
+          "column": 61,
+          "header": "(単位:百万円)/資産合計"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "BS",
+          "column": 63,
+          "header": "(単位:百万円)/資産合計"
+        }
+      ]
+    },
+    {
+      "key": "prefectural-government-total-liabilities",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "BS",
+          "column": 77,
+          "header": "(単位:百万円)/負債合計"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "BS",
+          "column": 83,
+          "header": "(単位:百万円)/負債合計"
+        }
+      ]
+    },
+    {
+      "key": "prefectural-government-net-assets",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "BS",
+          "column": 81,
+          "header": "(単位:百万円)/純資産合計"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "BS",
+          "column": 87,
+          "header": "(単位:百万円)/純資産合計"
+        }
+      ]
+    },
+    {
+      "key": "prefectural-government-infrastructure-assets",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "BS",
+          "column": 23,
+          "header": "(単位:百万円)/インフラ資産"
+        }
+      ]
+    },
+    {
+      "key": "prefectural-government-retirement-allowance-provision",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "BS",
+          "column": 65,
+          "header": "(単位:百万円)/退職手当引当金"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "BS",
+          "column": 69,
+          "header": "(単位:百万円)/退職手当引当金"
+        }
+      ]
+    },
+    {
+      "key": "prefectural-government-depreciation-expense",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "PL",
+          "column": 15,
+          "header": "(単位:百万円)/減価償却費"
+        }
+      ]
+    },
+    {
+      "key": "prefectural-government-net-administrative-cost",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000040413974",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2017,
+          "file": "000040413964",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2018,
+          "file": "000040413928",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2019,
+          "file": "000040413254",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2020,
+          "file": "000040413045",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2021,
+          "file": "000040412613",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2022,
+          "file": "000040412601",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        },
+        {
+          "year": 2023,
+          "file": "000040412481",
+          "sheet": "PL",
+          "column": 39,
+          "header": "(単位:百万円)/純行政コスト"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "市区町村の財務書類",
+      "reason": "1行が1つの市区町村で、県の合計が表に無い"
+    },
+    {
+      "what": "全体会計・連結会計",
+      "reason": "公営企業や関連団体を含む範囲が県ごとに違い、一般会計等と並びもほぼ同じになる"
+    },
+    {
+      "what": "人件費・物件費・維持補修費・災害復旧事業費・社会保障給付・地方債・基金",
+      "reason": "公開中の都道府県財政の指標が同じ題材を長い年で持っている"
+    },
+    {
+      "what": "行政コスト計算書・純資産変動計算書・資金収支計算書の残りの科目",
+      "reason": "会計の細かい科目で、読者に意味が伝わらない"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const publicElementarySchoolWithMultipurposeSpaceCount: MetricConfig = {
+  "key": "public-elementary-school-with-multipurpose-space-count",
+  "title": "多目的スペースがある公立小学校の数",
+  "unit": "校",
+  "category": "educationsports",
+  "description": "学習や交流に幅広く使える多目的スペースがある公立小学校の数。",
+  "note": "毎年5月1日現在の値。公立の学校だけで、市町村立と県立などを含む。",
+  "source": {
+    "kind": "external",
+    "fetcherKey": "manual",
+    "config": {
+      "source": {
+        "name": "文部科学省「公立学校施設の実態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101",
+        "license": "政府統計の総合窓口(e-Stat)利用規約 (https://www.e-stat.go.jp/terms-of-use)。出典を明記しstats47が抽出。"
+      },
+      "description": "多目的スペースがある公立小学校の数の県別の値を、e-Stat の表計算ファイルから読む。",
+      "provenance": {
+        "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426149",
+        "table": "16_多目的スペースの保有状況（都道府県別）",
+        "valueColumn": "小学校/保有学校数/校",
+        "dataYear": "2021〜2025年",
+        "accessedAt": "2027-01-02",
+        "extraction": "年ごとのファイル・シート・列は台帳 data/estat/file-metrics/00400101.json にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "verification": "47都道府県の合計が、原表の全国の値と一致することを年ごとに確認。",
+        "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric public-elementary-school-with-multipurpose-space-count --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric public-elementary-school-with-multipurpose-space-count --src-dir /tmp/stats47-estat-files --write-local --out /tmp/public-elementary-school-with-multipurpose-space-count.json"
+      }
+    },
+    "displayName": "文部科学省「公立学校施設の実態調査」",
+    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101"
+  },
+  "seriesEnd": {
+    "lastYear": 2025,
+    "reason": "この調査の県別の表は、2025年の回が e-Stat にある最新の回である"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2021,
+    "to": 2025
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "surveyId": "public-school-facilities-survey",
+  "isActive": false
+};

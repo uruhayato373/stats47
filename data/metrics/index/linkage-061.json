@@ -199,6 +199,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-pneumonia-death-rate-female",
+      "pageId": null,
+      "title": "肺炎の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249592"
+        },
+        "fetcherKey": "manual",
+        "configHash": "73fbda360777dfd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-pneumonia-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-farm-count",
       "pageId": "ranking:agricultural-farm-count",
       "title": "農家数",
@@ -4853,10 +4877,29 @@
               "220"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "8dd0b2dac0d9e5c5"
+        "configHash": "42d3b48d2226321c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4898,10 +4941,33 @@
               "100"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "178e33c2c75da769"
+        "configHash": "55d5807d8e436c64"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5708,10 +5774,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6f78adad505238fa"
+        "configHash": "208301c9f26719b2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5750,8 +5829,27 @@
           "cdCat01": "200",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "1e3546d85166f02b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e4e86296f643d7dd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5970,6 +6068,30 @@
       "consumers": [
         {
           "pageId": "ranking:grape-campbell-early-bearing-tree-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gravel-sand-extraction-volume",
+      "pageId": null,
+      "title": "砂利・砂などの採取量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gravel-sand-extraction-volume",
           "kind": "ranking"
         }
       ],
@@ -7890,10 +8012,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "37008493e873dfe0"
+        "configHash": "3880a4a7b2801186"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8906,6 +9046,30 @@
         },
         {
           "pageId": "ranking:kindergarten-teachers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kiyomi-citrus-cultivated-area",
+      "pageId": null,
+      "title": "清見(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kiyomi-citrus-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -13362,6 +13526,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-flowering-tree-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えの花木類の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-flowering-tree-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-kindergarten-teacher-aged-50-plus-rate",
       "pageId": "ranking:private-kindergarten-teacher-aged-50-plus-rate",
       "title": "私立幼稚園の教員に占める50歳以上の割合",
@@ -14635,16 +14823,61 @@
                 "cdCat02": "160"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ffbccd42c85b0565"
+        "configHash": "1caab5eebf2d9f31"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:rice-binder-harvest-area-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-thousand-grain-weight",
+      "pageId": null,
+      "title": "玄米1000粒の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000014311384"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4bc2053bebe7da36"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-thousand-grain-weight",
           "kind": "ranking"
         }
       ],

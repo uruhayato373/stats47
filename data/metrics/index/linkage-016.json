@@ -946,8 +946,26 @@
           "cdCat01": "001400",
           "cdTab": "10350"
         },
-        "derived": false,
-        "configHash": "c0965b579d65f0c6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1975,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6d08ebb25ac1f869"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1055,8 +1073,27 @@
           "cdCat01": "110",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "7bd04e0d36e4eb06"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "319ba7bd363d59ba"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4259,6 +4296,30 @@
       ]
     },
     {
+      "metricKey": "dpc-discharged-patients-musculoskeletal",
+      "pageId": null,
+      "title": "骨や関節・筋肉の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-musculoskeletal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwelling-per-floor-area",
       "pageId": null,
       "title": "１住宅当たりの延べ面積",
@@ -6317,10 +6378,23 @@
                 "cdTab": "150"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "05a53df47dd52bbf"
+        "configHash": "b92b5b1d27f00828"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6329,6 +6403,30 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-diving-gear-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishery-household-count",
+      "pageId": null,
+      "title": "漁業世帯の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001210353"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9f880ba16a008190"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-household-count",
           "kind": "ranking"
         }
       ],
@@ -8373,10 +8471,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "969b5305a71ada02"
+        "configHash": "369be115c0d451de"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8905,6 +9016,30 @@
       "themes": []
     },
     {
+      "metricKey": "land-purchase-count-by-corporations",
+      "pageId": null,
+      "title": "法人が土地を買った件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434463"
+        },
+        "fetcherKey": "manual",
+        "configHash": "19fb2682e458081d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-purchase-count-by-corporations",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "laserdisc-player-household-ownership-rate",
       "pageId": "ranking:laserdisc-player-household-ownership-rate",
       "title": "レーザーディスクプレーヤーの普及率",
@@ -9154,7 +9289,9 @@
             {
               "years": [
                 2000,
-                2003
+                2003,
+                2006,
+                2008
               ],
               "ingest": "estat-files",
               "source": {
@@ -9166,7 +9303,7 @@
           ]
         },
         "derived": true,
-        "configHash": "c4bbb62fcfd6878e"
+        "configHash": "9f8c60e5c79a1c84"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13932,8 +14069,23 @@
           "statsDataId": "0000010103",
           "cdCat01": "C3308"
         },
-        "derived": false,
-        "configHash": "91475fafc5661dfc"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「建設工事受注動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600130"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c9a65ffe6aff25fd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16823,6 +16975,30 @@
       "themes": []
     },
     {
+      "metricKey": "sugar-beet-harvest-volume",
+      "pageId": null,
+      "title": "てんさいの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007054655"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4bbe411ed169a7ed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sugar-beet-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "summer-autumn-cabbage-shipment-volume",
       "pageId": "ranking:summer-autumn-cabbage-shipment-volume",
       "title": "夏秋キャベツの出荷量",
@@ -18303,10 +18479,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "475d4452075d7b85"
+        "configHash": "5f4c52b2b8b9f089"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -5724,8 +5724,27 @@
           "cdCat01": "100",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "0bb8ca5ec1b724f1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0e6f831873167343"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6530,7 +6549,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6542,7 +6572,7 @@
           ]
         },
         "derived": true,
-        "configHash": "5192df00d0b294ab"
+        "configHash": "d29d8d7369bdcb36"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8875,10 +8905,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b3f35f816d8ffbd2"
+        "configHash": "dcb97121fdc9bc9a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9516,10 +9559,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dc0df8df9925b99e"
+        "configHash": "242f7e23f2be0de0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10130,10 +10191,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8917e437ac33aada"
+        "configHash": "92a7b18787493764"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11257,8 +11331,23 @@
           "cdCat01": "100",
           "cdTab": "030"
         },
-        "derived": false,
-        "configHash": "c5e671cb0ca39b54"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「石油設備調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "348b72005fa7f64b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12305,8 +12394,26 @@
           "cdCat01": "160",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "e09a8fdf5bd0f7f8"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "666f4fe2e6a6c39d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13024,6 +13131,30 @@
         },
         {
           "pageId": "ranking:mobile-telecommunications-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "monozukuri-meister-landscaping-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-landscaping-count",
           "kind": "ranking"
         }
       ],
@@ -14263,6 +14394,30 @@
       "themes": []
     },
     {
+      "metricKey": "orin-apple-cultivated-area",
+      "pageId": null,
+      "title": "王林(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:orin-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-staple-prepared-consumption-expenditure",
       "pageId": "ranking:other-staple-prepared-consumption-expenditure",
       "title": "他の主食的調理食品消費支出額",
@@ -14525,6 +14680,30 @@
       "themes": []
     },
     {
+      "metricKey": "passion-fruit-cultivated-area",
+      "pageId": null,
+      "title": "パッションフルーツの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:passion-fruit-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "personal-computer-household-ownership-rate",
       "pageId": "ranking:personal-computer-household-ownership-rate",
       "title": "パソコンを持つ世帯の割合",
@@ -14634,6 +14813,54 @@
       "consumers": [
         {
           "pageId": "ranking:pollution-complaints-source-household-life-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-azalea-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのアザレア1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-azalea-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-dendrobium-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのデンドロビウムの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-dendrobium-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -16769,10 +16996,30 @@
                 "cdTab": "3059"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ed7cf46211a97489"
+        "configHash": "7c33ba99d1bf2c5c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19833,8 +20080,28 @@
           "cdCat02": "130",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "5625093174dafbc8"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "403f5394144e163f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20140,10 +20407,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "79072632f25ccb45"
+        "configHash": "b283b0dad1cdcad9"
       },
       "dependencies": [],
       "normalizationDependencies": [

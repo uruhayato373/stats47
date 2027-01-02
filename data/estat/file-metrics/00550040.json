@@ -3,6 +3,30 @@
   "statCode": "00550040",
   "survey": "特定サービス産業実態調査",
   "files": {
+    "000002229208": {
+      "sha256": "88b2f9bfb760886bf7af142f50bc20d19385c37b18886d7292817f6814385717",
+      "table": "01 ソフトウェア業_3_統計表データ"
+    },
+    "000002229213": {
+      "sha256": "c44eff86630ad21f6871833b4d6969feb252124af369383a1e1d8b1a9e9d8264",
+      "table": "02 情報処理・提供サービス業_3_統計表データ"
+    },
+    "000002229218": {
+      "sha256": "bdb120846e7f044f6ec716047e3ad20fb23096c3408e5fb8535fb2600975ac6c",
+      "table": "03 各種物品賃貸業_3_統計表データ"
+    },
+    "000002229223": {
+      "sha256": "be4168cc8b6bd18c05fd7ae0d5a0330c49ef59ee4c5e1b28950aa2fef30c98f0",
+      "table": "04 産業用機械器具賃貸業_3_統計表データ"
+    },
+    "000002229233": {
+      "sha256": "3dfe4dcbcbb8747eb9b684aa93f97becbe9be7b6d836dcc7e3ef2d715c8f49a9",
+      "table": "06 広告代理業_3_統計表データ"
+    },
+    "000002229238": {
+      "sha256": "05b237d47aa8d3533569508cd7d81260e23373a80e4745f82e304332241142c0",
+      "table": "07 その他の広告業_3_統計表データ"
+    },
     "000002229250": {
       "sha256": "cba91a4bf4c8ed4446f20d56c8cf70a3dd58b5a21e9b04068335b50808a01e0f",
       "table": "01 物品賃貸業_3_統計表データ"
@@ -194,6 +218,38 @@
     "000002233109": {
       "sha256": "5f06f92e581834a94bd947a2199600ef7a024e4e2113864b7b0aea4e349a6353",
       "table": "29 テレマーケティング業_3_1999年統計表"
+    },
+    "000008656155": {
+      "sha256": "a49c902ad2cb041fe1a960e2a8e5624576ca23a2a9ab6f16a9686682124135db",
+      "table": "01ソフトウェア業_3_統計表データ"
+    },
+    "000008656156": {
+      "sha256": "b3aa711d93fedb1ef7f66c8f53508d7816d967f0e87b3e4c18cac815c3e74b20",
+      "table": "02情報処理・提供サービス業_3_統計表データ"
+    },
+    "000008656162": {
+      "sha256": "85f8651bf80c17dab111c3f4b73d0b7606f86d21613c4e812212ba435b47d195",
+      "table": "10デザイン・機械設計業_3_統計表データ"
+    },
+    "000008656165": {
+      "sha256": "3df93a26534566bddbec8ac266f8101e58e503998d12e1cd7b85e4806a04d8a7",
+      "table": "13各種物品賃貸業_3_統計表データ"
+    },
+    "000008656168": {
+      "sha256": "76c5a0785b4a02c11c31c70f1da62322e6c4743e78878b0cf554841c11da4e62",
+      "table": "14産業用機械器具賃貸業_3_統計表データ"
+    },
+    "000008656170": {
+      "sha256": "4b2b1b7e3ce0c099efd3147c5f288db3c454325bffda4bd896f968be9a4d451e",
+      "table": "19広告代理業_3_統計表データ"
+    },
+    "000008656171": {
+      "sha256": "5dd80e9c42e9d0f5c252543317e93bdb8919f9d04e2bce62353ef7072670e4f1",
+      "table": "20その他の広告業_3_統計表データ"
+    },
+    "000008656173": {
+      "sha256": "11d6ce1b0713dbc9d695cbcd9d30f5d6929658b07522bdfe228145165ce3ddf5",
+      "table": "21計量証明業_3_統計表データ"
     },
     "000008656174": {
       "sha256": "d8ed881af670cf68d4e2096b6882e7c0c77744193f5e15a965394aa751f1be8f",
@@ -772,6 +828,20 @@
           "sheet": "都道府県別第２表",
           "column": 3,
           "header": "業務種類別年間売上高(百万円)/新聞広告"
+        },
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第９表）",
+          "column": 4,
+          "header": "広告代理業務/新聞広告/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第９表）",
+          "column": 4,
+          "header": "広告代理業務/新聞広告/年間売上高/(百万円)"
         }
       ]
     },
@@ -794,6 +864,20 @@
           "sheet": "都道府県別第２表",
           "column": 4,
           "header": "業務種類別年間売上高(百万円)/雑誌広告"
+        },
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第９表）",
+          "column": 6,
+          "header": "広告代理業務/雑誌広告/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第９表）",
+          "column": 6,
+          "header": "広告代理業務/雑誌広告/年間売上高/(百万円)"
         }
       ]
     },
@@ -816,6 +900,20 @@
           "sheet": "都道府県別第２表",
           "column": 5,
           "header": "業務種類別年間売上高(百万円)/テレビ広告"
+        },
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第９表）",
+          "column": 8,
+          "header": "広告代理業務/テレビ広告/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第９表）",
+          "column": 8,
+          "header": "広告代理業務/テレビ広告/年間売上高/(百万円)"
         }
       ]
     },
@@ -838,6 +936,20 @@
           "sheet": "都道府県別第２表",
           "column": 6,
           "header": "業務種類別年間売上高(百万円)/ラジオ広告"
+        },
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第９表）",
+          "column": 10,
+          "header": "別統計表/の該当事業所数及び年間売上高/の業務種類別/ラジオ広告/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第９表）",
+          "column": 10,
+          "header": "別統計表/の該当事業所数及び年間売上高/の業務種類別/ラジオ広告/年間売上高/(百万円)"
         }
       ]
     },
@@ -860,6 +972,20 @@
           "sheet": "都道府県別第２表",
           "column": 7,
           "header": "業務種類別年間売上高(百万円)/屋外広告"
+        },
+        {
+          "year": 2006,
+          "file": "000002229238",
+          "sheet": "そ広県別（第９表）",
+          "column": 4,
+          "header": "その他/屋外広告/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656171",
+          "sheet": "その他広県別（第９表）",
+          "column": 4,
+          "header": "2都道府県/第9表その他の広告業務の業務種類別/その他の広告業務/屋外広告/年間売上高/(百万円)"
         }
       ]
     },
@@ -882,6 +1008,20 @@
           "sheet": "都道府県別第２表",
           "column": 8,
           "header": "業務種類別年間売上高(百万円)/交通広告"
+        },
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第９表）",
+          "column": 12,
+          "header": "別統計表/の該当事業所数及び年間売上高/の業務種類別/交通広告/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第９表）",
+          "column": 12,
+          "header": "別統計表/の該当事業所数及び年間売上高/の業務種類別/交通広告/年間売上高/(百万円)"
         }
       ]
     },
@@ -904,6 +1044,20 @@
           "sheet": "都道府県別第２表",
           "column": 9,
           "header": "業務種類別年間売上高(百万円)/折込み・ダイレクトメール"
+        },
+        {
+          "year": 2006,
+          "file": "000002229238",
+          "sheet": "そ広県別（第９表）",
+          "column": 6,
+          "header": "別統計表/の該当事業所数及び年間売上高/の広告業務の業務種類別/ダイレクトメール/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656171",
+          "sheet": "その他広県別（第９表）",
+          "column": 6,
+          "header": "別統計表/の該当事業所数及び年間売上高/その他の広告業務/折込み・ダイレクトメール/年間売上高/(百万円)"
         }
       ]
     },
@@ -2014,6 +2168,952 @@
           "header": "事業所数、従業者数及び年間売上高/年間売上高/従業者数/(百万円)"
         }
       ]
+    },
+    {
+      "key": "software-industry-annual-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第１表）",
+          "column": 8,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/年間売上高計(百万円)/計/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第１表）",
+          "column": 8,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/年間売上高(百万円)/うち、ソフトウェア業務の事業従事者数/計/C/(人)"
+        }
+      ]
+    },
+    {
+      "key": "software-industry-operating-expenses",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第１１表）",
+          "column": 2,
+          "header": "事業所数/計"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第１１表）",
+          "column": 2,
+          "header": "事業所数/計"
+        }
+      ]
+    },
+    {
+      "key": "software-industry-sales-per-establishment",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第１表）",
+          "column": 12,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/1事業所当たり/年間売上高(万円)/計/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第１表）",
+          "column": 12,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/1事業所当たり/ソフトウェア業務の事業従事者数/年間売上高/D/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "software-industry-sales-per-worker",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第１表）",
+          "column": 14,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/従業者1人当たりの年間売上高/年間売上高(万円)/うち、ソフトウェア業務/(万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第１表）",
+          "column": 14,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/従業者1人当たりの年間売上高/ソフトウェア業務の年間売上高/年間売上高/C/A/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "contract-software-development-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第９表）",
+          "column": 4,
+          "header": "ソフト/受注ソフトウェア開発/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第９表）",
+          "column": 4,
+          "header": "ソフト/受注ソフトウェア開発/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "software-product-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第９表）",
+          "column": 6,
+          "header": "別統計表/の該当事業所数及び年間売上高/ウェア業務の業務種類別/ソフトウェアプロダクツ/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第９表）",
+          "column": 6,
+          "header": "別統計表/の該当事業所数及び年間売上高/ウェア業務の業務種類別/ソフトウェア・プロダクツ/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "business-package-software-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第９表）",
+          "column": 8,
+          "header": "別統計表/の該当事業所数及び年間売上高/ウェア業務の業務種類別/ソフトウェアプロダクツ/業務用パッケージ/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第９表）",
+          "column": 8,
+          "header": "別統計表/の該当事業所数及び年間売上高/ウェア業務の業務種類別/ソフトウェア・プロダクツ/業務用パッケージ/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "software-industry-system-engineer-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第８表）",
+          "column": 21,
+          "header": "別統計表/派遣されている人及びソフトウェア業務の部門別従事者数/ソフトウェア業務の部門別従事者数(人)/うち、別経営の事業所に派遣している人/臨時雇用者(常用雇用者以外の雇用者)/システムエンジニア/女"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第８表）",
+          "column": 32,
+          "header": "別統計表/派遣されている人及びソフトウェア業務の部門別事業従事者数/ソフトウェア業務の部門別事業従事者数(人)/別経営の事業所から派遣されている人/システムエンジニア/うち、別経営の事業所から派遣されている人/(人)/女"
+        }
+      ]
+    },
+    {
+      "key": "software-industry-programmer-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229208",
+          "sheet": "ソフト県別（第８表）",
+          "column": 22,
+          "header": "別統計表/派遣されている人及びソフトウェア業務の部門別従事者数/ソフトウェア業務の部門別従事者数(人)/うち、別経営の事業所に派遣している人/臨時雇用者(常用雇用者以外の雇用者)/プログラマ/女"
+        },
+        {
+          "year": 2008,
+          "file": "000008656155",
+          "sheet": "ソフト県別（第８表）",
+          "column": 34,
+          "header": "別統計表/派遣されている人及びソフトウェア業務の部門別事業従事者数/ソフトウェア業務の部門別事業従事者数(人)/別経営の事業所から派遣されている人/プログラマ/うち、別経営の事業所から派遣されている人/(人)/女"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-service-industry-annual-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第１表） ",
+          "column": 8,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/年間売上高計(百万円)/計/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第１表）",
+          "column": 8,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/年間売上高(百万円)/うち、情報処理・提供サービス業務の事業従事者数/計/C/(人)"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-service-industry-operating-expenses",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第１１表）",
+          "column": 2,
+          "header": "事業所数/計"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第１１表）",
+          "column": 2,
+          "header": "事業所数/計"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-service-industry-sales-per-establishment",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第１表） ",
+          "column": 12,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/1事業所当たり/年間売上高(万円)/計/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第１表）",
+          "column": 12,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/1事業所当たり/情報処理・提供サービス業務の事業従事者数/年間売上高/D/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-service-industry-sales-per-worker",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第１表）",
+          "column": 14,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/従業者1人当たりの年間売上高/情報処理・提供サービス業務の年間売上高/年間売上高/C/A/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-service-industry-system-engineer-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第８表）",
+          "column": 21,
+          "header": "別統計表/派遣されている人及び情報処理・提供サービス業務の部門別従事者数/情報処理・提供サービス業務の部門別従事者数(人)/うち、別経営の事業所に派遣している人/臨時雇用者(常用雇用者以外の雇用者)/システムエンジニア/女"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第８表）",
+          "column": 32,
+          "header": "別統計表/派遣されている人及び情報処理・提供サービス業務の部門別事業従事者数/情報処理・提供サービス業務の部門別事業従事者数(人)/別経営の事業所から派遣されている人/システムエンジニア/うち、別経営の事業所から派遣されている人/(人)/女"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-service-industry-programmer-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第８表）",
+          "column": 22,
+          "header": "別統計表/派遣されている人及び情報処理・提供サービス業務の部門別従事者数/情報処理・提供サービス業務の部門別従事者数(人)/うち、別経営の事業所に派遣している人/臨時雇用者(常用雇用者以外の雇用者)/プログラマ/女"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第８表）",
+          "column": 34,
+          "header": "別統計表/派遣されている人及び情報処理・提供サービス業務の部門別事業従事者数/情報処理・提供サービス業務の部門別事業従事者数(人)/別経営の事業所から派遣されている人/プログラマ/うち、別経営の事業所から派遣されている人/(人)/女"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第９表）",
+          "column": 4,
+          "header": "情報処理・/情報処理サービス/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第９表）",
+          "column": 4,
+          "header": "情報処理・/情報処理サービス/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "system-operation-outsourcing-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第９表）",
+          "column": 6,
+          "header": "情報処理・/システム等管理運営受託/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第９表）",
+          "column": 6,
+          "header": "情報処理・/システム等管理運営受託/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "database-service-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第９表）",
+          "column": 8,
+          "header": "別統計表/の該当事業所数及び年間売上高/提供サービス業務の業務種類別/計/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第９表）",
+          "column": 8,
+          "header": "別統計表/の該当事業所数及び年間売上高/提供サービス業務の業務種類別/計/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "market-research-service-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229213",
+          "sheet": "情処県別（第９表）",
+          "column": 14,
+          "header": "別統計表/の該当事業所数及び年間売上高/提供サービス業務の業務種類別/各種調査/その他/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656156",
+          "sheet": "情報処理県別（第９表）",
+          "column": 14,
+          "header": "別統計表/の該当事業所数及び年間売上高/提供サービス業務の業務種類別/各種調査/その他/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "graphic-design-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第１０表）",
+          "column": 10,
+          "header": "別統計表/該当事業所数及び年間売上高/設計業務の業務種類別/デザイン業務/グラフィック/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "interior-design-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第１０表）",
+          "column": 14,
+          "header": "別統計表/該当事業所数及び年間売上高/設計業務の業務種類別/デザイン業務/インテリア/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "industrial-design-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第１０表）",
+          "column": 6,
+          "header": "デザイン・機械/計/インダストリアル/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "basic-machine-design-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第１０表）",
+          "column": 24,
+          "header": "別統計表/該当事業所数及び年間売上高/設計業務の業務種類別/計/基本設計/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "planning-machine-design-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第１０表）",
+          "column": 26,
+          "header": "別統計表/該当事業所数及び年間売上高/設計業務の業務種類別/機械設計業務/計画設計/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "detailed-machine-design-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第１０表）",
+          "column": 28,
+          "header": "別統計表/該当事業所数及び年間売上高/設計業務の業務種類別/機械設計業務/詳細設計/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "design-division-worker-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第９表）",
+          "column": 32,
+          "header": "別統計表/派遣されている人及びデザイン業,機械設計業務の部門別事業従事者数/デザイン業,機械設計業務の部門別事業従事者数/管理・営業部門/うち、別経営の事業所から派遣されている人/計/女"
+        }
+      ]
+    },
+    {
+      "key": "graphic-design-worker-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第９表）",
+          "column": 38,
+          "header": "別統計表/派遣されている人及びデザイン業,機械設計業務の部門別事業従事者数/デザイン業,機械設計業務の部門別事業従事者数/デザイン部門/グラフィック/うち、別経営の事業所から派遣されている人/女"
+        }
+      ]
+    },
+    {
+      "key": "interior-design-worker-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第９表）",
+          "column": 42,
+          "header": "別統計表/派遣されている人及びデザイン業,機械設計業務の部門別事業従事者数/デザイン業,機械設計業務の部門別事業従事者数/デザイン部門/インテリア/うち、別経営の事業所から派遣されている人/女"
+        }
+      ]
+    },
+    {
+      "key": "mechanical-design-division-worker-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656162",
+          "sheet": "デ機県別（第９表）",
+          "column": 50,
+          "header": "別統計表/派遣されている人及びデザイン業,機械設計業務の部門別事業従事者数/デザイン業,機械設計業務の部門別事業従事者数/機械設計部門/その他/計/女"
+        }
+      ]
+    },
+    {
+      "key": "general-leasing-industry-operating-expenses",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229218",
+          "sheet": "各種県別（第１２表）",
+          "column": 2,
+          "header": "事業所数/計"
+        },
+        {
+          "year": 2008,
+          "file": "000008656165",
+          "sheet": "各種県別（第１２表）",
+          "column": 2,
+          "header": "事業所数/計"
+        }
+      ]
+    },
+    {
+      "key": "general-leasing-industry-sales-per-establishment",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229218",
+          "sheet": "各種県別（第１表）",
+          "column": 17,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/1事業所当たり(リース年間契約高は1該当事業所当たり)/年間売上高(万円)/計/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656165",
+          "sheet": "各種県別（第１表）",
+          "column": 17,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/1事業所当たり/年間売上高/G/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "general-leasing-industry-sales-per-worker",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229218",
+          "sheet": "各種県別（第１表）",
+          "column": 20,
+          "header": "各種物品賃貸業57/別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/従業者1人当たりの年間売上高/リース年間契約高/うち、各種物品賃貸業務/(万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656165",
+          "sheet": "各種県別（第１表）",
+          "column": 20,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/従業者1人当たりの年間売上高/各種物品賃貸業務の年間売上高/C/A/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "industrial-machinery-leasing-industry-operating-expenses",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229223",
+          "sheet": "産業県別（第１２表）",
+          "column": 2,
+          "header": "事業所数/計"
+        },
+        {
+          "year": 2008,
+          "file": "000008656168",
+          "sheet": "産業県別（第１２表）",
+          "column": 2,
+          "header": "事業所数/計"
+        }
+      ]
+    },
+    {
+      "key": "industrial-machinery-leasing-industry-sales-per-establishment",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229223",
+          "sheet": "産業県別（第１表）",
+          "column": 17,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/1事業所当たり(リース年間契約高は1該当事業所当たり)/年間売上高(万円)/計/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656168",
+          "sheet": "産業県別（第１表）",
+          "column": 17,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/1事業所当たり/年間売上高/G/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "industrial-machinery-leasing-industry-sales-per-worker",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656168",
+          "sheet": "産業県別（第１表）",
+          "column": 20,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高及びリース年間契約高/従業者1人当たりの年間売上高/産業用機械器具賃貸業務の年間売上高/C/A/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "industrial-machinery-rental-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229223",
+          "sheet": "産業県別（第１表）",
+          "column": 11,
+          "header": "年間売上高(百万円)/うち、産業用機械器具賃貸業務/レンタル/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656168",
+          "sheet": "産業県別（第１表）",
+          "column": 11,
+          "header": "年間売上高(百万円)/うち、産業用機械器具賃貸業務(主業)/レンタル/(人)"
+        }
+      ]
+    },
+    {
+      "key": "construction-machine-rental-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229223",
+          "sheet": "産業県別（第９－２表）",
+          "column": 8,
+          "header": "産業用機械器具/土木・建設機械/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656168",
+          "sheet": "産業県別（第９－２表）",
+          "column": 8,
+          "header": "産業用機械器具/土木・建設機械/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "service-industry-equipment-rental-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229223",
+          "sheet": "産業県別（第９－２表）",
+          "column": 16,
+          "header": "別統計表/物件別の該当事業所数及び年間売上高/賃貸業務(レンタル)の物件別/サービス業用機械・設備/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656168",
+          "sheet": "産業県別（第９－２表）",
+          "column": 16,
+          "header": "別統計表/物件別の該当事業所数及び年間売上高/賃貸業務(レンタル)の物件別/サービス業用機械・設備/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "advertising-agency-annual-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第１表）",
+          "column": 8,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/年間売上高計(百万円)/計/支社/(人)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第１表）",
+          "column": 8,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/年間売上高計(百万円)/計C/B/(人)"
+        }
+      ]
+    },
+    {
+      "key": "sales-promotion-event-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002229233",
+          "sheet": "広代県別（第９表）",
+          "column": 14,
+          "header": "別統計表/の該当事業所数及び年間売上高/の業務種類別/SP・PR・催事企画/年間売上高/(百万円)"
+        },
+        {
+          "year": 2008,
+          "file": "000008656170",
+          "sheet": "広代県別（第９表）",
+          "column": 14,
+          "header": "別統計表/の該当事業所数及び年間売上高/の業務種類別/SP・PR・催事企画/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "measurement-certification-industry-operating-expenses",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別１１",
+          "column": 2,
+          "header": "事業所数/計"
+        }
+      ]
+    },
+    {
+      "key": "measurement-certification-industry-sales-per-establishment",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別１",
+          "column": 12,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/1事業所当たり/年間売上高(万円)/計/(人)"
+        }
+      ]
+    },
+    {
+      "key": "measurement-certification-industry-sales-per-worker",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別１",
+          "column": 14,
+          "header": "別統計表/1事業所当たり及び1人当たりの年間売上高/従業者1人当たりの年間売上高/年間売上高(万円)/C/A/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "environmental-measurement-certification-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 12,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/計/その他/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "environmental-pollution-measurement-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 14,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/環境計量証明業務/計/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "air-quality-measurement-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 16,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/環境計量証明業務/環境測定/大気/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "water-quality-measurement-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 18,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/環境計量証明業務/環境測定/水質/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "soil-measurement-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 20,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/環境計量証明業務/環境測定/土壌/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "noise-measurement-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 22,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/環境計量証明業務/環境測定/騒音/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "work-environment-measurement-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656173",
+          "sheet": "県別９",
+          "column": 24,
+          "header": "別統計表/の該当事業所数及び年間売上高/業務の業務種類別/環境計量証明業務/作業環境測定/騒音/年間売上高/(百万円)"
+        }
+      ]
     }
   ],
   "notAdopted": [
@@ -2060,6 +3160,22 @@
     {
       "what": "1事業所・1人当たりの売上高、営業費用、年間売上高や従業者の規模別、雇用形態・男女・年代別、料金の階級別の表",
       "reason": "合計から分かる割り算か、区分の細かい内訳で、掛け合わせると題が伝わらない"
+    },
+    {
+      "what": "デザイン・機械設計業の2008年の売上高・営業費用",
+      "reason": "2008年はデザイン業と機械設計業を1つの業種として調べており、別々に分けた既存の指標とつながらない。業務の種類別だけを使った"
+    },
+    {
+      "what": "事務用機器のリース・レンタル業の売上高など4件、産業用機械のリース契約高など4件",
+      "reason": "2008年の値が2009年以降の既存の値の0.1〜0.5倍または2倍以上で、県の並びも合わない項目があり、調査の範囲が同じと確かめられない"
+    },
+    {
+      "what": "男女別・雇用形態別の従業者の割合",
+      "reason": "2008年の表には人数だけがあり、割合の列が無い"
+    },
+    {
+      "what": "契約先の産業別・資本金規模別・従業者規模別・年間売上高規模別の表",
+      "reason": "業種と規模や契約先の産業の掛け合わせで、伏せられた県も多い"
     }
   ]
 }

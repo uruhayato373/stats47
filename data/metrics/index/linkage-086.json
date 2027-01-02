@@ -41,6 +41,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-cerebrovascular-disease-death-rate-female",
+      "pageId": null,
+      "title": "脳血管疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249588"
+        },
+        "fetcherKey": "manual",
+        "configHash": "82bf7c4f7620c452"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-cerebrovascular-disease-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "air-conditioner-consumption-quantity",
       "pageId": "ranking:air-conditioner-consumption-quantity",
       "title": "エアコン購入数量",
@@ -2215,8 +2239,27 @@
           "cdCat01": "300",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "345ec6d907b7ce9e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "78c814bd6407cc4e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4622,6 +4665,30 @@
         },
         {
           "pageId": "ranking:dispatched-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dragon-fruit-cultivated-area",
+      "pageId": null,
+      "title": "ドラゴンフルーツの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657228"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f284f45c67e73377"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dragon-fruit-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -10071,10 +10138,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「経済産業省生産動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bc1703a5d683285c"
+        "configHash": "23939e11f6cfddb4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12442,10 +12524,39 @@
             "denominatorCodes": [
               "150"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "65d4fafbd12679d0"
+        "configHash": "34e64c9d49417b32"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13974,6 +14085,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-vinca-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのにちにちそうの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-vinca-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "power-distribution-equipment-manufacturing-establishment-count",
       "pageId": "ranking:power-distribution-equipment-manufacturing-establishment-count",
       "title": "発電機・変圧器・配電盤などの製造業の事業所数",
@@ -14903,6 +15038,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-school-staff-disciplined-traffic-accident-count",
+      "pageId": null,
+      "title": "交通事故で懲戒処分を受けた公立学校の教職員の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001199519"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6807b47bcb328212"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-disciplined-traffic-accident-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-sports-designated-manager-rate",
       "pageId": "ranking:public-sports-designated-manager-rate",
       "title": "指定管理者が運営する公共スポーツ施設の割合",
@@ -15276,10 +15435,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d6fa2f795b7c19dc"
+        "configHash": "85fbc1ed8d67201a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16046,10 +16223,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c54f9eef46cead40"
+        "configHash": "cb9421bf0997008a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16914,6 +17104,72 @@
                 "cdCat01": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「木材需給報告書」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500219"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
@@ -16921,7 +17177,7 @@
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040431178"
         },
         "fetcherKey": "manual",
-        "configHash": "cc5a7d7003c94da3"
+        "configHash": "0eec17ee9a241ad9"
       },
       "dependencies": [],
       "normalizationDependencies": [],

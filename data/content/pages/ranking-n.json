@@ -34,6 +34,14 @@
       "published": true
     },
     {
+      "id": "ranking:nagasaki-wase-loquat-cultivated-area",
+      "kind": "ranking",
+      "key": "nagasaki-wase-loquat-cultivated-area",
+      "title": "長崎早生(びわ)の栽培面積",
+      "href": "/ranking/nagasaki-wase-loquat-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:nagasawa-hakuho-peach-cultivated-area",
       "kind": "ranking",
       "key": "nagasawa-hakuho-peach-cultivated-area",
@@ -170,6 +178,14 @@
       "published": true
     },
     {
+      "id": "ranking:nanko-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "nanko-ume-cultivated-area",
+      "title": "南高(梅)の栽培面積",
+      "href": "/ranking/nanko-ume-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:nanko-ume-green-fruit-use-volume",
       "kind": "ranking",
       "key": "nanko-ume-green-fruit-use-volume",
@@ -192,6 +208,22 @@
       "title": "梅干し用の南高梅の量",
       "href": "/ranking/nanko-ume-pickling-use-volume",
       "published": true
+    },
+    {
+      "id": "ranking:nankou-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "nankou-citrus-cultivated-area",
+      "title": "南香(かんきつ)の栽培面積",
+      "href": "/ranking/nankou-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:nankou-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "nankou-citrus-harvest-volume",
+      "title": "南香(かんきつ)の収穫量",
+      "href": "/ranking/nankou-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:nansui-japanese-pear-cultivated-area",
@@ -256,6 +288,14 @@
       "title": "はくさいの10a当たり収量",
       "href": "/ranking/napa-cabbage-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:naphtha-sales-volume-refiners",
+      "kind": "ranking",
+      "key": "naphtha-sales-volume-refiners",
+      "title": "ナフサの販売量",
+      "href": "/ranking/naphtha-sales-volume-refiners",
+      "published": false
     },
     {
       "id": "ranking:napoleon-cherry-cultivated-area",
@@ -424,6 +464,14 @@
       "title": "自分によいところがあると思う中学生の割合",
       "href": "/ranking/national-assessment-junior-high-self-esteem-rate",
       "published": true
+    },
+    {
+      "id": "ranking:national-body-public-works-contract-amount",
+      "kind": "ranking",
+      "key": "national-body-public-works-contract-amount",
+      "title": "国の機関が発注した公共工事の請負契約額",
+      "href": "/ranking/national-body-public-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:national-commission-fees-prefecture",
@@ -2082,12 +2130,44 @@
       "published": true
     },
     {
+      "id": "ranking:natsumi-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "natsumi-citrus-cultivated-area",
+      "title": "南津海(かんきつ)の栽培面積",
+      "href": "/ranking/natsumi-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:natsumi-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "natsumi-citrus-harvest-volume",
+      "title": "南津海(かんきつ)の収穫量",
+      "href": "/ranking/natsumi-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:natsumikan-orchard-area",
       "kind": "ranking",
       "key": "natsumikan-orchard-area",
       "title": "なつみかんの栽培面積",
       "href": "/ranking/natsumikan-orchard-area",
       "published": true
+    },
+    {
+      "id": "ranking:natsumikan-prefecture-report-cultivated-area",
+      "kind": "ranking",
+      "key": "natsumikan-prefecture-report-cultivated-area",
+      "title": "県の報告によるなつみかんの栽培面積",
+      "href": "/ranking/natsumikan-prefecture-report-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:natsumikan-prefecture-report-harvest-volume",
+      "kind": "ranking",
+      "key": "natsumikan-prefecture-report-harvest-volume",
+      "title": "県の報告によるなつみかんの収穫量",
+      "href": "/ranking/natsumikan-prefecture-report-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:natsumikan-price",
@@ -2314,6 +2394,22 @@
       "published": true
     },
     {
+      "id": "ranking:navel-orange-cultivated-area",
+      "kind": "ranking",
+      "key": "navel-orange-cultivated-area",
+      "title": "ネーブルオレンジの栽培面積",
+      "href": "/ranking/navel-orange-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:navel-orange-harvest-volume",
+      "kind": "ranking",
+      "key": "navel-orange-harvest-volume",
+      "title": "ネーブルオレンジの収穫量",
+      "href": "/ranking/navel-orange-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:nearest-large-hospital-outside-prefecture-share",
       "kind": "ranking",
       "key": "nearest-large-hospital-outside-prefecture-share",
@@ -2344,6 +2440,22 @@
       "title": "ネクタイの価格",
       "href": "/ranking/necktie-price",
       "published": true
+    },
+    {
+      "id": "ranking:nectarine-cultivated-area",
+      "kind": "ranking",
+      "key": "nectarine-cultivated-area",
+      "title": "ネクタリンの栽培面積",
+      "href": "/ranking/nectarine-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:nectarine-harvest-volume",
+      "kind": "ranking",
+      "key": "nectarine-harvest-volume",
+      "title": "ネクタリンの収穫量",
+      "href": "/ranking/nectarine-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:negative-pressure-room-bed-count",
@@ -3722,6 +3834,14 @@
       "published": true
     },
     {
+      "id": "ranking:new-zealand-roundwood-volume",
+      "kind": "ranking",
+      "key": "new-zealand-roundwood-volume",
+      "title": "工場に入るニュージーランド産の丸太の量",
+      "href": "/ranking/new-zealand-roundwood-volume",
+      "published": false
+    },
+    {
       "id": "ranking:newborn-home-visit-program-household-count",
       "kind": "ranking",
       "key": "newborn-home-visit-program-household-count",
@@ -4162,6 +4282,22 @@
       "published": true
     },
     {
+      "id": "ranking:niitaka-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "niitaka-japanese-pear-cultivated-area",
+      "title": "新高(日本なし)の栽培面積",
+      "href": "/ranking/niitaka-japanese-pear-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:nijisseiki-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "nijisseiki-japanese-pear-cultivated-area",
+      "title": "二十世紀(日本なし)の栽培面積",
+      "href": "/ranking/nijisseiki-japanese-pear-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:nishikigoi-farm-count",
       "kind": "ranking",
       "key": "nishikigoi-farm-count",
@@ -4176,6 +4312,14 @@
       "title": "ニシキゴイの販売尾数",
       "href": "/ranking/nishikigoi-sales-count",
       "published": true
+    },
+    {
+      "id": "ranking:nishimura-wase-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "nishimura-wase-persimmon-cultivated-area",
+      "title": "西村早生(柿)の栽培面積",
+      "href": "/ranking/nishimura-wase-persimmon-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:nitrogen-oxide-measurement-inspection-count",
@@ -4264,6 +4408,14 @@
       "title": "通学のために働くつもりがない人の割合",
       "href": "/ranking/no-job-wish-reason-school-rate",
       "published": true
+    },
+    {
+      "id": "ranking:no-land-household-count",
+      "kind": "ranking",
+      "key": "no-land-household-count",
+      "title": "土地を持たない世帯の数",
+      "href": "/ranking/no-land-household-count",
+      "published": false
     },
     {
       "id": "ranking:no-mobile-device-individual-rate",
@@ -5738,6 +5890,14 @@
       "published": true
     },
     {
+      "id": "ranking:northern-roundwood-volume",
+      "kind": "ranking",
+      "key": "northern-roundwood-volume",
+      "title": "工場に入る北洋材の丸太の量",
+      "href": "/ranking/northern-roundwood-volume",
+      "published": false
+    },
+    {
       "id": "ranking:not-in-labor-force-housework-female",
       "kind": "ranking",
       "key": "not-in-labor-force-housework-female",
@@ -6122,6 +6282,22 @@
       "published": true
     },
     {
+      "id": "ranking:nurse-2year-graduates",
+      "kind": "ranking",
+      "key": "nurse-2year-graduates",
+      "title": "2年課程の看護師養成所の卒業者数",
+      "href": "/ranking/nurse-2year-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:nurse-2year-graduates-employed-in-prefecture",
+      "kind": "ranking",
+      "key": "nurse-2year-graduates-employed-in-prefecture",
+      "title": "2年課程の看護師養成所を出て県内で働く看護師の数",
+      "href": "/ranking/nurse-2year-graduates-employed-in-prefecture",
+      "published": false
+    },
+    {
       "id": "ranking:nurse-2year-school-capacity",
       "kind": "ranking",
       "key": "nurse-2year-school-capacity",
@@ -6184,6 +6360,22 @@
       "title": "看護師卒業生の県内就業率",
       "href": "/ranking/nurse-3year-graduate-local-employment-rate",
       "published": true
+    },
+    {
+      "id": "ranking:nurse-3year-graduates",
+      "kind": "ranking",
+      "key": "nurse-3year-graduates",
+      "title": "3年課程の看護師養成所の卒業者数",
+      "href": "/ranking/nurse-3year-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:nurse-3year-graduates-employed-in-prefecture",
+      "kind": "ranking",
+      "key": "nurse-3year-graduates-employed-in-prefecture",
+      "title": "3年課程の看護師養成所を出て県内で働く看護師の数",
+      "href": "/ranking/nurse-3year-graduates-employed-in-prefecture",
+      "published": false
     },
     {
       "id": "ranking:nurse-3year-male-entrant-share",
@@ -6688,6 +6880,22 @@
       "title": "看護系大学の卒業生の看護師就業率",
       "href": "/ranking/nursing-university-graduate-nurse-employment-rate",
       "published": true
+    },
+    {
+      "id": "ranking:nursing-university-graduates",
+      "kind": "ranking",
+      "key": "nursing-university-graduates",
+      "title": "看護系大学の卒業者数",
+      "href": "/ranking/nursing-university-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:nursing-university-graduates-employed-in-prefecture",
+      "kind": "ranking",
+      "key": "nursing-university-graduates-employed-in-prefecture",
+      "title": "看護系大学を出て県内で働く看護師の数",
+      "href": "/ranking/nursing-university-graduates-employed-in-prefecture",
+      "published": false
     },
     {
       "id": "ranking:nursing-university-male-entrant-share",

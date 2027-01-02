@@ -580,6 +580,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-sea-freight-shipment-weight",
+      "pageId": null,
+      "title": "船で出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041169"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f897809133cefe80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-sea-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "automobile-acquisition-tax-grant-municipal",
       "pageId": "ranking:automobile-acquisition-tax-grant-municipal",
       "title": "自動車取得税交付金",
@@ -3704,10 +3728,24 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1998,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "4b69aa4a373efb81"
+        "configHash": "9255683a2c271e5d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7658,8 +7696,27 @@
           "cdCat01": "330",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "3e532b840775236f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cc5c5286eedd5cd1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10848,8 +10905,27 @@
           "cdCat01": "260",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "59dec53bc2b3806c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5ee65df793b215a0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13833,6 +13909,30 @@
       "themes": []
     },
     {
+      "metricKey": "veterinary-nurse-student-count",
+      "pageId": null,
+      "title": "愛玩動物看護師の養成所で学ぶ学生の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040533922"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6713fb3c0dff657f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:veterinary-nurse-student-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "vocational-school-students-specialized-course",
       "pageId": "ranking:vocational-school-students-specialized-course",
       "title": "専修学校生徒数",
@@ -13959,10 +14059,23 @@
                 "cdCat02": "6082"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e84c507d3b4827de"
+        "configHash": "3d9f084726c07362"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14245,10 +14358,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1c3e95a60ed5f631"
+        "configHash": "6a89788667be6a85"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14742,6 +14868,30 @@
       "consumers": [
         {
           "pageId": "ranking:wife-childcare-time-child-under-6",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-funeral-benefit-amount",
+      "pageId": null,
+      "title": "労災保険が支払った葬儀の費用",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-funeral-benefit-amount",
           "kind": "ranking"
         }
       ],

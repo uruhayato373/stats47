@@ -331,6 +331,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-esophageal-cancer-death-rate-male",
+      "pageId": null,
+      "title": "食道がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249564"
+        },
+        "fetcherKey": "manual",
+        "configHash": "69c1e029b3d06820"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-esophageal-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-lung-cancer-death-rate-male",
+      "pageId": null,
+      "title": "肺がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249572"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0b289ca0b359c143"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-lung-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-research-institute-paddy-land-area",
       "pageId": "ranking:agri-research-institute-paddy-land-area",
       "title": "農林水産の試験研究機関の試験用の水田の面積",
@@ -12324,6 +12372,30 @@
       "themes": []
     },
     {
+      "metricKey": "national-body-public-works-contract-amount",
+      "pageId": null,
+      "title": "国の機関が発注した公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456398"
+        },
+        "fetcherKey": "manual",
+        "configHash": "56057847a1744aea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-body-public-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-pension-beneficiary-count",
       "pageId": "ranking:national-pension-beneficiary-count",
       "title": "国民年金受給権者数",
@@ -12357,6 +12429,30 @@
         },
         {
           "pageId": "ranking:national-pension-beneficiary-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nursing-university-graduates-employed-in-prefecture",
+      "pageId": null,
+      "title": "看護系大学を出て県内で働く看護師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544205"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ccdcb94cb32a71b7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nursing-university-graduates-employed-in-prefecture",
           "kind": "ranking"
         }
       ],
@@ -13018,10 +13114,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f6e15d78254f0903"
+        "configHash": "e7555d6c80839a77"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14844,10 +14953,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "00d9780dd3c20fd8"
+        "configHash": "ca736d5d21f5e7a0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16407,6 +16529,30 @@
       "consumers": [
         {
           "pageId": "ranking:tatami-wholesale-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tencha-crude-tea-production-volume",
+      "pageId": null,
+      "title": "てん茶の荒茶の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007520079"
+        },
+        "fetcherKey": "manual",
+        "configHash": "927175be020dd7b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tencha-crude-tea-production-volume",
           "kind": "ranking"
         }
       ],

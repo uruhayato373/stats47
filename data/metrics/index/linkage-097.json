@@ -1109,6 +1109,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-chemical-freight-shipment-weight",
+      "pageId": null,
+      "title": "事業所から出荷された化学工業品の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041164"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6f09f854bebfcfff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-chemical-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "arrhythmia-patient-count",
       "pageId": "ranking:arrhythmia-patient-count",
       "title": "不整脈の患者数",
@@ -1458,10 +1482,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e017f254a282e23f"
+        "configHash": "b2d9cb3a21ed65fd"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1971,6 +2008,30 @@
       "consumers": [
         {
           "pageId": "ranking:average-time-medical-care-age-15-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "banana-harvest-volume",
+      "pageId": null,
+      "title": "バナナの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001723458"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0bb372f0ffccfc6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:banana-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -4326,6 +4387,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-waste-recycling-rate",
+      "pageId": null,
+      "title": "建設廃棄物の再資源化・縮減率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-waste-recycling-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-inventory-land-owner-count",
       "pageId": "ranking:corporate-inventory-land-owner-count",
       "title": "販売用の土地を持つ法人の数",
@@ -6625,7 +6710,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6637,7 +6733,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7bb52901ff5e46b6"
+        "configHash": "595100c06c87d66b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6683,7 +6779,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6695,7 +6802,7 @@
           ]
         },
         "derived": true,
-        "configHash": "52dab30513e2ee2a"
+        "configHash": "34d26a4ca9f93447"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8556,10 +8663,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9ae0cf514e4fbb98"
+        "configHash": "493f1adda16f0f8a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8618,8 +8743,25 @@
           "cdCat02": "100",
           "cdTab": "0730"
         },
-        "derived": false,
-        "configHash": "5dcf65bd20477c64"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7ae38cf07b87b5db"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11574,10 +11716,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cd54eda2f9fa9db5"
+        "configHash": "b53492c0aeafd4e3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12633,10 +12789,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5b591f3ac8224919"
+        "configHash": "c7349b28ede97d4b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13835,6 +14005,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-phalaenopsis-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えの胡蝶蘭の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-phalaenopsis-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pottery-glassware-store-floor-area",
       "pageId": "ranking:pottery-glassware-store-floor-area",
       "title": "陶磁器・ガラス食器の店の売場面積",
@@ -14634,6 +14828,30 @@
       "consumers": [
         {
           "pageId": "ranking:prefab-wood-building-part-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-civil-engineering-works-contract-amount",
+      "pageId": null,
+      "title": "民間の土木工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28b60959015c49b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-civil-engineering-works-contract-amount",
           "kind": "ranking"
         }
       ],
@@ -17902,10 +18120,27 @@
                 "cdCat01": "003"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "aa7b2d49de6d15b8"
+        "configHash": "6d1661b83ca0eba3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19059,6 +19294,30 @@
       "themes": []
     },
     {
+      "metricKey": "star-fruit-harvest-volume",
+      "pageId": null,
+      "title": "スターフルーツの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657228"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f284f45c67e73377"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:star-fruit-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tatami-per-dwelling-rented",
       "pageId": "ranking:tatami-per-dwelling-rented",
       "title": "借家住宅の居住室の畳数",
@@ -19331,10 +19590,35 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1994,
+                1995,
+                1997,
+                1998,
+                2000,
+                2001,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1ef751812460acbe"
+        "configHash": "9487ad93c81fe542"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -3281,6 +3281,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-digestive",
+      "pageId": null,
+      "title": "胃腸・肝臓・すい臓などの病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-digestive",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dual-earner-households-with-child-under-18",
       "pageId": "ranking:dual-earner-households-with-child-under-18",
       "title": "子どもが18歳未満の共働き世帯数",
@@ -5563,7 +5587,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5575,7 +5610,7 @@
           ]
         },
         "derived": true,
-        "configHash": "90c62d919963e8a6"
+        "configHash": "7eb9aeb07d4ebc2b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8020,10 +8055,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2a1658d1031bbc42"
+        "configHash": "7b894db98ce0f2b6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9041,6 +9089,30 @@
       "consumers": [
         {
           "pageId": "ranking:library-accessible-parking-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lithium-battery-landfill-incineration-municipality-count",
+      "pageId": null,
+      "title": "リチウムイオン電池を埋め立てや焼却で処分する市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lithium-battery-landfill-incineration-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -11707,6 +11779,30 @@
       "themes": []
     },
     {
+      "metricKey": "nurse-2year-graduates",
+      "pageId": null,
+      "title": "2年課程の看護師養成所の卒業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544191"
+        },
+        "fetcherKey": "manual",
+        "configHash": "154db9e48c6a8907"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nurse-2year-graduates",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupation-group-professionals-annual-bonus",
       "pageId": "ranking:occupation-group-professionals-annual-bonus",
       "title": "専門・技術職の年間賞与",
@@ -11737,6 +11833,30 @@
       "consumers": [
         {
           "pageId": "ranking:occupation-group-professionals-annual-bonus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "odor-regulated-municipality-count",
+      "pageId": null,
+      "title": "悪臭の規制地域がある市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040428957"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f6e9b28f35a339fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:odor-regulated-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -11954,10 +12074,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "37a9f65c54626547"
+        "configHash": "9b4e6e30bd88e50b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13959,6 +14097,30 @@
       "consumers": [
         {
           "pageId": "ranking:rural-settlement-outside-partner-farmland-npo-company-conservation-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sawnwood-out-of-prefecture-shipment-volume",
+      "pageId": null,
+      "title": "県外へ出荷した製材品の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031324631"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8c0fabd9bdb6fe50"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sawnwood-out-of-prefecture-shipment-volume",
           "kind": "ranking"
         }
       ],

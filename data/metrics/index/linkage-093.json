@@ -443,16 +443,58 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dc486b06c9ffeaa9"
+        "configHash": "fadca4d29bcb121d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:aoshima-satsuma-mandarin-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "atago-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "柿の品種「愛宕」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040042775"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7dd0e6714c1e5b94"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:atago-persimmon-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -674,8 +716,27 @@
           "cdCat01": "110",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "52e4c87e9f1025e9"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4abac098b7cfb60b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3812,6 +3873,30 @@
       "themes": []
     },
     {
+      "metricKey": "corporate-educational-building-count",
+      "pageId": null,
+      "title": "法人が所有する文教用施設の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-educational-building-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-land-asset-value",
       "pageId": "ranking:corporate-land-asset-value",
       "title": "法人が所有する土地の資産額",
@@ -3859,10 +3944,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6ca8a182f07ca9b5"
+        "configHash": "6223041f00a55bb6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5865,7 +5964,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5877,7 +5987,7 @@
           ]
         },
         "derived": true,
-        "configHash": "fd04ee67614f65ec"
+        "configHash": "f404a41264447c0d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7066,10 +7176,23 @@
                 "cdTab": "150"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c9a07c3517b8a624"
+        "configHash": "3895c0582f1e1ba3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8758,6 +8881,30 @@
       "themes": []
     },
     {
+      "metricKey": "home-based-work-contractor-count",
+      "pageId": null,
+      "title": "家内労働を委託する業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040440892"
+        },
+        "fetcherKey": "manual",
+        "configHash": "982611254284d238"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-based-work-contractor-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "home-site-acquired-from-individual-ratio",
       "pageId": "ranking:home-site-acquired-from-individual-ratio",
       "title": "自宅の敷地を個人から取得した世帯の割合",
@@ -9543,6 +9690,30 @@
       "themes": []
     },
     {
+      "metricKey": "kawachi-bankan-cultivated-area",
+      "pageId": null,
+      "title": "河内晩柑の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kawachi-bankan-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kidney-bean-yield-per-10a",
       "pageId": "ranking:kidney-bean-yield-per-10a",
       "title": "いんげん豆の10a当たり収量",
@@ -9694,10 +9865,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1969,
+                1970
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f1d5d3af1c0fd81c"
+        "configHash": "82e4fcda7a4090c5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10056,10 +10241,39 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "bd4ba6d8c32f10f3"
+        "configHash": "607b5ff2c06d61b5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10282,6 +10496,30 @@
       "consumers": [
         {
           "pageId": "ranking:new-hire-count-real-estate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-zealand-roundwood-volume",
+      "pageId": null,
+      "title": "工場に入るニュージーランド産の丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5eb5cfcd786b1fbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-zealand-roundwood-volume",
           "kind": "ranking"
         }
       ],
@@ -11502,6 +11740,54 @@
       "themes": []
     },
     {
+      "metricKey": "ponkan-cultivated-area",
+      "pageId": null,
+      "title": "ポンカンの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ponkan-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-primula-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのプリムラ類1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-primula-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pref-inhabitant-tax-interest-levy",
       "pageId": "ranking:pref-inhabitant-tax-interest-levy",
       "title": "預貯金の利子にかかる県民税の収入額（利子割）",
@@ -12007,6 +12293,30 @@
       "themes": []
     },
     {
+      "metricKey": "ready-mixed-concrete-civil-works-shipment-share",
+      "pageId": null,
+      "title": "生コンクリートの出荷のうち土木工事向けの割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-civil-works-shipment-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "real-estate-leasing-private-employees",
       "pageId": "ranking:real-estate-leasing-private-employees",
       "title": "従業者数",
@@ -12416,10 +12726,33 @@
                 "cdCat02": "13"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "内閣府「国民経済計算」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00100409"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9466fd0574977eea"
+        "configHash": "f16c9b5664d3a089"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12454,14 +12787,57 @@
           "cdCat01": "110",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "a2a6e0d0ada7ce2b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d5f0d796dfaf86f1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:restaurant-lodging-soot-dust-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sand-extraction-volume",
+      "pageId": null,
+      "title": "砂の採取量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sand-extraction-volume",
           "kind": "ranking"
         }
       ],
@@ -13239,10 +13615,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "117f7e2e6112b219"
+        "configHash": "da8a0e00b282e67b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13460,10 +13854,30 @@
                 "cdTab": "3054"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "64f3b974037cbc67"
+        "configHash": "3406fc87ed392e06"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13498,8 +13912,28 @@
           "cdCat02": "120",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "83fbec556afbb364"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cd2322f049d96783"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17202,6 +17636,78 @@
       "consumers": [
         {
           "pageId": "ranking:word-processor-household-ownership-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-designated-judo-therapists",
+      "pageId": null,
+      "title": "労災保険を扱う柔道整復師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270840"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d8217be17e5773b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-designated-judo-therapists",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-pension-amount",
+      "pageId": null,
+      "title": "労災保険の年金の支払額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-pension-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yoko-apple-cultivated-area",
+      "pageId": null,
+      "title": "陽光(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yoko-apple-cultivated-area",
           "kind": "ranking"
         }
       ],

@@ -5599,10 +5599,30 @@
                 "cdTab": "150"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "46a2ed5ef2f7ee2d"
+        "configHash": "d858153417dc5087"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7192,10 +7212,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d4aac437052991e8"
+        "configHash": "445f20c59e213cc0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8398,6 +8431,30 @@
       ]
     },
     {
+      "metricKey": "in-prefecture-household-farmland-area",
+      "pageId": null,
+      "title": "県内にある、世帯が持つ農地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349077"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da469b4f861f2f1e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-household-farmland-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "inflammatory-arthritis-average-length-of-stay",
       "pageId": "ranking:inflammatory-arthritis-average-length-of-stay",
       "title": "炎症性の関節の病気の平均在院日数",
@@ -9033,10 +9090,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "7dbb77fc37cb0d47"
+        "configHash": "c8edde5ec7e667f1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11046,6 +11117,30 @@
       "themes": []
     },
     {
+      "metricKey": "monozukuri-meister-tatami-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-tatami-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "monthly-spending-communication-nsfie",
       "pageId": "ranking:monthly-spending-communication-nsfie",
       "title": "携帯電話代などの通信費の支出額",
@@ -13036,6 +13131,30 @@
       "themes": []
     },
     {
+      "metricKey": "prefectural-government-retirement-allowance-provision",
+      "pageId": null,
+      "title": "県庁が見込む職員の退職手当の額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040412481"
+        },
+        "fetcherKey": "manual",
+        "configHash": "76fbe13a439891b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-government-retirement-allowance-provision",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-final-consumption-expenditure-real-h17",
       "pageId": "ranking:private-final-consumption-expenditure-real-h17",
       "title": "民間最終消費支出",
@@ -13821,6 +13940,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-high-school-teacher-transfers-from-other-school-types-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-road-works-contract-amount",
+      "pageId": null,
+      "title": "道路の公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456405"
+        },
+        "fetcherKey": "manual",
+        "configHash": "594933beb14a5071"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-road-works-contract-amount",
           "kind": "ranking"
         }
       ],
@@ -17534,10 +17677,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2bb7ec3edfdc99ed"
+        "configHash": "016026c26476917d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19309,6 +19465,30 @@
         },
         {
           "pageId": "ranking:summer-daikon-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "taishu-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "太秋(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:taishu-persimmon-cultivated-area",
           "kind": "ranking"
         }
       ],

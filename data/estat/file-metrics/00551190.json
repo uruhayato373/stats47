@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00551190",
+  "survey": "採石業者の業務の状況に関する報告書",
+  "readerQuestions": [
+    {
+      "question": "採石場が多い都道府県は？",
+      "rankingKey": "quarry-site-count"
+    },
+    {
+      "question": "採石場の岩石の生産量が多い都道府県は？",
+      "rankingKey": "quarried-rock-production-weight"
+    },
+    {
+      "question": "採石場の石材の生産量が多い都道府県は？",
+      "rankingKey": "quarried-building-stone-production-weight"
+    }
+  ],
+  "files": {
+    "000032049097": {
+      "sha256": "e28ce482ecfa521b871cb14ff8cf078a2cd814876d4d398367fc3bdeb1be06a9",
+      "table": "令和元年版"
+    },
+    "000032177412": {
+      "sha256": "95abd529c091cc9dbf612cbf398388a765f1cbec6d016d40dea3b0ffd37aedb8",
+      "table": "令和２年版"
+    },
+    "000040047645": {
+      "sha256": "c3508c524ba72901b0f16226ef471256f8e5942f94e30273ab6956b8fc5c920b",
+      "table": "令和３年版"
+    },
+    "000040173260": {
+      "sha256": "81582be6bde2e9d06fd8dc6e4f62533eecfd8d14414656b8e2fbd7dd64f2b8cf",
+      "table": "令和４年版"
+    },
+    "000040267427": {
+      "sha256": "d474a47126cc57e8ce19b9895f01525699ce9e31a035b597f16b0d854e8fee82",
+      "table": "令和５年版"
+    }
+  },
+  "metrics": [
+    {
+      "key": "quarry-site-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "１－２　報告書の提出状況（岩石採取場）＜都道府県計＞",
+          "column": 1,
+          "header": "合計/採取場数A"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "１－２　報告書の提出状況（岩石採取場）",
+          "column": 1,
+          "header": "X/合計採取場数A"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "１－２　報告書の提出状況（岩石採取場）",
+          "column": 1,
+          "header": "X/合計採取場数A"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "１－２　報告書の提出状況（岩石採取場）",
+          "column": 1,
+          "header": "合計採取場数A"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "１－２　報告書の提出状況（岩石採取場）",
+          "column": 1,
+          "header": "合計採取場数A"
+        }
+      ]
+    },
+    {
+      "key": "quarry-site-employee-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "６－２　従業員規模別従業員数 ＜都道府県計＞",
+          "column": 1,
+          "header": "合計/計/人"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "６－２　従業員規模別従業員数",
+          "column": 1,
+          "header": "X/合計/計/人"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "６－２　従業員規模別従業員数",
+          "column": 1,
+          "header": "X/合計/計/人"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "６－２　従業員規模別従業員数",
+          "column": 1,
+          "header": "***/合計/計/人"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "６－２　従業員規模別従業員数",
+          "column": 1,
+          "header": "***/合計/計/人"
+        }
+      ]
+    },
+    {
+      "key": "quarried-rock-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "７　製品別生産量＜都道府県計＞",
+          "column": 1,
+          "header": "合計/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "７　製品別生産量",
+          "column": 1,
+          "header": "X/合計/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "７　製品別生産量",
+          "column": 1,
+          "header": "X/合計/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "７　製品別生産量",
+          "column": 1,
+          "header": "合計/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "７　製品別生産量",
+          "column": 1,
+          "header": "合計/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarried-building-stone-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "７　製品別生産量＜都道府県計＞",
+          "column": 8,
+          "header": "石材/計/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "７　製品別生産量",
+          "column": 8,
+          "header": "***/石材/計/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "７　製品別生産量",
+          "column": 8,
+          "header": "***/石材/計/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "７　製品別生産量",
+          "column": 8,
+          "header": "石材/計/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "７　製品別生産量",
+          "column": 8,
+          "header": "石材/計/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarried-rubble-stone-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "７　製品別生産量＜都道府県計＞",
+          "column": 11,
+          "header": "石材/割ぐり石/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "７　製品別生産量",
+          "column": 11,
+          "header": "***/石材/割ぐり石/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "７　製品別生産量",
+          "column": 11,
+          "header": "***/石材/割ぐり石/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "７　製品別生産量",
+          "column": 11,
+          "header": "石材/割ぐり石/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "７　製品別生産量",
+          "column": 11,
+          "header": "石材/割ぐり石/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarried-cut-stone-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "７　製品別生産量＜都道府県計＞",
+          "column": 9,
+          "header": "石材/切石/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "７　製品別生産量",
+          "column": 9,
+          "header": "***/石材/切石/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "７　製品別生産量",
+          "column": 9,
+          "header": "***/石材/切石/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "７　製品別生産量",
+          "column": 9,
+          "header": "石材/切石/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "７　製品別生産量",
+          "column": 9,
+          "header": "石材/切石/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarried-granite-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "８  岩石生産量＜都道府県計＞",
+          "column": 2,
+          "header": "合計/花こう岩/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 2,
+          "header": "X/花こう岩/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 2,
+          "header": "X/花こう岩/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 2,
+          "header": "花こう岩/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 2,
+          "header": "花こう岩/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarried-andesite-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "８  岩石生産量＜都道府県計＞",
+          "column": 10,
+          "header": "合計/安山岩/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 10,
+          "header": "X/安山岩/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 10,
+          "header": "X/安山岩/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 10,
+          "header": "安山岩/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 10,
+          "header": "安山岩/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarried-sandstone-production-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "８  岩石生産量＜都道府県計＞",
+          "column": 13,
+          "header": "合計/砂岩/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 13,
+          "header": "X/砂岩/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 13,
+          "header": "X/砂岩/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 13,
+          "header": "砂岩/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "８－１　岩石生産量（合計）",
+          "column": 13,
+          "header": "砂岩/トン"
+        }
+      ]
+    },
+    {
+      "key": "quarry-explosives-use-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2019,
+          "file": "000032049097",
+          "sheet": "１２－１  使用火薬量＜都道府県計＞",
+          "column": 3,
+          "header": "合計/年間使用実績計/トン"
+        },
+        {
+          "year": 2020,
+          "file": "000032177412",
+          "sheet": "１２－１　使用火薬量（合計）",
+          "column": 3,
+          "header": "X/年間使用実績計/トン"
+        },
+        {
+          "year": 2021,
+          "file": "000040047645",
+          "sheet": "１２－１　使用火薬量（合計）",
+          "column": 3,
+          "header": "X/年間使用実績計/トン"
+        },
+        {
+          "year": 2022,
+          "file": "000040173260",
+          "sheet": "１２－１　使用火薬量（合計）",
+          "column": 3,
+          "header": "***/年間使用実績計/トン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267427",
+          "sheet": "１２－１　使用火薬量（合計）",
+          "column": 3,
+          "header": "***/年間使用実績計/トン"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "採石場の面積",
+      "reason": "滋賀県が2021年の約408万m2から2022・2023年に約5,365万m2へ跳ね、入力の誤りと区別できない"
+    },
+    {
+      "what": "砕骨材（道路用・コンクリート用・砂など）の生産量",
+      "reason": "砕石統計の指標（crushed-stone-production-weight など）と同じ内容"
+    },
+    {
+      "what": "工業用原料・そのほかの岩石の種類別の生産量",
+      "reason": "量が少なく、生産が数県に限られるか、岩の名前が読者に伝わらない"
+    },
+    {
+      "what": "報告書の提出状況・企業形態・資本金別・権限別・面積規模別・従業員規模別・生産規模別の採取場数",
+      "reason": "報告の事務や規模の階級の内訳で、総数の指標で足りる"
+    },
+    {
+      "what": "採掘設備・破砕選別機・運搬機・たい積場・水の使用量・災害防止施設",
+      "reason": "設備の種類ごとの台数で、読者が題だけで意味を取れず、秘匿の県が多い"
+    },
+    {
+      "what": "災害発生状況",
+      "reason": "全国で年に8〜17件しか無く、発生した県が5県前後で順位にならない"
+    },
+    {
+      "what": "砕骨材・石材・工業用原料の業種に分けた各表",
+      "reason": "合計の表の内訳の掛け合わせ"
+    }
+  ]
+}

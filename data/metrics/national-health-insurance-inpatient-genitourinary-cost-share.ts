@@ -30,18 +30,21 @@ export const nationalHealthInsuranceInpatientGenitourinaryCostShare: MetricConfi
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2011, 2012],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「医療給付実態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "years": [
-      2014,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
+    "years": [2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
   },
   "yearFormat": "fiscal",
   "visualization": {

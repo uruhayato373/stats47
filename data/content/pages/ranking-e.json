@@ -5466,6 +5466,54 @@
       "published": true
     },
     {
+      "id": "ranking:employees-pension-average-standard-bonus",
+      "kind": "ranking",
+      "key": "employees-pension-average-standard-bonus",
+      "title": "会社員の賞与1回当たりの平均額",
+      "href": "/ranking/employees-pension-average-standard-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-average-standard-bonus-female",
+      "kind": "ranking",
+      "key": "employees-pension-average-standard-bonus-female",
+      "title": "会社員の賞与1回当たりの平均額",
+      "href": "/ranking/employees-pension-average-standard-bonus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-average-standard-bonus-male",
+      "kind": "ranking",
+      "key": "employees-pension-average-standard-bonus-male",
+      "title": "会社員の賞与1回当たりの平均額",
+      "href": "/ranking/employees-pension-average-standard-bonus-male",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-average-standard-monthly-pay",
+      "kind": "ranking",
+      "key": "employees-pension-average-standard-monthly-pay",
+      "title": "会社員の平均月収",
+      "href": "/ranking/employees-pension-average-standard-monthly-pay",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-average-standard-monthly-pay-female",
+      "kind": "ranking",
+      "key": "employees-pension-average-standard-monthly-pay-female",
+      "title": "会社員の平均月収",
+      "href": "/ranking/employees-pension-average-standard-monthly-pay-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-average-standard-monthly-pay-male",
+      "kind": "ranking",
+      "key": "employees-pension-average-standard-monthly-pay-male",
+      "title": "会社員の平均月収",
+      "href": "/ranking/employees-pension-average-standard-monthly-pay-male",
+      "published": false
+    },
+    {
       "id": "ranking:employees-pension-beneficiary-count",
       "kind": "ranking",
       "key": "employees-pension-beneficiary-count",
@@ -5512,6 +5560,30 @@
       "title": "厚生年金保険の老齢年金受給権者年金総額",
       "href": "/ranking/employees-pension-old-age-benefit-total-amount",
       "published": true
+    },
+    {
+      "id": "ranking:employees-pension-part-time-average-standard-monthly-pay",
+      "kind": "ranking",
+      "key": "employees-pension-part-time-average-standard-monthly-pay",
+      "title": "厚生年金に加入する短時間労働者の平均月収",
+      "href": "/ranking/employees-pension-part-time-average-standard-monthly-pay",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-part-time-insured-count",
+      "kind": "ranking",
+      "key": "employees-pension-part-time-insured-count",
+      "title": "厚生年金に加入する短時間労働者の数",
+      "href": "/ranking/employees-pension-part-time-insured-count",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-pension-part-time-insured-count-female",
+      "kind": "ranking",
+      "key": "employees-pension-part-time-insured-count-female",
+      "title": "厚生年金に加入する短時間労働者の数",
+      "href": "/ranking/employees-pension-part-time-insured-count-female",
+      "published": false
     },
     {
       "id": "ranking:employees-pension-survivor-beneficiary-count",
@@ -6056,6 +6128,22 @@
       "title": "職業紹介・労働者派遣業の事業所数",
       "href": "/ranking/employment-worker-dispatch-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:encore-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "encore-citrus-cultivated-area",
+      "title": "アンコール(かんきつ)の栽培面積",
+      "href": "/ranking/encore-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:encore-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "encore-citrus-harvest-volume",
+      "title": "アンコール(かんきつ)の収穫量",
+      "href": "/ranking/encore-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:endocrine-metabolic-disease-average-length-of-stay",

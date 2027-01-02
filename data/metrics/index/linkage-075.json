@@ -5014,6 +5014,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-spray-chrysanthemum-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のスプレーぎくの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-spray-chrysanthemum-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dementia-under-treatment-person-count",
       "pageId": "ranking:dementia-under-treatment-person-count",
       "title": "認知症で通院している人の数",
@@ -5545,6 +5569,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-skin",
+      "pageId": null,
+      "title": "皮膚の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-skin",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dried-food-wholesale-sales",
       "pageId": "ranking:dried-food-wholesale-sales",
       "title": "乾物の卸売の年間販売額",
@@ -5981,6 +6029,30 @@
         },
         {
           "pageId": "ranking:employees-local-government",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employees-pension-part-time-insured-count",
+      "pageId": null,
+      "title": "厚生年金に加入する短時間労働者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440463"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9f8429f546a04400"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-part-time-insured-count",
           "kind": "ranking"
         }
       ],
@@ -7049,8 +7121,32 @@
           "statsDataId": "0003364042",
           "cdCat01": "220"
         },
-        "derived": false,
-        "configHash": "989ced2db6d59ba6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "84c7a402955633a1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11652,6 +11748,30 @@
         },
         {
           "pageId": "ranking:population-aged-15-17-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-fern-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのシダ類1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-fern-wholesale-price",
           "kind": "ranking"
         }
       ],

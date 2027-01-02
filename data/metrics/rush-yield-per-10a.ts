@@ -19,15 +19,27 @@ export const rushYieldPer10a: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 1961,
-    "reason": "e-Stat の県ごとの累年の表に、1961年より後の比べられる値が無い"
+    "lastYear": 1993,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて1993年が最後"
   },
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [1993],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 1958,
-    "to": 1961
+    "years": [1958, 1959, 1960, 1961, 1993]
   },
   "yearFormat": "calendar",
   "visualization": {

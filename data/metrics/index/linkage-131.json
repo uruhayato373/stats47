@@ -266,6 +266,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-traffic-accident-death-rate-female",
+      "pageId": null,
+      "title": "交通事故の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0fc7f44047168d13"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-traffic-accident-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "air-conditioner-installation-fee",
       "pageId": "ranking:air-conditioner-installation-fee",
       "title": "エアコンの取り付け工事費",
@@ -338,6 +362,30 @@
         },
         {
           "pageId": "ranking:assistant-nurse-count-medical-facilities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "assistant-nurse-graduates",
+      "pageId": null,
+      "title": "准看護師養成所の卒業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544195"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fd4cd328bbe859db"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:assistant-nurse-graduates",
           "kind": "ranking"
         }
       ],
@@ -895,10 +943,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1640d71ea0e1a995"
+        "configHash": "02e4bcfcef5fece7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1760,10 +1825,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "78e207a91305c306"
+        "configHash": "0359a4652a2bd0c2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4940,7 +5018,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4952,7 +5041,7 @@
           ]
         },
         "derived": true,
-        "configHash": "1cdfc01ea79273ad"
+        "configHash": "a5f2878d3beada54"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7343,6 +7432,30 @@
       ]
     },
     {
+      "metricKey": "in-prefecture-household-second-residential-parcel-count",
+      "pageId": null,
+      "title": "県内にある、自宅の敷地以外の宅地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349090"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4d5fde629d9fe5c5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-household-second-residential-parcel-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "industry-information-scheduled-earnings",
       "pageId": "ranking:industry-information-scheduled-earnings",
       "title": "情報通信業の月給（残業代を除く）",
@@ -7953,6 +8066,30 @@
       "themes": []
     },
     {
+      "metricKey": "jabara-cultivated-area",
+      "pageId": null,
+      "title": "じゃばらの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:jabara-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "japan-health-insurance-society-medical-expense-insured-per-person",
       "pageId": "ranking:japan-health-insurance-society-medical-expense-insured-per-person",
       "title": "全国保険協会管掌健康保険医療費",
@@ -8044,6 +8181,54 @@
       "themes": []
     },
     {
+      "metricKey": "kabusecha-crude-tea-production-volume",
+      "pageId": null,
+      "title": "かぶせ茶の荒茶の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007520079"
+        },
+        "fetcherKey": "manual",
+        "configHash": "927175be020dd7b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kabusecha-crude-tea-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kishu-mikan-harvest-volume",
+      "pageId": null,
+      "title": "紀州みかんの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kishu-mikan-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-stage-elderly-inpatient-genitourinary-cost-share",
       "pageId": "ranking:late-stage-elderly-inpatient-genitourinary-cost-share",
       "title": "後期高齢者の入院医療費のうち腎臓や尿路などの病気の割合",
@@ -8073,10 +8258,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "74b64257bf439a72"
+        "configHash": "9b4af5c760dcf2fc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8516,6 +8715,30 @@
         },
         {
           "pageId": "ranking:linen-supply-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lithium-battery-no-collection-municipality-count",
+      "pageId": null,
+      "title": "リチウムイオン電池を回収していない市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lithium-battery-no-collection-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -13686,6 +13909,30 @@
       "themes": []
     },
     {
+      "metricKey": "regional-consumer-coop-count",
+      "pageId": null,
+      "title": "地域の生協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040460892"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e32f5b2f235050de"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:regional-consumer-coop-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rental-house-room-lessor-workers",
       "pageId": "ranking:rental-house-room-lessor-workers",
       "title": "貸家・貸間業の事業所で働く人の数",
@@ -13912,10 +14159,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e8ff3709a69f9282"
+        "configHash": "4f2657e913bb3c66"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17337,10 +17597,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5ff4032e5b7adb79"
+        "configHash": "0819e7187a5033c3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18880,6 +19158,30 @@
         },
         {
           "pageId": "ranking:womens-socks-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-disability-pension-recipients",
+      "pageId": null,
+      "title": "労災保険の障害年金を受けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270760"
+        },
+        "fetcherKey": "manual",
+        "configHash": "80bee6b06b090cdb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-disability-pension-recipients",
           "kind": "ranking"
         }
       ],

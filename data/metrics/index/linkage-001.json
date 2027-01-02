@@ -2239,8 +2239,26 @@
           "cdCat01": "130",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "5b1a9cb5e367d2e2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "154d7b429629db4d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2585,10 +2603,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c207d0b1f4ec2b4e"
+        "configHash": "6618fec8e9d6865b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3122,10 +3154,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b549792c364e045f"
+        "configHash": "e2cac5646c4d6e2f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5049,7 +5094,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5061,13 +5117,37 @@
           ]
         },
         "derived": true,
-        "configHash": "20ae5888feec6363"
+        "configHash": "bc153a5bce1d35fa"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farmland-act-loan-for-use-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-gift-total-area",
+      "pageId": null,
+      "title": "耕作のために無償で譲られた農地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040414187"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9d3520c72e8d8806"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-gift-total-area",
           "kind": "ranking"
         }
       ],
@@ -5107,7 +5187,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5119,7 +5210,7 @@
           ]
         },
         "derived": true,
-        "configHash": "52c70e081ec548d3"
+        "configHash": "4c538edb6abacb9a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7984,10 +8075,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5e126cc37c66df76"
+        "configHash": "aa77f4bbbfedd84c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10267,10 +10372,25 @@
           "cdCat02": "100"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c2639f30e312869b"
+        "configHash": "04c7d1b35ecaa426"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13410,6 +13530,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-high-school-playground-area",
+      "pageId": null,
+      "title": "公立高校の運動場の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426141"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1256398cbb7c061f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-high-school-playground-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "real-estate-registration-case-count",
       "pageId": "ranking:real-estate-registration-case-count",
       "title": "不動産登記の件数",
@@ -15783,10 +15927,27 @@
                 "cdCat01": "005"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5ef2f9db8297d1de"
+        "configHash": "ede4c7d6087910c1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18100,6 +18261,30 @@
       "consumers": [
         {
           "pageId": "ranking:study-participation-rate-nursing-care",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tankan-cultivated-area",
+      "pageId": null,
+      "title": "たんかんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tankan-cultivated-area",
           "kind": "ranking"
         }
       ],

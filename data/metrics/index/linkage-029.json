@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-aortic-aneurysm-dissection-death-rate-female",
+      "pageId": null,
+      "title": "大動脈瘤・大動脈解離の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249602"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9973f766dcb7c7d1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-aortic-aneurysm-dissection-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-research-institute-field-land-area",
       "pageId": "ranking:agri-research-institute-field-land-area",
       "title": "農林水産の試験研究機関の試験用の田畑や山林などの面積",
@@ -1038,8 +1062,26 @@
           "cdCat01": "220",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "8a55832730a65398"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "860b48eaabc82a79"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3555,6 +3597,30 @@
       "themes": []
     },
     {
+      "metricKey": "dentistless-district-population",
+      "pageId": null,
+      "title": "無歯科医地区などに住む人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482554"
+        },
+        "fetcherKey": "manual",
+        "configHash": "083bb3881e9107c3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dentistless-district-population",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dining-out-consumption-expenditure",
       "pageId": "ranking:dining-out-consumption-expenditure",
       "title": "外食消費支出額",
@@ -4667,8 +4733,27 @@
           "cdCat01": "190",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "af4fe9a2ca6e39d5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2686e5744b58255f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4887,7 +4972,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4899,7 +4995,7 @@
           ]
         },
         "derived": true,
-        "configHash": "174876dd87dc3a3a"
+        "configHash": "375c92040399d677"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5480,8 +5576,26 @@
           "cdCat01": "230",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "dcf5cb2425da2037"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "68843f0a1648b66d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6152,10 +6266,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「経済産業省生産動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "adf6e5454598d09c"
+        "configHash": "572357913e042174"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10371,10 +10500,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "458aac60a1682f4b"
+        "configHash": "1395540a3af748d9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14195,10 +14338,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3f3063430eb23576"
+        "configHash": "b72dd33b07e87ad2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15994,6 +16150,30 @@
       "consumers": [
         {
           "pageId": "ranking:work-hours-adjustment-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yuzu-harvest-volume",
+      "pageId": null,
+      "title": "ゆずの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yuzu-harvest-volume",
           "kind": "ranking"
         }
       ],

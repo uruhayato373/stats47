@@ -834,6 +834,22 @@
       "published": true
     },
     {
+      "id": "ranking:jabara-cultivated-area",
+      "kind": "ranking",
+      "key": "jabara-cultivated-area",
+      "title": "じゃばらの栽培面積",
+      "href": "/ranking/jabara-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:jabara-harvest-volume",
+      "kind": "ranking",
+      "key": "jabara-harvest-volume",
+      "title": "じゃばらの収穫量",
+      "href": "/ranking/jabara-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:jam-consumption-expenditure",
       "kind": "ranking",
       "key": "jam-consumption-expenditure",
@@ -1322,6 +1338,46 @@
       "published": true
     },
     {
+      "id": "ranking:japanese-language-institution-count",
+      "kind": "ranking",
+      "key": "japanese-language-institution-count",
+      "title": "日本語を教える機関と団体の数",
+      "href": "/ranking/japanese-language-institution-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-language-learner-count",
+      "kind": "ranking",
+      "key": "japanese-language-learner-count",
+      "title": "国内で日本語を学ぶ人の数",
+      "href": "/ranking/japanese-language-learner-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-language-learner-count-university",
+      "kind": "ranking",
+      "key": "japanese-language-learner-count-university",
+      "title": "大学などで日本語を学ぶ人の数",
+      "href": "/ranking/japanese-language-learner-count-university",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-language-teacher-count",
+      "kind": "ranking",
+      "key": "japanese-language-teacher-count",
+      "title": "日本語を教える人の数",
+      "href": "/ranking/japanese-language-teacher-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-language-volunteer-teacher-count",
+      "kind": "ranking",
+      "key": "japanese-language-volunteer-teacher-count",
+      "title": "ボランティアで日本語を教える人の数",
+      "href": "/ranking/japanese-language-volunteer-teacher-count",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-movers-in",
       "kind": "ranking",
       "key": "japanese-movers-in",
@@ -1802,6 +1858,14 @@
       "published": true
     },
     {
+      "id": "ranking:japanese-teacher-trainee-count",
+      "kind": "ranking",
+      "key": "japanese-teacher-trainee-count",
+      "title": "日本語教師の養成講座などの受講者の数",
+      "href": "/ranking/japanese-teacher-trainee-count",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-turnip-price",
       "kind": "ranking",
       "key": "japanese-turnip-price",
@@ -1936,6 +2000,14 @@
       "title": "治具・金属加工用の附属品の出荷額",
       "href": "/ranking/jig-machining-accessory-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:jiro-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "jiro-persimmon-cultivated-area",
+      "title": "次郎(柿)の栽培面積",
+      "href": "/ranking/jiro-persimmon-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:job-applications-aged-45-plus",
@@ -2583,6 +2655,14 @@
       "key": "joint-stock-company-count-establishment-census",
       "title": "株式会社の数",
       "href": "/ranking/joint-stock-company-count-establishment-census",
+      "published": false
+    },
+    {
+      "id": "ranking:jonagold-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "jonagold-apple-cultivated-area",
+      "title": "ジョナゴールド(りんご)の栽培面積",
+      "href": "/ranking/jonagold-apple-cultivated-area",
       "published": false
     },
     {

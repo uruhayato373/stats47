@@ -19,20 +19,27 @@ export const lpgTankTruckCount: MetricConfig = {
   "denominator": "none",
   "surveyId": "petroleum-equipment-survey",
   "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに、石油設備調査の2014年より後は、値のある県が3県しか無い"
+    "lastYear": 2018,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2018年が最後"
   },
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2018],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "経済産業省「石油設備調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551040",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "years": [
-      2006,
-      2008,
-      2010,
-      2012,
-      2014
-    ]
+    "years": [2006, 2008, 2010, 2012, 2014, 2018]
   },
   "yearFormat": "calendar",
   "visualization": {

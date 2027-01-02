@@ -483,10 +483,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bb7eec471b5bf048"
+        "configHash": "61da56df02f9f3e0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1838,8 +1851,24 @@
           "statsDataId": "0003008489",
           "cdCat01": "002"
         },
-        "derived": false,
-        "configHash": "6c65712b129a56cc"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2004,
+                2005
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "83ba96c8e715f1f3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3384,8 +3413,24 @@
           "cdCat01": "100",
           "cdTab": "470"
         },
-        "derived": false,
-        "configHash": "7b3c19d37cd02074"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c4eeeeed15cd4f26"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4322,6 +4367,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishery-nori-culture-entity-count",
+      "pageId": null,
+      "title": "のりの養殖を営む経営体数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007291752"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bdfa8c0580631d90"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-nori-culture-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishing-boat-angling-tuna-catch",
       "pageId": null,
       "title": "遊漁船の客が釣ったマグロ類の量",
@@ -4422,6 +4491,30 @@
         },
         {
           "pageId": "ranking:food-expenditure-all-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-residents-without-japanese-class-nearby",
+      "pageId": null,
+      "title": "日本語教室が無い市区町村に住む外国人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-residents-without-japanese-class-nearby",
           "kind": "ranking"
         }
       ],
@@ -4796,10 +4889,32 @@
           "cdCat01": "300"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "b269e3ad957b5620"
+        "configHash": "0a2eb77778b5aca8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6341,6 +6456,30 @@
       "consumers": [
         {
           "pageId": "ranking:hunting-tax-revenue",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "in-prefecture-household-forest-area",
+      "pageId": null,
+      "title": "県内にある、世帯が持つ山林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349078"
+        },
+        "fetcherKey": "manual",
+        "configHash": "94eebfbc386f73df"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-household-forest-area",
           "kind": "ranking"
         }
       ],
@@ -7945,6 +8084,7 @@
           "retained": [
             {
               "years": [
+                2002,
                 2004
               ],
               "ingest": "estat-files",
@@ -7957,7 +8097,7 @@
           ]
         },
         "derived": true,
-        "configHash": "64c82758a192002b"
+        "configHash": "a2345f6837eda3bb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11094,10 +11234,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7e02eba53e1d0afe"
+        "configHash": "8401025118904160"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12932,8 +13090,27 @@
           "statsDataId": "0000010105",
           "cdCat01": "E3203"
         },
-        "derived": false,
-        "configHash": "837b8865cdb6082e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "文部科学省「公立学校施設の実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "374ba04b570a95f0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13848,6 +14025,30 @@
       "consumers": [
         {
           "pageId": "ranking:retail-store-open-under-8-hours-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "reused-soil-use-rate",
+      "pageId": null,
+      "title": "工事で使う土砂の再生資源利用率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040557331"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f546212c3bbae9a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:reused-soil-use-rate",
           "kind": "ranking"
         }
       ],
@@ -19787,6 +19988,30 @@
         },
         {
           "pageId": "ranking:value-added-per-worker-professional-technical-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "veterinary-graduate-pet-clinic-employment-count",
+      "pageId": null,
+      "title": "動物病院に就職した獣医学生の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040530147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7fbce52e0889aea5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:veterinary-graduate-pet-clinic-employment-count",
           "kind": "ranking"
         }
       ],

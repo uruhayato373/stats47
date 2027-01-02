@@ -216,7 +216,7 @@ export const juniorHighSchoolLecturerShareOfTeachers: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2017,
+    "lastYear": 2016,
     "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
   },
   "entities": [

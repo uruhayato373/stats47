@@ -3432,10 +3432,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5a6094d62165a1f9"
+        "configHash": "94e8bc5fe8e18542"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4785,10 +4799,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "81562f37b1acb62e"
+        "configHash": "7b8f58a3800ffa86"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6040,10 +6067,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "798469983dba7efb"
+        "configHash": "ce33dd7c6ae3e44f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6813,6 +6853,30 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-wholesale-retail-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "harumi-citrus-harvest-volume",
+      "pageId": null,
+      "title": "はるみ(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:harumi-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -10299,10 +10363,23 @@
           "areaAxis": {
             "axis": "cat01",
             "scheme": "name"
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d44eab022fc7fec9"
+        "configHash": "292f575a84f4a2c1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11046,10 +11123,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0b167f53440356d8"
+        "configHash": "566ed48b7b790cb2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11488,10 +11579,39 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "590ab9132fb1f9bc"
+        "configHash": "25eaf2d57c1521e2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12120,6 +12240,30 @@
       "consumers": [
         {
           "pageId": "ranking:part-timer-employee-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "permitted-animal-shed-count-cattle",
+      "pageId": null,
+      "title": "許可を受けた牛の飼育施設の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513224"
+        },
+        "fetcherKey": "manual",
+        "configHash": "02fcf5bf9087221e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:permitted-animal-shed-count-cattle",
           "kind": "ranking"
         }
       ],
@@ -15004,10 +15148,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "798d10852e5f89a4"
+        "configHash": "8bbd1cdfa72386de"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15286,10 +15444,60 @@
           "cdCat02": "1004"
         },
         "ops": {
-          "areaTables": "crop-harvest-two-row-barley"
+          "areaTables": "crop-harvest-two-row-barley",
+          "retained": [
+            {
+              "years": [
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "70135f7bfc60de5e"
+        "configHash": "a545f619047b33c4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16150,10 +16358,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "475236963df41fbd"
+        "configHash": "5a2a5828846a3e4b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16832,6 +17053,54 @@
       "consumers": [
         {
           "pageId": "ranking:woody-biomass-space-conditioning-boiler-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-disability-lump-sum-cases",
+      "pageId": null,
+      "title": "労災保険の障害の一時金の支払件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-disability-lump-sum-cases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-cleaning-waste",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-cleaning-waste",
           "kind": "ranking"
         }
       ],

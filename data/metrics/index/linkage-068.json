@@ -108,6 +108,30 @@
       "themes": []
     },
     {
+      "metricKey": "asbestos-special-survivor-pension-recipients",
+      "pageId": null,
+      "title": "石綿（アスベスト）の特別遺族年金を受けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270790"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8b8b7c05f575febc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:asbestos-special-survivor-pension-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "asphalt-paving-mixture-producer-establishment-count",
       "pageId": "ranking:asphalt-paving-mixture-producer-establishment-count",
       "title": "舗装用のアスファルト混合材の生産事業所数",
@@ -6842,7 +6866,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6854,7 +6889,7 @@
           ]
         },
         "derived": true,
-        "configHash": "25b17ad97e5273ce"
+        "configHash": "a46bb9f8dfd23233"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7826,8 +7861,25 @@
           "cdCat02": "100",
           "cdTab": "0730"
         },
-        "derived": false,
-        "configHash": "7d40c963b9023712"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "cc927cfebd7ea9a9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9437,10 +9489,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031984919"
         },
         "fetcherKey": "manual",
-        "configHash": "8f99fead8cbf5fd0"
+        "configHash": "0a7f4bb09fbe807b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12526,6 +12578,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-assistance-medical-inpatient-days-per-claim",
+      "pageId": null,
+      "title": "生活保護の医療の入院1件当たりの日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478354"
+        },
+        "fetcherKey": "manual",
+        "configHash": "939d13e33d759b7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-medical-inpatient-days-per-claim",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-hall-childcare-room-rate",
       "pageId": "ranking:public-hall-childcare-room-rate",
       "title": "託児室がある公民館の割合",
@@ -12654,6 +12730,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-junior-high-school-with-multipurpose-space-count",
+      "pageId": null,
+      "title": "多目的スペースがある公立中学校の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426149"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7ac86ec4982c99d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-junior-high-school-with-multipurpose-space-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-nursery-ratio",
       "pageId": "ranking:public-nursery-ratio",
       "title": "公営保育所等割合",
@@ -12750,8 +12850,27 @@
           "cdCat01": "260",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "89455b82389eb191"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3990e3acc97124df"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17101,6 +17220,30 @@
       "themes": []
     },
     {
+      "metricKey": "tsunokagayaki-citrus-cultivated-area",
+      "pageId": null,
+      "title": "津之輝(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tsunokagayaki-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tuberculosis-average-length-of-stay",
       "pageId": "ranking:tuberculosis-average-length-of-stay",
       "title": "結核の平均在院日数",
@@ -17614,6 +17757,30 @@
         },
         {
           "pageId": "ranking:vegetable-share-of-agricultural-output",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "veterinary-nurse-graduate-origin-count",
+      "pageId": null,
+      "title": "就職した愛玩動物看護師の養成所の卒業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040533922"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6713fb3c0dff657f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:veterinary-nurse-graduate-origin-count",
           "kind": "ranking"
         }
       ],

@@ -1,0 +1,988 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500606",
+  "survey": "果樹共済統計表",
+  "files": {
+    "000001758582": {
+      "sha256": "8b9b7fec3abe6b1d650d776ecbcd91bbb9b35913a67318771d28bdc69804f749",
+      "table": "都道府県別統計表_1-1_収穫共済_引受 都道府県別合計"
+    },
+    "000001758606": {
+      "sha256": "de249ef9e5615e33071b2302af618869f94384ff45f02879cea60dc6032b59a8",
+      "table": "都道府県別統計表_1-2_収穫共済_被害・支払 都道府県別合計"
+    },
+    "000002206353": {
+      "sha256": "2459991e1845a07da26404bf2282dd56cf2eab8cc3936e675d7f274a3c16b129",
+      "table": "都道府県別統計表_1-1_収穫共済_引受 都道府県別合計"
+    },
+    "000002206377": {
+      "sha256": "9fa6aeff6f19a040d3b0a6aa8981df1a69ba66b9ba953abec6f301c821bdf7fe",
+      "table": "都道府県別統計表_1-2_収穫共済_被害・支払 都道府県別合計"
+    },
+    "000006423933": {
+      "sha256": "cb4cb0d78a6118f15cf78c330497914c88b5dab15eabad2506e03f7267d00044",
+      "table": "都道府県別統計表_1-1_収穫共済_引受 都道府県別合計"
+    },
+    "000006423948": {
+      "sha256": "5b733e375ff999981e2eb8973d26d3765d994fddd637aa2f199df24ea3c654f1",
+      "table": "都道府県別統計表_1-2_収穫共済_被害・支払 都道府県別合計"
+    },
+    "000006424337": {
+      "sha256": "f0f2d0496d4b2e65d34422552827904b7ddac865e7dfa18079dc86ad871157fb",
+      "table": "都道府県別統計表_1-1_収穫共済_引受 都道府県別合計"
+    },
+    "000006424352": {
+      "sha256": "13e3c3bc61be1a39678d375cf4866262bac10c68d6b4a4b4ec6bcecd5c2b3b2b",
+      "table": "都道府県別統計表_1-2_収穫共済_被害・支払 都道府県別合計"
+    },
+    "000006438467": {
+      "sha256": "38ad30b1de04e3da40fe59ec776d9b0f92ac19532bb93e839609f7fe6fbb688f",
+      "table": "都道府県別統計表_1-1_収穫共済_引受 都道府県別合計_都道府県別合計"
+    },
+    "000006438491": {
+      "sha256": "e62461c8638267ffed25d2ef1b1d2a256e22a88c3f0ca83a8871e56529d198a1",
+      "table": "都道府県別統計表_1-2_収穫共済_被害・支払 都道府県別合計"
+    },
+    "000010928459": {
+      "sha256": "b79bc41c90278bc13f5c7bdb6e0add7749a4dc6b4d801724a6d9e7820c93e2d7",
+      "table": "都道府県別統計表_1-1_収穫共済_引受 都道府県別合計"
+    },
+    "000010928483": {
+      "sha256": "cdd970fb07dc0328de0d3d9dfafbdef0eb17452d63d3d117c30d5d9fd80077ff",
+      "table": "都道府県別統計表_1-2_収穫共済_被害・支払 都道府県別合計"
+    },
+    "000013155246": {
+      "sha256": "bea437ac6f193504c2f103c94105c30067c9aed4dda761a4f2cfa99abc915314",
+      "table": "都道府県別統計表_1-1_収穫共済 引受_都道府県合計"
+    },
+    "000013155270": {
+      "sha256": "9ab823ac3d9377127217426ca2d978767430d368a724f8eb8ca9750e028fbb12",
+      "table": "都道府県別統計表_1-2_収穫共済 被害・支払_都道府県合計"
+    },
+    "000021301313": {
+      "sha256": "3ec31f95c28b32a8d560f4254717c48e07e965788c1767cf04ec1f22429c099c",
+      "table": "都道府県別統計表_1-1_収穫共済 引受_都道府県合計"
+    },
+    "000021301357": {
+      "sha256": "ec06491740d0d78b7048882e6bd7a2c81c415f76ed0c599a3fe326c4bf644333",
+      "table": "都道府県別統計表_1-2_収穫共済 被害・支払_都道府県合計"
+    },
+    "000023629854": {
+      "sha256": "9a64df6fa1112f79971296fffdbdf4528b717a6b0b1eb8a868a88aee45c04b45",
+      "table": "都道府県別統計表_1-1_収穫共済 引受_都道府県合計"
+    },
+    "000023629918": {
+      "sha256": "0e8857f89b44713fd18649698fc15e32474a837b56d5dfd7170d4f86c81a42ff",
+      "table": "都道府県別統計表_1-2_収穫共済 被害・支払_都道府県合計"
+    },
+    "000030149375": {
+      "sha256": "81fd771d1977365e508b06fe0726e5b8f002efd308e3efd538969fdc4d88ee5c",
+      "table": "都道府県別統計表_1-1_収穫共済 引受_都道府県合計"
+    },
+    "000030149399": {
+      "sha256": "0b4eed51b02d8641dbc45590f10a3bcddf92ebc55728fa5472f0b63646ff2167",
+      "table": "都道府県別統計表_1-2_収穫共済 被害・支払_都道府県合計"
+    }
+  },
+  "metrics": [
+    {
+      "key": "fruit-tree-mutual-aid-insured-farm-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423933",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受戸数/組合/延"
+        },
+        {
+          "year": 2004,
+          "file": "000006424337",
+          "sheet": "県合計",
+          "column": 3,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2005,
+          "file": "000001758582",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2006,
+          "file": "000002206353",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2007,
+          "file": "000006438467",
+          "sheet": "999",
+          "column": 6,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2008,
+          "file": "000010928459",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2009,
+          "file": "000013155246",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2010,
+          "file": "000021301313",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2011,
+          "file": "000023629854",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "引受戸数/延"
+        },
+        {
+          "year": 2012,
+          "file": "000030149375",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "引受戸数/延"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-insured-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423933",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "引受面積/組合/実"
+        },
+        {
+          "year": 2004,
+          "file": "000006424337",
+          "sheet": "県合計",
+          "column": 5,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2005,
+          "file": "000001758582",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206353",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438467",
+          "sheet": "999",
+          "column": 8,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2008,
+          "file": "000010928459",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2009,
+          "file": "000013155246",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2010,
+          "file": "000021301313",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2011,
+          "file": "000023629854",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "引受面積/実"
+        },
+        {
+          "year": 2012,
+          "file": "000030149375",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "引受面積/実"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-insured-amount",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423933",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "共済金額/組合/実"
+        },
+        {
+          "year": 2004,
+          "file": "000006424337",
+          "sheet": "県合計",
+          "column": 11,
+          "header": "共済金額/基準生産金額"
+        },
+        {
+          "year": 2005,
+          "file": "000001758582",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "共済金額/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206353",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "共済金額/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438467",
+          "sheet": "999",
+          "column": 14,
+          "header": "1引受/(1)都道府県別合計/共済金額/基準生産金額"
+        },
+        {
+          "year": 2008,
+          "file": "000010928459",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "共済金額/基準生産金額"
+        },
+        {
+          "year": 2009,
+          "file": "000013155246",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "共済金額/基準生産金額"
+        },
+        {
+          "year": 2010,
+          "file": "000021301313",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "共済金額/実"
+        },
+        {
+          "year": 2011,
+          "file": "000023629854",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "共済金額/実"
+        },
+        {
+          "year": 2012,
+          "file": "000030149375",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "共済金額/実"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-premium-amount",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423933",
+          "sheet": "Sheet1",
+          "column": 20,
+          "header": "単位:戸数:戸面積:a本数:本/収穫量:kg金額:円/共済掛金/再保険金額/総額"
+        },
+        {
+          "year": 2004,
+          "file": "000006424337",
+          "sheet": "県合計",
+          "column": 18,
+          "header": "1引受/単位:戸数:戸面積:a本数:本/収穫量:kg金額:円/共済掛金/総額"
+        },
+        {
+          "year": 2005,
+          "file": "000001758582",
+          "sheet": "Sheet1",
+          "column": 18,
+          "header": "共済掛金/総額"
+        },
+        {
+          "year": 2006,
+          "file": "000002206353",
+          "sheet": "Sheet1",
+          "column": 17,
+          "header": "共済掛金/総額"
+        },
+        {
+          "year": 2007,
+          "file": "000006438467",
+          "sheet": "999",
+          "column": 21,
+          "header": "1引受/(1)都道府県別合計/戸数:戸面積:a樹園地数:園地/本数:本収穫量:kg金額:円/共済掛金/総額"
+        },
+        {
+          "year": 2008,
+          "file": "000010928459",
+          "sheet": "Sheet1",
+          "column": 18,
+          "header": "共済掛金/総額"
+        },
+        {
+          "year": 2009,
+          "file": "000013155246",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "共済掛金/総額"
+        },
+        {
+          "year": 2010,
+          "file": "000021301313",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "共済掛金/総額"
+        },
+        {
+          "year": 2011,
+          "file": "000023629854",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "共済掛金/総額"
+        },
+        {
+          "year": 2012,
+          "file": "000030149375",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "共済掛金/総額"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-paid-farm-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423948",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "被害/延戸数/(5)"
+        },
+        {
+          "year": 2004,
+          "file": "000006424352",
+          "sheet": "被害県別合計",
+          "column": 8,
+          "header": "被害/延戸数(5)"
+        },
+        {
+          "year": 2005,
+          "file": "000001758606",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "共済金支払対象/戸数/延(6)"
+        },
+        {
+          "year": 2006,
+          "file": "000002206377",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "共済金支払対象/戸数/延(6)"
+        },
+        {
+          "year": 2007,
+          "file": "000006438491",
+          "sheet": "999",
+          "column": 12,
+          "header": "引受/戸数/延/(6)"
+        },
+        {
+          "year": 2008,
+          "file": "000010928483",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "引受/戸数/延/(6)"
+        },
+        {
+          "year": 2009,
+          "file": "000013155270",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "共済金支払対象/戸数/延/(6)"
+        },
+        {
+          "year": 2010,
+          "file": "000021301357",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "共済金支払対象/戸数/延/(5)"
+        },
+        {
+          "year": 2011,
+          "file": "000023629918",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "共済金支払対象/戸数/延/(5)"
+        },
+        {
+          "year": 2012,
+          "file": "000030149399",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "共済金支払対象/戸数/延/(5)"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-paid-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423948",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "被害/面積/(6)"
+        },
+        {
+          "year": 2004,
+          "file": "000006424352",
+          "sheet": "被害県別合計",
+          "column": 10,
+          "header": "被害/面積(6)"
+        },
+        {
+          "year": 2005,
+          "file": "000001758606",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "共済金支払対象/面積(7)/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206377",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "共済金支払対象/面積(7)/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438491",
+          "sheet": "999",
+          "column": 14,
+          "header": "(1)都道府県別合計/引受/面積/実/(7)"
+        },
+        {
+          "year": 2008,
+          "file": "000010928483",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "引受/面積/実/(7)"
+        },
+        {
+          "year": 2009,
+          "file": "000013155270",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "共済金支払対象/面積/実/(7)"
+        },
+        {
+          "year": 2010,
+          "file": "000021301357",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "共済金支払対象/面積/実/(6)"
+        },
+        {
+          "year": 2011,
+          "file": "000023629918",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "共済金支払対象/面積/実/(6)"
+        },
+        {
+          "year": 2012,
+          "file": "000030149399",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "共済金支払対象/面積/実/(6)"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-payout-amount",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1e-8,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423948",
+          "sheet": "Sheet1",
+          "column": 15,
+          "header": "共済金(8)/共済減収金額/(7)"
+        },
+        {
+          "year": 2004,
+          "file": "000006424352",
+          "sheet": "被害県別合計",
+          "column": 13,
+          "header": "2被害・支払/合計/被害/共済金(8)"
+        },
+        {
+          "year": 2005,
+          "file": "000001758606",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "共済金(10)/共済減収金額/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206377",
+          "sheet": "Sheet1",
+          "column": 15,
+          "header": "共済金(10)/共済減収金額/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438491",
+          "sheet": "999",
+          "column": 19,
+          "header": "(1)都道府県別合計/対象/共済金/実/(10)"
+        },
+        {
+          "year": 2008,
+          "file": "000010928483",
+          "sheet": "Sheet1",
+          "column": 17,
+          "header": "対象/共済金/実/(10)"
+        },
+        {
+          "year": 2009,
+          "file": "000013155270",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "共済金支払対象/共済金/実/(10)"
+        },
+        {
+          "year": 2010,
+          "file": "000021301357",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "共済金支払対象/共済金/実/(8)"
+        },
+        {
+          "year": 2011,
+          "file": "000023629918",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "共済金支払対象/共済金/実/(8)"
+        },
+        {
+          "year": 2012,
+          "file": "000030149399",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "共済金支払対象/共済金/実/(8)"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-area-damage-rate",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423948",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "単位:戸数:戸面積:a収穫量:kg/金額:円被害率:%/被害率/面積/(6)/(2)"
+        },
+        {
+          "year": 2004,
+          "file": "000006424352",
+          "sheet": "被害県別合計",
+          "column": 19,
+          "header": "2被害・支払/合計/金額:円被害率:%/被害率/面積(6)/(2)"
+        },
+        {
+          "year": 2005,
+          "file": "000001758606",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "被害率/面積(7)/(2)/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206377",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "被害率/面積(7)/(2)/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438491",
+          "sheet": "999",
+          "column": 25,
+          "header": "(1)都道府県別合計/被害率/面積/延/(7)/(2)"
+        },
+        {
+          "year": 2008,
+          "file": "000010928483",
+          "sheet": "Sheet1",
+          "column": 23,
+          "header": "被害率/面積/延/(7)/(2)"
+        },
+        {
+          "year": 2009,
+          "file": "000013155270",
+          "sheet": "Sheet1",
+          "column": 25,
+          "header": "被害率/面積/延/(7)/(2)"
+        },
+        {
+          "year": 2010,
+          "file": "000021301357",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "被害率/面積/延/(6)/(2)"
+        },
+        {
+          "year": 2011,
+          "file": "000023629918",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "被害率/面積/延/(6)/(2)"
+        },
+        {
+          "year": 2012,
+          "file": "000030149399",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "被害率/面積/延/(6)/(2)"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-amount-damage-rate",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423948",
+          "sheet": "Sheet1",
+          "column": 23,
+          "header": "単位:戸数:戸面積:a収穫量:kg/金額:円被害率:%/被害率/金額/(8)/(4)"
+        },
+        {
+          "year": 2004,
+          "file": "000006424352",
+          "sheet": "被害県別合計",
+          "column": 21,
+          "header": "2被害・支払/合計/単位:戸数:戸面積:a収穫量:kg/金額:円被害率:%/被害率/金額(8)/(4)"
+        },
+        {
+          "year": 2005,
+          "file": "000001758606",
+          "sheet": "Sheet1",
+          "column": 25,
+          "header": "被害率/金額(10)/(5)/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206377",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "被害率/金額(10)/(5)/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438491",
+          "sheet": "999",
+          "column": 28,
+          "header": "(1)都道府県別合計/被害率/金額/延/(10)/(5)"
+        },
+        {
+          "year": 2008,
+          "file": "000010928483",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "被害率/金額/延/(10)/(5)"
+        },
+        {
+          "year": 2009,
+          "file": "000013155270",
+          "sheet": "Sheet1",
+          "column": 28,
+          "header": "被害率/金額/延/(10)/(5)"
+        },
+        {
+          "year": 2010,
+          "file": "000021301357",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "被害率/金額/延/(8)/(4)"
+        },
+        {
+          "year": 2011,
+          "file": "000023629918",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "被害率/金額/延/(8)/(4)"
+        },
+        {
+          "year": 2012,
+          "file": "000030149399",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "被害率/金額/延/(8)/(4)"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-insured-tree-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423933",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "引受本数/組合/実"
+        },
+        {
+          "year": 2004,
+          "file": "000006424337",
+          "sheet": "県合計",
+          "column": 8,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2005,
+          "file": "000001758582",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206353",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438467",
+          "sheet": "999",
+          "column": 11,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2008,
+          "file": "000010928459",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2009,
+          "file": "000013155246",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2010,
+          "file": "000021301313",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2011,
+          "file": "000023629854",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "引受本数/実"
+        },
+        {
+          "year": 2012,
+          "file": "000030149375",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "引受本数/実"
+        }
+      ]
+    },
+    {
+      "key": "fruit-tree-mutual-aid-yield-damage-rate",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006423948",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "単位:戸数:戸面積:a収穫量:kg/金額:円被害率:%/被害率/収量/(7)/(3)"
+        },
+        {
+          "year": 2004,
+          "file": "000006424352",
+          "sheet": "被害県別合計",
+          "column": 20,
+          "header": "2被害・支払/合計/金額:円被害率:%/被害率/収量(7)/(3)"
+        },
+        {
+          "year": 2005,
+          "file": "000001758606",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "被害率/収量(9)/(4)/実"
+        },
+        {
+          "year": 2006,
+          "file": "000002206377",
+          "sheet": "Sheet1",
+          "column": 23,
+          "header": "被害率/収量(9)/(4)/実"
+        },
+        {
+          "year": 2007,
+          "file": "000006438491",
+          "sheet": "999",
+          "column": 27,
+          "header": "(1)都道府県別合計/被害率/収量/延/(9)/(4)"
+        },
+        {
+          "year": 2008,
+          "file": "000010928483",
+          "sheet": "Sheet1",
+          "column": 25,
+          "header": "被害率/収量/延/(9)/(4)"
+        },
+        {
+          "year": 2009,
+          "file": "000013155270",
+          "sheet": "Sheet1",
+          "column": 27,
+          "header": "被害率/収量/延/(9)/(4)"
+        },
+        {
+          "year": 2010,
+          "file": "000021301357",
+          "sheet": "Sheet1",
+          "column": 23,
+          "header": "被害率/収量/延/(7)/(3)"
+        },
+        {
+          "year": 2011,
+          "file": "000023629918",
+          "sheet": "Sheet1",
+          "column": 23,
+          "header": "被害率/収量/延/(7)/(3)"
+        },
+        {
+          "year": 2012,
+          "file": "000030149399",
+          "sheet": "Sheet1",
+          "column": 23,
+          "header": "被害率/収量/延/(7)/(3)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "補償の方式別（半相殺・全相殺・災害収入共済・樹園地単位など）の表",
+      "reason": "共済の方式と果樹の種類の掛け合わせ"
+    },
+    {
+      "what": "樹体共済",
+      "reason": "木そのものの損害の共済で、加入のある県が9〜12しか無く、被害のある県が5つに満たない年もある"
+    },
+    {
+      "what": "収支、保険金・再保険料・手持掛金",
+      "reason": "保険の会計の内訳で、読者に意味が伝わらない"
+    },
+    {
+      "what": "共済掛金の国庫負担額・農家負担額",
+      "reason": "どちらも掛金の総額のほぼ半分で、並びが同じになる"
+    },
+    {
+      "what": "共済掛金標準率等",
+      "reason": "保険の料率の表で、方式と果樹の種類の掛け合わせ"
+    },
+    {
+      "what": "年産別金額被害率",
+      "reason": "方式と果樹の種類の掛け合わせ。合計の被害率は都道府県別合計の表から採った"
+    },
+    {
+      "what": "加入農家の実戸数、標準収穫量",
+      "reason": "延べ戸数・面積の指標とほぼ同じ並びになる"
+    },
+    {
+      "what": "果樹の種類別の引受・被害・支払（りんご・ぶどう・なし・ももなど）",
+      "reason": "果樹の種類と共済の量の掛け合わせ"
+    },
+    {
+      "what": "1戸当たり・10a当たりの表",
+      "reason": "果樹の種類ごとの表で、県の合計を戸数や面積で割っても、県ごとに違う果樹の種類の構成を映す平均になる"
+    }
+  ]
+}

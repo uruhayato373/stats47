@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450132",
+  "survey": "無歯科医地区等調査",
+  "readerQuestions": [
+    {
+      "question": "無歯科医地区が多い都道府県は？",
+      "rankingKey": "dentistless-district-count"
+    },
+    {
+      "question": "無歯科医地区などに住む人が多い都道府県は？",
+      "rankingKey": "dentistless-district-population"
+    },
+    {
+      "question": "無歯科医地区などの高齢者世帯の割合が高い都道府県は？",
+      "rankingKey": "dentistless-district-elderly-household-share"
+    }
+  ],
+  "files": {
+    "000031950136": {
+      "sha256": "6c4de93ec7a3cfb89db436f6e621e49da916dc4740816fb68bfcc0a7253a5f65",
+      "table": "1 都道府県別・人口規模別、無歯科医地区等数"
+    },
+    "000031950140": {
+      "sha256": "d927ef105f7c316035af553a785d5a672091109bf9e694f44320dfe3afbae505",
+      "table": "5 年齢階級別・男女別、人口"
+    },
+    "000031950141": {
+      "sha256": "419922a75ebabfe3bd88bd27a936b8b2e0fa7857a04c24cc002eb92f9f3fb8fc",
+      "table": "6 世帯数（総世帯数、高齢者世帯数、自動車（船）保有世帯数）"
+    },
+    "000031950146": {
+      "sha256": "49960e5fdd3222ab6107acb49b3540d874e1bb883d6ec617b81ce4de0b075dd0",
+      "table": "11 無歯科医地区等の増加理由・減少理由"
+    },
+    "000031950310": {
+      "sha256": "e499f739ae88ceee1076de1755bea6a44a08d835559107826bab9253c27f3bcd",
+      "table": "4無歯科医地区等数、自動車（船）普及率"
+    },
+    "000031950322": {
+      "sha256": "673706efbeb83235dd46536ee4d27588cc9cb33511a1466c6d97539ccd9705e1",
+      "table": "16無歯科医地区数、最寄歯科医療機関までの距離、所要時間（自動車）"
+    },
+    "000031950323": {
+      "sha256": "8704b639510a0bccfa68379d857f9e1bd80dd1041c7e0c492ee27edd157fa55f",
+      "table": "17無歯科医地区数、公共交通機関を利用した場合の最寄歯科医療機関までの距離"
+    },
+    "000040082894": {
+      "sha256": "c73098d02e2d35b430687894d0f45830a4307e20b1b4e197d087427e91a9abf3",
+      "table": "1. 都道府県別・人口規模別、無歯科医地区等数"
+    },
+    "000040082898": {
+      "sha256": "d3b5862220b07854ca085d6ed29eb8f4636402376ee278119d435683a14bb26d",
+      "table": "5. 年齢階級別・男女別、人口"
+    },
+    "000040082899": {
+      "sha256": "aafcb4fc81b4dc3aec9a698e8c21bc0fd6df2d8c44ec3219b6045167f58f1b89",
+      "table": "6. 世帯数（総世帯数、高齢者世帯数、自動車（船）保有世帯数）"
+    },
+    "000040482550": {
+      "sha256": "9b5f2b488545f217917ca0161915f466d9c5062eccb102e6446dbe5e17549c18",
+      "table": "1. 都道府県別・人口規模別、無歯科医地区等数"
+    },
+    "000040482554": {
+      "sha256": "1b9fedc5347bc6f6020d54216429f57c3c6bc4cd6e8aa9cc468e619fa094b216",
+      "table": "5. 年齢階級別・男女別、人口"
+    },
+    "000040482555": {
+      "sha256": "c72759bc41db88a21e3b1e78a793bcea4da05609f87b3b26de3a99527ec5990d",
+      "table": "6. 世帯数（総世帯数、高齢者世帯数、自動車（船）保有世帯数）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "dentistless-district-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031950310",
+          "sheet": "4",
+          "column": 2,
+          "header": "無歯科医地区数"
+        },
+        {
+          "year": 2019,
+          "file": "000031950136",
+          "sheet": "①都道府県別",
+          "column": 14,
+          "header": "無歯科医地区数/合計"
+        },
+        {
+          "year": 2022,
+          "file": "000040082894",
+          "sheet": "①都道府県別",
+          "column": 14,
+          "header": "無歯科医地区数/合計"
+        },
+        {
+          "year": 2025,
+          "file": "000040482550",
+          "sheet": "①都道府県別",
+          "column": 14,
+          "header": "無歯科医地区数/合計"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-and-semi-district-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031950146",
+          "sheet": "⑪増減理由",
+          "column": 2,
+          "header": "無歯科医地区・準無歯科医地区/平成26年度"
+        },
+        {
+          "year": 2019,
+          "file": "000031950136",
+          "sheet": "①都道府県別",
+          "column": 40,
+          "header": "合計"
+        },
+        {
+          "year": 2022,
+          "file": "000040082894",
+          "sheet": "①都道府県別",
+          "column": 40,
+          "header": "(令和4年10月末日)/合計"
+        },
+        {
+          "year": 2025,
+          "file": "000040482550",
+          "sheet": "①都道府県別",
+          "column": 40,
+          "header": "(令和7年10月末日)/合計"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-district-population",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000031950140",
+          "sheet": "⑤人口",
+          "column": 64,
+          "header": "合計/計"
+        },
+        {
+          "year": 2022,
+          "file": "000040082898",
+          "sheet": "⑤人口",
+          "column": 64,
+          "header": "(令和4年10月末日)/合計/計"
+        },
+        {
+          "year": 2025,
+          "file": "000040482554",
+          "sheet": "⑤人口",
+          "column": 64,
+          "header": "(令和7年10月末日)/合計/計"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-district-population-age-70-plus",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1,
+      "points": [
+        {
+          "year": 2019,
+          "file": "000031950140",
+          "sheet": "⑤人口",
+          "column": 63,
+          "header": "合計/70歳以上"
+        },
+        {
+          "year": 2022,
+          "file": "000040082898",
+          "sheet": "⑤人口",
+          "column": 63,
+          "header": "(令和4年10月末日)/合計/70歳以上"
+        },
+        {
+          "year": 2025,
+          "file": "000040482554",
+          "sheet": "⑤人口",
+          "column": 63,
+          "header": "(令和7年10月末日)/合計/70歳以上"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-district-elderly-household-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2019,
+          "file": "000031950141",
+          "sheet": "⑥世帯数",
+          "column": 16,
+          "header": "合計/高齢者世帯数/世帯率(B/A)"
+        },
+        {
+          "year": 2022,
+          "file": "000040082899",
+          "sheet": "⑥世帯数",
+          "column": 16,
+          "header": "合計/高齢者世帯数/世帯率(B/A)"
+        },
+        {
+          "year": 2025,
+          "file": "000040482555",
+          "sheet": "⑥世帯数",
+          "column": 16,
+          "header": "合計/高齢者世帯数/世帯率(B/A)"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-district-distance-to-dentist",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031950322",
+          "sheet": "16",
+          "column": 3,
+          "header": "平均距離(km)"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-district-drive-time-to-dentist",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031950322",
+          "sheet": "16",
+          "column": 4,
+          "header": "平均時間(分)"
+        }
+      ]
+    },
+    {
+      "key": "dentistless-district-transit-time-to-dentist",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031950323",
+          "sheet": "17",
+          "column": 4,
+          "header": "平均時間(分)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "人口規模別の地区数",
+      "reason": "規模の階級で細かく分けた数で、多くの県が0か1〜2地区になる"
+    },
+    {
+      "what": "無歯科医地区と準無歯科医地区の別の人口・世帯数、男女別の人口、寝たきりの人・就労者の数",
+      "reason": "2つ以上の区分の掛け合わせで、合計の指標と順位がほぼ同じになる"
+    },
+    {
+      "what": "2014年の人口・世帯数・寝たきり者の表",
+      "reason": "対象が無歯科医地区だけか準無歯科医地区を含むかを表から確かめられず、2019年以降とつなげられない"
+    },
+    {
+      "what": "自動車（船）保有世帯数・普及率",
+      "reason": "普及率が2014年の54%から2025年の19%へ下がっており、回答の集め方がそろっていないとみられる値で順位にできない"
+    },
+    {
+      "what": "二次医療圏別・市町村別・所轄保健所別の地区数",
+      "reason": "地域の一覧で、県の合計の行が都道府県別の表と同じ内容"
+    },
+    {
+      "what": "特定地域振興関係法の適用別の地区数",
+      "reason": "法律の適用の組み合わせで分けた数で、題が伝わらない"
+    },
+    {
+      "what": "巡回診療・離島歯科診療班・歯科健康教育・歯科健康相談の実施状況",
+      "reason": "実施主体の数が回によって約780から約20へ変わるなど数え方がそろわず、実施のある県も少ない"
+    },
+    {
+      "what": "増加理由・減少理由、無歯科医地区となっている理由",
+      "reason": "理由別の地区数で、ほとんどの県が0〜2地区になる"
+    },
+    {
+      "what": "最寄歯科医療機関の設置主体・歯科医師数・平均年齢・休日診療、冬期の交通、自動車の乗入れ",
+      "reason": "無歯科医地区の最寄りの医療機関だけの属性で、県の歯科医療の様子を表さない"
+    }
+  ]
+}

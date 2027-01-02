@@ -57,6 +57,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-private-truck-freight-shipment-weight",
+      "pageId": null,
+      "title": "自家用トラックで出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041169"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f897809133cefe80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-private-truck-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-age",
       "pageId": "ranking:average-age",
       "title": "平均年齢",
@@ -3570,8 +3594,26 @@
           "cdCat01": "410",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "5d3f65f00e372b2b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a94f24c9a60341f8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5392,7 +5434,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5404,7 +5457,7 @@
           ]
         },
         "derived": true,
-        "configHash": "01ec6993a08bc1b8"
+        "configHash": "4399f656aaeac329"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8845,6 +8898,30 @@
       "themes": []
     },
     {
+      "metricKey": "kosui-japanese-pear-cultivated-area",
+      "pageId": null,
+      "title": "幸水(日本なし)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426391"
+        },
+        "fetcherKey": "manual",
+        "configHash": "143749d1cc010950"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kosui-japanese-pear-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "land-readjustment-expense-prefecture",
       "pageId": "ranking:land-readjustment-expense-prefecture",
       "title": "区画整理費",
@@ -8996,6 +9073,30 @@
         },
         {
           "pageId": "ranking:led-lighting-household-ownership-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lemon-harvest-volume",
+      "pageId": null,
+      "title": "レモンの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lemon-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -12035,6 +12136,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-saintpaulia-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのセントポーリアの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-saintpaulia-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefab-owner-occupied-housing-starts",
       "pageId": "ranking:prefab-owner-occupied-housing-starts",
       "title": "プレハブの持ち家の着工戸数",
@@ -13128,10 +13253,23 @@
                 "cdCat02": "5896"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "eb9d63eb40171a98"
+        "configHash": "40c432e9263afff0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13513,6 +13651,30 @@
       "consumers": [
         {
           "pageId": "ranking:secondary-industry-workers-age-15-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "seminole-citrus-harvest-volume",
+      "pageId": null,
+      "title": "セミノール(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:seminole-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -13939,6 +14101,30 @@
       "consumers": [
         {
           "pageId": "ranking:tarako-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "third-flush-crude-tea-production-volume",
+      "pageId": null,
+      "title": "三番茶の荒茶の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000012198279"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4c9412f9d3ecc690"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:third-flush-crude-tea-production-volume",
           "kind": "ranking"
         }
       ],
@@ -15500,8 +15686,23 @@
           "statsDataId": "0000010110",
           "cdCat01": "J6301"
         },
-        "derived": false,
-        "configHash": "acbeb670327c8463"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2024
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「労働者災害補償保険事業年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450582"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4f82925de72f5302"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -642,6 +642,62 @@
       "published": true
     },
     {
+      "id": "ranking:in-prefecture-household-apartment-site-area",
+      "kind": "ranking",
+      "key": "in-prefecture-household-apartment-site-area",
+      "title": "県内にある、世帯が持つ賃貸アパートなどの敷地面積",
+      "href": "/ranking/in-prefecture-household-apartment-site-area",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-household-farmland-area",
+      "kind": "ranking",
+      "key": "in-prefecture-household-farmland-area",
+      "title": "県内にある、世帯が持つ農地の面積",
+      "href": "/ranking/in-prefecture-household-farmland-area",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-household-forest-area",
+      "kind": "ranking",
+      "key": "in-prefecture-household-forest-area",
+      "title": "県内にある、世帯が持つ山林の面積",
+      "href": "/ranking/in-prefecture-household-forest-area",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-household-outdoor-parking-area",
+      "kind": "ranking",
+      "key": "in-prefecture-household-outdoor-parking-area",
+      "title": "県内にある、世帯が持つ屋外駐車場の面積",
+      "href": "/ranking/in-prefecture-household-outdoor-parking-area",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-household-second-residential-parcel-count",
+      "kind": "ranking",
+      "key": "in-prefecture-household-second-residential-parcel-count",
+      "title": "県内にある、自宅の敷地以外の宅地の件数",
+      "href": "/ranking/in-prefecture-household-second-residential-parcel-count",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-household-vacant-land-area",
+      "kind": "ranking",
+      "key": "in-prefecture-household-vacant-land-area",
+      "title": "県内にある、世帯が持つ空き地の面積",
+      "href": "/ranking/in-prefecture-household-vacant-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-inherited-second-residential-parcel-count",
+      "kind": "ranking",
+      "key": "in-prefecture-inherited-second-residential-parcel-count",
+      "title": "県内にある、相続や贈与で得た自宅以外の宅地の件数",
+      "href": "/ranking/in-prefecture-inherited-second-residential-parcel-count",
+      "published": false
+    },
+    {
       "id": "ranking:in-prefecture-machinery-installation-prime-completed-construction",
       "kind": "ranking",
       "key": "in-prefecture-machinery-installation-prime-completed-construction",
@@ -688,6 +744,14 @@
       "title": "県内の元請工事に占める公共工事の割合",
       "href": "/ranking/in-prefecture-public-construction-share",
       "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-vacant-second-residential-parcel-count",
+      "kind": "ranking",
+      "key": "in-prefecture-vacant-second-residential-parcel-count",
+      "title": "県内にある、世帯が持つ空き地の件数",
+      "href": "/ranking/in-prefecture-vacant-second-residential-parcel-count",
+      "published": false
     },
     {
       "id": "ranking:in-prefecture-working-contractor-count",
@@ -1472,6 +1536,14 @@
       "title": "工業用プラスチック製品製造業の事業所数",
       "href": "/ranking/industrial-plastic-product-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:industrial-robots-installed",
+      "kind": "ranking",
+      "key": "industrial-robots-installed",
+      "title": "工場にある産業用ロボットの台数",
+      "href": "/ranking/industrial-robots-installed",
+      "published": false
     },
     {
       "id": "ranking:industrial-rubber-product-manufacturing-industry-employee-count",
@@ -2954,6 +3026,14 @@
       "published": true
     },
     {
+      "id": "ranking:inherited-home-site-household-count",
+      "kind": "ranking",
+      "key": "inherited-home-site-household-count",
+      "title": "相続や贈与で自宅の敷地を得た世帯の数",
+      "href": "/ranking/inherited-home-site-household-count",
+      "published": false
+    },
+    {
       "id": "ranking:inherited-vacant-home-count",
       "kind": "ranking",
       "key": "inherited-vacant-home-count",
@@ -3872,6 +3952,38 @@
       "title": "認定こども園在所児数",
       "href": "/ranking/integrated-ece-center-enrolled-children",
       "published": true
+    },
+    {
+      "id": "ranking:integrated-high-school-nurse-applicant-ratio",
+      "kind": "ranking",
+      "key": "integrated-high-school-nurse-applicant-ratio",
+      "title": "5年一貫の看護師養成校の入学競争率",
+      "href": "/ranking/integrated-high-school-nurse-applicant-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-high-school-nurse-capacity-fill-rate",
+      "kind": "ranking",
+      "key": "integrated-high-school-nurse-capacity-fill-rate",
+      "title": "5年一貫の看護師養成校の定員充足率",
+      "href": "/ranking/integrated-high-school-nurse-capacity-fill-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-high-school-nurse-entrants",
+      "kind": "ranking",
+      "key": "integrated-high-school-nurse-entrants",
+      "title": "5年一貫の看護師養成校の入学者数",
+      "href": "/ranking/integrated-high-school-nurse-entrants",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-high-school-nurse-school-count",
+      "kind": "ranking",
+      "key": "integrated-high-school-nurse-school-count",
+      "title": "5年一貫で看護師を養成する高校の数",
+      "href": "/ranking/integrated-high-school-nurse-school-count",
+      "published": false
     },
     {
       "id": "ranking:integrated-kindergarten-enrollment",
@@ -5544,6 +5656,22 @@
       "title": "いよかんの価格",
       "href": "/ranking/iyokan-citrus-price",
       "published": true
+    },
+    {
+      "id": "ranking:iyokan-cultivated-area",
+      "kind": "ranking",
+      "key": "iyokan-cultivated-area",
+      "title": "いよかんの栽培面積",
+      "href": "/ranking/iyokan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:iyokan-harvest-volume",
+      "kind": "ranking",
+      "key": "iyokan-harvest-volume",
+      "title": "いよかんの収穫量",
+      "href": "/ranking/iyokan-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:izakaya-beer-hall-sales",

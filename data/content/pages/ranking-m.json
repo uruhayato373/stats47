@@ -1594,6 +1594,22 @@
       "published": true
     },
     {
+      "id": "ranking:mango-cultivated-area",
+      "kind": "ranking",
+      "key": "mango-cultivated-area",
+      "title": "マンゴーの栽培面積",
+      "href": "/ranking/mango-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:mango-harvest-volume",
+      "kind": "ranking",
+      "key": "mango-harvest-volume",
+      "title": "マンゴーの収穫量",
+      "href": "/ranking/mango-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:manju-consumption-expenditure",
       "kind": "ranking",
       "key": "manju-consumption-expenditure",
@@ -2418,6 +2434,22 @@
       "published": true
     },
     {
+      "id": "ranking:marine-sand-extraction-volume",
+      "kind": "ranking",
+      "key": "marine-sand-extraction-volume",
+      "title": "海で採取した砂・砂利の量",
+      "href": "/ranking/marine-sand-extraction-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:marital-fertility-rate",
+      "kind": "ranking",
+      "key": "marital-fertility-rate",
+      "title": "結婚している女性の出生率",
+      "href": "/ranking/marital-fertility-rate",
+      "published": false
+    },
+    {
       "id": "ranking:maritime-import-export-cargo",
       "kind": "ranking",
       "key": "maritime-import-export-cargo",
@@ -2504,6 +2536,22 @@
       "title": "結婚相談所で働く人の数",
       "href": "/ranking/marriage-agency-workers",
       "published": true
+    },
+    {
+      "id": "ranking:marriage-duration-at-first-birth",
+      "kind": "ranking",
+      "key": "marriage-duration-at-first-birth",
+      "title": "結婚から第1子が生まれるまでの年数",
+      "href": "/ranking/marriage-duration-at-first-birth",
+      "published": false
+    },
+    {
+      "id": "ranking:marriage-including-remarriage-rate",
+      "kind": "ranking",
+      "key": "marriage-including-remarriage-rate",
+      "title": "再婚を含む結婚の割合",
+      "href": "/ranking/marriage-including-remarriage-rate",
+      "published": false
     },
     {
       "id": "ranking:marriage-rate-japanese-husband-foreign-wife",
@@ -2898,6 +2946,22 @@
       "published": true
     },
     {
+      "id": "ranking:marumero-quince-cultivated-area",
+      "kind": "ranking",
+      "key": "marumero-quince-cultivated-area",
+      "title": "マルメロの栽培面積",
+      "href": "/ranking/marumero-quince-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:marumero-quince-harvest-volume",
+      "kind": "ranking",
+      "key": "marumero-quince-harvest-volume",
+      "title": "マルメロの収穫量",
+      "href": "/ranking/marumero-quince-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:masonry-tile-contractor-establishments",
       "kind": "ranking",
       "key": "masonry-tile-contractor-establishments",
@@ -3064,6 +3128,14 @@
       "title": "出産入院料消費支出額",
       "href": "/ranking/maternity-hospital-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:matsumoto-wase-fuyu-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "matsumoto-wase-fuyu-persimmon-cultivated-area",
+      "title": "松本早生富有(柿)の栽培面積",
+      "href": "/ranking/matsumoto-wase-fuyu-persimmon-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:matsutake-producer-count",
@@ -4240,6 +4312,14 @@
       "title": "医療保護入院のうち市区町村長が同意した割合",
       "href": "/ranking/medical-protection-admission-mayor-consent-share",
       "published": true
+    },
+    {
+      "id": "ranking:medical-service-consumer-coop-count",
+      "kind": "ranking",
+      "key": "medical-service-consumer-coop-count",
+      "title": "医療を行う生協の数",
+      "href": "/ranking/medical-service-consumer-coop-count",
+      "published": false
     },
     {
       "id": "ranking:medical-services-group-consumption-expenditure",
@@ -5450,6 +5530,14 @@
       "published": true
     },
     {
+      "id": "ranking:metal-cutting-machine-tools-installed",
+      "kind": "ranking",
+      "key": "metal-cutting-machine-tools-installed",
+      "title": "工場にある金属工作機械の台数",
+      "href": "/ranking/metal-cutting-machine-tools-installed",
+      "published": false
+    },
+    {
       "id": "ranking:metal-engineer-count",
       "kind": "ranking",
       "key": "metal-engineer-count",
@@ -5464,6 +5552,14 @@
       "title": "金属の彫刻・表面処理の作業者の平均年収",
       "href": "/ranking/metal-engraving-surface-treatment-worker-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:metal-forming-machines-installed",
+      "kind": "ranking",
+      "key": "metal-forming-machines-installed",
+      "title": "工場にある金属の曲げ・プレス機械の台数",
+      "href": "/ranking/metal-forming-machines-installed",
+      "published": false
     },
     {
       "id": "ranking:metal-furniture-manufacturing-industry-employee-count",
@@ -5978,6 +6074,14 @@
       "published": true
     },
     {
+      "id": "ranking:midwife-applicant-ratio",
+      "kind": "ranking",
+      "key": "midwife-applicant-ratio",
+      "title": "助産師養成所の入学競争率",
+      "href": "/ranking/midwife-applicant-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:midwife-attended-birth-rate",
       "kind": "ranking",
       "key": "midwife-attended-birth-rate",
@@ -6026,12 +6130,36 @@
       "published": true
     },
     {
+      "id": "ranking:midwife-graduates",
+      "kind": "ranking",
+      "key": "midwife-graduates",
+      "title": "助産師養成所の卒業者数",
+      "href": "/ranking/midwife-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:midwife-graduates-employed-in-prefecture",
+      "kind": "ranking",
+      "key": "midwife-graduates-employed-in-prefecture",
+      "title": "助産師養成所を出て県内で働く助産師の数",
+      "href": "/ranking/midwife-graduates-employed-in-prefecture",
+      "published": false
+    },
+    {
       "id": "ranking:midwife-school-capacity",
       "kind": "ranking",
       "key": "midwife-school-capacity",
       "title": "助産師の学校養成所の学年定員",
       "href": "/ranking/midwife-school-capacity",
       "published": true
+    },
+    {
+      "id": "ranking:midwife-school-count",
+      "kind": "ranking",
+      "key": "midwife-school-count",
+      "title": "助産師を養成する学校の数",
+      "href": "/ranking/midwife-school-count",
+      "published": false
     },
     {
       "id": "ranking:midwifery-home-count",
@@ -6096,6 +6224,14 @@
       "title": "みかんの価格",
       "href": "/ranking/mikan-price",
       "published": true
+    },
+    {
+      "id": "ranking:mikuri-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "mikuri-chestnut-cultivated-area",
+      "title": "美玖里(栗)の栽培面積",
+      "href": "/ranking/mikuri-chestnut-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:milk-beverage-production",
@@ -6978,6 +7114,14 @@
       "published": true
     },
     {
+      "id": "ranking:mobile-battery-no-collection-municipality-count",
+      "kind": "ranking",
+      "key": "mobile-battery-no-collection-municipality-count",
+      "title": "モバイルバッテリーを回収していない市区町村の数",
+      "href": "/ranking/mobile-battery-no-collection-municipality-count",
+      "published": false
+    },
+    {
       "id": "ranking:mobile-device-internet-user-rate",
       "kind": "ranking",
       "key": "mobile-device-internet-user-rate",
@@ -7210,6 +7354,14 @@
       "published": true
     },
     {
+      "id": "ranking:mogi-loquat-cultivated-area",
+      "kind": "ranking",
+      "key": "mogi-loquat-cultivated-area",
+      "title": "茂木(びわ)の栽培面積",
+      "href": "/ranking/mogi-loquat-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:momen-tofu-100g-price",
       "kind": "ranking",
       "key": "momen-tofu-100g-price",
@@ -7240,6 +7392,102 @@
       "title": "貸金業（消費者金融など）の事業所で働く人の数",
       "href": "/ranking/moneylender-workers",
       "published": true
+    },
+    {
+      "id": "ranking:monozukuri-meister-building-sheet-metal-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-building-sheet-metal-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-building-sheet-metal-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-carpentry-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-carpentry-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-carpentry-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-confectionery-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-confectionery-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-confectionery-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-kimono-sewing-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-kimono-sewing-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-kimono-sewing-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-landscaping-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-landscaping-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-landscaping-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-machining-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-machining-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-machining-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-mounting-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-mounting-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-mounting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-painting-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-painting-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-painting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-plastering-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-plastering-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-plastering-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-seal-engraving-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-seal-engraving-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-seal-engraving-count",
+      "published": false
+    },
+    {
+      "id": "ranking:monozukuri-meister-tatami-count",
+      "kind": "ranking",
+      "key": "monozukuri-meister-tatami-count",
+      "title": "ものづくりマイスターの人数",
+      "href": "/ranking/monozukuri-meister-tatami-count",
+      "published": false
     },
     {
       "id": "ranking:monthly-active-job-openings-general-annual-total",
@@ -8290,6 +8538,14 @@
       "published": true
     },
     {
+      "id": "ranking:mountain-gravel-sand-extraction-volume",
+      "kind": "ranking",
+      "key": "mountain-gravel-sand-extraction-volume",
+      "title": "山で採取した砂利・砂の量",
+      "href": "/ranking/mountain-gravel-sand-extraction-volume",
+      "published": false
+    },
+    {
       "id": "ranking:mountain-terrain-rural-settlement-share",
       "kind": "ranking",
       "key": "mountain-terrain-rural-settlement-share",
@@ -8703,6 +8959,14 @@
       "key": "mulch-cultivation-area",
       "title": "マルチ栽培の面積",
       "href": "/ranking/mulch-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:multi-establishment-company-count",
+      "kind": "ranking",
+      "key": "multi-establishment-company-count",
+      "title": "複数の事業所を持つ企業の数",
+      "href": "/ranking/multi-establishment-company-count",
       "published": false
     },
     {
@@ -9122,12 +9386,28 @@
       "published": true
     },
     {
+      "id": "ranking:municipalities-with-japanese-class-share",
+      "kind": "ranking",
+      "key": "municipalities-with-japanese-class-share",
+      "title": "日本語教室がある市区町村の割合",
+      "href": "/ranking/municipalities-with-japanese-class-share",
+      "published": false
+    },
+    {
       "id": "ranking:municipality-count",
       "kind": "ranking",
       "key": "municipality-count",
       "title": "市町村数",
       "href": "/ranking/municipality-count",
       "published": true
+    },
+    {
+      "id": "ranking:municipality-public-works-contract-amount",
+      "kind": "ranking",
+      "key": "municipality-public-works-contract-amount",
+      "title": "市区町村が発注した公共工事の請負契約額",
+      "href": "/ranking/municipality-public-works-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:municipality-under-10000-population-ratio",
@@ -9144,6 +9424,30 @@
       "title": "人口5万人未満の市町村に住む人の割合",
       "href": "/ranking/municipality-under-50000-population-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:murcott-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "murcott-citrus-cultivated-area",
+      "title": "マーコット(かんきつ)の栽培面積",
+      "href": "/ranking/murcott-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:murcott-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "murcott-citrus-harvest-volume",
+      "title": "マーコット(かんきつ)の収穫量",
+      "href": "/ranking/murcott-citrus-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:muscat-bailey-a-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "muscat-bailey-a-grape-cultivated-area",
+      "title": "マスカット・ベリーA(ぶどう)の栽培面積",
+      "href": "/ranking/muscat-bailey-a-grape-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:musculoskeletal-disease-average-length-of-stay",
@@ -9824,6 +10128,14 @@
       "title": "音楽家の人数",
       "href": "/ranking/musician-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:mutsu-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "mutsu-apple-cultivated-area",
+      "title": "陸奥(りんご)の栽培面積",
+      "href": "/ranking/mutsu-apple-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:mutual-aid-association-contribution-prefecture",

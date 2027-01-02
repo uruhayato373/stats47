@@ -4207,8 +4207,27 @@
           "cdCat01": "180",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "ab517603af13308c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1525819f43710254"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6286,6 +6305,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-part-time-insured-count-female",
+      "pageId": null,
+      "title": "厚生年金に加入する短時間労働者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440463"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9f8429f546a04400"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-part-time-insured-count-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "eosinophilic-sinusitis-recipient-count",
       "pageId": "ranking:eosinophilic-sinusitis-recipient-count",
       "title": "好酸球性副鼻腔炎の受給者数",
@@ -6400,6 +6443,30 @@
       "consumers": [
         {
           "pageId": "ranking:fisheries-researcher-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishery-offshore-deep-sea-worker-count",
+      "pageId": null,
+      "title": "沖合・遠洋漁業で働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001210410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c989a43916d32770"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-offshore-deep-sea-worker-count",
           "kind": "ranking"
         }
       ],
@@ -7774,10 +7841,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8dc7264f9677f9b8"
+        "configHash": "ff2c85b12a1ed20e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8218,6 +8299,30 @@
         },
         {
           "pageId": "ranking:hardware-retail-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hikawa-hakuho-peach-cultivated-area",
+      "pageId": null,
+      "title": "日川白鳳(桃)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426393"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6ffc6f375cd614c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hikawa-hakuho-peach-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -9833,16 +9938,40 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031984919"
         },
         "fetcherKey": "manual",
-        "configHash": "8f99fead8cbf5fd0"
+        "configHash": "0a7f4bb09fbe807b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:large-corporation-unused-land-owner-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lemon-cultivated-area",
+      "pageId": null,
+      "title": "レモンの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lemon-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -10112,8 +10241,23 @@
           "cdCat01": "100",
           "cdTab": "020"
         },
-        "derived": false,
-        "configHash": "b2ef6f9021e7ed2b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「石油設備調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ef728e297f3dccae"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12156,10 +12300,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b486008fa70fe52c"
+        "configHash": "5ae2842124866fa8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19337,6 +19499,30 @@
       "consumers": [
         {
           "pageId": "ranking:website-blog-use-user-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-agriculture",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-agriculture",
           "kind": "ranking"
         }
       ],

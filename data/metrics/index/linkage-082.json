@@ -3037,6 +3037,30 @@
       "themes": []
     },
     {
+      "metricKey": "concrete-debris-generation",
+      "pageId": null,
+      "title": "コンクリート塊の発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:concrete-debris-generation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "confectionery-bread-wholesale-sales",
       "pageId": "ranking:confectionery-bread-wholesale-sales",
       "title": "菓子・パンの卸売の年間販売額",
@@ -3269,10 +3293,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "20dff3ea9c053d8d"
+        "configHash": "2f61815bf96dcdcc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3372,10 +3410,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4f2835b9590123d6"
+        "configHash": "10f67f108a061ed3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4597,7 +4649,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4609,7 +4672,7 @@
           ]
         },
         "derived": true,
-        "configHash": "90e90de1cd1d3ce2"
+        "configHash": "241222a0435c1753"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6307,10 +6370,23 @@
                 "cdTab": "380"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "47ac9899e86a0f6a"
+        "configHash": "23a7415a5e890839"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7828,6 +7904,30 @@
       "consumers": [
         {
           "pageId": "ranking:heat-supply-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "heated-tobacco-device-no-collection-municipality-count",
+      "pageId": null,
+      "title": "加熱式たばこの機器を回収していない市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:heated-tobacco-device-no-collection-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -9868,10 +9968,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "26b90cba7f9295ad"
+        "configHash": "34c440ee1c103ae5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12273,10 +12386,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b8dad4abb3314428"
+        "configHash": "9d86a8bbc845765a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13874,6 +14000,30 @@
       "consumers": [
         {
           "pageId": "ranking:private-non-wooden-factory-warehouse-stock-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-standing-timber-asset-value",
+      "pageId": null,
+      "title": "立木の資産額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002031751"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a6f3625ff32ec7ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-standing-timber-asset-value",
           "kind": "ranking"
         }
       ],
@@ -18713,6 +18863,30 @@
       "themes": []
     },
     {
+      "metricKey": "unused-land-purchase-area-by-corporations",
+      "pageId": null,
+      "title": "法人が事業用に買った未利用地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "267103bdc9510198"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:unused-land-purchase-area-by-corporations",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "urbanization-control-area-city",
       "pageId": "ranking:urbanization-control-area-city",
       "title": "市街化調整区域面積",
@@ -18812,8 +18986,27 @@
           "cdCat01": "150",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "d3ef6ecd871849de"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6d7b281d7dfd057a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -5549,6 +5549,30 @@
       ]
     },
     {
+      "metricKey": "dry-field-lease-rent-per-10a",
+      "pageId": null,
+      "title": "畑を借りるときの賃料(10a当たり)",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040248030"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a45c975740b3e79e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dry-field-lease-rent-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-couple-both-65plus-households-mainly-pension",
       "pageId": "ranking:elderly-couple-both-65plus-households-mainly-pension",
       "title": "いずれも65歳以上高齢夫婦世帯数",
@@ -7575,8 +7599,32 @@
           "statsDataId": "0003364040",
           "cdCat01": "120"
         },
-        "derived": false,
-        "configHash": "075208844dffcfe7"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "380855f53fee3f7e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7831,6 +7879,30 @@
       "consumers": [
         {
           "pageId": "ranking:handball-throw-junior-high2-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hassaku-prefecture-report-harvest-volume",
+      "pageId": null,
+      "title": "県の報告によるはっさくの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hassaku-prefecture-report-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -9216,10 +9288,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4233d01efd4fb0b1"
+        "configHash": "853178eabfe8dd09"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9421,6 +9506,30 @@
       "consumers": [
         {
           "pageId": "ranking:investment-balance-housing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "jiro-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "次郎(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:jiro-persimmon-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -9744,10 +9853,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c33c9092f312bc19"
+        "configHash": "989044f44295194f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10951,8 +11073,26 @@
           "cdCat01": "160",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "a55541e96fb60e22"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "308424bb604dec22"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11036,6 +11176,54 @@
         },
         {
           "pageId": "ranking:miso-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "monozukuri-meister-machining-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-machining-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "multi-establishment-company-count",
+      "pageId": null,
+      "title": "複数の事業所を持つ企業の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000295285"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1d0c32a3508e48e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:multi-establishment-company-count",
           "kind": "ranking"
         }
       ],
@@ -14605,8 +14793,27 @@
           "cdCat01": "110",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "f018c45a2a8470cd"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "78102a3c94594557"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18517,6 +18724,30 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-participation-rate-sports-culture-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wild-grape-cultivated-area",
+      "pageId": null,
+      "title": "やまぶどうの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wild-grape-cultivated-area",
           "kind": "ranking"
         }
       ],

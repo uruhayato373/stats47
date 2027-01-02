@@ -554,10 +554,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9fad9e4d2d429c72"
+        "configHash": "cbeb1d9d8cfd19aa"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4182,10 +4195,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "27df231c17b3ae77"
+        "configHash": "ec99c234390e96e7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7332,10 +7358,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "2537474209c5f6f1"
+        "configHash": "4f7988fd07a0fb12"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9184,6 +9233,30 @@
       "themes": []
     },
     {
+      "metricKey": "hayaka-citrus-cultivated-area",
+      "pageId": null,
+      "title": "早香(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032060692"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d792c8e6814f0e39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hayaka-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-insurance-premium-consumption-expenditure",
       "pageId": "ranking:health-insurance-premium-consumption-expenditure",
       "title": "医療保険料消費支出額",
@@ -9320,8 +9393,27 @@
           "cdCat01": "210",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "909da0b379ffe2dc"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "184e3a07b092d4d8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9901,6 +9993,54 @@
       "consumers": [
         {
           "pageId": "ranking:independent-disaster-recovery-site-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "industrial-robots-installed",
+      "pageId": null,
+      "title": "工場にある産業用ロボットの台数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002311621"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a608c1d42ee63117"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:industrial-robots-installed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "integrated-high-school-nurse-applicant-ratio",
+      "pageId": null,
+      "title": "5年一貫の看護師養成校の入学競争率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543276"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b592b8f7e79d52f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:integrated-high-school-nurse-applicant-ratio",
           "kind": "ranking"
         }
       ],
@@ -13725,6 +13865,30 @@
       "themes": []
     },
     {
+      "metricKey": "nursing-university-graduates",
+      "pageId": null,
+      "title": "看護系大学の卒業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544205"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ccdcb94cb32a71b7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nursing-university-graduates",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupation-engineers-male",
       "pageId": "ranking:occupation-engineers-male",
       "title": "技術者",
@@ -15784,8 +15948,27 @@
           "statsDataId": "0000010105",
           "cdCat01": "E4202"
         },
-        "derived": false,
-        "configHash": "8f6e416931b5a312"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "文部科学省「公立学校施設の実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8be08e8b53167bc0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16335,8 +16518,27 @@
           "cdCat02": "110",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "e71b66140c0697d7"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1c324f7626ae38e1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20258,6 +20460,54 @@
       "consumers": [
         {
           "pageId": "ranking:wool-yarn-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-forestry",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-forestry",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-secondary-checkup-cases",
+      "pageId": null,
+      "title": "労災保険の二次健康診断の給付件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-secondary-checkup-cases",
           "kind": "ranking"
         }
       ],

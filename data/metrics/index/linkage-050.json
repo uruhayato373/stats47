@@ -3795,6 +3795,30 @@
       "themes": []
     },
     {
+      "metricKey": "dentistless-and-semi-district-count",
+      "pageId": null,
+      "title": "無歯科医地区とそれに準じる地区の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482550"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1dc231447033cb4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dentistless-and-semi-district-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "department-store-format-establishment-count",
       "pageId": "ranking:department-store-format-establishment-count",
       "title": "百貨店の事業所数",
@@ -8788,6 +8812,30 @@
       "themes": []
     },
     {
+      "metricKey": "jonagold-apple-cultivated-area",
+      "pageId": null,
+      "title": "ジョナゴールド(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:jonagold-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kindergarten-enrolled-children-public",
       "pageId": "ranking:kindergarten-enrolled-children-public",
       "title": "幼稚園在園者数",
@@ -11223,6 +11271,30 @@
       "themes": []
     },
     {
+      "metricKey": "physician-shortage-area-certified-doctor-workplace-count",
+      "pageId": null,
+      "title": "医師の少ない地域で経験を積み認定された医師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040439029"
+        },
+        "fetcherKey": "manual",
+        "configHash": "425fbdcbbbf70ace"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physician-shortage-area-certified-doctor-workplace-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "piano-ownership-multi-person-households-per-1000",
       "pageId": "ranking:piano-ownership-multi-person-households-per-1000",
       "title": "ピアノ・電子ピアノ所有数量",
@@ -11854,6 +11926,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-phalaenopsis-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えの胡蝶蘭1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-phalaenopsis-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "processed-food-beverage-wholesale-sales",
       "pageId": "ranking:processed-food-beverage-wholesale-sales",
       "title": "加工食品・飲料・酒類の卸売の年間販売額",
@@ -12032,10 +12128,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fd15696089eb3973"
+        "configHash": "6b51077e07319a81"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12048,6 +12157,30 @@
         },
         {
           "pageId": "ranking:processed-food-beverage-wholesale-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-medical-generic-drug-share",
+      "pageId": null,
+      "title": "生活保護の医療で使う薬に占めるジェネリックの割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478362"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a24339e4f4915bc7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-medical-generic-drug-share",
           "kind": "ranking"
         }
       ],
@@ -13227,10 +13360,27 @@
                 "cdCat01": "004"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0067d3e0584e1463"
+        "configHash": "5dec71eb5f2996b8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16668,8 +16818,26 @@
           "cdCat01": "180",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "182229805f0db543"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "76c1c7871a96ee8a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16710,6 +16878,30 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-participation-rate-sports-culture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-long-term-patients-pneumoconiosis",
+      "pageId": null,
+      "title": "労災で1年以上治療を続けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270842"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33e6a1473db6abd2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-long-term-patients-pneumoconiosis",
           "kind": "ranking"
         }
       ],

@@ -22,15 +22,28 @@ export const designDivisionWorkerCount: MetricConfig = {
   "denominator": "none",
   "surveyId": "specified-service-industries-survey",
   "seriesEnd": {
-    "lastYear": 2007,
-    "reason": "2009年以降の調査の県別の表のうち、全事業所を対象にしたものには、この部門別の人数が無い"
+    "lastYear": 2008,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2008年が最後"
   },
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2008],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "経済産業省「特定サービス産業実態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
     "from": 2007,
-    "to": 2007
+    "to": 2008
   },
   "yearFormat": "calendar",
   "visualization": {

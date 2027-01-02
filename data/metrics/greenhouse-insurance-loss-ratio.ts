@@ -18,7 +18,7 @@ export const greenhouseInsuranceLossRatio: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [2003, 2008, 2009],
+      "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -56,7 +56,8 @@ export const greenhouseInsuranceLossRatio: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [2003, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018]
+    "from": 2003,
+    "to": 2018
   },
   "yearFormat": "fiscal",
   "visualization": {

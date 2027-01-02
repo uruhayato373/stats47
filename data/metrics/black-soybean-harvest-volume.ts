@@ -24,8 +24,21 @@ export const blackSoybeanHarvestVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2004, 2005],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2006,
+    "from": 2004,
     "to": 2006
   },
   "yearFormat": "calendar",

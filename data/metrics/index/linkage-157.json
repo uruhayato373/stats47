@@ -155,6 +155,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-wholesale-establishment-shipment-weight",
+      "pageId": null,
+      "title": "卸売業の事業所から出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041160"
+        },
+        "fetcherKey": "manual",
+        "configHash": "57077e98d801a1f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-wholesale-establishment-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bell-pepper-planted-area",
       "pageId": "ranking:bell-pepper-planted-area",
       "title": "ピーマンの作付面積",
@@ -809,10 +833,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4ecba13c41860eff"
+        "configHash": "3597395a04a30e41"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4455,7 +4492,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4467,7 +4515,7 @@
           ]
         },
         "derived": true,
-        "configHash": "56f3a63140aaeb72"
+        "configHash": "c91ed550a54b4a8b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4511,7 +4559,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4523,13 +4582,37 @@
           ]
         },
         "derived": true,
-        "configHash": "4c0939695441b686"
+        "configHash": "a01e7868524cedb3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farmland-conversion-to-school-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "feijoa-harvest-volume",
+      "pageId": null,
+      "title": "フェイジョアの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001723458"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0bb372f0ffccfc6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:feijoa-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -7548,10 +7631,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dd4e397987c1ae48"
+        "configHash": "73a1e125d497d014"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7949,6 +8045,30 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-graduates-employed-in-public-service-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hirosaki-fuji-apple-cultivated-area",
+      "pageId": null,
+      "title": "弘前ふじ(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hirosaki-fuji-apple-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -12923,6 +13043,30 @@
       ]
     },
     {
+      "metricKey": "nurse-3year-graduates-employed-in-prefecture",
+      "pageId": null,
+      "title": "3年課程の看護師養成所を出て県内で働く看護師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544187"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e352d63dc02ff060"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nurse-3year-graduates-employed-in-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "one-price-store-employee-count",
       "pageId": "ranking:one-price-store-employee-count",
       "title": "100円ショップなど均一価格店で働く人の数",
@@ -13543,6 +13687,30 @@
       "consumers": [
         {
           "pageId": "ranking:potato-waseshiro-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-pothos-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのポトス1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-pothos-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -15340,10 +15508,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f7dbfb817058406a"
+        "configHash": "d4144bcd97201b08"
       },
       "dependencies": [],
       "normalizationDependencies": [

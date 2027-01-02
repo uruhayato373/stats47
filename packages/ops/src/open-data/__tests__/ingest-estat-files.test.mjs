@@ -8,7 +8,7 @@ import iconv from 'iconv-lite';
 import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
 import { readXls } from '../../data/lib/read-xls.mjs';
 import { assertMetric, buildRows, ingest } from '../ingest-estat-files.mjs';
-import { panelValues, prefectureOf, prefectureTables, readSheets, yearSeriesTable } from '../lib/prefecture-file-table.mjs';
+import { crossColumn, panelValues, prefectureOf, prefectureTables, readSheets, yearSeriesTable } from '../lib/prefecture-file-table.mjs';
 import { shortName } from '../lib/parse-source-tables.mjs';
 
 const body = (value) => PREFECTURES.map((p, i) => [shortName(p.prefName), ...value(i)]);
@@ -27,6 +27,7 @@ const point = { year: 2016, file: 'f', sheet: 'csv', column: 3, header: '郡部/
 test('県名のセルだけを県と読み、市や区部は県と読まない', () => {
   assert.equal(prefectureOf('01　北 海 道').prefCode, '01000');
   assert.equal(prefectureOf('京都府 1)').prefCode, '26000');
+  assert.equal(prefectureOf('01_北海道').prefCode, '01000');
   for (const text of ['京都市', '東京都区部', '大阪湾', '全国']) assert.equal(prefectureOf(text), null);
 });
 
@@ -73,6 +74,15 @@ test('県が横に並ぶ表は縦横を入れ替えて読む', () => {
   assert.equal(table.columns[0].values.get('47000'), 46);
 });
 
+test('英語つきの県名の下に産業の行が続く表は、行の名前がそろう位置だけを、行の名前つきの見出しで読む', () => {
+  const rows = [['産業', null, '労働者数', '日数'], ...PREFECTURES.flatMap((p, i) => [
+    [`${shortName(p.prefName)}　Pref`], ['TL', '調査産業計', i, 20], ['C', i === 5 ? '建設業' : '鉱業', 1, 2], ['E', '製造業', i * 2, 21]])];
+  const tables = prefectureTables(rows);
+  assert.deepEqual(tables.map((t) => [t.block, t.prefectures]), [[1, 47], [3, 47]]);
+  assert.deepEqual(tables[1].columns.map((c) => c.header), ['E 製造業/労働者数', 'E 製造業/日数']);
+  assert.equal(tables[1].columns[0].values.get('47000'), 92);
+});
+
 test('1 県 1 枚の累年統計から、県と年ごとの値を読む', () => {
   const table = yearSeriesTable([['累年統計'], ['群馬'], ['年次', '総数', null], [null, '件数', '面積'], ['平.9(1997)', 1345, 191.1], ['平.10(1998)', '…', 137.9], [null, '(注記)']]);
   assert.equal(table.prefecture, '10000');
@@ -84,6 +94,43 @@ test('台帳の列から値を作り、単位の倍率を掛ける', async () =>
   const rows = (await buildRows(ledger({ scale: 0.001, points: [point] }), () => csv(sheet))).get('m');
   assert.equal(rows.length, 47);
   assert.deepEqual(rows.at(-1), { areaName: '沖縄県', yearCode: '2016', value: 0.138 });
+});
+
+test('品目ごとに一部の県の行が続く表から、台帳の品目の値だけを読む', async () => {
+  const names = PREFECTURES.map((p) => shortName(p.prefName));
+  const fruit = [['品目名', '都道府県名', '栽培面積'], ['ゆず', names[0], 3], [null, names[1], 4], ['ゆず', names[2], 5], [null, '計', 12], ['びわ', names[0], 9]];
+  const read = async (group, national) => (await buildRows(ledger({ national, points: [{ year: 2020, file: 'f', sheet: 'csv', group, column: 2, header: '栽培面積' }] }), () => csv(fruit))).get('m');
+  assert.deepEqual((await read('ゆず', 'sum')).map((r) => r.value), [3, 4, 5]);
+  assert.deepEqual((await read('びわ', 'none')).map((r) => r.value), [9]);
+  await assert.rejects(read('びわ', 'sum'), /national value missing/);
+});
+
+test('列の足し算と割り算ができ、0 で割る県と、zero が missing のときの 0 は値なしにする', async () => {
+  const step = (op, column, header) => ({ op, file: 'f', sheet: 'csv', column, header });
+  const read = async (metric) => (await buildRows(ledger(metric), () => csv(sheet))).get('m');
+  const sum = await read({ points: [{ ...point, column: 1, header: '総数/専任', combine: [step('add', 2, '総数/兼任')] }] });
+  assert.equal(sum.at(-1).value, 46 * 3);
+  const ratio = await read({ points: [{ ...point, column: 1, header: '総数/専任', combine: [step('divide', 3, '郡部/専任')] }] });
+  assert.equal(ratio.length, 46);
+  assert.equal(ratio.at(-1).value, 0.333333333333);
+  assert.equal((await read({ zero: 'missing', points: [point] })).length, 46);
+});
+
+test('1 県 1 枚の表の組から、地域コードと行の名前が合う行だけを読む', async () => {
+  const files = Object.fromEntries(PREFECTURES.slice(0, 5).map((p, i) => [p.prefCode, `f${i}`]));
+  const sheetOf = (id) => { const code = PREFECTURES[Number(id.slice(1))].prefCode; return csv([['地域', '符号', '産業', '事業所数'], ['01100', '01', '農業', 99], [code, '01', '農業', Number(id.slice(1)) + 1], [code, '011', '農業', 50], [code, '02', '林業', '-']]); };
+  const read = async (label, header = '事業所数') => (await buildRows(ledger({ national: 'none', points: [{ year: 1999, set: 's', label, column: 3, header }] })
+    .map((l) => ({ ...l, files: undefined, prefectureSets: { s: { files, areaColumn: 0, labelColumns: [1, 2] } } })), sheetOf)).get('m');
+  assert.deepEqual((await read('01/農業')).map((r) => [r.areaName, r.yearCode, r.value]), PREFECTURES.slice(0, 5).map((p, i) => [p.prefName, '1999', i + 1]));
+  await assert.rejects(read('03/漁業'), /row 03\/漁業 missing/);
+  await assert.rejects(read('01/農業', '従業者数'), /header changed/);
+});
+
+test('県が複数の行に分かれる表は足し、1 行だけのはずの表で県が 2 回出たら止まる', async () => {
+  const rows = [['都道府県', '医療圏', '件数'], ['北海道', '道央', 10], ['北海道', '道北', 5], ['青森', '青森', 7], ['30年1期', null, 99], ['計', null, 22]];
+  const read = async (mode) => (await buildRows(ledger({ points: [{ year: 2019, file: 'f', gather: { sheets: ['csv'], prefectureColumn: 0, rows: mode }, column: 2, header: '件数' }] }), () => csv(rows))).get('m');
+  assert.deepEqual((await read('sum')).map((r) => r.value), [15, 7]);
+  await assert.rejects(read('one'), /column 2 missing/);
 });
 
 test('見出しが変わった・県の合計が全国と合わないファイルは止まる', async () => {
@@ -149,4 +196,18 @@ test('Excel 95 以前の xls の Shift_JIS の文字と、装飾付きの文字�
   const [found] = readXls(biff5File([[0x0204, 0, 0, '全　国'], [0x00d6, 1, 0, '東　京　都']]));
   assert.equal(found.name, '表１');
   assert.deepEqual([found.rows.get(0).get(0), found.rows.get(1).get(0)], ['全　国', '東　京　都']);
+});
+
+test('業種が行、県が列の表は、行の名前と項目の見出しで県ごとの値を読む', () => {
+  const names = ['全 国', ...PREFECTURES.map((p) => shortName(p.prefName))];
+  const head = ['業種', ...names.flatMap((n) => (n === '神奈川' ? ['神　奈', '　川'] : [n, '']))];
+  const items = ['', ...names.flatMap(() => ['労働者数', '事業場数'])];
+  const line = (name, base) => [name, ...names.flatMap((_, i) => [i === 0 ? 47 * base : base, 1])];
+  const rows = [head, items, line('林業', 3), line('製造業', 5)];
+  const found = crossColumn(rows, { row: '製造業', item: '労働者数' });
+  assert.equal(found.national, 235);
+  assert.equal(found.values.size, 47);
+  assert.equal(found.values.get('14000'), 5, '2 列に分かれた県の名前');
+  assert.equal(crossColumn(rows, { row: '鉱業', item: '労働者数' }), null);
+  assert.equal(crossColumn([...rows, line('林業', 1)], { row: '林業', item: '労働者数' }), null, '同じ名前の行が 2 つあれば読まない');
 });

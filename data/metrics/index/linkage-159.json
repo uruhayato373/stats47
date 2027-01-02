@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-intracerebral-hemorrhage-death-rate-male",
+      "pageId": null,
+      "title": "脳内出血の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249590"
+        },
+        "fetcherKey": "manual",
+        "configHash": "747bc89088f43c7b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-intracerebral-hemorrhage-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amebic-dysentery-patients",
       "pageId": null,
       "title": "アメーバ性赤痢の患者数",
@@ -698,6 +722,30 @@
         },
         {
           "pageId": "ranking:avg-daily-outpatients-general-hospital-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "banana-cultivated-area",
+      "pageId": null,
+      "title": "バナナの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005927460"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ec6fabb4a640e3a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:banana-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -1847,8 +1895,27 @@
           "cdCat01": "300",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "3b0aa35d522b86fa"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6cd4904172fd717a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4350,10 +4417,23 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "3f9bfbeb8205d960"
+        "configHash": "f6b6678a0439dd95"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6242,7 +6322,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6254,7 +6345,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9a9e705218d58be9"
+        "configHash": "48dac0e9b9526a78"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9704,10 +9795,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e032f80aba12660d"
+        "configHash": "dfd018f68e6758dd"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11762,10 +11866,27 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1996,
+                1998,
+                2001,
+                2002,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "792543d30f636b72"
+        "configHash": "a90aa53c0a54bed7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17891,6 +18012,30 @@
       "themes": []
     },
     {
+      "metricKey": "sdgs-promoting-municipality-share",
+      "pageId": null,
+      "title": "SDGsの達成に取り組む自治体の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040555770"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0515ac5fa3e36dca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sdgs-promoting-municipality-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "seafood-processing-cooperative-plant-count",
       "pageId": "ranking:seafood-processing-cooperative-plant-count",
       "title": "漁協などが営む水産加工場の数",
@@ -21940,6 +22085,30 @@
       "consumers": [
         {
           "pageId": "ranking:wiring-device-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-freight",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-freight",
           "kind": "ranking"
         }
       ],

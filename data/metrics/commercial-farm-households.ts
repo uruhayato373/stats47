@@ -24,6 +24,19 @@ export const commercialFarmHouseholds: MetricConfig = {
     "prefecture",
     "city"
   ],
+  "supplementalSources": [
+    {
+      "years": [2006, 2007, 2008],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「農業構造動態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500236",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
     "from": 1999,
     "to": 2019,

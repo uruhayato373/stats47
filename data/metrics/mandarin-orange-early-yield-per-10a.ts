@@ -82,8 +82,8 @@ export const mandarinOrangeEarlyYieldPer10a: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2020,
-    "reason": "e-Stat のデータベースに2020年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2024,
+    "reason": "e-Stat にある県別の値は、2024年が最後"
   },
   "entities": [
     "prefecture"

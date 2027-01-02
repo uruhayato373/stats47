@@ -26,6 +26,30 @@
       "published": true
     },
     {
+      "id": "ranking:kabosu-cultivated-area",
+      "kind": "ranking",
+      "key": "kabosu-cultivated-area",
+      "title": "かぼすの栽培面積",
+      "href": "/ranking/kabosu-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kabosu-harvest-volume",
+      "kind": "ranking",
+      "key": "kabosu-harvest-volume",
+      "title": "かぼすの収穫量",
+      "href": "/ranking/kabosu-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:kabusecha-crude-tea-production-volume",
+      "kind": "ranking",
+      "key": "kabusecha-crude-tea-production-volume",
+      "title": "かぶせ茶の荒茶の生産量",
+      "href": "/ranking/kabusecha-crude-tea-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:kaizuka-juniper-planted-area",
       "kind": "ranking",
       "key": "kaizuka-juniper-planted-area",
@@ -106,6 +130,22 @@
       "published": true
     },
     {
+      "id": "ranking:kara-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "kara-citrus-cultivated-area",
+      "title": "カラ(かんきつ)の栽培面積",
+      "href": "/ranking/kara-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kara-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "kara-citrus-harvest-volume",
+      "title": "カラ(かんきつ)の収穫量",
+      "href": "/ranking/kara-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:karaage-bento-price",
       "kind": "ranking",
       "key": "karaage-bento-price",
@@ -170,6 +210,22 @@
       "published": true
     },
     {
+      "id": "ranking:karin-quince-cultivated-area",
+      "kind": "ranking",
+      "key": "karin-quince-cultivated-area",
+      "title": "かりんの栽培面積",
+      "href": "/ranking/karin-quince-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:karin-quince-harvest-volume",
+      "kind": "ranking",
+      "key": "karin-quince-harvest-volume",
+      "title": "かりんの収穫量",
+      "href": "/ranking/karin-quince-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:kasuzuke-fish-100g-price",
       "kind": "ranking",
       "key": "kasuzuke-fish-100g-price",
@@ -224,6 +280,22 @@
       "title": "かつお節の価格",
       "href": "/ranking/katsuobushi-flakes-price",
       "published": true
+    },
+    {
+      "id": "ranking:kawachi-bankan-cultivated-area",
+      "kind": "ranking",
+      "key": "kawachi-bankan-cultivated-area",
+      "title": "河内晩柑の栽培面積",
+      "href": "/ranking/kawachi-bankan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kawachi-bankan-harvest-volume",
+      "kind": "ranking",
+      "key": "kawachi-bankan-harvest-volume",
+      "title": "河内晩柑の収穫量",
+      "href": "/ranking/kawachi-bankan-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:kawanakajima-hakuto-peach-cultivated-area",
@@ -1106,6 +1178,22 @@
       "published": true
     },
     {
+      "id": "ranking:kishu-mikan-cultivated-area",
+      "kind": "ranking",
+      "key": "kishu-mikan-cultivated-area",
+      "title": "紀州みかんの栽培面積",
+      "href": "/ranking/kishu-mikan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kishu-mikan-harvest-volume",
+      "kind": "ranking",
+      "key": "kishu-mikan-harvest-volume",
+      "title": "紀州みかんの収穫量",
+      "href": "/ranking/kishu-mikan-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:kitchen-appliance-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "kitchen-appliance-manufacturing-industry-employee-count",
@@ -1290,6 +1378,22 @@
       "published": true
     },
     {
+      "id": "ranking:kiyomi-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "kiyomi-citrus-cultivated-area",
+      "title": "清見(かんきつ)の栽培面積",
+      "href": "/ranking/kiyomi-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kiyomi-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "kiyomi-citrus-harvest-volume",
+      "title": "清見(かんきつ)の収穫量",
+      "href": "/ranking/kiyomi-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:knee-supporter-price",
       "kind": "ranking",
       "key": "knee-supporter-price",
@@ -1360,6 +1464,14 @@
       "title": "こごみの生産量",
       "href": "/ranking/kogomi-production",
       "published": true
+    },
+    {
+      "id": "ranking:kogyoku-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "kogyoku-apple-cultivated-area",
+      "title": "紅玉(りんご)の栽培面積",
+      "href": "/ranking/kogyoku-apple-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:koji-malt-shipment-value",
@@ -1570,6 +1682,14 @@
       "published": true
     },
     {
+      "id": "ranking:korin-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "korin-apple-cultivated-area",
+      "title": "昂林(りんご)の栽培面積",
+      "href": "/ranking/korin-apple-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:koshiabura-production",
       "kind": "ranking",
       "key": "koshiabura-production",
@@ -1586,12 +1706,36 @@
       "published": true
     },
     {
+      "id": "ranking:koshu-hyakume-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "koshu-hyakume-persimmon-cultivated-area",
+      "title": "甲州百目(柿)の栽培面積",
+      "href": "/ranking/koshu-hyakume-persimmon-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:koshu-koume-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "koshu-koume-ume-cultivated-area",
+      "title": "甲州小梅(梅)の栽培面積",
+      "href": "/ranking/koshu-koume-ume-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:koshu-saisho-ume-harvest-volume",
       "kind": "ranking",
       "key": "koshu-saisho-ume-harvest-volume",
       "title": "甲州最小(小梅)の収穫量",
       "href": "/ranking/koshu-saisho-ume-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:kosui-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "kosui-japanese-pear-cultivated-area",
+      "title": "幸水(日本なし)の栽培面積",
+      "href": "/ranking/kosui-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:kotatsu-household-ownership-rate",
@@ -1608,6 +1752,22 @@
       "title": "こたつの価格",
       "href": "/ranking/kotatsu-price",
       "published": true
+    },
+    {
+      "id": "ranking:kumquat-cultivated-area",
+      "kind": "ranking",
+      "key": "kumquat-cultivated-area",
+      "title": "きんかんの栽培面積",
+      "href": "/ranking/kumquat-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kumquat-harvest-volume",
+      "kind": "ranking",
+      "key": "kumquat-harvest-volume",
+      "title": "きんかんの収穫量",
+      "href": "/ranking/kumquat-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:kunimi-chestnut-cultivated-area",
@@ -1664,6 +1824,54 @@
       "title": "巨峰（ぶどう）の価格",
       "href": "/ranking/kyoho-grape-price",
       "published": true
+    },
+    {
+      "id": "ranking:kyokai-kenpo-dependent-average-age",
+      "kind": "ranking",
+      "key": "kyokai-kenpo-dependent-average-age",
+      "title": "協会けんぽで扶養される家族の平均年齢",
+      "href": "/ranking/kyokai-kenpo-dependent-average-age",
+      "published": false
+    },
+    {
+      "id": "ranking:kyokai-kenpo-dependents-per-insured",
+      "kind": "ranking",
+      "key": "kyokai-kenpo-dependents-per-insured",
+      "title": "協会けんぽの加入者1人が扶養する家族の人数",
+      "href": "/ranking/kyokai-kenpo-dependents-per-insured",
+      "published": false
+    },
+    {
+      "id": "ranking:kyokai-kenpo-dependents-per-insured-male",
+      "kind": "ranking",
+      "key": "kyokai-kenpo-dependents-per-insured-male",
+      "title": "協会けんぽの加入者1人が扶養する家族の人数",
+      "href": "/ranking/kyokai-kenpo-dependents-per-insured-male",
+      "published": false
+    },
+    {
+      "id": "ranking:kyokai-kenpo-insured-average-age",
+      "kind": "ranking",
+      "key": "kyokai-kenpo-insured-average-age",
+      "title": "協会けんぽに入る会社員の平均年齢",
+      "href": "/ranking/kyokai-kenpo-insured-average-age",
+      "published": false
+    },
+    {
+      "id": "ranking:kyokai-kenpo-insured-average-age-female",
+      "kind": "ranking",
+      "key": "kyokai-kenpo-insured-average-age-female",
+      "title": "協会けんぽに入る会社員の平均年齢",
+      "href": "/ranking/kyokai-kenpo-insured-average-age-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kyokai-kenpo-insured-average-age-male",
+      "kind": "ranking",
+      "key": "kyokai-kenpo-insured-average-age-male",
+      "title": "協会けんぽに入る会社員の平均年齢",
+      "href": "/ranking/kyokai-kenpo-insured-average-age-male",
+      "published": false
     }
   ]
 }

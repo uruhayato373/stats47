@@ -2658,6 +2658,54 @@
       "themes": []
     },
     {
+      "metricKey": "construction-metal-scrap-generation",
+      "pageId": null,
+      "title": "建設工事の金属くずの発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-metal-scrap-generation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cowpea-harvest-volume",
+      "pageId": null,
+      "title": "ささげの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519132"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8fce68909fb0b433"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cowpea-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "criminal-arrest-rate",
       "pageId": "ranking:criminal-arrest-rate",
       "title": "刑法犯検挙率",
@@ -3353,6 +3401,30 @@
         },
         {
           "pageId": "ranking:culture-recreation-expenditure-ratio-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dead-livestock-dismantling-site-count",
+      "pageId": null,
+      "title": "死んだ家畜を解体する施設の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513223"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eb2e11a4561156e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dead-livestock-dismantling-site-count",
           "kind": "ranking"
         }
       ],
@@ -8146,10 +8218,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "534e2116ce91bf69"
+        "configHash": "140eef2c845d4aaf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9110,10 +9200,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "973dfa683e5cabcb"
+        "configHash": "1815a32ca0512d37"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10494,6 +10597,30 @@
       "themes": []
     },
     {
+      "metricKey": "midwife-applicant-ratio",
+      "pageId": null,
+      "title": "助産師養成所の入学競争率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543246"
+        },
+        "fetcherKey": "manual",
+        "configHash": "679de12e59e11761"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:midwife-applicant-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "monthly-rent-under-65-single-household",
       "pageId": "ranking:monthly-rent-under-65-single-household",
       "title": "65歳未満の一人暮らしの家賃",
@@ -11032,8 +11159,39 @@
           "cdCat03": "100",
           "cdTab": "160"
         },
-        "derived": false,
-        "configHash": "79ff963a6710c0a1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "62565abf6c945e2e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12361,10 +12519,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ce0114321d44c999"
+        "configHash": "78404a069f847859"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12651,10 +12822,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e5cc17a9af844280"
+        "configHash": "44b11f491f7e9a28"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12667,6 +12851,30 @@
         },
         {
           "pageId": "ranking:political-economic-cultural-organization-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-primula-julian-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのプリムラ・ジュリアン1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-primula-julian-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -13772,6 +13980,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-research-institute-research-personnel-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-school-staff-admonished-count",
+      "pageId": null,
+      "title": "訓告などを受けた公立学校の教職員の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001199518"
+        },
+        "fetcherKey": "manual",
+        "configHash": "37b6684ae1c1e171"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-admonished-count",
           "kind": "ranking"
         }
       ],
@@ -16841,10 +17073,26 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1990,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "a3e9e3df2132bd28"
+        "configHash": "b02d3bbe7173f739"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17759,6 +18007,30 @@
       "consumers": [
         {
           "pageId": "ranking:womens-suit-fall-winter-standard-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-at-work",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270714"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d9d7bf71ada08c20"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-at-work",
           "kind": "ranking"
         }
       ],

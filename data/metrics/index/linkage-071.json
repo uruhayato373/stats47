@@ -34,6 +34,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-leukemia-death-rate-female",
+      "pageId": null,
+      "title": "白血病の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249579"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a36c2fafc43e22ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-leukemia-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-time-housework-age-10-over-female",
       "pageId": "ranking:average-time-housework-age-10-over-female",
       "title": "家事の平均時間",
@@ -1718,10 +1742,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5ec8f5dce6807f0f"
+        "configHash": "c1ed2a281a8f2b63"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3048,8 +3085,27 @@
           "cdCat01": "300",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "c0d2c16830ca701b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f4765752803538a5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3988,6 +4044,30 @@
       "consumers": [
         {
           "pageId": "ranking:combine-harvester-count-on-farms",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "corporate-derelict-building-count",
+      "pageId": null,
+      "title": "法人が所有する使えない建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-derelict-building-count",
           "kind": "ranking"
         }
       ],
@@ -4997,6 +5077,30 @@
         },
         {
           "pageId": "ranking:disabled-job-placement-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dpc-discharged-patients-gynecology-pregnancy",
+      "pageId": null,
+      "title": "女性の生殖器の病気と妊娠・出産の異常で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-gynecology-pregnancy",
           "kind": "ranking"
         }
       ],
@@ -6102,7 +6206,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6114,7 +6229,7 @@
           ]
         },
         "derived": true,
-        "configHash": "d6fb01e057f96a03"
+        "configHash": "67e5a3d3f8e01076"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6150,10 +6265,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "38fcc6e20ed05331"
+        "configHash": "2b3c3c157a6f30ce"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6774,6 +6908,30 @@
       "consumers": [
         {
           "pageId": "ranking:flowering-nabana-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-children-in-japanese-schools-count",
+      "pageId": null,
+      "title": "日本の小中学校に通う外国人の子供の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478732"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7ffc68a7fbdbb36a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-children-in-japanese-schools-count",
           "kind": "ranking"
         }
       ],
@@ -7411,8 +7569,27 @@
           "cdCat01": "400",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "86061d33179d0b80"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f7fe49832eeba180"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9254,6 +9431,30 @@
       "themes": []
     },
     {
+      "metricKey": "hyuganatsu-cultivated-area",
+      "pageId": null,
+      "title": "日向夏の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hyuganatsu-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "industrial-crop-output-national-share",
       "pageId": "ranking:industrial-crop-output-national-share",
       "title": "工芸農作物の産出額の全国シェア",
@@ -9546,10 +9747,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b22b8477306d5200"
+        "configHash": "1fdae10517979592"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9631,6 +9846,30 @@
         },
         {
           "pageId": "ranking:junior-high-school-long-term-absence-school-refusal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "karin-quince-cultivated-area",
+      "pageId": null,
+      "title": "かりんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040266889"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ac1c56b39f9fc12"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:karin-quince-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -10501,6 +10740,30 @@
         },
         {
           "pageId": "ranking:mining-private-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "monozukuri-meister-plastering-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-plastering-count",
           "kind": "ranking"
         }
       ],
@@ -12489,6 +12752,30 @@
       "consumers": [
         {
           "pageId": "ranking:potato-may-queen-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-hibiscus-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのハイビスカス1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-hibiscus-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -14826,10 +15113,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "11860271a1a0164a"
+        "configHash": "4bd3461dccdf39a8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17565,6 +17865,30 @@
       "themes": []
     },
     {
+      "metricKey": "timber-dealer-log-purchase-volume",
+      "pageId": null,
+      "title": "木材販売業者が仕入れた丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006423811"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2535e4b345da8a06"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:timber-dealer-log-purchase-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tofu-kamaboko-store-establishments",
       "pageId": "ranking:tofu-kamaboko-store-establishments",
       "title": "豆腐店・かまぼこ店などの加工食品店の数",
@@ -18345,7 +18669,11 @@
             {
               "years": [
                 2007,
-                2008
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
               ],
               "ingest": "estat-files",
               "source": {
@@ -18357,7 +18685,7 @@
           ]
         },
         "derived": true,
-        "configHash": "2d84c016c8e810e9"
+        "configHash": "6ad223991a16a0de"
       },
       "dependencies": [],
       "normalizationDependencies": [],

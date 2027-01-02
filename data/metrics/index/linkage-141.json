@@ -365,6 +365,30 @@
       ]
     },
     {
+      "metricKey": "asphalt-concrete-debris-generation",
+      "pageId": null,
+      "title": "アスファルト・コンクリート塊の発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:asphalt-concrete-debris-generation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-length-of-stay-age-75plus",
       "pageId": "ranking:average-length-of-stay-age-75plus",
       "title": "後期高齢者（75歳以上）の退院患者の平均在院日数",
@@ -582,6 +606,30 @@
       "consumers": [
         {
           "pageId": "ranking:average-time-childcare-not-employed-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "avocado-harvest-volume",
+      "pageId": null,
+      "title": "アボカドの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:avocado-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -1161,10 +1209,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c0e86a77f0d3c0b2"
+        "configHash": "259b5f0bbb6f450a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3237,6 +3298,30 @@
       "consumers": [
         {
           "pageId": "ranking:corporate-pre-new-seismic-code-factory-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "corporate-shop-building-count",
+      "pageId": null,
+      "title": "法人が所有する店舗の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-shop-building-count",
           "kind": "ranking"
         }
       ],
@@ -7405,10 +7490,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8bf39ad52d71af78"
+        "configHash": "ca5087c9746b650c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9148,8 +9246,16 @@
             {
               "years": [
                 2003,
+                2004,
+                2005,
+                2006,
+                2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
               ],
               "ingest": "estat-files",
               "source": {
@@ -9161,7 +9267,7 @@
           ]
         },
         "derived": true,
-        "configHash": "36b93f80ab9a8733"
+        "configHash": "55f76de4b323d797"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10259,8 +10365,26 @@
           "cdCat01": "110",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "b3525fbb8cb53574"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fcd9b67cf189559f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12244,10 +12368,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f5820da55e7e1a40"
+        "configHash": "cba63e43c7d8e7f4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13536,10 +13678,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f9a0a2046b82e1df"
+        "configHash": "09be2300fa38346b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14262,10 +14417,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "78f3eb127a45f59d"
+        "configHash": "ee4265de1e9ca8d5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16149,6 +16317,54 @@
       "themes": []
     },
     {
+      "metricKey": "potted-benjamin-fig-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのベンジャミン1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-benjamin-fig-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-kalanchoe-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのカランコエ1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-kalanchoe-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefab-built-for-sale-housing-starts",
       "pageId": "ranking:prefab-built-for-sale-housing-starts",
       "title": "プレハブの分譲住宅の着工戸数",
@@ -16219,6 +16435,30 @@
       "consumers": [
         {
           "pageId": "ranking:primary-industry-workers-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-civil-engineering-waste-generation",
+      "pageId": null,
+      "title": "公共の土木工事で出た廃棄物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556913"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b3abccd113d5d954"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-civil-engineering-waste-generation",
           "kind": "ranking"
         }
       ],
@@ -16381,7 +16621,9 @@
             {
               "years": [
                 2000,
-                2003
+                2003,
+                2006,
+                2008
               ],
               "ingest": "estat-files",
               "source": {
@@ -16393,7 +16635,7 @@
           ]
         },
         "derived": true,
-        "configHash": "d5a45b1327d095fe"
+        "configHash": "6b156ef9747ed9d4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17630,10 +17872,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0ed107fe1f91a995"
+        "configHash": "d23335cad6c05489"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20240,10 +20500,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c1667cd614e23225"
+        "configHash": "60b3a2dae43b6e41"
       },
       "dependencies": [],
       "normalizationDependencies": [],

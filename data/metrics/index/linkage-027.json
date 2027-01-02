@@ -1645,10 +1645,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d7b882079c95e7dc"
+        "configHash": "a7d960010aaba4e8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4182,6 +4195,30 @@
       ]
     },
     {
+      "metricKey": "daidai-cultivated-area",
+      "pageId": null,
+      "title": "だいだいの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:daidai-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "day-trip-domestic-traveler-count-by-destination",
       "pageId": "ranking:day-trip-domestic-traveler-count-by-destination",
       "title": "国内の日帰り旅行で訪れた延べ人数",
@@ -5397,6 +5434,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-average-standard-bonus-female",
+      "pageId": null,
+      "title": "会社員の賞与1回当たりの平均額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440451"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eff9a996e2bc85fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-standard-bonus-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "factory-location-on-paddy-field-count",
       "pageId": "ranking:factory-location-on-paddy-field-count",
       "title": "田に工場が立地した件数",
@@ -5425,6 +5486,30 @@
       "consumers": [
         {
           "pageId": "ranking:factory-location-on-paddy-field-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-loan-total-count",
+      "pageId": null,
+      "title": "新しく貸し借りされた農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040248026"
+        },
+        "fetcherKey": "manual",
+        "configHash": "db22d372df5cef05"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-loan-total-count",
           "kind": "ranking"
         }
       ],
@@ -5464,7 +5549,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5476,7 +5572,7 @@
           ]
         },
         "derived": true,
-        "configHash": "6260872103690de2"
+        "configHash": "38291f60e929c43b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5595,10 +5691,23 @@
                 "cdCat01": "17"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "00b73a4f52e9757a"
+        "configHash": "4e54d338a38e6f1b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9684,6 +9793,30 @@
       "themes": []
     },
     {
+      "metricKey": "kyokai-kenpo-insured-average-age",
+      "pageId": null,
+      "title": "協会けんぽに入る会社員の平均年齢",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040537563"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f2877f458385c19c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kyokai-kenpo-insured-average-age",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-stage-elderly-medical-expenses-per-person",
       "pageId": "ranking:late-stage-elderly-medical-expenses-per-person",
       "title": "1人当たり後期高齢者医療費",
@@ -10903,10 +11036,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e8d7f8f54b867bda"
+        "configHash": "2f26141f6f8b9d8a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14194,6 +14340,30 @@
       "consumers": [
         {
           "pageId": "ranking:railway-car-part-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-gravel-consumption",
+      "pageId": null,
+      "title": "生コンクリートに使う砂利の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-gravel-consumption",
           "kind": "ranking"
         }
       ],

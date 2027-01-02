@@ -69,6 +69,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-hypertensive-disease-death-rate-female",
+      "pageId": null,
+      "title": "高血圧性疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249581"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e9fbfae6861ade71"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-hypertensive-disease-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amusement-attendant-count",
       "pageId": "ranking:amusement-attendant-count",
       "title": "娯楽場の接客員の人数",
@@ -882,10 +906,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1fc6663b22047a60"
+        "configHash": "327632a31e5170b8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2380,10 +2417,24 @@
                 "cdTab": "130"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "405e224a2f01fac1"
+        "configHash": "ac0d1fcb12ade4f0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4603,10 +4654,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6188c9deab0a6b61"
+        "configHash": "7f4ee346b0ba72ad"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4694,8 +4758,27 @@
           "cdCat01": "230",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "f57ea7edef2c72e2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3aa704cda2234202"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5036,6 +5119,30 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-outpatients-per-doctor-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gravel-extraction-volume",
+      "pageId": null,
+      "title": "砂利の採取量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gravel-extraction-volume",
           "kind": "ranking"
         }
       ],
@@ -6591,10 +6698,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "23f560efa3b33f88"
+        "configHash": "7ec04053bfdc2f80"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9367,10 +9487,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b0df086826f7252b"
+        "configHash": "6feeb404b2980447"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11960,6 +12098,30 @@
       "themes": []
     },
     {
+      "metricKey": "nectarine-harvest-volume",
+      "pageId": null,
+      "title": "ネクタリンの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nectarine-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "new-fishery-workers-employed-rate",
       "pageId": "ranking:new-fishery-workers-employed-rate",
       "title": "新しく漁業に就いた人のうち雇われて就いた人の割合",
@@ -14353,10 +14515,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "71d0f454fd246c27"
+        "configHash": "951a9fdec7fbd60d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15298,6 +15477,30 @@
       "consumers": [
         {
           "pageId": "ranking:small-chrysanthemum-cut-flower-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "small-establishment-regular-employee-count",
+      "pageId": null,
+      "title": "従業員1〜4人の事業所で働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032085580"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65922c3d8ff04f50"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:small-establishment-regular-employee-count",
           "kind": "ranking"
         }
       ],
@@ -17443,6 +17646,30 @@
       ]
     },
     {
+      "metricKey": "tsunokagayaki-citrus-harvest-volume",
+      "pageId": null,
+      "title": "津之輝(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tsunokagayaki-citrus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "two-by-four-apartment-housing-starts",
       "pageId": "ranking:two-by-four-apartment-housing-starts",
       "title": "ツーバイフォー共同住宅の着工戸数",
@@ -18729,6 +18956,30 @@
         },
         {
           "pageId": "ranking:womens-shoes-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-long-term-patients-mental",
+      "pageId": null,
+      "title": "労災で1年以上治療を続けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270842"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33e6a1473db6abd2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-long-term-patients-mental",
           "kind": "ranking"
         }
       ],

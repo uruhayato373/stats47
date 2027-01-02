@@ -241,6 +241,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-cerebral-infarction-death-rate-male",
+      "pageId": null,
+      "title": "脳梗塞の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249591"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b9673d81a1644e60"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-cerebral-infarction-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-intracerebral-hemorrhage-death-rate-female",
+      "pageId": null,
+      "title": "脳内出血の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249590"
+        },
+        "fetcherKey": "manual",
+        "configHash": "747bc89088f43c7b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-intracerebral-hemorrhage-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-fishery-workers-from2010",
       "pageId": "ranking:agriculture-forestry-fishery-workers-from2010",
       "title": "農林漁業従事者数",
@@ -577,6 +625,30 @@
       "consumers": [
         {
           "pageId": "ranking:allergic-rhinitis-patient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "annual-air-freight-shipment-weight",
+      "pageId": null,
+      "title": "飛行機で出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041169"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f897809133cefe80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-air-freight-shipment-weight",
           "kind": "ranking"
         }
       ],
@@ -1644,8 +1716,27 @@
           "cdCat01": "270",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "7d1b4298f29e247b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2dc0d6de3b178ac5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9101,6 +9192,30 @@
       "themes": []
     },
     {
+      "metricKey": "land-selling-corporation-count",
+      "pageId": null,
+      "title": "県内の土地を売った法人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434434"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b5eb32fe5051a62d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-selling-corporation-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "leather-fur-manufacturing-employee-count",
       "pageId": "ranking:leather-fur-manufacturing-employee-count",
       "title": "革製品・毛皮製造業の従業者数",
@@ -10665,10 +10780,25 @@
               "150",
               "160"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5c9066d621faec45"
+        "configHash": "3ba55a19584f58ba"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12191,6 +12321,30 @@
       "themes": []
     },
     {
+      "metricKey": "raspberry-harvest-volume",
+      "pageId": null,
+      "title": "ラズベリーの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031543535"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ed45a64f8ece032a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:raspberry-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-mutual-aid-yield-loss",
       "pageId": "ranking:rice-mutual-aid-yield-loss",
       "title": "水稲共済の対象になった被害で減った収穫量",
@@ -13501,10 +13655,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ee93d483dcd8227c"
+        "configHash": "dc4600db06975646"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14361,10 +14528,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4890a57bc8926138"
+        "configHash": "6a5f1bebe4ef15e8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17059,10 +17239,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "da4d5bc08955cb93"
+        "configHash": "a8a2c238499b632b"
       },
       "dependencies": [],
       "normalizationDependencies": [

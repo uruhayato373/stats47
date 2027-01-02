@@ -2855,10 +2855,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "199151cb9c5c6332"
+        "configHash": "fbe81ac79a371c4a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4183,7 +4196,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4195,7 +4219,7 @@
           ]
         },
         "derived": true,
-        "configHash": "635e09837a18906c"
+        "configHash": "22a819e67e19a941"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7124,10 +7148,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "9fee7678bb4e1be3"
+        "configHash": "cca97b72ed5c56b5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9285,8 +9323,39 @@
           "cdCat02": "120",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "f14b5179a0540c12"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "af012e1c364b6267"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12437,6 +12506,30 @@
       "themes": []
     },
     {
+      "metricKey": "sarunashi-cultivated-area",
+      "pageId": null,
+      "title": "さるなしの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sarunashi-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "school-education-employed-persons",
       "pageId": "ranking:school-education-employed-persons",
       "title": "幼稚園から大学までの学校で働く人の数",
@@ -13255,8 +13348,33 @@
           "cdCat02": "P",
           "cdTab": "3058"
         },
-        "derived": false,
-        "configHash": "c2c06f8b164950b6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f5611ff4de1bd5b7"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -228,10 +228,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7f5717c4ccebda4f"
+        "configHash": "00ee70d82b858683"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10497,10 +10510,26 @@
           "cdCat02": "100"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "665e7cfe57dcbad5"
+        "configHash": "fb6e67a07ab178fb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10650,10 +10679,42 @@
                 "cdTab": "220"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「食肉検査等情報還元調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450192"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f7b67b2d8d620000"
+        "configHash": "4175bc3f3cbda8fe"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14183,6 +14244,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-high-school-teacher-librarian-small-school-rate",
+      "pageId": null,
+      "title": "小規模な公立高校で司書教諭を置く学校の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032125093"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b5d2e55980244ccc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-high-school-teacher-librarian-small-school-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-junior-high-school-building-floor-area",
       "pageId": "ranking:public-junior-high-school-building-floor-area",
       "title": "中学校校舎面積",
@@ -14201,8 +14286,27 @@
           "statsDataId": "0000010105",
           "cdCat01": "E3202"
         },
-        "derived": false,
-        "configHash": "df4412e42b6a179f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "文部科学省「公立学校施設の実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "710e8cb04b828dcb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18534,6 +18638,30 @@
       "themes": []
     },
     {
+      "metricKey": "sweet-spring-citrus-cultivated-area",
+      "pageId": null,
+      "title": "スイートスプリング(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sweet-spring-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tea-picked-area",
       "pageId": "ranking:tea-picked-area",
       "title": "茶を摘み取った面積",
@@ -18619,10 +18747,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bdd4b0693c0831bc"
+        "configHash": "ccc8ce5d0c909bda"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -3959,10 +3959,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cc30ba02ff6349fd"
+        "configHash": "ac4b7997bb3df9de"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4048,10 +4062,23 @@
           "cdTab": "150"
         },
         "ops": {
-          "valueScale": 10
+          "valueScale": 10,
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d0fb483c5a45cbcf"
+        "configHash": "2ad5dcf0f564e8db"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4345,10 +4372,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f5ed7ab1b1752e42"
+        "configHash": "a8f023ddaaa71676"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9429,10 +9469,10 @@
         "kind": "external",
         "derived": false,
         "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808495"
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434465"
         },
         "fetcherKey": "manual",
-        "configHash": "5481498e9dbaf441"
+        "configHash": "3d636be0b31be78b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10692,8 +10732,24 @@
           "cdCat01": "340",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "e37cd9bdc5223a42"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "144f40c6cfc936fd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11164,10 +11220,24 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2f0b569bfe32673e"
+        "configHash": "599b757f5fb83bec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11501,6 +11571,30 @@
       "consumers": [
         {
           "pageId": "ranking:mover-within-municipality-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipalities-with-japanese-class-share",
+      "pageId": null,
+      "title": "日本語教室がある市区町村の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipalities-with-japanese-class-share",
           "kind": "ranking"
         }
       ],
@@ -13458,6 +13552,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-junior-high-school-librarian-placement-rate",
+      "pageId": null,
+      "title": "公立中学校で学校司書を置く学校の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032125093"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b5d2e55980244ccc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-junior-high-school-librarian-placement-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-wifi-unused-switching-rate",
       "pageId": "ranking:public-wifi-unused-switching-rate",
       "title": "切り替えが面倒で公衆無線LANを使わない人の割合",
@@ -13743,6 +13861,30 @@
         "geographic-access",
         "railway"
       ]
+    },
+    {
+      "metricKey": "ready-mixed-concrete-road-shipment-volume",
+      "pageId": null,
+      "title": "道路工事向けの生コンクリートの出荷量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-road-shipment-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "real-estate-registration-license-tax-amount",
@@ -15620,10 +15762,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d4865b258b1e986a"
+        "configHash": "a39abee375ba6fda"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17319,8 +17474,27 @@
           "cdCat01": "250",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "27c0926f574e5448"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b6f97beb91be6b34"
       },
       "dependencies": [],
       "normalizationDependencies": [],

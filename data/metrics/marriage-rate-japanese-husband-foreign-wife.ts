@@ -29,9 +29,21 @@ export const marriageRateJapaneseHusbandForeignWife: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [1975, 1985, 1995, 2000, 2005, 2010],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「人口動態統計」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2014,
-    "to": 2024
+    "years": [1975, 1985, 1995, 2000, 2005, 2010, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
   },
   "yearFormat": "calendar",
   "visualization": {

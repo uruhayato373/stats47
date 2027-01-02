@@ -270,10 +270,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "188212a550dd3552"
+        "configHash": "021c2a2d02ef01a2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -286,6 +299,30 @@
         },
         {
           "pageId": "ranking:agricultural-service-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "annual-metal-machinery-freight-shipment-weight",
+      "pageId": null,
+      "title": "事業所から出荷された金属や機械の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041164"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6f09f854bebfcfff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-metal-machinery-freight-shipment-weight",
           "kind": "ranking"
         }
       ],
@@ -1444,10 +1481,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b3675ba6c3bef4c1"
+        "configHash": "7a038b32c3f246b1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5540,10 +5590,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0641225ae10869ed"
+        "configHash": "fdb35b0dca46a34a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8774,6 +8843,30 @@
       "themes": []
     },
     {
+      "metricKey": "in-prefecture-household-vacant-land-area",
+      "pageId": null,
+      "title": "県内にある、世帯が持つ空き地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349146"
+        },
+        "fetcherKey": "manual",
+        "configHash": "294fdc6e8eff3dbd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-household-vacant-land-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-service-industry-sales-per-establishment",
       "pageId": "ranking:internet-service-industry-sales-per-establishment",
       "title": "サイト運営などのネットサービス業の1事業所当たりの年間売上高",
@@ -10050,10 +10143,49 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1964,
+                1965,
+                1966,
+                1967,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e74d3708ed3bdd5b"
+        "configHash": "30fa5e4aabd47039"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17609,10 +17741,30 @@
                 "cdTab": "3059"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "15a8c79ca7df567f"
+        "configHash": "f98b9953da23e2f6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19212,6 +19364,30 @@
         },
         {
           "pageId": "ranking:wooden-housing-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-education-support-recipients",
+      "pageId": null,
+      "title": "労災の遺児などの学費の支援を受けている人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270832"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4a86db5284bbaff9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-education-support-recipients",
           "kind": "ranking"
         }
       ],

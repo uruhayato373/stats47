@@ -24,7 +24,7 @@ export const televisionAdvertisingSales: MetricConfig = {
   "surveyId": "specified-service-industries-survey",
   "supplementalSources": [
     {
-      "years": [2000, 2003],
+      "years": [2000, 2003, 2006, 2008],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -161,7 +161,7 @@ export const televisionAdvertisingSales: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [2000, 2003, 2009, 2012, 2013, 2014, 2015, 2016, 2017, 2018]
+    "years": [2000, 2003, 2006, 2008, 2009, 2012, 2013, 2014, 2015, 2016, 2017, 2018]
   },
   "yearFormat": "calendar",
   "visualization": {

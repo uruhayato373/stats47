@@ -18,14 +18,21 @@ export const ssPollutionLoad: MetricConfig = {
   "entities": [
     "prefecture",
   ],
+  "supplementalSources": [
+    {
+      "years": [2021],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "環境省「水質汚濁物質排出量総合調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650203",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "years": [
-      2011,
-      2013,
-      2015,
-      2017,
-      2019,
-    ],
+    "years": [2011, 2013, 2015, 2017, 2019, 2021]
   },
   "yearFormat": "fiscal",
   "visualization": {

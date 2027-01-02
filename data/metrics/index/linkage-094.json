@@ -77,6 +77,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-arrhythmia-death-rate-male",
+      "pageId": null,
+      "title": "不整脈の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249586"
+        },
+        "fetcherKey": "manual",
+        "configHash": "825315ad5ca90200"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-arrhythmia-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-research-institute-clerical-temporary-staff",
       "pageId": "ranking:agri-research-institute-clerical-temporary-staff",
       "title": "農林水産の試験研究機関の事務担当の臨時職員数",
@@ -6681,10 +6705,29 @@
               "100"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "88136703b62e1aca"
+        "configHash": "ef10be04f31f39b7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7647,10 +7690,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8025b0217f242ab2"
+        "configHash": "b6968939eb9d9fe4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9308,10 +9364,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「経済産業省生産動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6007807b9644eac6"
+        "configHash": "6e7b456b9fbba6ea"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11733,6 +11804,30 @@
       "themes": []
     },
     {
+      "metricKey": "nurse-2year-graduates-employed-in-prefecture",
+      "pageId": null,
+      "title": "2年課程の看護師養成所を出て県内で働く看護師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544191"
+        },
+        "fetcherKey": "manual",
+        "configHash": "154db9e48c6a8907"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nurse-2year-graduates-employed-in-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "office-machinery-leasing-industry-sales-per-establishment",
       "pageId": "ranking:office-machinery-leasing-industry-sales-per-establishment",
       "title": "事務用機器のリース・レンタル業の1事業所当たりの年間売上高",
@@ -11933,6 +12028,30 @@
       "consumers": [
         {
           "pageId": "ranking:older-workers-job-placements-age-55-over",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "olive-harvest-volume",
+      "pageId": null,
+      "title": "オリーブの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:olive-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -12441,6 +12560,30 @@
         },
         {
           "pageId": "ranking:population-aged-3",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pregnancy-before-marriage-first-birth-rate",
+      "pageId": null,
+      "title": "結婚より先に妊娠した第1子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000032110020"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d27f02f88ba33ceb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pregnancy-before-marriage-first-birth-rate",
           "kind": "ranking"
         }
       ],
@@ -13772,8 +13915,25 @@
           "cdCat01": "290",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "63a7a2eae44b7bd9"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "08e3a186c88f6c39"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14445,6 +14605,30 @@
       "consumers": [
         {
           "pageId": "ranking:service-revenue-from-individual-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "setoka-citrus-harvest-volume",
+      "pageId": null,
+      "title": "せとか(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:setoka-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -15344,8 +15528,28 @@
           "cdCat02": "N",
           "cdTab": "3058"
         },
-        "derived": false,
-        "configHash": "bc0dd5f579bd7a1c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3bb246c22754b105"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17820,6 +18024,30 @@
       "consumers": [
         {
           "pageId": "ranking:wood-paper-product-inspector-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-transport",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-transport",
           "kind": "ranking"
         }
       ],

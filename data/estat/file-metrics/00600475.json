@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600475",
+  "survey": "世帯土地統計",
+  "files": {
+    "000032005603": {
+      "sha256": "54288e8ab51979acdc5215a17a4f3cc2e63b40500b0c86f723bd6c64915ad787",
+      "table": "付表（平成30年世帯土地統計）"
+    },
+    "000032005608": {
+      "sha256": "5a99b09c28a1be5c4c96b62763d1430c1326433bd9f43b5dc0b2a66d2303e1dc",
+      "table": "１．土地の所有に関する総括的な事項_5_世帯の所在地(55区分)，土地の所有状況(14区分)別 世帯数",
+      "kind": 1
+    },
+    "000032005647": {
+      "sha256": "2664766c9ce99c90e51f085a427aba1d1f6219146013b40aaf4ff3182c225c1a",
+      "table": "３．土地の所有規模に関する事項_24_世帯の所在地(55区分)，所有面積階級(10区分)別 現住居の敷地の所有世帯数，所有面積及び1世帯当たり平均所有面積(一戸建住宅敷地，共同住宅敷地－特掲)",
+      "kind": 1
+    },
+    "000032005657": {
+      "sha256": "085c7b470d717dfbd8ec7ba3a4eec60ec685f9b069c08810e07fb95104799daa",
+      "table": "３．土地の所有規模に関する事項_34_世帯の所在地(55区分)，所有面積階級(10区分)別 宅地などの所有世帯数，所有面積及び1世帯当たり平均所有面積",
+      "kind": 1
+    },
+    "000032005670": {
+      "sha256": "ef522c32c01646a2f6e0b0d7531c519fa2a47435286328d361f22a78d01a6e57",
+      "table": "３．土地の所有規模に関する事項_39-1_土地の所在地(55区分)・所有土地の所在地(2区分)，所有面積階級(10区分)別 農地の所有世帯数，所有面積及び1世帯当たり平均所有面積",
+      "kind": 1
+    },
+    "000032005671": {
+      "sha256": "443f1f65b3b626358dc6ffe90744b6bc84c32c08c98701ed9d7ab941caf22166",
+      "table": "３．土地の所有規模に関する事項_39-2_土地の所在地(55区分)・所有土地の所在地(2区分)，所有面積階級(10区分)別 山林の所有世帯数，所有面積及び1世帯当たり平均所有面積",
+      "kind": 1
+    },
+    "000032005682": {
+      "sha256": "654e4585cb728d0e328821e8d5a849be468eb87ad3ee013d7a68a41af9e80808",
+      "table": "３．土地の所有規模に関する事項_49_世帯の所在地(55区分)，所有面積階級(10区分)別 現住居の敷地以外の宅地などの所有件数，所有面積及び1件当たり平均面積",
+      "kind": 1
+    },
+    "000032005683": {
+      "sha256": "504095927edb9b0d8c72cd4756293cecb23f8976a2b6dda77a4e69a1c041229b",
+      "table": "３．土地の所有規模に関する事項_50_土地の所在地(55区分)・所有土地の所在地(2区分)，所有面積階級(10区分)別 現住居の敷地以外の宅地などの所有件数，所有面積及び1件当たり平均面積",
+      "kind": 1
+    },
+    "000032005696": {
+      "sha256": "0f098d727aec075d4138f169919382ae3358c3620cc4ced2bf5b92bee4d36b4a",
+      "table": "４．宅地など取得状況に関する事項_63_世帯の所在地(55区分)，取得方法(6区分)別 現住居の敷地の所有世帯数",
+      "kind": 1
+    },
+    "000032005714": {
+      "sha256": "83f13f7a70bfa2de4dd4d2a2e3918f267a175acc2101a768be25408b59be748f",
+      "table": "４．宅地など取得状況に関する事項_81_土地の所在地(55区分)，取得方法(5区分)別 現住居の敷地以外の宅地などの所有件数",
+      "kind": 1
+    },
+    "000032005738": {
+      "sha256": "a7b48c289264361d2b3e6ca2866d40e22116eaa8271a2f4a9fe072136cc5e1d8",
+      "table": "５．宅地などの利用状況に関する事項_105_土地の所在地(55区分)・所有土地の所在地(2区分)，利用現況(15区分)別 現住居の敷地以外の宅地などの所有件数",
+      "kind": 1
+    },
+    "000032005739": {
+      "sha256": "48f95c81a388795be213be135801e564478a9874794e770209fcf14ab09a40bc",
+      "table": "５．宅地などの利用状況に関する事項_106_土地の所在地(55区分)・所有土地の所在地(2区分)，利用現況(15区分)別 現住居の敷地以外の宅地などの所有面積",
+      "kind": 1
+    },
+    "000032005749": {
+      "sha256": "33c04b9572f3232a6447e78300ac387c27c5bc65b4cc937e8ae4d326e99f093d",
+      "table": "６．土地の資産額に関する事項_116_世帯の所在地(55区分)，土地の種類(4区分)別 資産額",
+      "kind": 1
+    },
+    "000032005755": {
+      "sha256": "1c93f9d8ddd798c82f29032c97548f85bf820fbcd186207a151babf19a932b1f",
+      "table": "６．土地の資産額に関する事項_122_土地の所在地(55区分)，利用現況(15区分)別 現住居の敷地以外の宅地などの資産額",
+      "kind": 1
+    },
+    "000040349030": {
+      "sha256": "20ea6de42228673a1472f2dc5ca6ae9c86426533a2ccc000678772349e031baf",
+      "table": "付表"
+    },
+    "000040349035": {
+      "sha256": "053ed64b6b44788dc0dff1917ffdb9b40c370f81bfdaab2daafc103d95d02540",
+      "table": "１．土地の所有に関する総括的な事項_5_世帯の所在地(55区分)，土地の所有状況(14区分)別世帯数",
+      "kind": 1
+    },
+    "000040349054": {
+      "sha256": "c368abe770e455d262e1f930931d5563a18bdfaa248e7bee4e5ecb87ebb32923",
+      "table": "３．土地の所有規模に関する事項_24_世帯の所在地(55区分)，所有面積階級(10区分)別現住居の敷地の所有世帯数，所有面積及び1世帯当たり平均所有面積(一戸建住宅敷地，共同住宅敷地－特掲)",
+      "kind": 1
+    },
+    "000040349064": {
+      "sha256": "bc820a60850800265b3a8f9d63ab4032dcd34505490ab298b38edd340dd85e11",
+      "table": "３．土地の所有規模に関する事項_34_世帯の所在地(55区分)，所有面積階級(10区分)別宅地などの所有世帯数，所有面積及び1世帯当たり平均所有面積",
+      "kind": 1
+    },
+    "000040349077": {
+      "sha256": "3405f3b2b656add577f61fdb85795848827056d75d7fbaa5913000920341cb97",
+      "table": "３．土地の所有規模に関する事項_39-1_土地の所在地(55区分)・所有土地の所在地(2区分)，所有面積階級(10区分)別農地の所有世帯数，所有面積及び1世帯当たり平均所有面積",
+      "kind": 1
+    },
+    "000040349078": {
+      "sha256": "93f34c4ec9bdadbf6e5520f71142b43bbdc4a0d1fff6c403110f7fc7d4f1cddd",
+      "table": "３．土地の所有規模に関する事項_39-2_土地の所在地(55区分)・所有土地の所在地(2区分)，所有面積階級(10区分)別山林の所有世帯数，所有面積及び1世帯当たり平均所有面積",
+      "kind": 1
+    },
+    "000040349089": {
+      "sha256": "df5f2c18547c951b8cbc3f0ec6f5864ce43647627e86bba44974c6555cdef6fa",
+      "table": "３．土地の所有規模に関する事項_49_世帯の所在地(55区分)，所有面積階級(10区分)別現住居の敷地以外の宅地などの所有件数，所有面積及び1件当たり平均面積",
+      "kind": 1
+    },
+    "000040349090": {
+      "sha256": "6643bc523cbfe7e7cda005e57b1744e4c7885d26de4d1a2cef707e229d879b8c",
+      "table": "３．土地の所有規模に関する事項_50_土地の所在地(55区分)・所有土地の所在地(2区分)，所有面積階級(10区分)別現住居の敷地以外の宅地などの所有件数，所有面積及び1件当たり平均面積",
+      "kind": 1
+    },
+    "000040349103": {
+      "sha256": "e5d345367e5d17a9d0312bdaf20c17b4cc6ce373f419ab093ec81305e66fe91f",
+      "table": "４．宅地など取得状況に関する事項_63_世帯の所在地(55区分)，取得方法(6区分)別現住居の敷地の所有世帯数",
+      "kind": 1
+    },
+    "000040349121": {
+      "sha256": "10041439fad735f43eb9317931fc88ec447b0f28ea2a0f52459f3aa50ee2d7b5",
+      "table": "４．宅地など取得状況に関する事項_81_土地の所在地(55区分)，取得方法(5区分)別現住居の敷地以外の宅地などの所有件数",
+      "kind": 1
+    },
+    "000040349145": {
+      "sha256": "bff171c50c28f248b9fc1c73cca0af3044a64a51a431d8fd6bbd0af286f50ed2",
+      "table": "５．宅地などの利用状況に関する事項_105_土地の所在地(55区分)・所有土地の所在地(2区分)，利用現況(15区分)別現住居の敷地以外の宅地などの所有件数",
+      "kind": 1
+    },
+    "000040349146": {
+      "sha256": "6af8a3b7e4c68e901ed77fabc4a58c78601a170b0f260a9a991b5cae196658c4",
+      "table": "５．宅地などの利用状況に関する事項_106_土地の所在地(55区分)・所有土地の所在地(2区分)，利用現況(15区分)別現住居の敷地以外の宅地などの所有面積",
+      "kind": 1
+    },
+    "000040349156": {
+      "sha256": "2dd9d3e4dfd96dcd72f1840f4a9cfe919f0ca13683bbfde1ffa2c0beeb3984e7",
+      "table": "６．土地の資産額に関する事項_116_世帯の所在地(55区分)，土地の種類(4区分)別資産額",
+      "kind": 1
+    },
+    "000040349162": {
+      "sha256": "ae7d754d68dbda985cdd7b26678b516d7fd1efc930c37cb2a87a647b656eaecc",
+      "table": "６．土地の資産額に関する事項_122_土地の所在地(55区分)，利用現況(15区分)別現住居の敷地以外の宅地などの資産額",
+      "kind": 1
+    }
+  },
+  "metrics": [
+    {
+      "key": "household-residential-land-owner-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005657",
+          "sheet": "csv",
+          "column": 8,
+          "header": "所有面積階級(10区分)B/宅地などの所有世帯数1)/TenureSize(10Groups)B/NumberofHouseholdsOwningBuildingSite,etc.1)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349064",
+          "sheet": "csv",
+          "column": 8,
+          "header": "所有面積階級(10区分)B/宅地などの所有世帯数1)/TenureSize(10Groups)B/NumberofHouseholdsOwningBuildingSite,etc.1)"
+        }
+      ]
+    },
+    {
+      "key": "household-residential-land-total-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005657",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/宅地などの所有面積(m2)/Total/TenureSize(m2)ofBuildingSite,etc."
+        },
+        {
+          "year": 2023,
+          "file": "000040349064",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/宅地などの所有面積(m2)/Total/TenureSize(m2)ofBuildingSite,etc."
+        }
+      ]
+    },
+    {
+      "key": "household-residential-land-average-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005657",
+          "sheet": "csv",
+          "column": 20,
+          "header": "総計/1世帯当たり平均所有面積(m2)/Total/AverageTenureSizeperHousehold(m2)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349064",
+          "sheet": "csv",
+          "column": 20,
+          "header": "総計/1世帯当たり平均所有面積(m2)/Total/AverageTenureSizeperHousehold(m2)"
+        }
+      ]
+    },
+    {
+      "key": "household-owned-home-site-total-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005647",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/現住居の敷地の所有面積(m2)/Total/TenureSize(m2)ofPresentSiteofDwelling"
+        },
+        {
+          "year": 2023,
+          "file": "000040349054",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/現住居の敷地の所有面積(m2)/Total/TenureSize(m2)ofPresentSiteofDwelling"
+        }
+      ]
+    },
+    {
+      "key": "household-owned-home-site-average-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005647",
+          "sheet": "csv",
+          "column": 20,
+          "header": "総計/1世帯当たり平均所有面積(m2)/Total/AverageTenureSizeperHousehold(m2)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349054",
+          "sheet": "csv",
+          "column": 20,
+          "header": "総計/1世帯当たり平均所有面積(m2)/Total/AverageTenureSizeperHousehold(m2)"
+        }
+      ]
+    },
+    {
+      "key": "household-land-total-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6,
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005749",
+          "sheet": "csv",
+          "column": 8,
+          "header": "資産額(10億円)/AssetAmount(1bil.yen)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349156",
+          "sheet": "csv",
+          "column": 8,
+          "header": "資産額(10億円)/AssetAmount(1bil.yen)"
+        }
+      ]
+    },
+    {
+      "key": "household-home-site-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6,
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005749",
+          "sheet": "csv",
+          "column": 9,
+          "header": "現住居の敷地/AssetAmount(1bil.yen)ofPresentSiteofDwelling"
+        },
+        {
+          "year": 2023,
+          "file": "000040349156",
+          "sheet": "csv",
+          "column": 9,
+          "header": "現住居の敷地/AssetAmount(1bil.yen)ofPresentSiteofDwelling"
+        }
+      ]
+    },
+    {
+      "key": "household-farmland-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6,
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005749",
+          "sheet": "csv",
+          "column": 11,
+          "header": "農地/AssetAmount(1bil.yen)ofFarmLand"
+        },
+        {
+          "year": 2023,
+          "file": "000040349156",
+          "sheet": "csv",
+          "column": 11,
+          "header": "農地/AssetAmount(1bil.yen)ofFarmLand"
+        }
+      ]
+    },
+    {
+      "key": "household-forest-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6,
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005749",
+          "sheet": "csv",
+          "column": 12,
+          "header": "山林/AssetAmount(1bil.yen)ofMountain-forest"
+        },
+        {
+          "year": 2023,
+          "file": "000040349156",
+          "sheet": "csv",
+          "column": 12,
+          "header": "山林/AssetAmount(1bil.yen)ofMountain-forest"
+        }
+      ]
+    },
+    {
+      "key": "household-other-residential-land-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005755",
+          "sheet": "csv",
+          "column": 8,
+          "header": "利用現況(15区分)/現住居の敷地以外の宅地など(10億円)1)/PresentUsage(15Groups)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349162",
+          "sheet": "csv",
+          "column": 8,
+          "header": "利用現況(15区分)/現住居の敷地以外の宅地など(10億円)1)/PresentUsage(15Groups)"
+        }
+      ]
+    },
+    {
+      "key": "household-second-residential-land-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005682",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/現住居の敷地以外の宅地などの所有面積(m2)/Total"
+        },
+        {
+          "year": 2023,
+          "file": "000040349089",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/現住居の敷地以外の宅地などの所有面積(m2)/Total"
+        }
+      ]
+    },
+    {
+      "key": "household-second-residential-land-parcel-average-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005682",
+          "sheet": "csv",
+          "column": 20,
+          "header": "総計/1件当たり平均面積(m2)/Total/AverageSizeperLot(m2)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349089",
+          "sheet": "csv",
+          "column": 20,
+          "header": "総計/1件当たり平均面積(m2)/Total/AverageSizeperLot(m2)"
+        }
+      ]
+    },
+    {
+      "key": "household-residential-site-ownership-rate",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005603",
+          "sheet": "AT04-1",
+          "column": 5,
+          "header": "現住居の敷地所有率/割合"
+        },
+        {
+          "year": 2023,
+          "file": "000040349030",
+          "sheet": "AT04-1",
+          "column": 5,
+          "header": "現住居の敷地所有率/割合"
+        }
+      ]
+    },
+    {
+      "key": "household-average-land-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005603",
+          "sheet": "AT04-3",
+          "column": 3,
+          "header": "1世帯当たり平均土地資産額/資産額"
+        }
+      ]
+    },
+    {
+      "key": "farmland-owning-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005608",
+          "sheet": "csv",
+          "column": 15,
+          "header": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)(農地または山林)農地2)/TenureStateofLand(14Groups)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349035",
+          "sheet": "csv",
+          "column": 15,
+          "header": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)(農地または山林)農地2)/TenureStateofLand(14Groups)"
+        }
+      ]
+    },
+    {
+      "key": "forest-owning-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005608",
+          "sheet": "csv",
+          "column": 16,
+          "header": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)(農地または山林)山林2)/TenureStateofLand(14Groups)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349035",
+          "sheet": "csv",
+          "column": 16,
+          "header": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)(農地または山林)山林2)/TenureStateofLand(14Groups)"
+        }
+      ]
+    },
+    {
+      "key": "no-land-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005608",
+          "sheet": "csv",
+          "column": 22,
+          "header": "土地の所有状況(14区分)/現住居の敷地と現住居の敷地以外の土地の両方を所有していない/TenureStateofLand(14Groups)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349035",
+          "sheet": "csv",
+          "column": 22,
+          "header": "土地の所有状況(14区分)/現住居の敷地と現住居の敷地以外の土地の両方を所有していない/TenureStateofLand(14Groups)"
+        }
+      ]
+    },
+    {
+      "key": "second-residential-land-owner-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005608",
+          "sheet": "csv",
+          "column": 18,
+          "header": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)宅地など/TenureStateofLand(14Groups)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349035",
+          "sheet": "csv",
+          "column": 18,
+          "header": "土地の所有状況(14区分)/(現住居の敷地以外の土地)(現住居の敷地以外の土地を所有している)宅地など/TenureStateofLand(14Groups)"
+        }
+      ]
+    },
+    {
+      "key": "detached-home-site-average-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005647",
+          "sheet": "csv",
+          "column": 23,
+          "header": "総計/(再掲)一戸建住宅敷地/Total/(Re-classified)SiteofDetachedHouse/総計/1世帯当たり平均所有面積(m2)/Total/AverageTenureSizeperHousehold(m2)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349054",
+          "sheet": "csv",
+          "column": 23,
+          "header": "総計/(再掲)一戸建住宅敷地/Total/(Re-classified)SiteofDetachedHouse/総計/1世帯当たり平均所有面積(m2)/Total/AverageTenureSizeperHousehold(m2)"
+        }
+      ]
+    },
+    {
+      "key": "inherited-home-site-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005696",
+          "sheet": "csv",
+          "column": 13,
+          "header": "取得方法(6区分)/相続・贈与で取得/MethodofAcquisition(6Groups)/Acquiredbyinheritanceorgrant"
+        },
+        {
+          "year": 2023,
+          "file": "000040349103",
+          "sheet": "csv",
+          "column": 13,
+          "header": "取得方法(6区分)/相続・贈与で取得/MethodofAcquisition(6Groups)/Acquiredbyinheritanceorgrant"
+        }
+      ]
+    },
+    {
+      "key": "home-site-bought-from-company-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 6000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005696",
+          "sheet": "csv",
+          "column": 11,
+          "header": "取得方法(6区分)/会社などの法人から購入/MethodofAcquisition(6Groups)/Purchasedfromcorporationssuchasacompany"
+        },
+        {
+          "year": 2023,
+          "file": "000040349103",
+          "sheet": "csv",
+          "column": 11,
+          "header": "取得方法(6区分)/会社などの法人から購入/MethodofAcquisition(6Groups)/Purchasedfromcorporationssuchasacompany"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-household-second-residential-parcel-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005683",
+          "sheet": "csv",
+          "column": 8,
+          "header": "所有面積階級(10区分)A/現住居の敷地以外の宅地などの所有件数1)/TenureSize(10Groups)A"
+        },
+        {
+          "year": 2023,
+          "file": "000040349090",
+          "sheet": "csv",
+          "column": 8,
+          "header": "所有面積階級(10区分)A/現住居の敷地以外の宅地などの所有件数1)/TenureSize(10Groups)A"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-inherited-second-residential-parcel-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005714",
+          "sheet": "csv",
+          "column": 12,
+          "header": "取得方法(5区分)A/相続・贈与で取得/MethodofAcquisition(5Groups)A/Acquiredbyinheritanceorgrant"
+        },
+        {
+          "year": 2023,
+          "file": "000040349121",
+          "sheet": "csv",
+          "column": 12,
+          "header": "取得方法(5区分)A/相続・贈与で取得/MethodofAcquisition(5Groups)A/Acquiredbyinheritanceorgrant"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-vacant-second-residential-parcel-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005738",
+          "sheet": "csv",
+          "column": 22,
+          "header": "利用現況(15区分)/利用していない(空き地)/PresentUsage(15Groups)/Notinuse(vacantlot)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349145",
+          "sheet": "csv",
+          "column": 22,
+          "header": "利用現況(15区分)/利用していない(空き地)/PresentUsage(15Groups)/Notinuse(vacantlot)"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-household-vacant-land-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005739",
+          "sheet": "csv",
+          "column": 22,
+          "header": "利用現況(15区分)/利用していない(空き地)/PresentUsage(15Groups)/Notinuse(vacantlot)"
+        },
+        {
+          "year": 2023,
+          "file": "000040349146",
+          "sheet": "csv",
+          "column": 22,
+          "header": "利用現況(15区分)/利用していない(空き地)/PresentUsage(15Groups)/Notinuse(vacantlot)"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-household-outdoor-parking-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005739",
+          "sheet": "csv",
+          "column": 18,
+          "header": "利用現況(15区分)/(主に建物の敷地以外に利用)屋外駐車場/PresentUsage(15Groups)/Parkinglot"
+        },
+        {
+          "year": 2023,
+          "file": "000040349146",
+          "sheet": "csv",
+          "column": 18,
+          "header": "利用現況(15区分)/(主に建物の敷地以外に利用)屋外駐車場/PresentUsage(15Groups)/Parkinglot"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-household-apartment-site-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005739",
+          "sheet": "csv",
+          "column": 12,
+          "header": "利用現況(15区分)/(主に建物の敷地として利用)共同住宅・長屋建住宅/PresentUsage(15Groups)/Apartmenthouse/tenementhouse"
+        },
+        {
+          "year": 2023,
+          "file": "000040349146",
+          "sheet": "csv",
+          "column": 12,
+          "header": "利用現況(15区分)/(主に建物の敷地として利用)共同住宅・長屋建住宅/PresentUsage(15Groups)/Apartmenthouse/tenementhouse"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-household-farmland-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005670",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/農地の所有面積(m2)/Total/TenureSize(m2)ofFarmLand"
+        },
+        {
+          "year": 2023,
+          "file": "000040349077",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/農地の所有面積(m2)/Total/TenureSize(m2)ofFarmLand"
+        }
+      ]
+    },
+    {
+      "key": "in-prefecture-household-forest-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000032005671",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/山林の所有面積(m2)/Total/TenureSize(m2)ofMountain-forest"
+        },
+        {
+          "year": 2023,
+          "file": "000040349078",
+          "sheet": "csv",
+          "column": 19,
+          "header": "総計/山林の所有面積(m2)/Total/TenureSize(m2)ofMountain-forest"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "2023年の1世帯当たり平均土地資産額",
+      "reason": "全国の値が2018年の1,107万円から2023年に2,347万円となり、土地を持つ世帯だけの平均に変わっている。既存の指標につながらない"
+    },
+    {
+      "what": "自宅以外の宅地の使い方・使用者 (事務所・店舗、工場・倉庫など)、農地・山林の面積の既存の指標への追加",
+      "reason": "既存の指標は世帯が住む県で集計した値で、この回の表は土地がある県の集計しか無い。題材が別なので、土地がある県の指標を別に作り、事務所・店舗、工場・倉庫は広さが小さい県で標本の揺れが大きいため採らなかった"
+    },
+    {
+      "what": "所有面積・資産額の階級別の世帯数と件数",
+      "reason": "階級の幅だけの違いで、平均の面積と資産額の総額で同じことが分かる"
+    },
+    {
+      "what": "共有・敷地の資産額5千万円以上などの割合",
+      "reason": "割合の列が表に無い"
+    }
+  ]
+}

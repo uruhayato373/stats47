@@ -3234,6 +3234,22 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-gift-total-area",
+      "kind": "ranking",
+      "key": "farmland-gift-total-area",
+      "title": "耕作のために無償で譲られた農地の面積",
+      "href": "/ranking/farmland-gift-total-area",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-gift-total-count",
+      "kind": "ranking",
+      "key": "farmland-gift-total-count",
+      "title": "耕作のために無償で譲られた農地の件数",
+      "href": "/ranking/farmland-gift-total-count",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-inheritance-notification-area",
       "kind": "ranking",
       "key": "farmland-inheritance-notification-area",
@@ -3274,6 +3290,22 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-loan-total-area",
+      "kind": "ranking",
+      "key": "farmland-loan-total-area",
+      "title": "新しく貸し借りされた農地の面積",
+      "href": "/ranking/farmland-loan-total-area",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-loan-total-count",
+      "kind": "ranking",
+      "key": "farmland-loan-total-count",
+      "title": "新しく貸し借りされた農地の件数",
+      "href": "/ranking/farmland-loan-total-count",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-long-term-use-right-lease-share",
       "kind": "ranking",
       "key": "farmland-long-term-use-right-lease-share",
@@ -3288,6 +3320,14 @@
       "title": "農地を持つ世帯の1世帯当たり所有面積",
       "href": "/ranking/farmland-owning-household-average-area",
       "published": true
+    },
+    {
+      "id": "ranking:farmland-owning-household-count",
+      "kind": "ranking",
+      "key": "farmland-owning-household-count",
+      "title": "農地を持つ世帯の数",
+      "href": "/ranking/farmland-owning-household-count",
+      "published": false
     },
     {
       "id": "ranking:farmland-owning-qualified-corporation-count",
@@ -3416,6 +3456,22 @@
       "title": "農地を持てる農業法人が市町村の計画で買った農地の面積",
       "href": "/ranking/farmland-sale-to-qualified-corporation-area",
       "published": true
+    },
+    {
+      "id": "ranking:farmland-sale-total-area",
+      "kind": "ranking",
+      "key": "farmland-sale-total-area",
+      "title": "耕作のために売買された農地の面積",
+      "href": "/ranking/farmland-sale-total-area",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-total-count",
+      "kind": "ranking",
+      "key": "farmland-sale-total-count",
+      "title": "耕作のために売買された農地の件数",
+      "href": "/ranking/farmland-sale-total-count",
+      "published": false
     },
     {
       "id": "ranking:farmland-superficies-area",
@@ -3840,6 +3896,22 @@
       "title": "家畜の飼養管理を専門とする研究者数",
       "href": "/ranking/feeding-management-researcher-count",
       "published": true
+    },
+    {
+      "id": "ranking:feijoa-cultivated-area",
+      "kind": "ranking",
+      "key": "feijoa-cultivated-area",
+      "title": "フェイジョアの栽培面積",
+      "href": "/ranking/feijoa-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:feijoa-harvest-volume",
+      "kind": "ranking",
+      "key": "feijoa-harvest-volume",
+      "title": "フェイジョアの収穫量",
+      "href": "/ranking/feijoa-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:felt-nonwoven-manufacturing-industry-employee-count",
@@ -4712,6 +4784,22 @@
       "title": "加工用に出荷された畑わさびの量",
       "href": "/ranking/field-wasabi-shipment-for-processing",
       "published": true
+    },
+    {
+      "id": "ranking:fig-cultivated-area",
+      "kind": "ranking",
+      "key": "fig-cultivated-area",
+      "title": "いちじくの栽培面積",
+      "href": "/ranking/fig-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:fig-harvest-volume",
+      "kind": "ranking",
+      "key": "fig-harvest-volume",
+      "title": "いちじくの収穫量",
+      "href": "/ranking/fig-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:file-backup-household-rate",
@@ -6642,6 +6730,22 @@
       "published": true
     },
     {
+      "id": "ranking:fish-poultry-byproduct-manufacturing-plant-count",
+      "kind": "ranking",
+      "key": "fish-poultry-byproduct-manufacturing-plant-count",
+      "title": "魚や鳥のあらを加工する施設の数",
+      "href": "/ranking/fish-poultry-byproduct-manufacturing-plant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fish-poultry-byproduct-storage-facility-count",
+      "kind": "ranking",
+      "key": "fish-poultry-byproduct-storage-facility-count",
+      "title": "魚や鳥のあらを貯蔵する施設の数",
+      "href": "/ranking/fish-poultry-byproduct-storage-facility-count",
+      "published": false
+    },
+    {
       "id": "ranking:fish-tsukudani-price",
       "kind": "ranking",
       "key": "fish-tsukudani-price",
@@ -7498,6 +7602,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-employee-household-count",
+      "kind": "ranking",
+      "key": "fishery-employee-household-count",
+      "title": "雇われて漁業で働く人がいる世帯数",
+      "href": "/ranking/fishery-employee-household-count",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-environment-researcher-count",
       "kind": "ranking",
       "key": "fishery-environment-researcher-count",
@@ -7610,6 +7722,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-full-time-household-count",
+      "kind": "ranking",
+      "key": "fishery-full-time-household-count",
+      "title": "漁業だけで暮らしを立てる個人経営の世帯数",
+      "href": "/ranking/fishery-full-time-household-count",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-full-time-household-share",
       "kind": "ranking",
       "key": "fishery-full-time-household-share",
@@ -7674,6 +7794,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-household-count",
+      "kind": "ranking",
+      "key": "fishery-household-count",
+      "title": "漁業世帯の数",
+      "href": "/ranking/fishery-household-count",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-household-member-count",
       "kind": "ranking",
       "key": "fishery-household-member-count",
@@ -7736,6 +7864,14 @@
       "title": "共同経営で漁業を営む経営体数",
       "href": "/ranking/fishery-joint-management-entity-count",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-kelp-culture-entity-count",
+      "kind": "ranking",
+      "key": "fishery-kelp-culture-entity-count",
+      "title": "こんぶの養殖を営む経営体数",
+      "href": "/ranking/fishery-kelp-culture-entity-count",
+      "published": false
     },
     {
       "id": "ranking:fishery-large-set-net-entity-count",
@@ -8218,6 +8354,22 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-nori-culture-entity-count",
+      "kind": "ranking",
+      "key": "fishery-nori-culture-entity-count",
+      "title": "のりの養殖を営む経営体数",
+      "href": "/ranking/fishery-nori-culture-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-offshore-deep-sea-worker-count",
+      "kind": "ranking",
+      "key": "fishery-offshore-deep-sea-worker-count",
+      "title": "沖合・遠洋漁業で働く人の数",
+      "href": "/ranking/fishery-offshore-deep-sea-worker-count",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-offshore-work-count",
       "kind": "ranking",
       "key": "fishery-offshore-work-count",
@@ -8312,6 +8464,14 @@
       "title": "牡蠣（かき）養殖の施設面積",
       "href": "/ranking/fishery-oyster-culture-facility-area",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-pearl-culture-entity-count",
+      "kind": "ranking",
+      "key": "fishery-pearl-culture-entity-count",
+      "title": "真珠の養殖を営む経営体数",
+      "href": "/ranking/fishery-pearl-culture-entity-count",
+      "published": false
     },
     {
       "id": "ranking:fishery-powered-vessel-count",
@@ -8512,6 +8672,14 @@
       "title": "漁業の販売金額が300万円未満の経営体の割合",
       "href": "/ranking/fishery-sales-under-3m-share",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-scallop-culture-entity-count",
+      "kind": "ranking",
+      "key": "fishery-scallop-culture-entity-count",
+      "title": "ほたて貝の養殖を営む経営体数",
+      "href": "/ranking/fishery-scallop-culture-entity-count",
+      "published": false
     },
     {
       "id": "ranking:fishery-season-restriction-measure-count",
@@ -12266,6 +12434,38 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-affiliated-company-foreign-employee-count",
+      "kind": "ranking",
+      "key": "foreign-affiliated-company-foreign-employee-count",
+      "title": "外資系企業の事業所で働く外国人の数",
+      "href": "/ranking/foreign-affiliated-company-foreign-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-affiliated-company-office-employee-count",
+      "kind": "ranking",
+      "key": "foreign-affiliated-company-office-employee-count",
+      "title": "外資系企業の事業所で働く人の数",
+      "href": "/ranking/foreign-affiliated-company-office-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-affiliated-company-with-office-count",
+      "kind": "ranking",
+      "key": "foreign-affiliated-company-with-office-count",
+      "title": "事業所がある外資系企業の数",
+      "href": "/ranking/foreign-affiliated-company-with-office-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-affiliated-manufacturer-office-employee-count",
+      "kind": "ranking",
+      "key": "foreign-affiliated-manufacturer-office-employee-count",
+      "title": "外資系の製造業の事業所で働く人の数",
+      "href": "/ranking/foreign-affiliated-manufacturer-office-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-animation-film-admissions",
       "kind": "ranking",
       "key": "foreign-animation-film-admissions",
@@ -12280,6 +12480,38 @@
       "title": "外国資本が入っている会社の数",
       "href": "/ranking/foreign-capital-company-count",
       "published": true
+    },
+    {
+      "id": "ranking:foreign-children-in-international-schools-count",
+      "kind": "ranking",
+      "key": "foreign-children-in-international-schools-count",
+      "title": "外国人学校に通う外国人の子供の数",
+      "href": "/ranking/foreign-children-in-international-schools-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-children-in-japanese-schools-count",
+      "kind": "ranking",
+      "key": "foreign-children-in-japanese-schools-count",
+      "title": "日本の小中学校に通う外国人の子供の数",
+      "href": "/ranking/foreign-children-in-japanese-schools-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-children-school-age-count",
+      "kind": "ranking",
+      "key": "foreign-children-school-age-count",
+      "title": "小中学生の年齢の外国人の子供の数",
+      "href": "/ranking/foreign-children-school-age-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-children-schooling-unknown-count",
+      "kind": "ranking",
+      "key": "foreign-children-schooling-unknown-count",
+      "title": "就学の状況を市区町村が確認できない外国人の子供の数",
+      "href": "/ranking/foreign-children-schooling-unknown-count",
+      "published": false
     },
     {
       "id": "ranking:foreign-company-office-registration-count",
@@ -12954,6 +13186,14 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-residents-without-japanese-class-nearby",
+      "kind": "ranking",
+      "key": "foreign-residents-without-japanese-class-nearby",
+      "title": "日本語教室が無い市区町村に住む外国人の数",
+      "href": "/ranking/foreign-residents-without-japanese-class-nearby",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-share-of-employed",
       "kind": "ranking",
       "key": "foreign-share-of-employed",
@@ -13336,6 +13576,14 @@
       "title": "山林を持つ世帯の1世帯当たり所有面積",
       "href": "/ranking/forest-owning-household-average-area",
       "published": true
+    },
+    {
+      "id": "ranking:forest-owning-household-count",
+      "kind": "ranking",
+      "key": "forest-owning-household-count",
+      "title": "山林を持つ世帯の数",
+      "href": "/ranking/forest-owning-household-count",
+      "published": false
     },
     {
       "id": "ranking:forest-owning-household-rinka-count",
@@ -14634,6 +14882,38 @@
       "published": true
     },
     {
+      "id": "ranking:free-low-cost-clinic-count",
+      "kind": "ranking",
+      "key": "free-low-cost-clinic-count",
+      "title": "無料低額診療を行う施設の数",
+      "href": "/ranking/free-low-cost-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:free-low-cost-clinic-patient-count",
+      "kind": "ranking",
+      "key": "free-low-cost-clinic-patient-count",
+      "title": "無料低額診療を利用した患者の延べ人数",
+      "href": "/ranking/free-low-cost-clinic-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:free-low-cost-elderly-facility-count",
+      "kind": "ranking",
+      "key": "free-low-cost-elderly-facility-count",
+      "title": "利用料を減免する介護老人保健施設の数",
+      "href": "/ranking/free-low-cost-elderly-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:free-low-cost-elderly-facility-resident-count",
+      "kind": "ranking",
+      "key": "free-low-cost-elderly-facility-resident-count",
+      "title": "介護老人保健施設で無料低額の対象となった入所者の延べ人数",
+      "href": "/ranking/free-low-cost-elderly-facility-resident-count",
+      "published": false
+    },
+    {
       "id": "ranking:free-mail-magazine-user-rate",
       "kind": "ranking",
       "key": "free-mail-magazine-user-rate",
@@ -15722,6 +16002,14 @@
       "published": true
     },
     {
+      "id": "ranking:fruit-tree-mutual-aid-insured-tree-count",
+      "kind": "ranking",
+      "key": "fruit-tree-mutual-aid-insured-tree-count",
+      "title": "果樹共済に加入する果樹の本数",
+      "href": "/ranking/fruit-tree-mutual-aid-insured-tree-count",
+      "published": false
+    },
+    {
       "id": "ranking:fruit-tree-mutual-aid-paid-area",
       "kind": "ranking",
       "key": "fruit-tree-mutual-aid-paid-area",
@@ -15752,6 +16040,14 @@
       "title": "果樹共済の掛金の総額",
       "href": "/ranking/fruit-tree-mutual-aid-premium-amount",
       "published": true
+    },
+    {
+      "id": "ranking:fruit-tree-mutual-aid-yield-damage-rate",
+      "kind": "ranking",
+      "key": "fruit-tree-mutual-aid-yield-damage-rate",
+      "title": "果樹共済に加入する園地で減った収穫量の割合",
+      "href": "/ranking/fruit-tree-mutual-aid-yield-damage-rate",
+      "published": false
     },
     {
       "id": "ranking:fruit-tree-researcher-count",
@@ -16640,6 +16936,14 @@
       "title": "将来人口増減率",
       "href": "/ranking/future-population-change-rate-2050",
       "published": true
+    },
+    {
+      "id": "ranking:fuyu-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "fuyu-persimmon-cultivated-area",
+      "title": "富有(柿)の栽培面積",
+      "href": "/ranking/fuyu-persimmon-cultivated-area",
+      "published": false
     }
   ]
 }

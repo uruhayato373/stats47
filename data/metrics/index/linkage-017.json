@@ -228,10 +228,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d1a973cfdc659cc8"
+        "configHash": "da491c176a9283c8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -244,6 +257,30 @@
         },
         {
           "pageId": "ranking:accountant-tax-office-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-stomach-cancer-death-rate-female",
+      "pageId": null,
+      "title": "胃がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249565"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5fbfa8f8e91df21b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-stomach-cancer-death-rate-female",
           "kind": "ranking"
         }
       ],
@@ -2194,6 +2231,30 @@
       "themes": [
         "sports-participation"
       ]
+    },
+    {
+      "metricKey": "construction-surplus-soil-outflow",
+      "pageId": null,
+      "title": "建設発生土の搬出量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040557329"
+        },
+        "fetcherKey": "manual",
+        "configHash": "21426917931881f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-surplus-soil-outflow",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "corporate-employee-housing-site-area",
@@ -6602,10 +6663,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f8a39afd430ac822"
+        "configHash": "d394380f1b97b076"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7167,8 +7246,24 @@
           "cdCat02": "100",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "7935771ac59fdce5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6cee61c57e8ec250"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10223,10 +10318,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "62be95fb1e10c0c8"
+        "configHash": "ef88e19f81ef8552"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10265,8 +10373,26 @@
           "cdCat01": "150",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "7b0811a15eb5fc42"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "048aa203efa2fba2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13419,6 +13545,54 @@
       ]
     },
     {
+      "metricKey": "prune-harvest-volume",
+      "pageId": null,
+      "title": "プルーンの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prune-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-medical-inpatient-cost-per-claim",
+      "pageId": null,
+      "title": "生活保護の医療の入院1件当たりの医療費",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478354"
+        },
+        "fetcherKey": "manual",
+        "configHash": "939d13e33d759b7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-medical-inpatient-cost-per-claim",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-elementary-school-gymnasium-floor-area",
       "pageId": "ranking:public-elementary-school-gymnasium-floor-area",
       "title": "小学校屋内運動場面積",
@@ -13437,8 +13611,27 @@
           "statsDataId": "0000010105",
           "cdCat01": "E2205"
         },
-        "derived": false,
-        "configHash": "6550a008bbe370d3"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "文部科学省「公立学校施設の実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4d12414c7a48cc37"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14278,6 +14471,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-hill-count-per-square-meter",
+      "pageId": null,
+      "title": "水稲の1㎡当たりの株の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000014311376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8963fb34783f3117"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-hill-count-per-square-meter",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "running-shoes-price",
       "pageId": "ranking:running-shoes-price",
       "title": "ランニングシューズの価格",
@@ -14887,6 +15104,30 @@
         },
         {
           "pageId": "ranking:self-study-annual-participation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shinano-sweet-apple-cultivated-area",
+      "pageId": null,
+      "title": "シナノスイート(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shinano-sweet-apple-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -18522,10 +18763,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "32b8ccef6cedb2be"
+        "configHash": "c02f52cfb191d3da"
       },
       "dependencies": [],
       "normalizationDependencies": [

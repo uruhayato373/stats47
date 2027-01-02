@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-liver-disease-death-rate-female",
+      "pageId": null,
+      "title": "肝疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249596"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8bfcc0f2b75c8011"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-liver-disease-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-output-per-employed-person",
       "pageId": "ranking:agricultural-output-per-employed-person",
       "title": "就業者1人当たり農業産出額",
@@ -4574,7 +4598,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4586,7 +4621,7 @@
           ]
         },
         "derived": true,
-        "configHash": "90db0eda08160ca9"
+        "configHash": "c48be51123e547d8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5954,6 +5989,30 @@
       "themes": []
     },
     {
+      "metricKey": "home-based-worker-full-time-count",
+      "pageId": null,
+      "title": "家内労働を専業とする人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002423403"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7217741ed4d41845"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-based-worker-full-time-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hospital-closure-count",
       "pageId": "ranking:hospital-closure-count",
       "title": "廃止した病院の数",
@@ -6640,6 +6699,30 @@
       "consumers": [
         {
           "pageId": "ranking:instant-coffee-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "integrated-high-school-nurse-school-count",
+      "pageId": null,
+      "title": "5年一貫で看護師を養成する高校の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543276"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b592b8f7e79d52f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:integrated-high-school-nurse-school-count",
           "kind": "ranking"
         }
       ],
@@ -8026,6 +8109,30 @@
       "themes": []
     },
     {
+      "metricKey": "nanko-ume-cultivated-area",
+      "pageId": null,
+      "title": "南高(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nanko-ume-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "never-married-population-male-age-85plus",
       "pageId": null,
       "title": "未婚人口",
@@ -8978,10 +9085,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "47edf047216c2adc"
+        "configHash": "e70067dfa1d01b2c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9023,10 +9143,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "ab1e72200a3943cb"
+        "configHash": "90dbcf274aa5df18"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9870,6 +10013,30 @@
       "consumers": [
         {
           "pageId": "ranking:processed-meat-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-agricultural-works-contract-amount",
+      "pageId": null,
+      "title": "農業のための公共工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456405"
+        },
+        "fetcherKey": "manual",
+        "configHash": "594933beb14a5071"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-agricultural-works-contract-amount",
           "kind": "ranking"
         }
       ],
@@ -12797,6 +12964,30 @@
       "themes": []
     },
     {
+      "metricKey": "sudachi-cultivated-area",
+      "pageId": null,
+      "title": "すだちの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sudachi-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sugar-wholesale-goods-sales",
       "pageId": "ranking:sugar-wholesale-goods-sales",
       "title": "砂糖の卸売販売額",
@@ -13274,6 +13465,30 @@
         },
         {
           "pageId": "ranking:travel-participation-rate-domestic",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tsunokaori-citrus-harvest-volume",
+      "pageId": null,
+      "title": "津之香(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005927457"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d4cc034540512fec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tsunokaori-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],

@@ -19,6 +19,17 @@ export const secondFlushCrudeTeaProductionVolume: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
+      "years": [2005, 2006, 2007, 2010],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2009
       ],
@@ -58,11 +69,7 @@ export const secondFlushCrudeTeaProductionVolume: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2004,
-      2009,
-      2014
-    ]
+    "years": [2004, 2005, 2006, 2007, 2009, 2010, 2014]
   },
   "yearFormat": "calendar",
   "visualization": {

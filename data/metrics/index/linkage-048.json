@@ -255,8 +255,39 @@
           "cdCat03": "100",
           "cdTab": "160"
         },
-        "derived": false,
-        "configHash": "a6d21648ebfd3553"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4d432a6de88c9170"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4031,7 +4062,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4043,7 +4085,7 @@
           ]
         },
         "derived": true,
-        "configHash": "f6c5d584ecc2d317"
+        "configHash": "6de6da0f38788f7a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6111,14 +6153,55 @@
           "cdCat02": "100",
           "cdTab": "0720"
         },
-        "derived": false,
-        "configHash": "c396b61ec69e9905"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "27c9b5e9f9c50ce8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:greenhouse-insurance-member-premium-per-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "harumi-citrus-cultivated-area",
+      "pageId": null,
+      "title": "はるみ(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:harumi-citrus-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -7164,6 +7247,30 @@
         },
         {
           "pageId": "ranking:industrial-machinery-wholesale-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "integrated-high-school-nurse-capacity-fill-rate",
+      "pageId": null,
+      "title": "5年一貫の看護師養成校の定員充足率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543276"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b592b8f7e79d52f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:integrated-high-school-nurse-capacity-fill-rate",
           "kind": "ranking"
         }
       ],
@@ -12025,10 +12132,23 @@
                 "cdCat02": "5896"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c80d07ca20e490fd"
+        "configHash": "a352fd02cdd827c9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12679,6 +12799,30 @@
       "themes": []
     },
     {
+      "metricKey": "sarunashi-harvest-volume",
+      "pageId": null,
+      "title": "さるなしの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040042784"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da00fe75b2075550"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sarunashi-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "school-violence-property-damage-count",
       "pageId": "ranking:school-violence-property-damage-count",
       "title": "学校の器物を壊す行為の件数",
@@ -12750,6 +12894,30 @@
       "consumers": [
         {
           "pageId": "ranking:service-establishments-relocated-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "setoka-citrus-cultivated-area",
+      "pageId": null,
+      "title": "せとか(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:setoka-citrus-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -14102,6 +14270,30 @@
         },
         {
           "pageId": "ranking:wholesale-retail-private-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-building-maintenance",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-building-maintenance",
           "kind": "ranking"
         }
       ],

@@ -6248,8 +6248,27 @@
           "cdCat01": "420",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "c102494925b19742"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ac044a553f1ffd06"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8185,6 +8204,30 @@
       "themes": []
     },
     {
+      "metricKey": "home-delivery-consumer-coop-count",
+      "pageId": null,
+      "title": "宅配をする生協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040460907"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d3fdb3e8f9d8f553"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-delivery-consumer-coop-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hospital-closure-bed-count",
       "pageId": "ranking:hospital-closure-bed-count",
       "title": "廃止した病院のベッドの数",
@@ -8753,8 +8796,24 @@
           "cdCat02": "100",
           "cdTab": "150"
         },
-        "derived": false,
-        "configHash": "26a67a500bee9d6b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3ed8b15f840591fe"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10279,10 +10338,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "6ccbce063c15d581"
+        "configHash": "d5872f7cb99ba0cf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13872,6 +13945,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-cymbidium-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのシンビジウム1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cymbidium-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primula-potted-area",
       "pageId": "ranking:primula-potted-area",
       "title": "鉢植えのプリムラ類の収穫面積",
@@ -14684,6 +14781,30 @@
       "consumers": [
         {
           "pageId": "ranking:rotating-electrical-machine-part-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "roundwood-fir-hemlock-production-volume",
+      "pageId": null,
+      "title": "もみ・つがの丸太の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "87d4c1c5a7b4812c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roundwood-fir-hemlock-production-volume",
           "kind": "ranking"
         }
       ],

@@ -911,10 +911,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dff66dc559d02d22"
+        "configHash": "111a7d5db5ee99b0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6682,6 +6695,30 @@
       ]
     },
     {
+      "metricKey": "foreign-affiliated-company-with-office-count",
+      "pageId": null,
+      "title": "事業所がある外資系企業の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032102920"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bad11845c968c158"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-affiliated-company-with-office-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "foreign-resident-count-korea-female",
       "pageId": "ranking:foreign-resident-count-korea-female",
       "title": "外国人人口",
@@ -7775,6 +7812,30 @@
       "themes": [
         "sports-participation"
       ]
+    },
+    {
+      "metricKey": "home-based-work-assistant-count",
+      "pageId": null,
+      "title": "家内労働者を手伝う補助者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040440892"
+        },
+        "fetcherKey": "manual",
+        "configHash": "982611254284d238"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-based-work-assistant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "home-delivery-bottled-milk-price",
@@ -9889,8 +9950,27 @@
           "cdCat01": "340",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "d131cca3949b22d8"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "36234ebb13a56bb4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18461,10 +18541,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0b180582df1ccc59"
+        "configHash": "29408706e85e1b39"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -18,9 +18,22 @@ export const fisheryHouseholdSexAge: MetricConfig = {
   "entities": [
     "prefecture",
   ],
+  "supplementalSources": [
+    {
+      "years": [1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「漁業構造動態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2003,
-    "to": 2003,
+    "from": 1991,
+    "to": 2003
   },
   "yearFormat": "fiscal",
   "visualization": {

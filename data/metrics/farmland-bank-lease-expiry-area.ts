@@ -21,11 +21,22 @@ export const farmlandBankLeaseExpiryArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「農地の権利移動・借賃等調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "years": [
-      2015,
-      2016
-    ]
+    "from": 2015,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {
@@ -42,7 +53,7 @@ export const farmlandBankLeaseExpiryArea: MetricConfig = {
   },
   "isActive": true,
   "seriesEnd": {
-    "lastYear": 2016,
-    "reason": "e-Stat のデータベースに、2016年より後の県別の表が無い"
+    "lastYear": 2023,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2023年が最後"
   }
 };

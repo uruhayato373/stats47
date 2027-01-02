@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00551040",
+  "survey": "石油設備調査",
+  "files": {
+    "000031776311": {
+      "sha256": "fe96db81bf620db193b50e87995e5238053f8262f316ba174d4363c75dbeaddd",
+      "table": "タンクローリー"
+    }
+  },
+  "metrics": [
+    {
+      "key": "heavy-oil-tank-truck-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031776311",
+          "sheet": "都道府県別タンクローリー数集計表（黒油）",
+          "column": 6,
+          "header": "都道府県別タンクローリー数(集計表)/台数/合計"
+        }
+      ]
+    },
+    {
+      "key": "lpg-tank-truck-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031776311",
+          "sheet": "都道府県別タンクローリー数集計表（LPG）",
+          "column": 6,
+          "header": "都道府県別タンクローリー数(集計表)/台数/合計"
+        }
+      ]
+    },
+    {
+      "key": "lpg-tank-truck-capacity",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031776311",
+          "sheet": "都道府県別タンクローリー数集計表（LPG）",
+          "column": 7,
+          "header": "平成30年3月末/(単位:台、容量合計:t)/容量(t)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "白油のタンクローリーの台数・容量",
+      "reason": "既存の petroleum-tank-truck-count は白油と黒油の合計で、2018年は2つの表に分かれ秘匿もあるため、1つの列から同じ値を取れない"
+    },
+    {
+      "what": "黒油のタンクローリーの容量",
+      "reason": "台数と同じ順位になり、秘匿の県も同じ"
+    },
+    {
+      "what": "容量の階級別の台数",
+      "reason": "秘匿の県が多く、階級ごとの台数は題だけで意味が伝わらない"
+    }
+  ]
+}

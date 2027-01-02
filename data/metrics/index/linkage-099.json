@@ -105,6 +105,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-liver-disease-death-rate-male",
+      "pageId": null,
+      "title": "肝疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249596"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8bfcc0f2b75c8011"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-liver-disease-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-pneumonia-death-rate-male",
+      "pageId": null,
+      "title": "肺炎の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249592"
+        },
+        "fetcherKey": "manual",
+        "configHash": "73fbda360777dfd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-pneumonia-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-research-institute-prefectural-funds",
       "pageId": "ranking:agri-research-institute-prefectural-funds",
       "title": "農林水産の試験研究機関への県費",
@@ -214,6 +262,30 @@
       "consumers": [
         {
           "pageId": "ranking:agri-research-institute-prefectural-funds",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "akibae-apple-cultivated-area",
+      "pageId": null,
+      "title": "秋映(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:akibae-apple-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -1557,10 +1629,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "15434d647dd68b37"
+        "configHash": "41ceb7747354c967"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4052,10 +4137,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7ed921fd3ba1e7fa"
+        "configHash": "3a22c1ef9f12a97e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7396,10 +7494,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "07a3cdddc98a12a8"
+        "configHash": "f57572d13f9863f6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8043,10 +8159,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "29d59eb0aa92c9c3"
+        "configHash": "986a9594ae9c87cf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8610,8 +8744,27 @@
           "cdCat01": "140",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "a2b7739a528eacc5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a69733fce399b1c7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10023,8 +10176,27 @@
           "cdCat01": "120",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "3e65ab4f473ffbc8"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fac373330a998220"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12268,6 +12440,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-hibiscus-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのハイビスカスの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-hibiscus-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pref-gymnasium-running-cost",
       "pageId": "ranking:pref-gymnasium-running-cost",
       "title": "県立体育館の運営費",
@@ -13055,10 +13251,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ab01be98e52ab5db"
+        "configHash": "01b9bf3cd9b3571f"
       },
       "dependencies": [],
       "normalizationDependencies": [

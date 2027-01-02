@@ -420,6 +420,30 @@
       "themes": []
     },
     {
+      "metricKey": "active-consumer-coop-count",
+      "pageId": null,
+      "title": "活動している生協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040460892"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e32f5b2f235050de"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:active-consumer-coop-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "age-20-24-moved-out-of-prefecture-share",
       "pageId": "ranking:age-20-24-moved-out-of-prefecture-share",
       "title": "20〜24歳の県外転出者の割合",
@@ -560,6 +584,30 @@
         },
         {
           "pageId": "ranking:age-20-24-moved-out-of-prefecture-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-cerebral-infarction-death-rate-female",
+      "pageId": null,
+      "title": "脳梗塞の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249591"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b9673d81a1644e60"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-cerebral-infarction-death-rate-female",
           "kind": "ranking"
         }
       ],
@@ -1592,10 +1640,26 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1990,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "1e7ea680b2589683"
+        "configHash": "7cc40e25084e6db6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3854,6 +3918,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-gladiolus-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のグラジオラスの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-gladiolus-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-age-65-69-male",
       "pageId": "ranking:deaths-age-65-69-male",
       "title": "死亡数",
@@ -4317,10 +4405,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f3adf51a6760805d"
+        "configHash": "2b64add2e5279d89"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4871,10 +4972,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1eaa98a27ec9220d"
+        "configHash": "085d259a100c8199"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6009,7 +6123,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6021,7 +6146,7 @@
           ]
         },
         "derived": true,
-        "configHash": "15991e7a6ec298c1"
+        "configHash": "33b478b1b9e652ec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7103,8 +7228,25 @@
           "cdCat02": "100",
           "cdTab": "0350"
         },
-        "derived": false,
-        "configHash": "15857eed7db90c88"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "331e6f4499881fa7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8996,10 +9138,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "806fd49ce2a8b3df"
+        "configHash": "16ea5302f7ba896d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10607,6 +10763,30 @@
       "consumers": [
         {
           "pageId": "ranking:lettuce-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lithium-battery-dropoff-collection-municipality-count",
+      "pageId": null,
+      "title": "リチウムイオン電池を回収ボックスなどで集める市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lithium-battery-dropoff-collection-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -12975,6 +13155,30 @@
       "themes": []
     },
     {
+      "metricKey": "permitted-animal-shed-count-pig",
+      "pageId": null,
+      "title": "許可を受けた豚の飼育施設の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513224"
+        },
+        "fetcherKey": "manual",
+        "configHash": "02fcf5bf9087221e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:permitted-animal-shed-count-pig",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "persimmon-tonewase-bearing-tree-area",
       "pageId": "ranking:persimmon-tonewase-bearing-tree-area",
       "title": "刀根早生(柿)の結果樹面積",
@@ -14697,6 +14901,30 @@
       "themes": []
     },
     {
+      "metricKey": "private-machinery-installation-works-contract-amount",
+      "pageId": null,
+      "title": "民間の機械装置の工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28b60959015c49b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-machinery-installation-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-tutoring-other-lesson-business-employee-count",
       "pageId": "ranking:private-tutoring-other-lesson-business-employee-count",
       "title": "家庭教師などその他の教室の従業者数",
@@ -15487,6 +15715,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-school-staff-disciplinary-appeal-count",
+      "pageId": null,
+      "title": "公立学校の教職員による処分の審査請求の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031943433"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa086af89d055953"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-disciplinary-appeal-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-special-needs-school-teacher-transfers-in",
       "pageId": "ranking:public-special-needs-school-teacher-transfers-in",
       "title": "公立特別支援学校への教員の転入数",
@@ -15981,8 +16233,27 @@
           "cdCat01": "260",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "d8c236bed2b841ad"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3babdc4894d388db"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16599,10 +16870,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b4488e2d2999ba60"
+        "configHash": "a909d779afc8d9ae"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18016,8 +18304,24 @@
           "statsDataId": "0003014396",
           "cdCat01": "050"
         },
-        "derived": false,
-        "configHash": "f02b8a887fc96d0b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5d1d2b29b2ef93a8"
       },
       "dependencies": [],
       "normalizationDependencies": [

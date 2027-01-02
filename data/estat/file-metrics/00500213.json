@@ -1,0 +1,859 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500213",
+  "survey": "漁業構造動態調査",
+  "readerQuestions": [
+    {
+      "question": "漁業世帯が多い都道府県は？",
+      "rankingKey": "fishery-household-count"
+    },
+    {
+      "question": "沖合・遠洋漁業で働く人が多い都道府県は？",
+      "rankingKey": "fishery-offshore-deep-sea-worker-count"
+    },
+    {
+      "question": "のりの養殖を営む経営体が多い都道府県は？",
+      "rankingKey": "fishery-nori-culture-entity-count"
+    }
+  ],
+  "files": {
+    "000001210353": {
+      "sha256": "e26fde7d40b94a4b6a01261dfd6067b66d28b4e1cbd78b29cfe647d06285501c",
+      "table": "年次別統計編（平成４年～）_6_漁業世帯数（全国・大海区・都道府県）"
+    },
+    "000001210354": {
+      "sha256": "e925fa79f16b71193a987b47b0600ad85de88ee39b31abd14ff68bdf11b5c8b9",
+      "table": "年次別統計編（平成４年～）_7_漁業世帯員数（全国・大海区・都道府県）"
+    },
+    "000001210357": {
+      "sha256": "2486676c331718ec67f7cec8e4b1905c10728b1080d3704080331bc87362e513",
+      "table": "年次別統計編（平成４年～）_10_漁業雇われ就業者数(全国・大海区・都道府県）"
+    },
+    "000001210383": {
+      "sha256": "7edfb7dc78961133647cc908e499c4d68e56f2d8c9009a147886246eab08369f",
+      "table": "平成14年統計表 都道府県編_1_漁業世帯数"
+    },
+    "000001210390": {
+      "sha256": "cb8af88ec23c16bb72108177b5bc0bdf282d2b8634b1b076d59dd3ec783664e1",
+      "table": "平成14年統計表 都道府県編_3-1_漁業就業者数 男女年齢区分（男）別漁業就業者数"
+    },
+    "000001210409": {
+      "sha256": "feede8f518d4380d7badb099c2c622de8ac93973fd962e3de11956a2ac660c02",
+      "table": "平成14年統計表 都道府県編_3-8_漁業就業者数 自営・雇われ別漁業就業者数"
+    },
+    "000001210410": {
+      "sha256": "a868965d07cbd949bd458e516e3056d1ea76b787fc8f8e38185e7c8125c8c9d9",
+      "table": "平成14年統計表 都道府県編_3-9_漁業就業者数 沿岸・沖合・遠洋別漁業就業者数"
+    },
+    "000007291622": {
+      "sha256": "089fe0e5e7c776f1bafd166107569ce684575f841a7d54d89743259bb790fb19",
+      "table": "年次別統計（平成3年～）_2-1_漁業層別漁業経営体数(全国･大海区･都道府県)_総数、沿岸漁業層"
+    },
+    "000007291623": {
+      "sha256": "8be5154c6672ec2ba2b0a9c00130747069f0a37cb7e6f84c4baa5a63d410b3b3",
+      "table": "年次別統計（平成3年～）_2-1_漁業層別漁業経営体数(全国･大海区･都道府県)_中小漁業層、大規模漁業層"
+    },
+    "000007291631": {
+      "sha256": "63f9b374ad384cd216839c595a80b9c5d307e70261ff7cd71bdd1c5272a10919",
+      "table": "年次別統計（平成3年～）_2-6_(全国･大海区･都道府県)漁業世帯数、漁業世帯員数"
+    },
+    "000007291633": {
+      "sha256": "c2256dd00445473329729ce17f5f4701d6c1c00caeeba87ecc73ebbf3d058898",
+      "table": "年次別統計（平成3年～）_2-7_漁業雇われ就業者数(全国･大海区･都道府県)"
+    },
+    "000007291747": {
+      "sha256": "feb9f5e34cffdb259cd2ba69635382570f61696f4cdb0047c51724c7b16f762b",
+      "table": "漁業経営体(都道府県編)_5-2_都道府県別統計表_経営組織別漁業経営体数"
+    },
+    "000007291751": {
+      "sha256": "a35fd2e9149d8efc31c5e0e10d50bcd5c0cb2cc6defa4b0c84531e366790b04f",
+      "table": "漁業経営体(都道府県編)_5-2_都道府県別統計表_営んだ漁業種類別漁業経営体数_北洋はえ縄･刺網～海面養殖(2-1)"
+    },
+    "000007291752": {
+      "sha256": "ae3b23fb36e4098d7798f9fad2330b7b57eec56e5ffd542f0360e231dd4991a9",
+      "table": "漁業経営体(都道府県編)_5-2_都道府県別統計表_営んだ漁業種類別漁業経営体数_海面養殖(2-1)"
+    },
+    "000007291754": {
+      "sha256": "be4828e141d93a4cbc4bfbeda1b99d2e4aba71a65ed8436f7577d6cadc76f93b",
+      "table": "漁業経営体(都道府県編)_5-2_都道府県別統計表_漁船規模別隻数"
+    },
+    "000007291768": {
+      "sha256": "86d495e743e6c8c0df259a9c32882af89fbbf9193ce8b0e39aee104d617f7f49",
+      "table": "漁業就業者(都道府県編)_9-1_漁業世帯数"
+    },
+    "000007291777": {
+      "sha256": "9c16e612c285e289f9679d949e5481f48170ae0ec5477e0021447940e74fa942",
+      "table": "漁業就業者(都道府県編)_9-3_漁業就業者数_性別年齢区分(男)別漁業就業者数、性別年齢区分(男)別自営漁業就業者数"
+    },
+    "000007291789": {
+      "sha256": "8cefd74660e2baff5fb6a75694cb54335632512fbee8b3ccaebef872ae6311d7",
+      "table": "漁業就業者(都道府県編)_9-3_漁業就業者数_自営･雇われ別漁業就業者数、沿岸、沖合･遠洋別漁業就業者数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "marine-fishery-management-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 1991,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 4,
+          "header": "(1)総数/平.3"
+        },
+        {
+          "year": 1992,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 5,
+          "header": "(1)総数"
+        },
+        {
+          "year": 1993,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 6,
+          "header": "(1)総数/(セ)"
+        },
+        {
+          "year": 1994,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 7,
+          "header": "(1)総数/(セ)"
+        },
+        {
+          "year": 1996,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 9,
+          "header": "(1)総数/(セ)"
+        },
+        {
+          "year": 1997,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 10,
+          "header": "(1)総数/(セ)"
+        },
+        {
+          "year": 1998,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 11,
+          "header": "(1)総数/10(セ)/(セ)"
+        },
+        {
+          "year": 1999,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 12,
+          "header": "1漁業層別漁業経営体数(全国・大海区・都道府県)/(1)総数/(セ)"
+        },
+        {
+          "year": 2000,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 13,
+          "header": "1漁業層別漁業経営体数(全国・大海区・都道府県)/(1)総数/(セ)"
+        },
+        {
+          "year": 2001,
+          "file": "000007291622",
+          "sheet": "20-21",
+          "column": 14,
+          "header": "1漁業層別漁業経営体数(全国・大海区・都道府県)/(1)総数/(セ)"
+        }
+      ]
+    },
+    {
+      "key": "fishery-midsize-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 1994,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 8,
+          "header": "(3)中小漁業層/1)/(セ)"
+        },
+        {
+          "year": 1995,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 9,
+          "header": "(3)中小漁業層/(セ)"
+        },
+        {
+          "year": 1996,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 10,
+          "header": "(3)中小漁業層/(セ)"
+        },
+        {
+          "year": 1997,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 11,
+          "header": "(3)中小漁業層/(セ)"
+        },
+        {
+          "year": 1998,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 12,
+          "header": "(3)中小漁業層/10(セ)/(セ)"
+        },
+        {
+          "year": 1999,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 13,
+          "header": "1漁業層別漁業経営体数(全国・大海区・都道府県)(つづき)/(3)中小漁業層/(セ)"
+        },
+        {
+          "year": 2000,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 14,
+          "header": "1漁業層別漁業経営体数(全国・大海区・都道府県)(つづき)/(3)中小漁業層/(セ)"
+        },
+        {
+          "year": 2001,
+          "file": "000007291623",
+          "sheet": "22-23",
+          "column": 15,
+          "header": "1漁業層別漁業経営体数(全国・大海区・都道府県)(つづき)/(3)中小漁業層/(セ)"
+        }
+      ]
+    },
+    {
+      "key": "fishery-household-sex-age",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 1991,
+          "file": "000007291631",
+          "sheet": "38-39",
+          "column": 17,
+          "header": "11漁業世帯数(全国・大海区・都道府県)/単位:世帯/平.3/(セ)"
+        },
+        {
+          "year": 1992,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 4,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/平.4"
+        },
+        {
+          "year": 1993,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 5,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/5(セ)"
+        },
+        {
+          "year": 1994,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 6,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)"
+        },
+        {
+          "year": 1995,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 7,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)"
+        },
+        {
+          "year": 1996,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 8,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)"
+        },
+        {
+          "year": 1997,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 9,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)"
+        },
+        {
+          "year": 1998,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 10,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/10(セ)/(セ)"
+        },
+        {
+          "year": 1999,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 11,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/(セ)"
+        },
+        {
+          "year": 2000,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 12,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/(セ)"
+        },
+        {
+          "year": 2001,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 13,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/(セ)"
+        },
+        {
+          "year": 2002,
+          "file": "000001210354",
+          "sheet": "20-21",
+          "column": 14,
+          "header": "7漁業世帯員数(全国・大海区・都道府県)/(セ)"
+        }
+      ]
+    },
+    {
+      "key": "fishery-employed-worker-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 1991,
+          "file": "000007291633",
+          "sheet": "42",
+          "column": 5,
+          "header": "15漁業雇われ就業者数(全国・大海区・都道府県)/平.3"
+        },
+        {
+          "year": 1992,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 4,
+          "header": "平.4"
+        },
+        {
+          "year": 1993,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 5,
+          "header": "5(セ)"
+        },
+        {
+          "year": 1994,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 6,
+          "header": ""
+        },
+        {
+          "year": 1995,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 7,
+          "header": ""
+        },
+        {
+          "year": 1996,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 1997,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 1998,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 10,
+          "header": "10(セ)/(セ)"
+        },
+        {
+          "year": 1999,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 11,
+          "header": "(セ)"
+        },
+        {
+          "year": 2000,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 12,
+          "header": "(セ)"
+        },
+        {
+          "year": 2001,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 13,
+          "header": "(セ)"
+        },
+        {
+          "year": 2002,
+          "file": "000001210357",
+          "sheet": "24",
+          "column": 14,
+          "header": "単位:人/(セ)"
+        }
+      ]
+    },
+    {
+      "key": "fishery-self-employed-worker-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291789",
+          "sheet": "342-343",
+          "column": 15,
+          "header": "3漁業就業者数(つづき)/(8)事業・雇われ別漁業就業者数/オ漁業雇われのみ/自営漁業/60歳以上/のみ"
+        },
+        {
+          "year": 2002,
+          "file": "000001210409",
+          "sheet": "74-75",
+          "column": 6,
+          "header": "3漁業就業者数/(8)自営・雇われ別漁業就業者数/自営漁業のみ"
+        }
+      ]
+    },
+    {
+      "key": "fishery-female-worker-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291777",
+          "sheet": "324-325",
+          "column": 13,
+          "header": "3漁業就業者数/(1)性別年齢区分(男)別漁業就業者数/女/60歳以上/65歳以上"
+        },
+        {
+          "year": 2002,
+          "file": "000001210390",
+          "sheet": "56-57",
+          "column": 12,
+          "header": "3漁業就業者数/(1)男女別年齢区分(男)別漁業就業者数/女/60歳以上/65歳以上"
+        }
+      ]
+    },
+    {
+      "key": "fishery-company-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291747",
+          "sheet": "268-269",
+          "column": 16,
+          "header": "(4)経営組織別漁業経営体数/単位:経営体/会社経営/養殖"
+        }
+      ]
+    },
+    {
+      "key": "fishery-joint-management-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291747",
+          "sheet": "268-269",
+          "column": 19,
+          "header": "(4)経営組織別漁業経営体数/単位:経営体/共同経営/組合"
+        }
+      ]
+    },
+    {
+      "key": "fishery-outboard-vessel-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291754",
+          "sheet": "280-281",
+          "column": 7,
+          "header": "(8)漁船規模別隻数/船外機付/船隻数"
+        }
+      ]
+    },
+    {
+      "key": "fishery-non-powered-vessel-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291754",
+          "sheet": "280-281",
+          "column": 6,
+          "header": "(8)漁船規模別隻数/無動力/船隻数"
+        }
+      ]
+    },
+    {
+      "key": "fishery-powered-vessel-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291754",
+          "sheet": "280-281",
+          "column": 8,
+          "header": "(8)漁船規模別隻数/動力船隻数/計"
+        }
+      ]
+    },
+    {
+      "key": "fishery-oyster-culture-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291751",
+          "sheet": "276-277",
+          "column": 31,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/海面養殖/かき類/漁業/養殖"
+        }
+      ]
+    },
+    {
+      "key": "fishery-wakame-culture-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291752",
+          "sheet": "278-279",
+          "column": 6,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/海面養殖(つづき)/わかめ類/養殖"
+        }
+      ]
+    },
+    {
+      "key": "fishery-diving-gear-entity-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291751",
+          "sheet": "276-277",
+          "column": 21,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/潜水器漁業/その他の釣/沿岸/はえ縄"
+        }
+      ]
+    },
+    {
+      "key": "fishery-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 1991,
+          "file": "000007291631",
+          "sheet": "38-39",
+          "column": 5,
+          "header": "平.3"
+        },
+        {
+          "year": 1992,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 4,
+          "header": "平.4"
+        },
+        {
+          "year": 1993,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 5,
+          "header": "5(セ)"
+        },
+        {
+          "year": 1994,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 6,
+          "header": ""
+        },
+        {
+          "year": 1995,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 7,
+          "header": ""
+        },
+        {
+          "year": 1996,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 1997,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 1998,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 10,
+          "header": "10(セ)/(セ)"
+        },
+        {
+          "year": 1999,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 11,
+          "header": "(セ)"
+        },
+        {
+          "year": 2000,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 12,
+          "header": "(セ)"
+        },
+        {
+          "year": 2001,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 13,
+          "header": "(セ)"
+        },
+        {
+          "year": 2002,
+          "file": "000001210353",
+          "sheet": "20-21",
+          "column": 14,
+          "header": "単位:世帯/(セ)"
+        }
+      ]
+    },
+    {
+      "key": "fishery-full-time-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291768",
+          "sheet": "311",
+          "column": 8,
+          "header": "1漁業世帯数/個人漁業経営体/専業(自営漁業のみ)"
+        },
+        {
+          "year": 2002,
+          "file": "000001210383",
+          "sheet": "43",
+          "column": 7,
+          "header": "個人漁業経営体/専業(自営漁業のみ)"
+        }
+      ]
+    },
+    {
+      "key": "fishery-employee-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291768",
+          "sheet": "311",
+          "column": 11,
+          "header": "都道府県/1漁業世帯数/単位:世帯/漁業従事者/兼業/自営漁業が従/世帯"
+        },
+        {
+          "year": 2002,
+          "file": "000001210383",
+          "sheet": "43",
+          "column": 10,
+          "header": "都道府県/単位:世帯/漁業従事者世帯/兼業/自営漁業が従"
+        }
+      ]
+    },
+    {
+      "key": "fishery-offshore-deep-sea-worker-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 100,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291789",
+          "sheet": "342-343",
+          "column": 22,
+          "header": "3漁業就業者数(つづき)/(9)沿岸、沖合・遠洋別漁業就業者数/オ漁業雇われのみ/単位:人/沖合・/雇われが主/遠洋漁業"
+        },
+        {
+          "year": 2002,
+          "file": "000001210410",
+          "sheet": "74-75",
+          "column": 7,
+          "header": "3漁業就業者数/(9)沿岸、沖合・遠洋別/漁業就業者数/単位:人/沖合・遠洋漁業"
+        }
+      ]
+    },
+    {
+      "key": "fishery-nori-culture-entity-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291752",
+          "sheet": "278-279",
+          "column": 7,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/海面養殖(つづき)/のり類/養殖"
+        }
+      ]
+    },
+    {
+      "key": "fishery-kelp-culture-entity-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291752",
+          "sheet": "278-279",
+          "column": 5,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/海面養殖(つづき)/こんぶ類/養殖"
+        }
+      ]
+    },
+    {
+      "key": "fishery-pearl-culture-entity-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291752",
+          "sheet": "278-279",
+          "column": 9,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/海面養殖(つづき)/真珠/養殖"
+        }
+      ]
+    },
+    {
+      "key": "fishery-scallop-culture-entity-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30,
+      "points": [
+        {
+          "year": 2001,
+          "file": "000007291751",
+          "sheet": "276-277",
+          "column": 30,
+          "header": "(6)営んだ漁業種類別漁業経営体数(つづき)/海面養殖/ほたてがい/漁業/養殖"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "漁業経営体数の1995年",
+      "reason": "元のファイルの徳島県（3,674）と鹿児島県（3,021）が前後の年から約1,000と約3,000ずれ、県の合計が全国の値と2,000合わない"
+    },
+    {
+      "what": "漁業就業者数、個人経営体数",
+      "reason": "公開中の指標が同じ年をすでに持っている"
+    },
+    {
+      "what": "中小漁業層の1991〜1993年と1994年の旧区分",
+      "reason": "1994年に漁業層の区分が変わり、区分の違う値が同じ表に並んでいる"
+    },
+    {
+      "what": "沿岸漁業層・大規模漁業層",
+      "reason": "沿岸漁業層は経営体の総数とほぼ同じ並びになり、大規模漁業層は値のある県が20ほどで経営体も百余りしかない"
+    },
+    {
+      "what": "漁業就業者・世帯員の男女×年齢、自営・雇われ×男女×年齢",
+      "reason": "2 つ以上の区分の掛け合わせ"
+    },
+    {
+      "what": "自営漁業の就業者数 (雇われと兼ねる人を含む)",
+      "reason": "自営漁業だけで働く人の指標とほぼ同じ値"
+    },
+    {
+      "what": "経営体階層別・漁業種類別・出漁日数別・販売金額別の経営体数の残り",
+      "reason": "区分が細かく値のある県が限られるか、公開中の漁業センサスの指標と同じ題材で2001年だけになる"
+    },
+    {
+      "what": "全国・大海区・漁業地区の表",
+      "reason": "県の値が無い"
+    }
+  ]
+}

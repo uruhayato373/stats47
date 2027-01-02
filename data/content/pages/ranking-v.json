@@ -914,6 +914,46 @@
       "published": true
     },
     {
+      "id": "ranking:veterinary-graduate-pet-clinic-employment-count",
+      "kind": "ranking",
+      "key": "veterinary-graduate-pet-clinic-employment-count",
+      "title": "動物病院に就職した獣医学生の数",
+      "href": "/ranking/veterinary-graduate-pet-clinic-employment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-nurse-graduate-clinic-employment-count",
+      "kind": "ranking",
+      "key": "veterinary-nurse-graduate-clinic-employment-count",
+      "title": "動物病院に就職した愛玩動物看護師の養成所の卒業者の数",
+      "href": "/ranking/veterinary-nurse-graduate-clinic-employment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-nurse-graduate-count",
+      "kind": "ranking",
+      "key": "veterinary-nurse-graduate-count",
+      "title": "愛玩動物看護師の養成所の卒業者の数",
+      "href": "/ranking/veterinary-nurse-graduate-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-nurse-graduate-origin-count",
+      "kind": "ranking",
+      "key": "veterinary-nurse-graduate-origin-count",
+      "title": "就職した愛玩動物看護師の養成所の卒業者の数",
+      "href": "/ranking/veterinary-nurse-graduate-origin-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-nurse-student-count",
+      "kind": "ranking",
+      "key": "veterinary-nurse-student-count",
+      "title": "愛玩動物看護師の養成所で学ぶ学生の数",
+      "href": "/ranking/veterinary-nurse-student-count",
+      "published": false
+    },
+    {
       "id": "ranking:veterinary-practice-employee-count",
       "kind": "ranking",
       "key": "veterinary-practice-employee-count",
@@ -928,6 +968,14 @@
       "title": "動物病院などの獣医業の事業所数",
       "href": "/ranking/veterinary-practice-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:veterinary-student-graduate-count",
+      "kind": "ranking",
+      "key": "veterinary-student-graduate-count",
+      "title": "獣医学の課程を卒業した学生の数",
+      "href": "/ranking/veterinary-student-graduate-count",
+      "published": false
     },
     {
       "id": "ranking:vhs-tape-3pack-price",

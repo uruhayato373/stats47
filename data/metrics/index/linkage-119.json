@@ -50,6 +50,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-acute-myocardial-infarction-death-rate-male",
+      "pageId": null,
+      "title": "急性心筋梗塞の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249585"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3a6d4962f7793d1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-acute-myocardial-infarction-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-gallbladder-bile-duct-cancer-death-rate-male",
+      "pageId": null,
+      "title": "胆のう・胆道がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249570"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0aa8ae463750097d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-gallbladder-bile-duct-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-private-sales",
       "pageId": "ranking:agriculture-forestry-private-sales",
       "title": "売上金額",
@@ -3430,6 +3478,30 @@
       "themes": [
         "occupation-salary"
       ]
+    },
+    {
+      "metricKey": "cut-cymbidium-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のシンビジウムの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-cymbidium-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "day-labor-job-openings-person-days",
@@ -7490,6 +7562,30 @@
       "themes": []
     },
     {
+      "metricKey": "ginkgo-nut-cultivated-area",
+      "pageId": null,
+      "title": "ぎんなんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ginkgo-nut-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "golf-course-business-workers",
       "pageId": "ranking:golf-course-business-workers",
       "title": "ゴルフ場で働く人の数",
@@ -11188,8 +11284,26 @@
           "cdCat01": "00100",
           "cdCat02": "00110"
         },
-        "derived": false,
-        "configHash": "e54fbea313253550"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1990,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d3cdde85b0b9eaac"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14439,6 +14553,30 @@
       "themes": []
     },
     {
+      "metricKey": "raspberry-cultivated-area",
+      "pageId": null,
+      "title": "ラズベリーの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031543535"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ed45a64f8ece032a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:raspberry-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "real-estate-leasing-industry-sales",
       "pageId": "ranking:real-estate-leasing-industry-sales",
       "title": "不動産業・物品賃貸業の売上高",
@@ -17140,6 +17278,30 @@
       "themes": []
     },
     {
+      "metricKey": "sweet-spring-citrus-harvest-volume",
+      "pageId": null,
+      "title": "スイートスプリング(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sweet-spring-citrus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tatami-store-workers",
       "pageId": "ranking:tatami-store-workers",
       "title": "畳店で働く人の数",
@@ -18173,6 +18335,30 @@
       "themes": []
     },
     {
+      "metricKey": "veterinary-nurse-graduate-clinic-employment-count",
+      "pageId": null,
+      "title": "動物病院に就職した愛玩動物看護師の養成所の卒業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040533922"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6713fb3c0dff657f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:veterinary-nurse-graduate-clinic-employment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "vocational-college-capacity-fill-rate",
       "pageId": "ranking:vocational-college-capacity-fill-rate",
       "title": "専門学校の入学定員の充足率",
@@ -18834,6 +19020,30 @@
       "themes": []
     },
     {
+      "metricKey": "work-injury-insurance-special-specified-workers",
+      "pageId": null,
+      "title": "労災保険に特別に加入した農作業などの従事者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270695"
+        },
+        "fetcherKey": "manual",
+        "configHash": "47271f65a9c69fb4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-insurance-special-specified-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "worker-study-meeting-participation-rate",
       "pageId": "ranking:worker-study-meeting-participation-rate",
       "title": "勉強会や研修会に自分で参加する人の割合",
@@ -18966,8 +19176,23 @@
           "statsDataId": "0000010206",
           "cdCat01": "#F08101"
         },
-        "derived": false,
-        "configHash": "178d53152e035402"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2024
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「労働者災害補償保険事業年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450582"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4b50332604cbcbf5"
       },
       "dependencies": [],
       "normalizationDependencies": [],

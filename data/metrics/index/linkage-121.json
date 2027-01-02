@@ -49,10 +49,23 @@
                 "cdCat03": "2"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "af9e6da82c9f0173"
+        "configHash": "7f307bac147a953f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4005,10 +4018,29 @@
           "cdTab": "100"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "b8def5af74103b08"
+        "configHash": "173edeb8f81cb67b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4052,7 +4084,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4064,7 +4107,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7c01600bb9bcdb60"
+        "configHash": "5a6b542e61054175"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8315,6 +8358,30 @@
       "themes": []
     },
     {
+      "metricKey": "mikuri-chestnut-cultivated-area",
+      "pageId": null,
+      "title": "美玖里(栗)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426402"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e51fe0b2ef2ce00d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mikuri-chestnut-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mining-smoke-facility-count",
       "pageId": "ranking:mining-smoke-facility-count",
       "title": "鉱業のばい煙発生施設の数",
@@ -8335,8 +8402,27 @@
           "cdCat01": "170",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "0f18e2aeb41e20a1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4c1cc530ef12d29b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11285,6 +11371,30 @@
         },
         {
           "pageId": "ranking:plum-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ponkan-harvest-volume",
+      "pageId": null,
+      "title": "ポンカンの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ponkan-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -15786,6 +15896,30 @@
       "consumers": [
         {
           "pageId": "ranking:wastewater-50m3-or-more-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wine-grape-variety-cultivated-area",
+      "pageId": null,
+      "title": "ワインなど加工専用のぶどうの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4597f0a6294bb1f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wine-grape-variety-cultivated-area",
           "kind": "ranking"
         }
       ],

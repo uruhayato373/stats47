@@ -1,0 +1,4708 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00650202",
+  "survey": "大気汚染物質排出量総合調査",
+  "files": {
+    "000001177697": {
+      "sha256": "90315ba1552d13086c81fb8d409b334459af820281b6cde2d4116898847ed2ef",
+      "table": "5_都道府県、政令指定都市、中核市別・業種別工場・事業場数及び施設数_施設数"
+    },
+    "000001177698": {
+      "sha256": "56054b320192b5ac3dbb27dad1675125617e93f0c949e471edaf23f0d68ddf30",
+      "table": "6_都道府県、政令指定都市、中核市別・施設種類別施設数_施設数"
+    },
+    "000001177703": {
+      "sha256": "f302b625691bdea9099a8b5d4dd9b79e2968df728b4941f89e4667f5094598c3",
+      "table": "9_都道府県、政令指定都市、中核市別・業種別ばい煙排出量_ばい煙排出量（ＳＯｘ）"
+    },
+    "000001177704": {
+      "sha256": "353d1a2701f26933cc9b78ee4a480c466a3f73c659e69e1f4f488c70ecc7fda5",
+      "table": "9_都道府県、政令指定都市、中核市別・業種別ばい煙排出量_ばい煙排出量（ＮＯｘ）"
+    },
+    "000001177705": {
+      "sha256": "bd29be77383e1fade4fe51c6fc9e27ef3e32fcf4136639d44821ba4092f6a896",
+      "table": "9_都道府県、政令指定都市、中核市別・業種別ばい煙排出量_ばい煙排出量（ばいじん）"
+    },
+    "000001177706": {
+      "sha256": "b880b2170153a3d5e97ac8a4ac68ed58e14c220bdfe7d7679d608b32ee22ea3a",
+      "table": "10_都道府県、政令指定都市、中核市別・施設種類別ばい煙排出量_ばい煙排出量（ＳＯｘ）"
+    },
+    "000001177707": {
+      "sha256": "23932467ab5fca958d1b6ab7f85f22fe6e6471eee1d28fd3af401213439b6417",
+      "table": "10_都道府県、政令指定都市、中核市別・施設種類別ばい煙排出量_ばい煙排出量（ＮＯｘ）"
+    },
+    "000001177708": {
+      "sha256": "0a01b7afb453624fc5b3971c439d4733cdc90634419fd951e550e0f1cc4647d5",
+      "table": "10_都道府県、政令指定都市、中核市別・施設種類別ばい煙排出量_ばい煙排出量（ばいじん）"
+    },
+    "000001216313": {
+      "sha256": "e61b44030a6e9f25b8ed4e394a023bc7f9d91c75eaf42014fe994669112bb11a",
+      "table": "4_都道府県、政令指定都市、中核市別・業種別工場・事業場数及び施設数_施設数"
+    },
+    "000001216314": {
+      "sha256": "ad1cfdab86c0387e8997e3284f0de3a8d5eb175adf17c3016a5f0baeab41c467",
+      "table": "5_都道府県、政令指定都市、中核市別・施設種類別施設数_施設数"
+    },
+    "000001216319": {
+      "sha256": "3221aaacfbadd6776d59166b9ece189e370a1716c1b23d8e4f80f708391bc14b",
+      "table": "8_都道府県、政令指定都市、中核市別・業種別ばい煙排出量_ばい煙排出量（ＳＯｘ）"
+    },
+    "000001216320": {
+      "sha256": "33c92ab74bb50b972b88ef76e99d33d803cc2f3159cd10dff3ae7a324bf198b5",
+      "table": "8_都道府県、政令指定都市、中核市別・業種別ばい煙排出量_ばい煙排出量（ＮＯｘ）"
+    },
+    "000001216321": {
+      "sha256": "314aa2158a55b3181bfef7d965e7ff378b1c20dafff8e5cf723e1d05be15ded1",
+      "table": "8_都道府県、政令指定都市、中核市別・業種別ばい煙排出量_ばい煙排出量（ばいじん）"
+    },
+    "000001216322": {
+      "sha256": "b2b95c27a920627be164ba3882b630a278b338c729cbafc45e14eb78526f9ff5",
+      "table": "10_都道府県、政令指定都市、中核市別・施設種類別ばい煙排出量_ばい煙排出量（ＳＯｘ）"
+    },
+    "000001216323": {
+      "sha256": "7e0b0aeb0d9d807387b1f275775d9940e2724eed516677683eb4d5857fbb2eae",
+      "table": "10_都道府県、政令指定都市、中核市別・施設種類別ばい煙排出量_ばい煙排出量（ＮＯｘ）"
+    },
+    "000001216324": {
+      "sha256": "85e5e5a1994751089e9263798e0b72db351c342e0c4121fbea34798caf5c61c6",
+      "table": "10_都道府県、政令指定都市、中核市別・施設種類別ばい煙排出量_ばい煙排出量（ばいじん）"
+    },
+    "000031978229": {
+      "sha256": "9e5cc2975c12a36e0b885f431fa80dfeb95346789dc85f4030a6dd601bfce31d",
+      "table": "3_地域・業種別(施設数)"
+    },
+    "000031978231": {
+      "sha256": "835293b1109dce71aa155d666e7fa184c9818d6f5354e769345a6e10418e3a44",
+      "table": "5_地域別・施設種別 施設数"
+    },
+    "000031978239": {
+      "sha256": "c3546104dccb8452ddd2f37e17246121a09b522ac222ed4159fdc1f6bba2310f",
+      "table": "13_地域別・業種別 ばい煙排出量(SOx排出量)"
+    },
+    "000031978241": {
+      "sha256": "408fae28c398517c5379e636e3e07f0ae9d8584261a2192769dc4134213d17b3",
+      "table": "15_地域別・業種別 ばい煙排出量(NOx排出量)"
+    },
+    "000031978243": {
+      "sha256": "22ca5c41ca50012d8a4ab12e0b155a0804fbd077b3a0220eff2e3a848515b194",
+      "table": "17_地域別・業種別 ばい煙排出量(ばいじん排出量 )"
+    },
+    "000031978247": {
+      "sha256": "ea95733bfcafa7533f42d39688ef4b907d1283128915119026991593f658b081",
+      "table": "21_地域別・施設種別 ばい煙排出量(SOx排出量)"
+    },
+    "000031978249": {
+      "sha256": "20bebb133a4c01d5a7dc98f1189dd7d09e423e46a12e892e69a3c0d5e697ac90",
+      "table": "23_地域別・施設種別 ばい煙排出量(NOx排出量)"
+    },
+    "000031978251": {
+      "sha256": "e0c608042a46fd0bc42dcd2ae3ee49f0ae759d68ec7fa648a37880a8c48cec3a",
+      "table": "25_地域別・施設種別 ばい煙排出量(ばいじん排出量)"
+    },
+    "000040023826": {
+      "sha256": "71876efaab91574dd19a81203ced52ff5606428de37a892624ee8a1b06c132df",
+      "table": "3_地域・業種別（施設数）"
+    },
+    "000040023828": {
+      "sha256": "50ed559ff78f46a98cfd43691a0c5b2dfc833769d066c7e33abb9c364729b119",
+      "table": "5_地域別・施設種別 施設数"
+    },
+    "000040023836": {
+      "sha256": "eb2f0d687017ad91eedfbfd3900b1bb7fba1f814d221004d8beeee58d397ae90",
+      "table": "13_地域別・業種別 ばい煙排出量（SOx排出量）"
+    },
+    "000040023838": {
+      "sha256": "87f7a394ad5c2ec56cc049a78fce3f9d7e09203aa9b55d2510500e0ff7abc907",
+      "table": "15_地域・業種別 ばい煙排出量（NOx排出量）"
+    },
+    "000040023980": {
+      "sha256": "ceda5839f0177da7dad73e80b5ab64df5958b481f95e25ed60804fb635c65b93",
+      "table": "17_地域・業種別 ばい煙排出量（ばいじん排出量）"
+    },
+    "000040023984": {
+      "sha256": "cd9ed72893ca6fdb309908f011869df2cfe69a87217abedf3b858e9a0c5776b2",
+      "table": "21_地域別・施設種別 ばい煙排出量（SOx排出量）"
+    },
+    "000040023986": {
+      "sha256": "a3759e8b79bafbd3f65cd64181a8ef234671b1a032b486b0bb62fc4b49341e67",
+      "table": "23_地域別・施設種別 ばい煙排出量（NOx排出量）"
+    },
+    "000040023988": {
+      "sha256": "4c623b1143addc035233568f8db87816fa1065b671ff53e2e1670aa8ae570ed0",
+      "table": "25_地域別・施設種別 ばい煙排出量（ばいじん排出量）"
+    },
+    "000040267687": {
+      "sha256": "77e2a5f08724f9bcd7a9bcc12f436752c2c6f6fac06e8cb896d07047948d34f0",
+      "table": "3_地域・業種別（施設数）"
+    },
+    "000040267688": {
+      "sha256": "b8fa8e84bb19573dae4fd37cfe77a311c7d051e25c89be84ac91e8dd74d032ee",
+      "table": "5_地域別・施設種別 施設数"
+    },
+    "000040267692": {
+      "sha256": "b95fd71335ca79b9c863984b2b013db570b090a4079e3398f94234db8e3e89f8",
+      "table": "13_地域別・業種別 ばい煙排出量（SOX排出量）"
+    },
+    "000040267693": {
+      "sha256": "0e66c4d5d6420cf27d4f229bc6fab9052260491bb61805f1d03c128758dff4b3",
+      "table": "15_地域別・業種別 ばい煙排出量（NOX排出量）"
+    },
+    "000040267694": {
+      "sha256": "38b56c7e5065c56e3fe70b7a2313d5b19f381fd3978c87109d27384f2829aa04",
+      "table": "17_地域別・業種別 ばい煙排出量（ばいじん排出量）"
+    },
+    "000040267696": {
+      "sha256": "a458952b0ee8d75fc0e9db3c2d9b1625be4cef4912b1803efb6f2e2f498af3a3",
+      "table": "21_地域別・施設種別 ばい煙排出量（SOX排出量）"
+    },
+    "000040267697": {
+      "sha256": "1e9402d13f096906722a3d61fb1f89176f15ffad129e49a5baedd2ac708a5740",
+      "table": "23_地域別・施設種別 ばい煙排出量（NOX排出量）"
+    },
+    "000040267698": {
+      "sha256": "4cd4d0f4f7687a96af1906f40a163d36db72078bf60ba2a51fe1b4a3ffefe5cc",
+      "table": "25_地域別・施設種別 ばい煙排出量（ばいじん排出量）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "agriculture-forestry-fishery-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 8,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/F農業・漁業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 8,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/F農業・漁業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 10,
+          "header": "F/農業、林業、漁業"
+        }
+      ]
+    },
+    {
+      "key": "agriculture-forestry-fishery-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 8,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/F農業・漁業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 8,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/F農業・漁業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 10,
+          "header": "F/農業、林業、漁業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 10,
+          "header": "F/農業、林業、漁業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 10,
+          "header": "F/農業、林業、漁業"
+        }
+      ]
+    },
+    {
+      "key": "bathhouse-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 5,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/C浴場業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        }
+      ]
+    },
+    {
+      "key": "bathhouse-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 5,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/C浴場業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 5,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/C浴場業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        }
+      ]
+    },
+    {
+      "key": "bathhouse-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 5,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/C浴場業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 5,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/C浴場業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        }
+      ]
+    },
+    {
+      "key": "bathhouse-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 5,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/C浴場業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 5,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/C浴場業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 7,
+          "header": "C/浴場業"
+        }
+      ]
+    },
+    {
+      "key": "boiler-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 3,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/01ボイラー"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 3,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/01ボイラー"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        }
+      ]
+    },
+    {
+      "key": "boiler-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177708",
+          "sheet": "表3.2.7-3",
+          "column": 3,
+          "header": "表3.2.7-3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/01ボイラー"
+        },
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 3,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/01ボイラー"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        },
+        {
+          "year": 2020,
+          "file": "000040023988",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        }
+      ]
+    },
+    {
+      "key": "boiler-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 3,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/01ボイラー"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 3,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/01ボイラー"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        },
+        {
+          "year": 2020,
+          "file": "000040023984",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        },
+        {
+          "year": 2023,
+          "file": "000040267696",
+          "sheet": "表",
+          "column": 5,
+          "header": "ボイラ"
+        }
+      ]
+    },
+    {
+      "key": "building-heating-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 14,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 14,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        }
+      ]
+    },
+    {
+      "key": "building-heating-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 14,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 14,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        }
+      ]
+    },
+    {
+      "key": "building-heating-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 14,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 14,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        }
+      ]
+    },
+    {
+      "key": "building-heating-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 14,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 14,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/Lビル暖房・その他事業場"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 16,
+          "header": "L/ビル暖房、その他事業場"
+        }
+      ]
+    },
+    {
+      "key": "ceramic-kiln-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 12,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/09窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 12,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/09窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        }
+      ]
+    },
+    {
+      "key": "ceramic-kiln-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177708",
+          "sheet": "表3.2.7-3",
+          "column": 12,
+          "header": "表3.2.7-3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/(単位:トン/年)/09窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 12,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/09窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2020,
+          "file": "000040023988",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        }
+      ]
+    },
+    {
+      "key": "ceramic-kiln-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 12,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/(単位:km3N/年)/09窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 12,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/09窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        },
+        {
+          "year": 2020,
+          "file": "000040023984",
+          "sheet": "表",
+          "column": 14,
+          "header": "窯業製品製造用焼成炉等"
+        }
+      ]
+    },
+    {
+      "key": "ceramics-stone-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 22,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 22,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "ceramics-stone-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 22,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 22,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "ceramics-stone-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 22,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 22,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "ceramics-stone-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 22,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 22,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/T窯業・土石製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 24,
+          "header": "T/窯業・土石製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "chemical-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 19,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/Q化学工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 19,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/Q化学工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        }
+      ]
+    },
+    {
+      "key": "chemical-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 19,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/Q化学工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 19,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/Q化学工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        }
+      ]
+    },
+    {
+      "key": "chemical-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 19,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/Q化学工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 19,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/Q化学工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        }
+      ]
+    },
+    {
+      "key": "chemical-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 19,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/Q化学工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 19,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/Q化学工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 21,
+          "header": "Q/化学工業"
+        }
+      ]
+    },
+    {
+      "key": "construction-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 10,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/H建設業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 10,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/H建設業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        }
+      ]
+    },
+    {
+      "key": "construction-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 10,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/H建設業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 10,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/H建設業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        }
+      ]
+    },
+    {
+      "key": "construction-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 10,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/H建設業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 10,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/H建設業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        }
+      ]
+    },
+    {
+      "key": "construction-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 10,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/H建設業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 10,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/H建設業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 12,
+          "header": "H/建設業"
+        }
+      ]
+    },
+    {
+      "key": "diesel-engine-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177698",
+          "sheet": "表3.2.3",
+          "column": 33,
+          "header": "表3.2.3都道府県(指定都市・中核市)別・施設種類別施設数/30ディーゼル機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216314",
+          "sheet": "表2",
+          "column": 33,
+          "header": "表2都道府県(指定都市・中核市)別・施設種類別施設数/30ディーゼル機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978231",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023828",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267688",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        }
+      ]
+    },
+    {
+      "key": "diesel-engine-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 33,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/30ディーゼル機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 33,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/30ディーゼル機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        }
+      ]
+    },
+    {
+      "key": "diesel-engine-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 33,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/30ディーゼル機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023988",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        }
+      ]
+    },
+    {
+      "key": "diesel-engine-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 33,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/(単位:km3N/年)/30ディーゼル機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 33,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/30ディーゼル機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023984",
+          "sheet": "表",
+          "column": 35,
+          "header": "ディーゼル機関"
+        }
+      ]
+    },
+    {
+      "key": "dryer-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 14,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/11乾燥炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 14,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/11乾燥炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        }
+      ]
+    },
+    {
+      "key": "dryer-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177708",
+          "sheet": "表3.2.7-3",
+          "column": 14,
+          "header": "表3.2.7-3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/(単位:トン/年)/11乾燥炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 14,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/11乾燥炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023988",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        }
+      ]
+    },
+    {
+      "key": "dryer-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 14,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/(単位:km3N/年)/11乾燥炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 14,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/11乾燥炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023984",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267696",
+          "sheet": "表",
+          "column": 16,
+          "header": "乾燥炉"
+        }
+      ]
+    },
+    {
+      "key": "electric-power-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 11,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/I電気業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 11,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/I電気業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        }
+      ]
+    },
+    {
+      "key": "electric-power-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 11,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/I電気業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 11,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/I電気業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        }
+      ]
+    },
+    {
+      "key": "electric-power-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 11,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/I電気業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        }
+      ]
+    },
+    {
+      "key": "electric-power-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 11,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/I電気業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 11,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/I電気業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 13,
+          "header": "I/電気業"
+        }
+      ]
+    },
+    {
+      "key": "factory-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 30,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 30,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/合計"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        }
+      ]
+    },
+    {
+      "key": "factory-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 30,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 30,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/合計"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        }
+      ]
+    },
+    {
+      "key": "factory-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 30,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 30,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/合計"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 32,
+          "header": "Z/合計"
+        }
+      ]
+    },
+    {
+      "key": "food-manufacturing-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 15,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/M食料品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 15,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/M食料品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        }
+      ]
+    },
+    {
+      "key": "food-manufacturing-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 15,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/M食料品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 15,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/M食料品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        }
+      ]
+    },
+    {
+      "key": "food-manufacturing-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 15,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/M食料品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 15,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/M食料品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        }
+      ]
+    },
+    {
+      "key": "food-manufacturing-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 15,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/M食料品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 15,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/M食料品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 17,
+          "header": "M/食料品製造業"
+        }
+      ]
+    },
+    {
+      "key": "gas-engine-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177698",
+          "sheet": "表3.2.3",
+          "column": 34,
+          "header": "表3.2.3都道府県(指定都市・中核市)別・施設種類別施設数/31ガス機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216314",
+          "sheet": "表2",
+          "column": 34,
+          "header": "表2都道府県(指定都市・中核市)別・施設種類別施設数/31ガス機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978231",
+          "sheet": "表",
+          "column": 36,
+          "header": "ガス機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023828",
+          "sheet": "表",
+          "column": 36,
+          "header": "ガス機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267688",
+          "sheet": "表",
+          "column": 36,
+          "header": "ガス機関"
+        }
+      ]
+    },
+    {
+      "key": "gas-engine-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 34,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/31ガス機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 34,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/31ガス機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 36,
+          "header": "ガス機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 36,
+          "header": "ガス機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 36,
+          "header": "ガス機関"
+        }
+      ]
+    },
+    {
+      "key": "gas-generator-heating-furnace-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177698",
+          "sheet": "表3.2.3",
+          "column": 4,
+          "header": "表3.2.3都道府県(指定都市・中核市)別・施設種類別施設数/02ガス発生炉、ガス加熱炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216314",
+          "sheet": "表2",
+          "column": 4,
+          "header": "表2都道府県(指定都市・中核市)別・施設種類別施設数/02ガス発生炉、ガス加熱炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978231",
+          "sheet": "表",
+          "column": 6,
+          "header": "ガス発生炉、ガス加熱炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023828",
+          "sheet": "表",
+          "column": 6,
+          "header": "ガス発生炉、ガス加熱炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267688",
+          "sheet": "表",
+          "column": 6,
+          "header": "ガス発生炉、ガス加熱炉"
+        }
+      ]
+    },
+    {
+      "key": "gas-turbine-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177698",
+          "sheet": "表3.2.3",
+          "column": 32,
+          "header": "表3.2.3都道府県(指定都市・中核市)別・施設種類別施設数/29ガスタービン"
+        },
+        {
+          "year": 2005,
+          "file": "000001216314",
+          "sheet": "表2",
+          "column": 32,
+          "header": "表2都道府県(指定都市・中核市)別・施設種類別施設数/29ガスタービン"
+        },
+        {
+          "year": 2017,
+          "file": "000031978231",
+          "sheet": "表",
+          "column": 34,
+          "header": "ガスタービン"
+        },
+        {
+          "year": 2020,
+          "file": "000040023828",
+          "sheet": "表",
+          "column": 34,
+          "header": "ガスタービン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267688",
+          "sheet": "表",
+          "column": 34,
+          "header": "ガスタービン"
+        }
+      ]
+    },
+    {
+      "key": "gas-turbine-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 32,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/29ガスタービン"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 32,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/29ガスタービン"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 34,
+          "header": "ガスタービン"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 34,
+          "header": "ガスタービン"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 34,
+          "header": "ガスタービン"
+        }
+      ]
+    },
+    {
+      "key": "gas-utility-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 12,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/Jガス業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 12,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/Jガス業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 14,
+          "header": "J/ガス業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 14,
+          "header": "J/ガス業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 14,
+          "header": "J/ガス業"
+        }
+      ]
+    },
+    {
+      "key": "heat-supply-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 13,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/K熱供給業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 13,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/K熱供給業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 15,
+          "header": "K/熱供給業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 15,
+          "header": "K/熱供給業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 15,
+          "header": "K/熱供給業"
+        }
+      ]
+    },
+    {
+      "key": "iron-steel-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 23,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/U鉄鋼業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 23,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/U鉄鋼業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        }
+      ]
+    },
+    {
+      "key": "iron-steel-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 23,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/U鉄鋼業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 23,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/U鉄鋼業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        }
+      ]
+    },
+    {
+      "key": "iron-steel-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 23,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/U鉄鋼業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 23,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/U鉄鋼業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        }
+      ]
+    },
+    {
+      "key": "iron-steel-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 23,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/U鉄鋼業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 23,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/U鉄鋼業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 25,
+          "header": "U/鉄鋼業"
+        }
+      ]
+    },
+    {
+      "key": "laundry-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 6,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/D洗濯業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 6,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/D洗濯業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        }
+      ]
+    },
+    {
+      "key": "laundry-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 6,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/D洗濯業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 6,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/D洗濯業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        }
+      ]
+    },
+    {
+      "key": "laundry-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 6,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/D洗濯業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 6,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/D洗濯業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 8,
+          "header": "D/洗濯業"
+        }
+      ]
+    },
+    {
+      "key": "machinery-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 26,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/X機械器具等製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 26,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/X機械器具等製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        }
+      ]
+    },
+    {
+      "key": "machinery-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 26,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/X機械器具等製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 26,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/X機械器具等製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        }
+      ]
+    },
+    {
+      "key": "machinery-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 26,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/X機械器具等製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        }
+      ]
+    },
+    {
+      "key": "machinery-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 26,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/X機械器具等製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 26,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/X機械器具等製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 28,
+          "header": "X/機械器具等製造業"
+        }
+      ]
+    },
+    {
+      "key": "medical-education-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 4,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        }
+      ]
+    },
+    {
+      "key": "medical-education-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 4,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 4,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        }
+      ]
+    },
+    {
+      "key": "medical-education-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 4,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 4,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        }
+      ]
+    },
+    {
+      "key": "medical-education-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 4,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 4,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/B医療業教育、学術研究機関"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 6,
+          "header": "B/医療業、教育学術研究機関"
+        }
+      ]
+    },
+    {
+      "key": "metal-heating-furnace-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 8,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/06金属加熱炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 8,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/06金属加熱炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        }
+      ]
+    },
+    {
+      "key": "metal-heating-furnace-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177708",
+          "sheet": "表3.2.7-3",
+          "column": 8,
+          "header": "表3.2.7-3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/06金属加熱炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 8,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/06金属加熱炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        }
+      ]
+    },
+    {
+      "key": "metal-heating-furnace-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 8,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/06金属加熱炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 8,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/06金属加熱炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023984",
+          "sheet": "表",
+          "column": 10,
+          "header": "金属加熱炉"
+        }
+      ]
+    },
+    {
+      "key": "metal-melting-furnace-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 7,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/05金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 7,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/05金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 9,
+          "header": "金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 9,
+          "header": "金属精錬・鋳造用溶解炉"
+        }
+      ]
+    },
+    {
+      "key": "metal-melting-furnace-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177708",
+          "sheet": "表3.2.7-3",
+          "column": 7,
+          "header": "表3.2.7-3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/05金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 7,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/05金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 9,
+          "header": "金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023988",
+          "sheet": "表",
+          "column": 9,
+          "header": "金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 9,
+          "header": "金属精錬・鋳造用溶解炉"
+        }
+      ]
+    },
+    {
+      "key": "metal-melting-furnace-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 7,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/05金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 7,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/05金属精錬・鋳造用溶解炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 9,
+          "header": "金属精錬・鋳造用溶解炉"
+        }
+      ]
+    },
+    {
+      "key": "metal-products-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 25,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/W金属製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 27,
+          "header": "W/金属製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 27,
+          "header": "W/金属製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 27,
+          "header": "W/金属製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "metal-products-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 25,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/W金属製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 25,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/W金属製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 27,
+          "header": "W/金属製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 27,
+          "header": "W/金属製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 27,
+          "header": "W/金属製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "mining-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 9,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/G鉱業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 9,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/G鉱業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 11,
+          "header": "G/鉱業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 11,
+          "header": "G/鉱業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 11,
+          "header": "G/鉱業"
+        }
+      ]
+    },
+    {
+      "key": "nonferrous-metal-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 24,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/V非鉄金属製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 24,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/V非鉄金属製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        }
+      ]
+    },
+    {
+      "key": "nonferrous-metal-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 24,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/V非鉄金属製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 24,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/V非鉄金属製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        }
+      ]
+    },
+    {
+      "key": "nonferrous-metal-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 24,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/V非鉄金属製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 24,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/V非鉄金属製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        }
+      ]
+    },
+    {
+      "key": "nonferrous-metal-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 24,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/V非鉄金属製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 24,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/V非鉄金属製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 26,
+          "header": "V/非鉄金属製造業"
+        }
+      ]
+    },
+    {
+      "key": "petroleum-coal-products-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 20,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/R石油製品・石炭製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 20,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/R石油製品・石炭製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 22,
+          "header": "R/石油製品・石炭製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 22,
+          "header": "R/石油製品・石炭製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 22,
+          "header": "R/石油製品・石炭製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "pulp-paper-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 18,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 18,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        }
+      ]
+    },
+    {
+      "key": "pulp-paper-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 18,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 18,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        }
+      ]
+    },
+    {
+      "key": "pulp-paper-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 18,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 18,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        }
+      ]
+    },
+    {
+      "key": "pulp-paper-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 18,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 18,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/Pパルプ・紙加工品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 20,
+          "header": "P/パルプ・紙・紙加工品製造業"
+        }
+      ]
+    },
+    {
+      "key": "reaction-furnace-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 13,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/10反応炉、直火炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 13,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/10反応炉、直火炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 15,
+          "header": "反応炉直火炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 15,
+          "header": "反応炉直火炉"
+        }
+      ]
+    },
+    {
+      "key": "restaurant-lodging-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 3,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/A旅館・飲食店"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        }
+      ]
+    },
+    {
+      "key": "restaurant-lodging-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 3,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/A旅館・飲食店"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 3,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/A旅館・飲食店"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        }
+      ]
+    },
+    {
+      "key": "restaurant-lodging-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 3,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/A旅館・飲食店"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 3,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/A旅館・飲食店"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        }
+      ]
+    },
+    {
+      "key": "restaurant-lodging-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 3,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/A旅館・飲食店"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 3,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/A旅館・飲食店"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 5,
+          "header": "A/飲食店、宿泊業"
+        }
+      ]
+    },
+    {
+      "key": "rubber-leather-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 21,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/Sゴム製品・皮製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 23,
+          "header": "S/ゴム製品・皮製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 23,
+          "header": "S/ゴム製品・皮製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "rubber-leather-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 21,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/Sゴム製品・皮製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 21,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/Sゴム製品・皮製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 23,
+          "header": "S/ゴム製品・皮製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 23,
+          "header": "S/ゴム製品・皮製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 23,
+          "header": "S/ゴム製品・皮製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "textile-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 16,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/N繊維工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 16,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/N繊維工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        }
+      ]
+    },
+    {
+      "key": "textile-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 16,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/N繊維工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 16,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/N繊維工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        }
+      ]
+    },
+    {
+      "key": "textile-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 16,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/N繊維工業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 16,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/N繊維工業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 18,
+          "header": "N/繊維工業"
+        }
+      ]
+    },
+    {
+      "key": "transport-communication-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 28,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/Z運輸・通信業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 28,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/Z運輸・通信業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 30,
+          "header": "Z/運輸・通信業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 30,
+          "header": "Z/運輸・通信業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 30,
+          "header": "Z/運輸・通信業"
+        }
+      ]
+    },
+    {
+      "key": "waste-incinerator-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177707",
+          "sheet": "表3.2.7-2",
+          "column": 16,
+          "header": "表3.2.7-2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/(単位:km3N/年)/13廃棄物焼却炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216323",
+          "sheet": "表7.2",
+          "column": 16,
+          "header": "表7.2都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(NOx)/13廃棄物焼却炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978249",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023986",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267697",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        }
+      ]
+    },
+    {
+      "key": "waste-incinerator-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177708",
+          "sheet": "表3.2.7-3",
+          "column": 16,
+          "header": "表3.2.7-3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/(単位:トン/年)/13廃棄物焼却炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216324",
+          "sheet": "表7.3",
+          "column": 16,
+          "header": "表7.3都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(ばいじん)/13廃棄物焼却炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978251",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023988",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267698",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        }
+      ]
+    },
+    {
+      "key": "waste-incinerator-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177706",
+          "sheet": "表3.2.7-1",
+          "column": 16,
+          "header": "表3.2.7-1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/(単位:km3N/年)/13廃棄物焼却炉"
+        },
+        {
+          "year": 2005,
+          "file": "000001216322",
+          "sheet": "表7.1",
+          "column": 16,
+          "header": "表7.1都道府県(指定都市・中核市)別・施設種類別ばい煙排出量(SOx)/13廃棄物焼却炉"
+        },
+        {
+          "year": 2017,
+          "file": "000031978247",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        },
+        {
+          "year": 2020,
+          "file": "000040023984",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        },
+        {
+          "year": 2023,
+          "file": "000040267696",
+          "sheet": "表",
+          "column": 18,
+          "header": "廃棄物焼却炉"
+        }
+      ]
+    },
+    {
+      "key": "waste-treatment-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 7,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/E廃棄物処理業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 7,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/E廃棄物処理業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        }
+      ]
+    },
+    {
+      "key": "waste-treatment-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 7,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/E廃棄物処理業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 7,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/E廃棄物処理業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        }
+      ]
+    },
+    {
+      "key": "waste-treatment-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 7,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/E廃棄物処理業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 7,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/E廃棄物処理業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        }
+      ]
+    },
+    {
+      "key": "waste-treatment-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 7,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/E廃棄物処理業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 7,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/E廃棄物処理業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267692",
+          "sheet": "表",
+          "column": 9,
+          "header": "E/廃棄物処理業"
+        }
+      ]
+    },
+    {
+      "key": "wood-products-nitrogen-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177704",
+          "sheet": "表3.2.6-2",
+          "column": 17,
+          "header": "表3.2.6-2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/(単位:km3N/年)/O木材・木製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216320",
+          "sheet": "表5.2",
+          "column": 17,
+          "header": "表5.2都道府県(指定都市・中核市)別・業種別ばい煙排出量(NOx)/O木材・木製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978241",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023838",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267693",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "wood-products-smoke-facility-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177697",
+          "sheet": "表3.2.2-2",
+          "column": 17,
+          "header": "表3.2.2-2都道府県(指定都市・中核市)別・業種別施設数/O木材・木製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216313",
+          "sheet": "表1.2",
+          "column": 17,
+          "header": "表1.2都道府県(指定都市・中核市)別・業種別施設数/O木材・木製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978229",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023826",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267687",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "wood-products-soot-dust-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177705",
+          "sheet": "表3.2.6-3",
+          "column": 17,
+          "header": "表3.2.6-3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/(単位:トン/年)/O木材・木製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216321",
+          "sheet": "表5.3",
+          "column": 17,
+          "header": "表5.3都道府県(指定都市・中核市)別・業種別ばい煙排出量(ばいじん)/O木材・木製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978243",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023980",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2023,
+          "file": "000040267694",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        }
+      ]
+    },
+    {
+      "key": "wood-products-sulfur-oxide-emissions",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000001177703",
+          "sheet": "表3.2.6-1",
+          "column": 17,
+          "header": "表3.2.6-1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/(単位:km3N/年)/O木材・木製品製造業"
+        },
+        {
+          "year": 2005,
+          "file": "000001216319",
+          "sheet": "表5.1",
+          "column": 17,
+          "header": "表5.1都道府県(指定都市・中核市)別・業種別ばい煙排出量(SOx)/O木材・木製品製造業"
+        },
+        {
+          "year": 2017,
+          "file": "000031978239",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        },
+        {
+          "year": 2020,
+          "file": "000040023836",
+          "sheet": "表",
+          "column": 19,
+          "header": "O/木材・木製品製造業"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "調査対象の工場・事業場の数",
+      "reason": "大気汚染防止法施行状況調査の公開中の指標と題材が重なる (前回の採否と同じ)"
+    },
+    {
+      "what": "最大排出ガス量の規模別の施設数・排出量",
+      "reason": "排出ガス量の階級は専門的で、県を比べる題材として伝わらない (前回の採否と同じ)"
+    },
+    {
+      "what": "32組の指標と年 (1県だけの値が前後の年の6倍以上に跳ねる年)",
+      "reason": "1つの県だけで全国の15%以上を占め、前後の年にはほぼ無い。工場の申告の誤りと本当の増加を区別できないので、その年だけ外した"
+    },
+    {
+      "what": "トン換算の排出量 (2002年・2005年)",
+      "reason": "同じ排出量の単位違いで、既存の指標は千m3Nである"
+    }
+  ]
+}

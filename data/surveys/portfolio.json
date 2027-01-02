@@ -3,8 +3,8 @@
   "generatedAt": "2027-01-02",
   "linkage": {
     "auditedAt": "2027-01-02",
-    "metrics": 21587,
-    "resolved": 21308,
+    "metrics": 22334,
+    "resolved": 22055,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -1375,6 +1375,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "coastal-shipping-transport-statistics",
+      "name": "内航船舶輸送統計調査",
+      "organization": "国土交通省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 1,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "commercial-dynamics-survey",
       "name": "商業動態統計調査",
       "organization": "経済産業省",
@@ -1436,7 +1470,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 269,
+      "itemCount": 276,
       "activeItemCount": 267,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -1638,13 +1672,47 @@
       "liveItemCount": 27
     },
     {
+      "surveyId": "construction-byproduct-survey",
+      "name": "建設副産物実態調査",
+      "organization": "国土交通省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 19,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "construction-orders-statistics",
       "name": "建設工事受注動態統計調査",
       "organization": "国土交通省",
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 109,
+      "itemCount": 125,
       "activeItemCount": 101,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -1744,6 +1812,40 @@
       "liveItemCount": 17
     },
     {
+      "surveyId": "consumer-cooperative-survey",
+      "name": "消費生活協同組合（連合会）実態調査",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 6,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "corporate-building-survey",
       "name": "法人建物調査",
       "organization": "国土交通省",
@@ -1784,7 +1886,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 113,
+      "itemCount": 122,
       "activeItemCount": 113,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -1905,7 +2007,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 755,
+      "itemCount": 769,
       "activeItemCount": 755,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -2022,6 +2124,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "dentistless-district-survey",
+      "name": "無歯科医地区等調査",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 8,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "deposit-statistics",
       "name": "供託統計",
       "organization": "法務省",
@@ -2070,6 +2206,40 @@
       "orphanStatus": false,
       "editorialContentExists": true,
       "readerQuestionCount": 1,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "dpc-introduction-impact-survey",
+      "name": "DPC導入の影響評価に係る調査",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 17,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -2495,6 +2665,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "employees-pension-covered-establishment-survey",
+      "name": "厚生年金保険適用状況調査（業態別・規模別適用状況調）",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 9,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "employment-insurance-annual-report",
       "name": "雇用保険事業年報",
       "organization": "厚生労働省",
@@ -2713,7 +2917,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 25,
+      "itemCount": 27,
       "activeItemCount": 10,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -2921,7 +3125,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 114,
+      "itemCount": 122,
       "activeItemCount": 105,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -3299,6 +3503,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "fishery-structure-dynamics-survey",
+      "name": "漁業構造動態調査",
+      "organization": "農林水産省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 8,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "fixed-asset-tax-land-statistics",
       "name": "固定資産の価格等の概要調書（土地）",
       "organization": "総務省",
@@ -3445,7 +3683,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "inactive-only",
       "editorialStatus": "implemented",
-      "itemCount": 59,
+      "itemCount": 117,
       "activeItemCount": 0,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -3514,6 +3752,74 @@
       "linkageStatus": "inactive-only",
       "editorialStatus": "implemented",
       "itemCount": 12,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "foreign-affiliated-company-survey",
+      "name": "外資系企業動向調査",
+      "organization": "経済産業省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 4,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "foreign-children-schooling-survey",
+      "name": "外国人の子供の就学状況等調査",
+      "organization": "文部科学省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 4,
       "activeItemCount": 0,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -3840,6 +4146,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "free-low-cost-medical-service-report",
+      "name": "無料低額診療事業等に係る実施状況の報告",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 4,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "freight-regional-flow-survey",
       "name": "貨物地域流動調査",
       "organization": "国土交通省",
@@ -3899,7 +4239,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 51,
+      "itemCount": 53,
       "activeItemCount": 51,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -4048,13 +4388,47 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "gravel-extraction-report",
+      "name": "砂利採取業務状況報告書集計",
+      "organization": "経済産業省・国土交通省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 7,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "greenhouse-mutual-aid-statistics",
       "name": "園芸施設共済統計表",
       "organization": "農林水産省",
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 38,
+      "itemCount": 39,
       "activeItemCount": 38,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -4222,6 +4596,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "health-insurance-insured-survey",
+      "name": "健康保険・船員保険被保険者実態調査",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 6,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "health-insurance-society-annual-report",
       "name": "健康保険組合事業年報",
       "organization": "厚生労働省",
@@ -4325,6 +4733,40 @@
       "orphanStatus": false,
       "editorialContentExists": true,
       "readerQuestionCount": 2,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "home-based-work-survey",
+      "name": "家内労働概況調査",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 5,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -4506,7 +4948,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 38,
+      "itemCount": 53,
       "activeItemCount": 38,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -4877,7 +5319,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 10,
+      "itemCount": 11,
       "activeItemCount": 10,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -5232,6 +5674,40 @@
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
       "liveItemCount": 7
+    },
+    {
+      "surveyId": "japanese-language-education-survey",
+      "name": "日本語教育実態調査",
+      "organization": "文部科学省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 10,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
     },
     {
       "surveyId": "japanese-language-instruction-survey",
@@ -5612,6 +6088,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "land-ownership-dynamics-survey",
+      "name": "土地保有・動態調査",
+      "organization": "国土交通省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 14,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "land-ownership-transfer-survey",
       "name": "土地保有移動調査",
       "organization": "国土交通省",
@@ -5855,6 +6365,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "lithium-battery-disposal-survey",
+      "name": "リチウムイオン電池等の回収・処分の実施状況に関する調査",
+      "organization": "総務省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 8,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -6407,6 +6951,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "local-government-financial-statements",
+      "name": "統一的な基準による財務書類から得られる情報に関する調査",
+      "organization": "総務省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 7,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "local-government-gender-equality-policy-status",
       "name": "地方公共団体における男女共同参画社会の形成又は女性に関する施策の推進状況",
       "organization": "内閣府男女共同参画局",
@@ -6752,7 +7330,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 8,
+      "itemCount": 25,
       "activeItemCount": 8,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -6760,6 +7338,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "medical-assistance-statistics",
+      "name": "医療扶助実態統計",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 5,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -7062,13 +7674,47 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "monozukuri-meister-count",
+      "name": "ものづくりマイスター認定件数",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 12,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "monthly-labour-survey",
       "name": "毎月勤労統計調査",
       "organization": "厚生労働省",
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 26,
+      "itemCount": 28,
       "activeItemCount": 26,
       "liveItemCount": 1,
       "latestDataYear": null,
@@ -7278,7 +7924,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 8,
+      "itemCount": 11,
       "activeItemCount": 6,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -8112,6 +8758,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "net-freight-flow-census",
+      "name": "全国貨物純流動調査（物流センサス）",
+      "organization": "国土交通省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 19,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "newborn-longitudinal-survey-2001",
       "name": "21世紀出生児縦断調査（平成13年出生児）",
       "organization": "厚生労働省",
@@ -8258,7 +8938,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 38,
+      "itemCount": 56,
       "activeItemCount": 38,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -8266,6 +8946,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "odor-prevention-law-status-survey",
+      "name": "悪臭防止法等施行状況調査",
+      "organization": "環境省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 4,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -8743,6 +9457,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "physician-shortage-area-certified-doctor-survey",
+      "name": "医師少数区域経験認定医師に関する調査",
+      "organization": "厚生労働省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 2,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -9731,7 +10479,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 4,
+      "itemCount": 5,
       "activeItemCount": 4,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -9739,6 +10487,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "public-school-facilities-survey",
+      "name": "公立学校施設の実態調査",
+      "organization": "文部科学省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 11,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -9793,13 +10575,47 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "quarrying-operations-report",
+      "name": "採石業者の業務の状況に関する報告書",
+      "organization": "経済産業省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 10,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "ready-mixed-concrete-statistics",
       "name": "生コンクリート流通統計調査",
       "organization": "経済産業省",
       "lifecycleStatus": "observe",
       "linkageStatus": "inactive-only",
       "editorialStatus": "implemented",
-      "itemCount": 3,
+      "itemCount": 14,
       "activeItemCount": 0,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -10542,6 +11358,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "school-library-survey",
+      "name": "学校図書館の現状に関する調査",
+      "organization": "文部科学省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 6,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "school-lunch-survey",
       "name": "学校給食実施状況等調査",
       "organization": "文部科学省",
@@ -10556,6 +11406,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "school-staff-personnel-administration-survey",
+      "name": "公立学校教職員の人事行政状況調査",
+      "organization": "文部科学省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 8,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -10624,6 +11508,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "sdgs-local-government-survey",
+      "name": "SDGsに関する全国アンケート調査",
+      "organization": "内閣府",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 1,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -11159,7 +12077,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
-      "itemCount": 110,
+      "itemCount": 298,
       "activeItemCount": 110,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -11193,7 +12111,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "inactive-only",
       "editorialStatus": "implemented",
-      "itemCount": 34,
+      "itemCount": 38,
       "activeItemCount": 0,
       "liveItemCount": null,
       "latestDataYear": null,
@@ -11235,6 +12153,40 @@
       "orphanStatus": false,
       "editorialContentExists": false,
       "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "specified-machinery-equipment-survey",
+      "name": "特定機械設備統計調査",
+      "organization": "経済産業省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 6,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -11776,13 +12728,81 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "veterinary-nurse-employment-survey",
+      "name": "愛玩動物看護師就職状況等調査",
+      "organization": "環境省・農林水産省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 4,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "veterinary-student-employment-survey",
+      "name": "獣医学生就職状況調査",
+      "organization": "農林水産省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "implemented",
+      "itemCount": 2,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": true,
+      "readerQuestionCount": 0,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "vital-statistics",
       "name": "人口動態統計",
       "organization": "厚生労働省",
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 320,
+      "itemCount": 387,
       "activeItemCount": 319,
       "latestDataYear": null,
       "unresolvedItemCount": null,
@@ -12514,7 +13534,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 42,
+      "itemCount": 64,
       "activeItemCount": 42,
       "liveItemCount": 6,
       "latestDataYear": null,
@@ -12601,7 +13621,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 6,
+      "itemCount": 60,
       "activeItemCount": 6,
       "liveItemCount": 6,
       "latestDataYear": null,

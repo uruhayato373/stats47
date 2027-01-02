@@ -20,10 +20,10 @@ export const largeCorporationLandownerCount: MetricConfig = {
       "description": "県内に土地を持つ大きな法人の数の県別の値を、e-Stat の表計算ファイルから読む。",
       "provenance": {
         "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00600501",
-        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813",
-        "table": "１ 法人の土地所有の状況_1-3_土地所在地（都道府県）別－資産区分別法人数・面積",
-        "valueColumn": "法人数/総数/土地所在地(都道府県)(47区分)",
-        "dataYear": "2014〜2017年",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031984919",
+        "table": "１．法人の土地所有状況_1-4_土地所在地(55区分)別－資産区分(4区分)別 法人数、面積",
+        "valueColumn": "法人数/(55区分)/1)",
+        "dataYear": "2014〜2018年",
         "accessedAt": "2027-01-02",
         "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00600501 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
@@ -34,15 +34,15 @@ export const largeCorporationLandownerCount: MetricConfig = {
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600501"
   },
   "seriesEnd": {
-    "lastYear": 2017,
-    "reason": "この調査の県別の表は2017年が最新"
+    "lastYear": 2018,
+    "reason": "土地動態調査と法人土地・建物基本調査の大きな法人の県別の値は2018年が最後"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
     "from": 2014,
-    "to": 2017
+    "to": 2018
   },
   "yearFormat": "calendar",
   "visualization": {

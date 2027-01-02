@@ -462,6 +462,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-kidney-failure-death-rate-female",
+      "pageId": null,
+      "title": "腎不全の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249597"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b9d3a423e56898ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-kidney-failure-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "annual-income",
       "pageId": "ranking:annual-income",
       "title": "年間収入",
@@ -524,6 +548,30 @@
         },
         {
           "pageId": "ranking:annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "assistant-nurse-graduates-employed-in-prefecture",
+      "pageId": null,
+      "title": "准看護師養成所を出て県内で働く准看護師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544195"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fd4cd328bbe859db"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:assistant-nurse-graduates-employed-in-prefecture",
           "kind": "ranking"
         }
       ],
@@ -1504,6 +1552,30 @@
       "consumers": [
         {
           "pageId": "ranking:beverage-tobacco-feed-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "blackberry-harvest-volume",
+      "pageId": null,
+      "title": "ブラックベリーの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040042784"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da00fe75b2075550"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:blackberry-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -2788,10 +2860,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "33c6206f5bcc5eb2"
+        "configHash": "21c7424f31477c3a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3782,10 +3867,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "6f1131ce47a8448d"
+        "configHash": "f4f450b92f1cea1e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5228,10 +5332,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6058fa46079b93bd"
+        "configHash": "dc2dd36ef6648499"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6840,6 +6957,30 @@
       "themes": []
     },
     {
+      "metricKey": "hokuto-apple-cultivated-area",
+      "pageId": null,
+      "title": "北斗(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hokuto-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "in-migration-rate-age-15to19",
       "pageId": "ranking:in-migration-rate-age-15to19",
       "title": "15〜19歳の転入率",
@@ -8044,6 +8185,30 @@
       "themes": []
     },
     {
+      "metricKey": "medical-service-consumer-coop-count",
+      "pageId": null,
+      "title": "医療を行う生協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040460937"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e1d36e0542b6e764"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:medical-service-consumer-coop-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "medical-supplies-group-consumption-expenditure",
       "pageId": "ranking:medical-supplies-group-consumption-expenditure",
       "title": "保健医療用品・器具消費支出額",
@@ -8630,6 +8795,30 @@
       "consumers": [
         {
           "pageId": "ranking:mining-quarrying-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "monozukuri-meister-painting-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-painting-count",
           "kind": "ranking"
         }
       ],
@@ -11036,6 +11225,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-cineraria-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのサイネリアの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cineraria-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-forest-share",
       "pageId": "ranking:private-forest-share",
       "title": "森林のうち私有林の割合",
@@ -12106,6 +12319,30 @@
       "consumers": [
         {
           "pageId": "ranking:rural-settlement-protection-forest-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ryukyo-koume-ume-cultivated-area",
+      "pageId": null,
+      "title": "竜峡小梅(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ryukyo-koume-ume-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -16059,10 +16296,24 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4443a95b38c8232a"
+        "configHash": "b8f7185f9495a978"
       },
       "dependencies": [],
       "normalizationDependencies": [],

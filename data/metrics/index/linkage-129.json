@@ -2762,6 +2762,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-easter-lily-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花の鉄砲ゆりの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895587"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e7b555cea0614ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-easter-lily-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dairy-products-group-consumption-expenditure",
       "pageId": "ranking:dairy-products-group-consumption-expenditure",
       "title": "乳製品消費支出額",
@@ -12117,6 +12141,30 @@
       "themes": []
     },
     {
+      "metricKey": "mobile-battery-no-collection-municipality-count",
+      "pageId": null,
+      "title": "モバイルバッテリーを回収していない市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040293645"
+        },
+        "fetcherKey": "manual",
+        "configHash": "32f62e01c7809c6c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mobile-battery-no-collection-municipality-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "monthly-spending-interior-goods-nsfie",
       "pageId": "ranking:monthly-spending-interior-goods-nsfie",
       "title": "カーテンや照明などの室内装備品への支出額",
@@ -13176,10 +13224,28 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1960,
+                1996,
+                1998,
+                2001,
+                2002,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4e2e3d3df7175336"
+        "configHash": "c7c645ae4e626f09"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14125,10 +14191,23 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f9b8b467b2326cfa"
+        "configHash": "0c44bb312bd7e3f0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18648,8 +18727,26 @@
           "cdCat01": "250",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "447da16d40ee4672"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f054b0bc8b160417"
       },
       "dependencies": [],
       "normalizationDependencies": [],

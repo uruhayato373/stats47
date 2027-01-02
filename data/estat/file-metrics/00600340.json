@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600340",
+  "survey": "内航船舶輸送統計調査",
+  "readerQuestions": [
+    {
+      "question": "船で国内に運び出す貨物が多い都道府県は？",
+      "rankingKey": "domestic-vessel-cargo-shipped-tonnage"
+    },
+    {
+      "question": "海運で国内へ貨物を送り出す役割が大きい都道府県は？",
+      "rankingKey": "domestic-vessel-cargo-shipped-tonnage"
+    }
+  ],
+  "files": {
+    "000001264921": {
+      "sha256": "7d945daddbcd6ceb353b122b24c73246a66bd2700b9c30beb29f588ff0419c2d",
+      "table": "流動表_11_都道府県間流動表（営業用）"
+    },
+    "000001264938": {
+      "sha256": "3caeb96e92b22f193fac70bfac91e4eb7504bc18a17cce657e238033cd064bd2",
+      "table": "流動表_11_都道府県間流動表（営業用）"
+    },
+    "000001264955": {
+      "sha256": "91149e3a2817acc799d9da16c99ae4c2f6faa052c75b1dd0ca9088ae7c7e3168",
+      "table": "流動表_11_都道府県間流動表（営業用）"
+    },
+    "000002949869": {
+      "sha256": "7210410239e642ca0cef6f58c468ca977280b7861e1128b95387f07280dadeee",
+      "table": "流動表_11_都道府県間流動表（営業用）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "domestic-vessel-cargo-shipped-tonnage",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 60,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001264955",
+          "sheet": "第１１表－１",
+          "column": 3,
+          "header": "合計"
+        },
+        {
+          "year": 2006,
+          "file": "000001264938",
+          "sheet": "第１１表－１",
+          "column": 3,
+          "header": "合計"
+        },
+        {
+          "year": 2007,
+          "file": "000001264921",
+          "sheet": "第１１表－１",
+          "column": 3,
+          "header": "(平成19年度)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000002949869",
+          "sheet": "第１１表－１",
+          "column": 3,
+          "header": "(平成20年度)/合計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "都道府県間の流動量 (着地の県ごと)",
+      "reason": "出発地と到着地の掛け合わせで、到着地の合計は表の行でなく列の見出しにあり、県の値として1列で取れない"
+    },
+    {
+      "what": "主要品目別の産業圏間の流動量",
+      "reason": "産業圏の区分で、47都道府県の値が無い"
+    }
+  ]
+}

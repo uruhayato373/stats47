@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-ischemic-heart-disease-death-rate-female",
+      "pageId": null,
+      "title": "虚血性心疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249584"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6abd0293380e2d86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-ischemic-heart-disease-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apparel-retail-employee-count",
       "pageId": "ranking:apparel-retail-employee-count",
       "title": "衣服・身の回り品の小売店で働く人の数",
@@ -270,10 +294,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cfc1ddbc8e1d0f5f"
+        "configHash": "192a48307197293b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -780,10 +817,25 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c0257c252cd7743c"
+        "configHash": "264f1a308c3a2aeb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3081,10 +3133,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9ea62ae34a73a420"
+        "configHash": "ae392ab705c190c6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3497,10 +3562,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7622030eeddf6145"
+        "configHash": "9d492e2a7ba59875"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3551,7 +3629,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -3563,7 +3652,7 @@
           ]
         },
         "derived": true,
-        "configHash": "5309e6f0fa1549ab"
+        "configHash": "7b5f7f03cd7904b8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3599,10 +3688,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "03a5e4b5f9e0bd26"
+        "configHash": "5f7f6126680fcb05"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5361,10 +5473,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "717aad4f49ae2c50"
+        "configHash": "e1fea59bb0386936"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5947,6 +6072,30 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-graduates-out-of-prefecture-jobs-in-osaka-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "home-based-worker-male-count",
+      "pageId": null,
+      "title": "男性の家内労働者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002423403"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7217741ed4d41845"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-based-worker-male-count",
           "kind": "ranking"
         }
       ],
@@ -9808,10 +9957,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "25f32061b42ecada"
+        "configHash": "c37f9d8dbca42e30"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10129,6 +10292,30 @@
         },
         {
           "pageId": "ranking:non-labor-force-population-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "northern-roundwood-volume",
+      "pageId": null,
+      "title": "工場に入る北洋材の丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5eb5cfcd786b1fbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:northern-roundwood-volume",
           "kind": "ranking"
         }
       ],
@@ -10587,6 +10774,30 @@
         },
         {
           "pageId": "ranking:nursing-welfare-facilities-detailed-tabulation-6510-per",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "oshuku-ume-cultivated-area",
+      "pageId": null,
+      "title": "鶯宿(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:oshuku-ume-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -11404,8 +11615,42 @@
           "statsDataId": "0003364030",
           "cdCat01": "100"
         },
-        "derived": false,
-        "configHash": "c6274b41b6d52252"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「食肉検査等情報還元調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450192"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8173890c719f4e47"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12522,6 +12767,30 @@
       "themes": []
     },
     {
+      "metricKey": "quarry-site-count",
+      "pageId": null,
+      "title": "採石場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040267427"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d298bd700e7299fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:quarry-site-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-barley-mill-establishments",
       "pageId": "ranking:rice-barley-mill-establishments",
       "title": "精米・精麦の事業所の数",
@@ -13513,10 +13782,64 @@
                 "cdTab": "130"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「木材需給報告書」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500219"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "18c548a6bf808849"
+        "configHash": "e8953ac658139089"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14907,10 +15230,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "00f3b75319dba962"
+        "configHash": "754284ddd341c4fe"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16170,6 +16511,30 @@
       "themes": []
     },
     {
+      "metricKey": "timber-dealer-establishment-count",
+      "pageId": null,
+      "title": "木材販売業者の事業所数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006423808"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a3874df98c53f5d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:timber-dealer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tomato-growing-farm-entity-count",
       "pageId": "ranking:tomato-growing-farm-entity-count",
       "title": "トマトを作る農業経営体の数",
@@ -16635,10 +17000,23 @@
                 "cdCat02": "6082"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "95cf7338620e2f7b"
+        "configHash": "9d9fc58859cd80c3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16749,8 +17127,23 @@
           "statsDataId": "0000010110",
           "cdCat01": "J6304"
         },
-        "derived": false,
-        "configHash": "89e511c909cf45b2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2024
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「労働者災害補償保険事業年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450582"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "39543ab2bd9db9a5"
       },
       "dependencies": [],
       "normalizationDependencies": [

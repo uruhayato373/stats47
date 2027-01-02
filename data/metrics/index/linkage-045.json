@@ -280,6 +280,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-stomach-cancer-death-rate-male",
+      "pageId": null,
+      "title": "胃がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249565"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5fbfa8f8e91df21b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-stomach-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amusement-park-child-admission-fee",
       "pageId": "ranking:amusement-park-child-admission-fee",
       "title": "遊園地の子どもの入園料",
@@ -1467,10 +1491,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ec3110878fec2618"
+        "configHash": "fa0d12b79f7b99c8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5953,10 +5990,28 @@
                 "cdTab": "170"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b9330d6a24228d79"
+        "configHash": "92e4aca8ee5ca2c3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7851,8 +7906,27 @@
           "cdCat01": "100",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "18ef0edbed24da24"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "16d256477f05fe4c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11267,6 +11341,30 @@
         "daily-time-use",
         "gender-participation"
       ]
+    },
+    {
+      "metricKey": "in-prefecture-vacant-second-residential-parcel-count",
+      "pageId": null,
+      "title": "県内にある、世帯が持つ空き地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349145"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33d201f9abeba818"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-vacant-second-residential-parcel-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "instant-corn-soup-former-spec-price",
@@ -16637,6 +16735,30 @@
       "themes": []
     },
     {
+      "metricKey": "prefectural-government-net-assets",
+      "pageId": null,
+      "title": "県庁の資産から負債を引いた額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040412481"
+        },
+        "fetcherKey": "manual",
+        "configHash": "76fbe13a439891b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-government-net-assets",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primary-industry-employees-establishment-enterprise-census",
       "pageId": "ranking:primary-industry-employees-establishment-enterprise-census",
       "title": "第1次産業従業者数",
@@ -17300,6 +17422,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-elementary-school-teacher-under-30-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-health-nurse-school-entrants",
+      "pageId": null,
+      "title": "保健師の学校養成所の入学者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543242"
+        },
+        "fetcherKey": "manual",
+        "configHash": "44b58a2a410f285d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-health-nurse-school-entrants",
           "kind": "ranking"
         }
       ],
@@ -18127,6 +18273,30 @@
       "themes": []
     },
     {
+      "metricKey": "retail-stores-6000sqm-or-more-sales",
+      "pageId": null,
+      "title": "売場面積6000㎡以上の小売店の年間販売額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002266908"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8ecd3ee9c7df3280"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:retail-stores-6000sqm-or-more-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-consumption-quantity",
       "pageId": "ranking:rice-consumption-quantity",
       "title": "米消費量",
@@ -18452,10 +18622,27 @@
                 "cdCat01": "008"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "38c14f55959f5274"
+        "configHash": "d7e0140ee716567d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

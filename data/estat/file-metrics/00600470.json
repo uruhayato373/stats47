@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600470",
+  "survey": "法人土地・建物基本調査",
+  "files": {
+    "000031862588": {
+      "sha256": "f6d214c9af2bc2b46adec0c9931b9bdc0329f566fb7807cc7ade05565d529d3d",
+      "table": "統計表_42_建物所在地（55区分），構造（６区分）・地下階の有無（２区分）別所有する工場敷地以外の建物数"
+    },
+    "000031862591": {
+      "sha256": "feb98020608bf11bf42fa96fd62f95083a7f1ec84b1284d1ee875467274d34f2",
+      "table": "統計表_45_建物所在地（55区分），構造（６区分）別所有する工場数"
+    },
+    "000031862599": {
+      "sha256": "2322812d8a18536de276e0c3f515f2a06f55eeeb17ce89192c67e6f1e139e119",
+      "table": "統計表_53_建物所在地（55区分），主な利用現況（12区分）・利用現況（17区分）別所有する工場敷地以外の建物数"
+    },
+    "000031985014": {
+      "sha256": "a1719dd88ddfab2825cefa5b902fb5fd6e85f62f00027d4feb659313d5584ec8",
+      "table": "付表（平成30年法人土地・建物基本調査）"
+    },
+    "000040329158": {
+      "sha256": "7e19bcdde7193230b5ffe6e0edd6f7a44b5219b6befecb9027310623848235b0",
+      "table": "付表"
+    }
+  },
+  "metrics": [
+    {
+      "key": "corporate-owned-land-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-1",
+          "column": 5,
+          "header": "土地所有面積/総数3)"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-1",
+          "column": 5,
+          "header": "土地所有面積/総数2)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-owned-residential-land-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-1",
+          "column": 6,
+          "header": "土地所有面積/宅地など"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-1",
+          "column": 6,
+          "header": "土地所有面積/宅地など"
+        }
+      ]
+    },
+    {
+      "key": "corporate-owned-farmland-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-1",
+          "column": 7,
+          "header": "土地所有面積/農地"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-1",
+          "column": 7,
+          "header": "土地所有面積/農地"
+        }
+      ]
+    },
+    {
+      "key": "corporate-owned-forest-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-1",
+          "column": 8,
+          "header": "土地所有面積/林地"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-1",
+          "column": 8,
+          "header": "土地所有面積/林地"
+        }
+      ]
+    },
+    {
+      "key": "corporate-inventory-land-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-1",
+          "column": 10,
+          "header": "土地所有面積/棚卸資産"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-1",
+          "column": 10,
+          "header": "土地所有面積/棚卸資産"
+        }
+      ]
+    },
+    {
+      "key": "corporate-owned-land-area-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-1",
+          "column": 11,
+          "header": "(単位)千m2,%/都道府県面積に対する法人土地所有面積割合"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-1",
+          "column": 11,
+          "header": "(単位)千m2,%/都道府県面積に対する法人土地所有面積割合"
+        }
+      ]
+    },
+    {
+      "key": "corporate-land-local-headquarters-share",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-2",
+          "column": 6,
+          "header": "同一都道府県内法人土地所有面積割合/割合"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-2",
+          "column": 6,
+          "header": "同一都道府県内法人土地所有面積割合/割合"
+        }
+      ]
+    },
+    {
+      "key": "corporate-office-site-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-3",
+          "column": 5,
+          "header": "土地所有面積/事務所"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-3",
+          "column": 5,
+          "header": "土地所有面積/事務所"
+        }
+      ]
+    },
+    {
+      "key": "corporate-shop-site-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-3",
+          "column": 6,
+          "header": "土地所有面積/店舗"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-3",
+          "column": 6,
+          "header": "土地所有面積/店舗"
+        }
+      ]
+    },
+    {
+      "key": "corporate-religious-use-land-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-3",
+          "column": 9,
+          "header": "土地所有面積/宗教用施設"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-3",
+          "column": 9,
+          "header": "土地所有面積/宗教用施設"
+        }
+      ]
+    },
+    {
+      "key": "corporate-land-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-4",
+          "column": 4,
+          "header": "総数2)"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-4",
+          "column": 4,
+          "header": "総数1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-residential-land-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-4",
+          "column": 5,
+          "header": "事業用資産/宅地など"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-4",
+          "column": 5,
+          "header": "事業用資産/宅地など"
+        }
+      ]
+    },
+    {
+      "key": "corporate-farmland-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-4",
+          "column": 6,
+          "header": "事業用資産/農地"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-4",
+          "column": 6,
+          "header": "事業用資産/農地"
+        }
+      ]
+    },
+    {
+      "key": "corporate-forest-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-4",
+          "column": 7,
+          "header": "事業用資産/林地"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-4",
+          "column": 7,
+          "header": "事業用資産/林地"
+        }
+      ]
+    },
+    {
+      "key": "corporate-inventory-land-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-4",
+          "column": 9,
+          "header": "棚卸資産"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-4",
+          "column": 9,
+          "header": "棚卸資産"
+        }
+      ]
+    },
+    {
+      "key": "corporate-owned-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-6",
+          "column": 4,
+          "header": "建物延べ床面積/総数1)"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-5",
+          "column": 4,
+          "header": "建物延べ床面積/総数1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-office-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-6",
+          "column": 5,
+          "header": "建物延べ床面積/事務所"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-5",
+          "column": 5,
+          "header": "建物延べ床面積/事務所"
+        }
+      ]
+    },
+    {
+      "key": "corporate-shop-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-6",
+          "column": 6,
+          "header": "建物延べ床面積/店舗"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-5",
+          "column": 6,
+          "header": "建物延べ床面積/店舗"
+        }
+      ]
+    },
+    {
+      "key": "corporate-factory-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-6",
+          "column": 7,
+          "header": "建物延べ床面積/工場"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT05-5",
+          "column": 7,
+          "header": "建物延べ床面積/工場"
+        }
+      ]
+    },
+    {
+      "key": "corporate-building-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-7",
+          "column": 4,
+          "header": "建物資産額/総数1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-office-building-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-7",
+          "column": 5,
+          "header": "建物資産額/事務所"
+        }
+      ]
+    },
+    {
+      "key": "corporate-shop-building-asset-value",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "scale": 10,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT05-7",
+          "column": 6,
+          "header": "建物資産額/店舗"
+        }
+      ]
+    },
+    {
+      "key": "corporate-leased-building-floor-area",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031985014",
+          "sheet": "AT04-14",
+          "column": 6,
+          "header": "建物貸付延べ床面積/事務所・店舗"
+        },
+        {
+          "year": 2023,
+          "file": "000040329158",
+          "sheet": "AT04-10",
+          "column": 6,
+          "header": "建物貸付延べ床面積/事務所・店舗"
+        }
+      ]
+    },
+    {
+      "key": "corporate-non-factory-building-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862588",
+          "sheet": "第42表",
+          "column": 7,
+          "header": "建物数/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-owned-factory-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862591",
+          "sheet": "第45表",
+          "column": 8,
+          "header": "工場数/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-office-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 8,
+          "header": "主な利用現況/建物数/事務所/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-shop-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 9,
+          "header": "主な利用現況/建物数/店舗/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-warehouse-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 10,
+          "header": "主な利用現況/建物数/倉庫/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-housing-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 11,
+          "header": "主な利用現況/建物数/住宅/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-hotel-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 13,
+          "header": "主な利用現況/建物数/ホテル・旅館/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-educational-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 14,
+          "header": "主な利用現況/建物数/文教用施設/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-religious-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 15,
+          "header": "主な利用現況/建物数/宗教用施設/(55区分)/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-medical-welfare-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 16,
+          "header": "主な利用現況/建物数/医療施設・/福祉施設/1)"
+        }
+      ]
+    },
+    {
+      "key": "corporate-derelict-building-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031862599",
+          "sheet": "第53表",
+          "column": 19,
+          "header": "主な利用現況/建物数/利用できない建物/(廃屋等)/1)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "本社所在地別の土地売買・土地所有・本社の敷地の表",
+      "reason": "本社がある県で集計した値で、県内の土地や活動を表さない"
+    },
+    {
+      "what": "土地所在地別の土地売買の面積と法人数 (表2-13・表2-32)",
+      "reason": "同じ表が土地保有・動態調査 (00600980) の別の年にもあるので、そちらで指標にした"
+    },
+    {
+      "what": "2003年・1998年の土地所在地別の表",
+      "reason": "つながる題材は既存の指標がすでに1998年と2003年を持つ。残りは取得時期や所有形態の区分が2008年以降と違う (前回の採否と同じ)"
+    },
+    {
+      "what": "2018年の大きな法人の売買 (表3-14・3-17・3-20)",
+      "reason": "資本金1億円以上の法人だけの売買で、数社の取引で県の値が決まり、続きの年が無い"
+    },
+    {
+      "what": "工場・倉庫の用地面積の2018年と2023年",
+      "reason": "既存の指標は工場と倉庫を合わせた値で、この回の表は工場と倉庫が別の列にある"
+    },
+    {
+      "what": "貸付用の建物と事務所・店舗ビルの空室率の2018年と2023年",
+      "reason": "2013年との順位相関が0.21と0.27しかなく、貸付用の建物は県の中央値が2013年の2.1倍で、同じ系列としてつながらない"
+    },
+    {
+      "what": "工場の建物の資産額の2018年",
+      "reason": "2013年の値の中央値で2.4倍になり、同じ系列としてつながらない"
+    },
+    {
+      "what": "2018年の構造別の建物の数",
+      "reason": "既存の指標は構造別の割合で、表には割合の列が無い"
+    }
+  ]
+}

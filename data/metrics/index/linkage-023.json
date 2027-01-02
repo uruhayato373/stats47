@@ -3795,10 +3795,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「経済産業省生産動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "22b6eaeb0bd247d2"
+        "configHash": "c4807f837ea4bece"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5086,6 +5101,30 @@
       "themes": []
     },
     {
+      "metricKey": "encore-citrus-harvest-volume",
+      "pageId": null,
+      "title": "アンコール(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040139814"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cf7ac687fb21b4b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:encore-citrus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "english-conversation-lesson-former-spec-fee",
       "pageId": "ranking:english-conversation-lesson-former-spec-fee",
       "title": "英会話教室の講習料",
@@ -5411,10 +5450,33 @@
               "180"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5b744279f9d128ac"
+        "configHash": "62346022d8604c6d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6920,10 +6982,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e86b62fb8cd69dea"
+        "configHash": "4de9696bd9260336"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7120,10 +7195,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5334fab3af117444"
+        "configHash": "07d6858f767f9962"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7861,10 +7949,25 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9a10c452e3ff7259"
+        "configHash": "c11fc744b5dfba2f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10241,6 +10344,30 @@
       "consumers": [
         {
           "pageId": "ranking:main-income-pension-population-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "marriage-including-remarriage-rate",
+      "pageId": null,
+      "title": "再婚を含む結婚の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000031521706"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0edd76f4235f1d87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marriage-including-remarriage-rate",
           "kind": "ranking"
         }
       ],
@@ -13790,8 +13917,27 @@
           "statsDataId": "0000010105",
           "cdCat01": "E2202"
         },
-        "derived": false,
-        "configHash": "26444ccf473f3e30"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "文部科学省「公立学校施設の実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400101"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5ff1be05f92d6086"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14574,10 +14720,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ba8193706d0cf74b"
+        "configHash": "1774f3b231e105b5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17197,6 +17357,30 @@
         },
         {
           "pageId": "ranking:yam-growing-farm-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yuko-cultivated-area",
+      "pageId": null,
+      "title": "ゆこうの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yuko-cultivated-area",
           "kind": "ranking"
         }
       ],

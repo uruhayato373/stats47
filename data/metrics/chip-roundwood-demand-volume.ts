@@ -23,6 +23,17 @@ export const chipRoundwoodDemandVolume: MetricConfig = {
   "surveyId": "wood-supply-demand-report",
   "supplementalSources": [
     {
+      "years": [2005, 2006, 2009, 2010, 2011, 2013, 2014],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500219",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2019
       ],
@@ -112,16 +123,7 @@ export const chipRoundwoodDemandVolume: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2002,
-      2003,
-      2004,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
+    "years": [2002, 2003, 2004, 2005, 2006, 2009, 2010, 2011, 2013, 2014, 2019, 2020, 2021, 2022, 2023]
   },
   "yearFormat": "calendar",
   "visualization": {

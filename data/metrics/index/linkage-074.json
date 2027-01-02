@@ -319,10 +319,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "83308bd58ea255bc"
+        "configHash": "8271b1f9cad2cf04"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2439,10 +2452,24 @@
                 "cdCat02": "09910"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8688f58c84d0eb9f"
+        "configHash": "29bcfd5e849853b5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3621,6 +3648,30 @@
       "consumers": [
         {
           "pageId": "ranking:compulsory-psychiatric-inpatient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-mixed-waste-generation",
+      "pageId": null,
+      "title": "建設混合廃棄物の発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-mixed-waste-generation",
           "kind": "ranking"
         }
       ],
@@ -8928,6 +8979,30 @@
       "themes": []
     },
     {
+      "metricKey": "kyokai-kenpo-insured-average-age-female",
+      "pageId": null,
+      "title": "協会けんぽに入る会社員の平均年齢",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040537563"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f2877f458385c19c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kyokai-kenpo-insured-average-age-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "land-house-investigator-office-sales",
       "pageId": "ranking:land-house-investigator-office-sales",
       "title": "土地家屋調査士事務所の年間売上高",
@@ -11152,6 +11227,30 @@
       "themes": []
     },
     {
+      "metricKey": "natsumikan-prefecture-report-cultivated-area",
+      "pageId": null,
+      "title": "県の報告によるなつみかんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032173157"
+        },
+        "fetcherKey": "manual",
+        "configHash": "144b6f3721fd868e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:natsumikan-prefecture-report-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "neighborhood-park-count-per-100km2",
       "pageId": null,
       "title": "近隣公園数",
@@ -11477,10 +11576,39 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "52d68d9a5b20dcf5"
+        "configHash": "3754bddcf0a6616f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14970,10 +15098,30 @@
                 "cdTab": "3058"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "87629edca376a98f"
+        "configHash": "7c698ca788ba4b26"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15920,10 +16068,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7eb528188012c943"
+        "configHash": "a31e7f1c96dff5af"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16540,6 +16701,30 @@
       "consumers": [
         {
           "pageId": "ranking:travel-agent-office-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "veterinary-nurse-graduate-count",
+      "pageId": null,
+      "title": "愛玩動物看護師の養成所の卒業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040533922"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6713fb3c0dff657f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:veterinary-nurse-graduate-count",
           "kind": "ranking"
         }
       ],

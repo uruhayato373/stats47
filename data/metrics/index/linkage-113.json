@@ -5536,6 +5536,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-blood-immune",
+      "pageId": null,
+      "title": "血液や免疫の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-blood-immune",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "drug-cosmetics-store-establishments",
       "pageId": "ranking:drug-cosmetics-store-establishments",
       "title": "ドラッグストア・薬店・化粧品店の数",
@@ -5714,10 +5738,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d51fb941ab04768e"
+        "configHash": "4d04645f4d28731e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8044,10 +8081,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "08ed94e3bbf50b0c"
+        "configHash": "b43d36cd3e67d894"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9455,10 +9505,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "84a7a6726fd68959"
+        "configHash": "9e3638ecf347195f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10218,10 +10282,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ae98fe72018076c1"
+        "configHash": "e5f960de5a444c89"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14252,6 +14329,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-begonia-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのベゴニア類の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-begonia-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefectural-elementary-school-spending-to-standard-need-ratio",
       "pageId": "ranking:prefectural-elementary-school-spending-to-standard-need-ratio",
       "title": "国の標準額に対する都道府県の小学校の教育費の割合",
@@ -15693,6 +15794,30 @@
       "themes": []
     },
     {
+      "metricKey": "roundwood-own-prefecture-demand-volume",
+      "pageId": null,
+      "title": "工場に入る地元県産の丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5eb5cfcd786b1fbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roundwood-own-prefecture-demand-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rural-settlement-meeting-renewable-energy-agenda-share",
       "pageId": "ranking:rural-settlement-meeting-renewable-energy-agenda-share",
       "title": "再生可能エネルギーを話し合う集落の割合",
@@ -16097,10 +16222,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6a9c34d700201b10"
+        "configHash": "94521e71dc54816c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16320,10 +16458,26 @@
                 "cdTab": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "35b87ad3cc8e5532"
+        "configHash": "c7679be34b94a086"
       },
       "dependencies": [],
       "normalizationDependencies": [],

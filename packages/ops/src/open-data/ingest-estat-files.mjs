@@ -26,7 +26,7 @@ import { R2_PUBLIC_ORIGIN, statsR2Key } from '../../../r2-storage/mirror/r2-keys
 import { writeStatsValues } from '../data/lib/stats-values-writer.mjs';
 import { loadMetricConfig, shortPrefectureCounts } from './ingest-source-files.mjs';
 import { ROOT, sha256, writeJson } from './lib/contracts.mjs';
-import { panelValues, prefectureTables, readSheets, yearSeriesTable } from './lib/prefecture-file-table.mjs';
+import { crossColumn, gatheredColumn, groupedTables, labelledRow, panelValues, prefectureTables, readSheets, yearSeriesTable } from './lib/prefecture-file-table.mjs';
 
 const { buildRecipe } = requireTs('../../../data-configs/src/recipe.ts', import.meta.url);
 const { parseStatsValuesPayload } = requireTs('../../../stats-r2/src/schemas.ts', import.meta.url);
@@ -47,12 +47,22 @@ export function loadLedgers({ root = ROOT, stats, metrics } = {}) {
   return ledgers;
 }
 
-const filesOf = (metric) => [...(metric.points ?? []).map((p) => p.file), ...Object.values(metric.series?.files ?? {})];
+/** 台帳の prefectureSets (1 県 1 枚の表の組) を point.set の名前で引く */
+function setOf(ledger, point) {
+  const set = ledger.prefectureSets?.[point.set];
+  assert.ok(set, `${ledger.statCode}: prefecture set ${point.set} is not declared`);
+  return set;
+}
+
+const filesOf = (ledger, metric) => [
+  ...(metric.points ?? []).flatMap((p) => (p.set ? Object.values(setOf(ledger, p).files) : [p.file, ...(p.combine ?? []).map((c) => c.file)])),
+  ...Object.values(metric.series?.files ?? {}),
+];
 
 function neededFiles(ledgers) {
   const needed = new Map();
   for (const ledger of ledgers) {
-    for (const id of new Set(ledger.metrics.flatMap(filesOf))) {
+    for (const id of new Set(ledger.metrics.flatMap((m) => filesOf(ledger, m)))) {
       const file = ledger.files[id];
       assert.ok(file, `${ledger.statCode}: file ${id} is not declared`);
       needed.set(id, file);
@@ -100,21 +110,44 @@ function rowsFromPanels(metric, point, sheets) {
 
 const factorOf = (metric, year) => metric.scales?.find((s) => Number(year) <= s.through)?.factor ?? metric.scale ?? 1;
 
-/** 1 年 1 列の指標。戻り値は { areaName, yearCode, value } の行 */
-function rowsFromPoint(metric, point, tables) {
-  const label = `${metric.key} ${point.year}`;
-  const table = tables.find((t) => t.sheet === point.sheet && t.block === (point.block ?? 0));
-  assert.ok(table, `${label}: table ${point.sheet} #${point.block ?? 0} missing`);
-  const column = table.columns.find((c) => c.column === point.column);
-  assert.ok(column, `${label}: column ${point.column} missing`);
+/** 台帳の指定に合う 1 列。group は品目ごとに県の行が続く表のその品目、gather は県がシートや行に分かれる表 */
+function columnOf(point, label, { sheets, tables, grouped }) {
+  if (point.gather) return gatheredColumn(sheets, point.gather, point.column);
+  if (point.cross) return crossColumn(sheets.find((s) => s.name === point.sheet)?.rows ?? [], point.cross);
+  const table = point.group === undefined ? tables(point.sheet).find((t) => t.block === (point.block ?? 0)) : grouped(point.sheet).find((t) => t.group === point.group);
+  assert.ok(table, `${label}: table ${point.sheet} ${point.group ?? `#${point.block ?? 0}`} missing`);
+  return table.columns.find((c) => c.column === point.column);
+}
+
+/** 台帳の 1 列ぶんの県 → 値 (記号は null) */
+function columnValues(metric, point, label, source) {
+  const column = columnOf(point, label, source);
+  assert.ok(column, `${label}: column ${point.cross ? JSON.stringify(point.cross) : point.column} missing`);
   assert.equal(column.header, point.header, `${label}: header changed`);
-  const values = [...column.values].map(([code, raw]) => [code, toValue(raw, metric.dash)]).filter(([, v]) => v !== null);
+  const values = new Map([...column.values].map(([code, raw]) => [code, toValue(raw, metric.dash)]));
   if (metric.national === 'sum') {
-    const sum = values.reduce((total, [, v]) => total + v, 0);
+    const sum = [...values.values()].reduce((total, v) => total + (v ?? 0), 0);
     assert.equal(typeof column.national, 'number', `${label}: national value missing`);
     assert.ok(Math.abs(sum - column.national) <= (metric.tolerance ?? 0) + 1e-6 * Math.abs(column.national), `${label}: prefectures sum to ${sum}, national is ${column.national}`);
   }
-  return values.map(([code, value]) => ({ areaName: NAME_BY_CODE.get(code), yearCode: String(point.year), value: clean(value * factorOf(metric, point.year)) }));
+  return values;
+}
+
+/** 足す列・割る列を順に当てる。どちらかが値なしの県と、0 で割る県は値なし */
+function combine(values, op, other) {
+  return new Map([...values].map(([code, v]) => {
+    const w = other.get(code) ?? null;
+    if (v === null || w === null || (op === 'divide' && w === 0)) return [code, null];
+    return [code, op === 'add' ? v + w : v / w];
+  }));
+}
+
+/** 1 年 1 列の指標。戻り値は { areaName, yearCode, value } の行。columns は台帳の列の指定 (point と combine の各段) → 読んだ値 */
+function rowsFromPoint(metric, point, columns) {
+  let values = columns.get(point);
+  for (const step of point.combine ?? []) values = combine(values, step.op, columns.get(step));
+  return [...values].filter(([, v]) => v !== null && !(metric.zero === 'missing' && v === 0))
+    .map(([code, value]) => ({ areaName: NAME_BY_CODE.get(code), yearCode: String(point.year), value: clean(value * factorOf(metric, point.year)) }));
 }
 
 function rowsFromSeries(metric, seriesTables) {
@@ -131,20 +164,43 @@ function rowsFromSeries(metric, seriesTables) {
   });
 }
 
+/** 1 県 1 枚の表の組から、行の名前で 1 県ぶんの値を読む。全国の行が無いので合計は照らせない */
+function rowFromSet(metric, point, set, id, sheets) {
+  const label = `${metric.key} ${point.year} ${id}`;
+  const [code] = Object.entries(set.files).find(([, file]) => file === id);
+  const found = labelledRow(sheets, { ...set, areaCode: code, label: point.label, column: point.column });
+  assert.ok(found, `${label}: row ${point.label} missing`);
+  assert.equal(found.header, point.header, `${label}: header changed`);
+  const value = toValue(found.value, metric.dash);
+  return value === null ? [] : [{ areaName: NAME_BY_CODE.get(code), yearCode: String(point.year), value: clean(value * factorOf(metric, point.year)) }];
+}
+
 /** 台帳の指標ごとの行を作る。read は statInfId を受けてファイルの中身を返す */
 export async function buildRows(ledgers, read) {
   const wanted = new Map();
-  for (const metric of ledgers.flatMap((l) => l.metrics)) for (const id of filesOf(metric)) wanted.set(id, [...(wanted.get(id) ?? []), metric]);
+  const ledgerOf = new Map(ledgers.flatMap((l) => l.metrics.map((m) => [m, l])));
+  for (const [metric, ledger] of ledgerOf) for (const id of new Set(filesOf(ledger, metric))) wanted.set(id, [...(wanted.get(id) ?? []), metric]);
   const built = new Map(ledgers.flatMap((l) => l.metrics).map((m) => [m.key, []]));
   const seriesTables = new Map();
+  const columns = new Map();
   for (const [id, metrics] of wanted) {
     const sheets = await readSheets(read(id));
     if (metrics.some((m) => m.series)) seriesTables.set(id, yearSeriesTable(sheets[0].rows));
-    const points = [...new Set(metrics)].flatMap((m) => (m.points ?? []).filter((p) => p.file === id).map((p) => [m, p]));
-    const names = new Set(points.map(([, p]) => p.sheet));
-    const tables = sheets.filter((s) => names.has(s.name)).flatMap((s) => prefectureTables(s.rows).map((t) => ({ sheet: s.name, ...t })));
-    for (const [metric, point] of points) built.get(metric.key).push(...(point.panels ? rowsFromPanels(metric, point, sheets) : rowsFromPoint(metric, point, tables)));
+    const rowsOf = (name) => sheets.find((s) => s.name === name)?.rows ?? [];
+    const cached = (parse) => { const done = new Map(); return (name) => done.get(name) ?? done.set(name, parse(rowsOf(name))).get(name); };
+    const source = { sheets, tables: cached(prefectureTables), grouped: cached(groupedTables) };
+    for (const metric of metrics) for (const point of metric.points ?? []) {
+      const label = `${metric.key} ${point.year}`;
+      if (point.panels) { if (point.file === id) built.get(metric.key).push(...rowsFromPanels(metric, point, sheets)); continue; }
+      if (point.set) {
+        const set = setOf(ledgerOf.get(metric), point);
+        if (Object.values(set.files).includes(id)) built.get(metric.key).push(...rowFromSet(metric, point, set, id, sheets));
+        continue;
+      }
+      for (const ref of [point, ...(point.combine ?? [])]) if (ref.file === id) columns.set(ref, columnValues(metric, ref, label, source));
+    }
   }
+  for (const metric of ledgers.flatMap((l) => l.metrics)) for (const point of metric.points ?? []) if (!point.panels && !point.set) built.get(metric.key).push(...rowsFromPoint(metric, point, columns));
   for (const metric of ledgers.flatMap((l) => l.metrics)) if (metric.series) built.get(metric.key).push(...rowsFromSeries(metric, seriesTables));
   return built;
 }

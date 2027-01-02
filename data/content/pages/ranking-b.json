@@ -418,6 +418,22 @@
       "published": true
     },
     {
+      "id": "ranking:banana-cultivated-area",
+      "kind": "ranking",
+      "key": "banana-cultivated-area",
+      "title": "バナナの栽培面積",
+      "href": "/ranking/banana-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:banana-harvest-volume",
+      "kind": "ranking",
+      "key": "banana-harvest-volume",
+      "title": "バナナの収穫量",
+      "href": "/ranking/banana-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:banana-price",
       "kind": "ranking",
       "key": "banana-price",
@@ -488,6 +504,22 @@
       "title": "銀行業の事業所数",
       "href": "/ranking/banking-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:banpeiyu-cultivated-area",
+      "kind": "ranking",
+      "key": "banpeiyu-cultivated-area",
+      "title": "晩白柚の栽培面積",
+      "href": "/ranking/banpeiyu-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:banpeiyu-harvest-volume",
+      "kind": "ranking",
+      "key": "banpeiyu-harvest-volume",
+      "title": "晩白柚の収穫量",
+      "href": "/ranking/banpeiyu-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:bar-nightclub-sales",
@@ -2914,6 +2946,22 @@
       "published": true
     },
     {
+      "id": "ranking:blackberry-cultivated-area",
+      "kind": "ranking",
+      "key": "blackberry-cultivated-area",
+      "title": "ブラックベリーの栽培面積",
+      "href": "/ranking/blackberry-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:blackberry-harvest-volume",
+      "kind": "ranking",
+      "key": "blackberry-harvest-volume",
+      "title": "ブラックベリーの収穫量",
+      "href": "/ranking/blackberry-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:bladder-cancer-death-count",
       "kind": "ranking",
       "key": "bladder-cancer-death-count",
@@ -3080,6 +3128,22 @@
       "title": "ブラウスの価格",
       "href": "/ranking/blouse-short-sleeve-price",
       "published": true
+    },
+    {
+      "id": "ranking:blueberry-cultivated-area",
+      "kind": "ranking",
+      "key": "blueberry-cultivated-area",
+      "title": "ブルーベリーの栽培面積",
+      "href": "/ranking/blueberry-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:blueberry-harvest-volume",
+      "kind": "ranking",
+      "key": "blueberry-harvest-volume",
+      "title": "ブルーベリーの収穫量",
+      "href": "/ranking/blueberry-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:bluefin-tuna-fishery-output-value",
@@ -3752,6 +3816,14 @@
       "title": "子どものいる世帯のうち父母ともに仕事がある割合",
       "href": "/ranking/both-parents-working-households-with-children-rate",
       "published": true
+    },
+    {
+      "id": "ranking:both-remarried-marriage-rate",
+      "kind": "ranking",
+      "key": "both-remarried-marriage-rate",
+      "title": "夫婦とも再婚の結婚の割合",
+      "href": "/ranking/both-remarried-marriage-rate",
+      "published": false
     },
     {
       "id": "ranking:bottled-coffee-former-spec-price",
@@ -4858,6 +4930,14 @@
       "published": true
     },
     {
+      "id": "ranking:building-demolition-waste-generation",
+      "kind": "ranking",
+      "key": "building-demolition-waste-generation",
+      "title": "建物の解体で出た廃棄物の量",
+      "href": "/ranking/building-demolition-waste-generation",
+      "published": false
+    },
+    {
       "id": "ranking:building-disposition-restriction-registration-count",
       "kind": "ranking",
       "key": "building-disposition-restriction-registration-count",
@@ -5490,6 +5570,14 @@
       "published": true
     },
     {
+      "id": "ranking:bungo-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "bungo-ume-cultivated-area",
+      "title": "豊後(梅)の栽培面積",
+      "href": "/ranking/bungo-ume-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:bungo-ume-harvest-volume",
       "kind": "ranking",
       "key": "bungo-ume-harvest-volume",
@@ -5504,6 +5592,22 @@
       "title": "梅干し用の豊後梅の量",
       "href": "/ranking/bungo-ume-pickling-use-volume",
       "published": true
+    },
+    {
+      "id": "ranking:buntan-cultivated-area",
+      "kind": "ranking",
+      "key": "buntan-cultivated-area",
+      "title": "文旦の栽培面積",
+      "href": "/ranking/buntan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:buntan-harvest-volume",
+      "kind": "ranking",
+      "key": "buntan-harvest-volume",
+      "title": "文旦の収穫量",
+      "href": "/ranking/buntan-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:burden-and-donation-prefecture",

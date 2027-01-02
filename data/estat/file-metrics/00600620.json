@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600620",
+  "survey": "全国貨物純流動調査（物流センサス）",
+  "readerQuestions": [
+    {
+      "question": "送り出す荷物が多い都道府県はどこか",
+      "rankingKey": "annual-freight-shipment-weight"
+    },
+    {
+      "question": "鉄道で多くの荷物を送り出しているのはどの都道府県か",
+      "rankingKey": "annual-rail-freight-shipment-weight"
+    },
+    {
+      "question": "事業所から出荷された軽工業品の重さが多い都道府県は？",
+      "rankingKey": "annual-light-industrial-freight-shipment-weight"
+    }
+  ],
+  "files": {
+    "000031596941": {
+      "sha256": "68479a9dfced1978727a8b79d0b086af38cd81a6e832391cade304006060b919",
+      "table": "５．時系列比較〔年間調査〕_1-5-4_都道府県別年間出荷量の推移 －重量－"
+    },
+    "000031597030": {
+      "sha256": "ed783192db633f79925e6e80a66f060190c6f94da2079b2c9137dfc826fb6011",
+      "table": "1．年間出入荷〔年間調査〕_3-1-1_都道府県・産業業種別年間出荷量 －重量－"
+    },
+    "000031597034": {
+      "sha256": "0373aed508f1c6b8f02669ded891600d0a312aecd15bf3c657ea8e1391e10f10",
+      "table": "1．年間出入荷〔年間調査〕_3-1-5_都道府県・品類別年間出荷量 －重量－"
+    },
+    "000031597035": {
+      "sha256": "62cf71e086ad3dba502000ad5347c52a99ed6fa8307d3d85028d7ad06ad18703",
+      "table": "1．年間出入荷〔年間調査〕_3-1-6_都道府県・品類別年間入荷量 －重量－"
+    },
+    "000031597037": {
+      "sha256": "0e81be8c7b9db522f96dd7ebcda2d2b07327190a84bf69d4188b21a773527c3a",
+      "table": "1．年間出入荷〔年間調査〕_3-1-8_都道府県・品類別年間輸入量 －重量－"
+    },
+    "000031597038": {
+      "sha256": "9e3627f56f115d9a34f823b1709f904cc115cb7c03cc5029edaaa39b4d70c698",
+      "table": "1．年間出入荷〔年間調査〕_3-1-9_都道府県・代表輸送機関別年間出荷量（産業業種別） －重量－"
+    },
+    "000040041002": {
+      "sha256": "63aa2af58ade842d8483c7323a1cb42032c49daf2d9130df1a9dfcfafa5ce71d",
+      "table": "５．時系列比較〔年間調査〕_1-5-4_都道府県別年間出荷量の推移 －重量－"
+    },
+    "000040041160": {
+      "sha256": "5c93a97db097c039912d04187d0ef0097dd97e2339d95713863229bec817da20",
+      "table": "1．年間出入荷〔年間調査〕_3-1-1_都道府県・産業業種別年間出荷量 －重量－"
+    },
+    "000040041164": {
+      "sha256": "574c62a3eceb3c0f9a1ee75fece1ad872beb1c267ba773d734b15f5c66f7cc9d",
+      "table": "1．年間出入荷〔年間調査〕_3-1-5_都道府県・品類別年間出荷量 －重量－"
+    },
+    "000040041165": {
+      "sha256": "545ab0d43fc4ea2ed794dea663f54cd1a28de8f6e9859eef961f79ee0daae581",
+      "table": "1．年間出入荷〔年間調査〕_3-1-6_都道府県・品類別年間入荷量 －重量－"
+    },
+    "000040041167": {
+      "sha256": "c896031b2221f2de9f099959f37e87fb2e6a3e430c8c4c01bac59ed9aaa4e78a",
+      "table": "1．年間出入荷〔年間調査〕_3-1-8_都道府県・品類別年間輸入量 －重量－"
+    },
+    "000040041169": {
+      "sha256": "3250bbfc1c6cfc16a058744cc1d40a8b8356f561593e5a1fadbd5988952e1dd1",
+      "table": "1．年間出入荷〔年間調査〕_3-1-10_都道府県・代表輸送機関別年間出荷量（品類別） －重量－"
+    }
+  },
+  "metrics": [
+    {
+      "key": "annual-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2000,
+          "file": "000031596941",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "年間出荷量/2000年調査"
+        },
+        {
+          "year": 2005,
+          "file": "000040041002",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "2005年/年間出荷量/(トン)"
+        },
+        {
+          "year": 2010,
+          "file": "000040041002",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "2010年/年間出荷量/(トン)"
+        },
+        {
+          "year": 2015,
+          "file": "000040041002",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "2015年/年間出荷量/(トン)"
+        },
+        {
+          "year": 2021,
+          "file": "000040041002",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "2021年/年間出荷量/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-freight-arrival-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597035",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "(年間調査単位:トン)/合計"
+        },
+        {
+          "year": 2021,
+          "file": "000040041165",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "合計/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-agri-fishery-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "農水産品"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "農水産品/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-mineral-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "鉱産品"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "鉱産品/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-metal-machinery-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "金属機械工業品"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "金属機械工業品/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-chemical-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "化学工業品"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "化学工業品/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-light-industrial-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "軽工業品"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "軽工業品/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-misc-industrial-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "雑工業品"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "雑工業品/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-waste-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597034",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "排出物"
+        },
+        {
+          "year": 2021,
+          "file": "000040041164",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "排出物/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-manufacturing-establishment-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597030",
+          "sheet": "Sheet1",
+          "column": 34,
+          "header": "製造業/計/製造業"
+        },
+        {
+          "year": 2021,
+          "file": "000040041160",
+          "sheet": "Sheet1",
+          "column": 32,
+          "header": "製造業/製造業(小計)/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-wholesale-establishment-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597030",
+          "sheet": "Sheet1",
+          "column": 52,
+          "header": "卸売業/計/卸売業"
+        },
+        {
+          "year": 2021,
+          "file": "000040041160",
+          "sheet": "Sheet1",
+          "column": 50,
+          "header": "卸売業/卸売業(小計)/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-warehouse-establishment-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597030",
+          "sheet": "Sheet1",
+          "column": 60,
+          "header": "倉庫業/計/卸売業"
+        },
+        {
+          "year": 2021,
+          "file": "000040041160",
+          "sheet": "Sheet1",
+          "column": 58,
+          "header": "倉庫業/倉庫業(小計)/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-mining-establishment-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597030",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "鉱業/計/鉱物"
+        },
+        {
+          "year": 2021,
+          "file": "000040041160",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "鉱業/鉱業(小計)/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-rail-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597038",
+          "sheet": "sheet1",
+          "column": 2,
+          "header": "合計/鉄道"
+        },
+        {
+          "year": 2021,
+          "file": "000040041169",
+          "sheet": "sheet1",
+          "column": 73,
+          "header": "合計/鉄道/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-private-truck-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597038",
+          "sheet": "sheet1",
+          "column": 3,
+          "header": "合計/トラック/自家用/トラック"
+        },
+        {
+          "year": 2021,
+          "file": "000040041169",
+          "sheet": "sheet1",
+          "column": 74,
+          "header": "合計/トラック/自家用トラック/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-commercial-truck-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597038",
+          "sheet": "sheet1",
+          "column": 4,
+          "header": "合計/トラック/営業用/トラック"
+        },
+        {
+          "year": 2021,
+          "file": "000040041169",
+          "sheet": "sheet1",
+          "column": 75,
+          "header": "合計/トラック/営業用トラック/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-sea-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597038",
+          "sheet": "sheet1",
+          "column": 6,
+          "header": "合計/トラック/海運/トラック"
+        },
+        {
+          "year": 2021,
+          "file": "000040041169",
+          "sheet": "sheet1",
+          "column": 77,
+          "header": "合計/海運/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-air-freight-shipment-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597038",
+          "sheet": "sheet1",
+          "column": 7,
+          "header": "合計/トラック/航空/トラック"
+        },
+        {
+          "year": 2021,
+          "file": "000040041169",
+          "sheet": "sheet1",
+          "column": 78,
+          "header": "合計/航空/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "annual-freight-import-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031597037",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "(年間調査単位:トン)/合計"
+        },
+        {
+          "year": 2021,
+          "file": "000040041167",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "合計/(トン)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "出荷1件当たりの荷物の重さ",
+      "reason": "標本調査で、2015年と2021年の県の順位相関が0.51と低く、小さな荷物の数え方で平均が動く"
+    },
+    {
+      "what": "林産品の出荷量",
+      "reason": "2015年と2021年の県の順位相関が0.15しかなく、標本の入れ替わりで順位が決まっている"
+    },
+    {
+      "what": "輸出量",
+      "reason": "同じ年の全国の合計が、業種別の表 (輸出1億3,140万t) と品類別の表 (1億1,927万t) で合わず、どちらが正しいか表から決められない"
+    },
+    {
+      "what": "都道府県間の流動量・物流時間・輸送単価",
+      "reason": "出発地と到着地の47×47の行列で、県ごとの1つの値にならない"
+    },
+    {
+      "what": "3日間調査の業種別・品目別・距離帯別・時間帯別の流動量",
+      "reason": "3日間だけの量で、年間調査の同じ区分の指標と内容が重なる。距離帯と時間帯は不明が多い (時間帯の不明は重さの36%)"
+    },
+    {
+      "what": "産業・品類・輸送機関を掛け合わせた出荷量",
+      "reason": "2区分以上の掛け合わせで、標本が小さい県が多い"
+    },
+    {
+      "what": "高速道路を使ったトラックの流動量",
+      "reason": "利用の有無が不明の荷物が重さの23%あり、県ごとの割合が比べられない"
+    },
+    {
+      "what": "駅・港・空港・インターチェンジ別の事業所数",
+      "reason": "施設ごとの一覧で、値のある県が29〜37しかない"
+    }
+  ]
+}

@@ -10,6 +10,86 @@
       "published": true
     },
     {
+      "id": "ranking:quarried-andesite-production-weight",
+      "kind": "ranking",
+      "key": "quarried-andesite-production-weight",
+      "title": "安山岩の生産量",
+      "href": "/ranking/quarried-andesite-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarried-building-stone-production-weight",
+      "kind": "ranking",
+      "key": "quarried-building-stone-production-weight",
+      "title": "採石場の石材の生産量",
+      "href": "/ranking/quarried-building-stone-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarried-cut-stone-production-weight",
+      "kind": "ranking",
+      "key": "quarried-cut-stone-production-weight",
+      "title": "切石の生産量",
+      "href": "/ranking/quarried-cut-stone-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarried-granite-production-weight",
+      "kind": "ranking",
+      "key": "quarried-granite-production-weight",
+      "title": "花こう岩の生産量",
+      "href": "/ranking/quarried-granite-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarried-rock-production-weight",
+      "kind": "ranking",
+      "key": "quarried-rock-production-weight",
+      "title": "採石場の岩石の生産量",
+      "href": "/ranking/quarried-rock-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarried-rubble-stone-production-weight",
+      "kind": "ranking",
+      "key": "quarried-rubble-stone-production-weight",
+      "title": "割ぐり石の生産量",
+      "href": "/ranking/quarried-rubble-stone-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarried-sandstone-production-weight",
+      "kind": "ranking",
+      "key": "quarried-sandstone-production-weight",
+      "title": "砂岩の生産量",
+      "href": "/ranking/quarried-sandstone-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarry-explosives-use-weight",
+      "kind": "ranking",
+      "key": "quarry-explosives-use-weight",
+      "title": "採石場で使う火薬の量",
+      "href": "/ranking/quarry-explosives-use-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:quarry-site-count",
+      "kind": "ranking",
+      "key": "quarry-site-count",
+      "title": "採石場の数",
+      "href": "/ranking/quarry-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:quarry-site-employee-count",
+      "kind": "ranking",
+      "key": "quarry-site-employee-count",
+      "title": "採石場で働く人の数",
+      "href": "/ranking/quarry-site-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:quarrying-gravel-employee-count",
       "kind": "ranking",
       "key": "quarrying-gravel-employee-count",
@@ -96,6 +176,14 @@
       "title": "不動産仲介・保険代理などの仕事の平均年収",
       "href": "/ranking/quasi-sales-worker-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:queen-nina-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "queen-nina-grape-cultivated-area",
+      "title": "クイーンニーナ(ぶどう)の栽培面積",
+      "href": "/ranking/queen-nina-grape-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:quit-smoking-rate-20plus",

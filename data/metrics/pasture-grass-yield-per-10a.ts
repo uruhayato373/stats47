@@ -111,8 +111,8 @@ export const pastureGrassYieldPer10a: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2017,
-    "reason": "e-Stat のデータベースに2017年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2022,
+    "reason": "e-Stat にある県別の値は、2022年が最後"
   },
   "entities": [
     "prefecture"

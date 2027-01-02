@@ -6602,6 +6602,30 @@
       "themes": []
     },
     {
+      "metricKey": "gojiro-ume-cultivated-area",
+      "pageId": null,
+      "title": "古城(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gojiro-ume-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "grape-muscat-bailey-a-shipment-volume",
       "pageId": "ranking:grape-muscat-bailey-a-shipment-volume",
       "title": "マスカット・ベーリーA(ぶどう)の出荷量",
@@ -10481,6 +10505,30 @@
       ]
     },
     {
+      "metricKey": "marine-sand-extraction-volume",
+      "pageId": null,
+      "title": "海で採取した砂・砂利の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marine-sand-extraction-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "married-couple-with-3plus-children-ratio",
       "pageId": "ranking:married-couple-with-3plus-children-ratio",
       "title": "子供が3人以上いる夫婦世帯の割合",
@@ -11027,6 +11075,30 @@
       "themes": []
     },
     {
+      "metricKey": "monozukuri-meister-carpentry-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-carpentry-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-like-facility-art-count",
       "pageId": "ranking:museum-like-facility-art-count",
       "title": "美術系の博物館類似施設の数",
@@ -11311,8 +11383,25 @@
           "cdCat01": "001500",
           "cdTab": "10350"
         },
-        "derived": false,
-        "configHash": "ebed45d1f3258500"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1995,
+                2000,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5b9fda217b365f74"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12398,10 +12487,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "32538edcb2d558bf"
+        "configHash": "f465cd489fa7a0e3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13792,6 +13894,30 @@
       "themes": []
     },
     {
+      "metricKey": "private-housing-works-contract-amount",
+      "pageId": null,
+      "title": "民間の大型住宅工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28b60959015c49b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-housing-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-administration-telework-rate",
       "pageId": "ranking:public-administration-telework-rate",
       "title": "公務員などのテレワーク実施率",
@@ -14030,14 +14156,57 @@
           "cdCat01": "260",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "ddc4658c4cc9e77f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f501adaa70c45d51"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:pulp-paper-sulfur-oxide-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "queen-nina-grape-cultivated-area",
+      "pageId": null,
+      "title": "クイーンニーナ(ぶどう)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426390"
+        },
+        "fetcherKey": "manual",
+        "configHash": "07bc3ca010fdf00b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:queen-nina-grape-cultivated-area",
           "kind": "ranking"
         }
       ],

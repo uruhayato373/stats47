@@ -137,6 +137,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-esophageal-cancer-death-rate-female",
+      "pageId": null,
+      "title": "食道がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249564"
+        },
+        "fetcherKey": "manual",
+        "configHash": "69c1e029b3d06820"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-esophageal-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-prostate-cancer-death-rate-male",
+      "pageId": null,
+      "title": "前立腺がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249576"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5e14541cc26b3da7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-prostate-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amusement-theme-park-count-survey",
       "pageId": null,
       "title": "遊園地・テーマパークの数",
@@ -1033,10 +1081,31 @@
                 "cdCat01": "2"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "239fe8963851f305"
+        "configHash": "8a653d5780a08f0e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2484,14 +2553,57 @@
           "cdCat01": "180",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "b496379d9ffc5bae"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "95c51d5d494ac652"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:construction-sulfur-oxide-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-waste-generation",
+      "pageId": null,
+      "title": "建設廃棄物の発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-waste-generation",
           "kind": "ranking"
         }
       ],
@@ -5312,6 +5424,30 @@
       "themes": []
     },
     {
+      "metricKey": "foreign-affiliated-manufacturer-office-employee-count",
+      "pageId": null,
+      "title": "外資系の製造業の事業所で働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032102920"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bad11845c968c158"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-affiliated-manufacturer-office-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "foreign-population-singapore",
       "pageId": "ranking:foreign-population-singapore",
       "title": "外国人人口",
@@ -6969,8 +7105,25 @@
           "cdCat01": "001100",
           "cdTab": "10350"
         },
-        "derived": false,
-        "configHash": "ed17f9ed1a86f58c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1995,
+                2000,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "23112825c54a1a38"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7407,8 +7560,24 @@
           "statsDataId": "0003014427",
           "cdCat01": "040"
         },
-        "derived": false,
-        "configHash": "4799148a30d836b1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bde6c82f4f4ce156"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7605,6 +7774,54 @@
       "consumers": [
         {
           "pageId": "ranking:kerosene-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kishu-mikan-cultivated-area",
+      "pageId": null,
+      "title": "紀州みかんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kishu-mikan-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "koshu-hyakume-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "甲州百目(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:koshu-hyakume-persimmon-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -9341,8 +9558,28 @@
           "cdCat02": "100",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "4f09c29c627ad9ff"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7b5436df23de702a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9749,6 +9986,30 @@
       "consumers": [
         {
           "pageId": "ranking:national-price-regional-difference-index-owner-occupied-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "natsumikan-prefecture-report-harvest-volume",
+      "pageId": null,
+      "title": "県の報告によるなつみかんの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032173157"
+        },
+        "fetcherKey": "manual",
+        "configHash": "144b6f3721fd868e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:natsumikan-prefecture-report-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -12120,10 +12381,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9d7e93c755190878"
+        "configHash": "3de89bf729dfee42"
       },
       "dependencies": [],
       "normalizationDependencies": [

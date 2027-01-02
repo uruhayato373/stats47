@@ -269,6 +269,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-accident-death-rate-female",
+      "pageId": null,
+      "title": "不慮の事故の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ae7fcd39a25ae758"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-accident-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apparel-retail-store-count-per-1000",
       "pageId": "ranking:apparel-retail-store-count-per-1000",
       "title": "織物・衣服・身の回り品小売店数",
@@ -2757,10 +2781,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1074cc940d4e03cf"
+        "configHash": "079ebb242d363457"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3912,10 +3949,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d67a5eb6fedbda2d"
+        "configHash": "ea6ba22626811b71"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4891,10 +4941,24 @@
                 "cdTab": "130"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f0bdba68fd358c7b"
+        "configHash": "1956400f015c2874"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9740,6 +9804,10 @@
             {
               "years": [
                 2003,
+                2004,
+                2005,
+                2006,
+                2007,
                 2008,
                 2009
               ],
@@ -9753,7 +9821,7 @@
           ]
         },
         "derived": true,
-        "configHash": "cf4c13e3a76c4b20"
+        "configHash": "505cc963d3a4837c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10210,16 +10278,58 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4eb79350d1a72eb3"
+        "configHash": "7593abd4bd2b4307"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:haraguchi-wase-satsuma-mandarin-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "haruka-citrus-cultivated-area",
+      "pageId": null,
+      "title": "かんきつの品種「はるか」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:haruka-citrus-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -12308,6 +12418,30 @@
       "themes": []
     },
     {
+      "metricKey": "in-prefecture-household-apartment-site-area",
+      "pageId": null,
+      "title": "県内にある、世帯が持つ賃貸アパートなどの敷地面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349146"
+        },
+        "fetcherKey": "manual",
+        "configHash": "294fdc6e8eff3dbd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:in-prefecture-household-apartment-site-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "industrial-machinery-wholesale-establishments",
       "pageId": "ranking:industrial-machinery-wholesale-establishments",
       "title": "産業機械の卸売事業所の数",
@@ -13907,10 +14041,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e10b6e0099a9c863"
+        "configHash": "9df231a875084a3b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16537,10 +16684,39 @@
             "denominatorCodes": [
               "150"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "96389d2d3cef6ed2"
+        "configHash": "ca13a597a63653b0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18560,6 +18736,30 @@
       "themes": []
     },
     {
+      "metricKey": "prefectural-government-total-assets",
+      "pageId": null,
+      "title": "県庁が持つ資産の額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040412481"
+        },
+        "fetcherKey": "manual",
+        "configHash": "76fbe13a439891b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-government-total-assets",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prenatal-postnatal-home-visit-count-health-center",
       "pageId": "ranking:prenatal-postnatal-home-visit-count-health-center",
       "title": "妊産婦訪問指導数",
@@ -19710,6 +19910,30 @@
       "consumers": [
         {
           "pageId": "ranking:rice-cracker-factory-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "river-gravel-sand-extraction-volume",
+      "pageId": null,
+      "title": "川で採取した砂利・砂の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:river-gravel-sand-extraction-volume",
           "kind": "ranking"
         }
       ],

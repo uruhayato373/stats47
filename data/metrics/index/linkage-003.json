@@ -53,6 +53,54 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-colorectal-cancer-death-rate-female",
+      "pageId": null,
+      "title": "大腸がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249566"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8d169dcff7aa8166"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-colorectal-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-suicide-death-rate-male",
+      "pageId": null,
+      "title": "自殺の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249601"
+        },
+        "fetcherKey": "manual",
+        "configHash": "19ca2b7136c031d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-suicide-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "air-inspection-voc-facility-count",
       "pageId": "ranking:air-inspection-voc-facility-count",
       "title": "揮発性有機化合物（VOC）を出す施設がある工場への立入検査の件数",
@@ -1956,10 +2004,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d6d3484bbd5332fc"
+        "configHash": "4775267b4beb772c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2705,6 +2766,30 @@
       "consumers": [
         {
           "pageId": "ranking:divorce-notification-refusal-request-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dried-broad-bean-planted-area",
+      "pageId": null,
+      "title": "乾燥そらまめの作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519134"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a74f60f2ce847af1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-broad-bean-planted-area",
           "kind": "ranking"
         }
       ],
@@ -3897,10 +3982,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "29a977518918027a"
+        "configHash": "14cfeb6d2f5ed256"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4590,10 +4688,29 @@
           "cdTab": "100"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e077879c66ae60e7"
+        "configHash": "5bf1598b886a849c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6722,10 +6839,24 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bd01e8cedf7cc17d"
+        "configHash": "500e8c4ea1738da1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7373,8 +7504,24 @@
           "cdCat02": "100",
           "cdTab": "230"
         },
-        "derived": false,
-        "configHash": "6ff664cd60f62e9e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5e0a19cecd39c77d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9031,6 +9178,30 @@
       "consumers": [
         {
           "pageId": "ranking:karaoke-room-former-spec-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "korin-apple-cultivated-area",
+      "pageId": null,
+      "title": "昂林(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:korin-apple-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -10933,8 +11104,26 @@
           "cdCat01": "00120",
           "cdCat02": "00110"
         },
-        "derived": false,
-        "configHash": "918c7f3df5e9bb7e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1990,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4a4b543be05e1ad6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11859,10 +12048,39 @@
               "160",
               "170"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "bdb71414cf8d4e9f"
+        "configHash": "07184a7e0d167d45"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12449,6 +12667,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-flowering-tree-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えの花木類1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-flowering-tree-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pref-staff-aged-31-and-under-share",
       "pageId": "ranking:pref-staff-aged-31-and-under-share",
       "title": "31歳以下の都道府県職員の割合",
@@ -12945,8 +13187,27 @@
           "cdCat01": "110",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "1776501cae0b8847"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "805c4f32a67bc82d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13728,10 +13989,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7ad35449cfad17ac"
+        "configHash": "a9a5f561916411b4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19472,6 +19746,30 @@
       "consumers": [
         {
           "pageId": "ranking:wooden-shelf-cabinet-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-insurance-special-self-employed",
+      "pageId": null,
+      "title": "労災保険に特別に加入した一人親方などの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270695"
+        },
+        "fetcherKey": "manual",
+        "configHash": "47271f65a9c69fb4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-insurance-special-self-employed",
           "kind": "ranking"
         }
       ],

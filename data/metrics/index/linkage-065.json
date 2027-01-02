@@ -34,6 +34,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-colon-cancer-death-rate-female",
+      "pageId": null,
+      "title": "結腸がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249567"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5cc5519e641300e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-colon-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "age-adjusted-death-rate-male-h27-per-1000",
       "pageId": null,
       "title": "年齢調整死亡率",
@@ -116,6 +140,30 @@
       "consumers": [
         {
           "pageId": "ranking:agricultural-working-population-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "akebi-harvest-volume",
+      "pageId": null,
+      "title": "あけびの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657227"
+        },
+        "fetcherKey": "manual",
+        "configHash": "37dccfef8a5327ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:akebi-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -2356,6 +2404,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-sludge-generation",
+      "pageId": null,
+      "title": "建設汚泥の発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-sludge-generation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumer-industry-machinery-manufacturing-establishment-count",
       "pageId": "ranking:consumer-industry-machinery-manufacturing-establishment-count",
       "title": "食品・木材加工・印刷・包装用の機械製造業の事業所数",
@@ -3718,6 +3790,30 @@
         },
         {
           "pageId": "ranking:dental-preventive-treatment-person-days",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dentistless-district-population-age-70-plus",
+      "pageId": null,
+      "title": "無歯科医地区などに住む70歳以上の人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482554"
+        },
+        "fetcherKey": "manual",
+        "configHash": "083bb3881e9107c3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dentistless-district-population-age-70-plus",
           "kind": "ranking"
         }
       ],
@@ -8456,10 +8552,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7cd1ad20134d9f9b"
+        "configHash": "ee256a041a9cd9bf"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10442,6 +10551,30 @@
       "themes": []
     },
     {
+      "metricKey": "midwife-graduates",
+      "pageId": null,
+      "title": "助産師養成所の卒業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040544183"
+        },
+        "fetcherKey": "manual",
+        "configHash": "03c0c4415e8964cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:midwife-graduates",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "motorcycle-count",
       "pageId": "ranking:motorcycle-count",
       "title": "二輪の小型自動車台数",
@@ -10483,6 +10616,30 @@
         },
         {
           "pageId": "ranking:motorcycle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "murcott-citrus-cultivated-area",
+      "pageId": null,
+      "title": "マーコット(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031912758"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eae00b0cad36a5c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:murcott-citrus-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -13425,6 +13582,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-begonia-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのベゴニア類1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-begonia-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pre-1981-owner-home-seismic-retrofit-rate",
       "pageId": "ranking:pre-1981-owner-home-seismic-retrofit-rate",
       "title": "旧耐震の時期に建った持ち家の耐震改修実施率",
@@ -15394,10 +15575,30 @@
                 "cdTab": "3059"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4dfb55ac8b2501ff"
+        "configHash": "2cd720b78d5e9e9e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15432,8 +15633,28 @@
           "cdCat02": "M",
           "cdTab": "3058"
         },
-        "derived": false,
-        "configHash": "69ba9a2c33f58627"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「毎月勤労統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d732bb475f44d260"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16773,8 +16994,27 @@
           "cdCat01": "360",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "c76beb4393d13580"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7fe086dbd5fe895c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16873,6 +17113,30 @@
         },
         {
           "pageId": "ranking:transport-operation-worker-average-age",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tropical-roundwood-volume",
+      "pageId": null,
+      "title": "工場に入る南洋材の丸太の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5eb5cfcd786b1fbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tropical-roundwood-volume",
           "kind": "ranking"
         }
       ],
@@ -19037,6 +19301,30 @@
       "consumers": [
         {
           "pageId": "ranking:wooden-box-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-designated-home-nursing-stations",
+      "pageId": null,
+      "title": "労災保険の指定訪問看護ステーションの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270840"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d8217be17e5773b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-designated-home-nursing-stations",
           "kind": "ranking"
         }
       ],

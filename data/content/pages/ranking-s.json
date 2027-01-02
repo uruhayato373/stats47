@@ -10,6 +10,14 @@
       "published": true
     },
     {
+      "id": "ranking:saijo-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "saijo-persimmon-cultivated-area",
+      "title": "西条(柿)の栽培面積",
+      "href": "/ranking/saijo-persimmon-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:sakaki-production",
       "kind": "ranking",
       "key": "sakaki-production",
@@ -522,6 +530,30 @@
       "published": true
     },
     {
+      "id": "ranking:sanbokan-cultivated-area",
+      "kind": "ranking",
+      "key": "sanbokan-cultivated-area",
+      "title": "三宝柑の栽培面積",
+      "href": "/ranking/sanbokan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sanbokan-harvest-volume",
+      "kind": "ranking",
+      "key": "sanbokan-harvest-volume",
+      "title": "三宝柑の収穫量",
+      "href": "/ranking/sanbokan-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:sand-extraction-volume",
+      "kind": "ranking",
+      "key": "sand-extraction-volume",
+      "title": "砂の採取量",
+      "href": "/ranking/sand-extraction-volume",
+      "published": false
+    },
+    {
       "id": "ranking:sandwich-price",
       "kind": "ranking",
       "key": "sandwich-price",
@@ -602,6 +634,30 @@
       "published": true
     },
     {
+      "id": "ranking:sansa-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "sansa-apple-cultivated-area",
+      "title": "さんさ(りんご)の栽培面積",
+      "href": "/ranking/sansa-apple-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sansho-pepper-cultivated-area",
+      "kind": "ranking",
+      "key": "sansho-pepper-cultivated-area",
+      "title": "さんしょうの栽培面積",
+      "href": "/ranking/sansho-pepper-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sansho-pepper-harvest-volume",
+      "kind": "ranking",
+      "key": "sansho-pepper-harvest-volume",
+      "title": "さんしょうの収穫量",
+      "href": "/ranking/sansho-pepper-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:santa-rosa-japanese-plum-cultivated-area",
       "kind": "ranking",
       "key": "santa-rosa-japanese-plum-cultivated-area",
@@ -648,6 +704,30 @@
       "title": "いわしの価格",
       "href": "/ranking/sardine-price",
       "published": true
+    },
+    {
+      "id": "ranking:sarunashi-cultivated-area",
+      "kind": "ranking",
+      "key": "sarunashi-cultivated-area",
+      "title": "さるなしの栽培面積",
+      "href": "/ranking/sarunashi-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sarunashi-harvest-volume",
+      "kind": "ranking",
+      "key": "sarunashi-harvest-volume",
+      "title": "さるなしの収穫量",
+      "href": "/ranking/sarunashi-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:sasebo-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "sasebo-satsuma-mandarin-cultivated-area",
+      "title": "させぼ温州(みかん)の栽培面積",
+      "href": "/ranking/sasebo-satsuma-mandarin-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:sashimi-platter-consumption-expenditure",
@@ -1058,6 +1138,14 @@
       "published": true
     },
     {
+      "id": "ranking:sawmill-roundwood-consumption-volume",
+      "kind": "ranking",
+      "key": "sawmill-roundwood-consumption-volume",
+      "title": "製材工場が使った丸太の量",
+      "href": "/ranking/sawmill-roundwood-consumption-volume",
+      "published": false
+    },
+    {
       "id": "ranking:sawmill-roundwood-demand-volume",
       "kind": "ranking",
       "key": "sawmill-roundwood-demand-volume",
@@ -1128,6 +1216,14 @@
       "title": "製材品を県外へ出荷する割合",
       "href": "/ranking/sawnwood-out-of-prefecture-share",
       "published": true
+    },
+    {
+      "id": "ranking:sawnwood-out-of-prefecture-shipment-volume",
+      "kind": "ranking",
+      "key": "sawnwood-out-of-prefecture-shipment-volume",
+      "title": "県外へ出荷した製材品の量",
+      "href": "/ranking/sawnwood-out-of-prefecture-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:sawnwood-packaging-shipment-volume",
@@ -1978,6 +2074,14 @@
       "published": true
     },
     {
+      "id": "ranking:sdgs-promoting-municipality-share",
+      "kind": "ranking",
+      "key": "sdgs-promoting-municipality-share",
+      "title": "SDGsの達成に取り組む自治体の割合",
+      "href": "/ranking/sdgs-promoting-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:sea-bream-consumption-expenditure",
       "kind": "ranking",
       "key": "sea-bream-consumption-expenditure",
@@ -2448,6 +2552,14 @@
       "title": "自宅以外の土地・建物の資産額",
       "href": "/ranking/second-property-asset-value-per-household",
       "published": true
+    },
+    {
+      "id": "ranking:second-residential-land-owner-household-count",
+      "kind": "ranking",
+      "key": "second-residential-land-owner-household-count",
+      "title": "自宅の敷地以外に宅地を持つ世帯の数",
+      "href": "/ranking/second-residential-land-owner-household-count",
+      "published": false
     },
     {
       "id": "ranking:second-residential-land-self-use-share",
@@ -3266,6 +3378,22 @@
       "published": true
     },
     {
+      "id": "ranking:seinan-no-hikari-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "seinan-no-hikari-citrus-cultivated-area",
+      "title": "西南のひかり(かんきつ)の栽培面積",
+      "href": "/ranking/seinan-no-hikari-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:seinan-no-hikari-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "seinan-no-hikari-citrus-harvest-volume",
+      "title": "西南のひかり(かんきつ)の収穫量",
+      "href": "/ranking/seinan-no-hikari-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:seismic-diagnosis-owner-home-rate",
       "kind": "ranking",
       "key": "seismic-diagnosis-owner-home-rate",
@@ -3658,6 +3786,22 @@
       "published": true
     },
     {
+      "id": "ranking:seminole-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "seminole-citrus-cultivated-area",
+      "title": "セミノール(かんきつ)の栽培面積",
+      "href": "/ranking/seminole-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:seminole-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "seminole-citrus-harvest-volume",
+      "title": "セミノール(かんきつ)の収穫量",
+      "href": "/ranking/seminole-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:senbei-price",
       "kind": "ranking",
       "key": "senbei-price",
@@ -3808,6 +3952,14 @@
       "title": "老人福祉センター従事者数",
       "href": "/ranking/senior-welfare-center-staff-per-100k-65plus",
       "published": true
+    },
+    {
+      "id": "ranking:senshu-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "senshu-apple-cultivated-area",
+      "title": "千秋(りんご)の栽培面積",
+      "href": "/ranking/senshu-apple-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:sentence-execution-directed-count",
@@ -4522,6 +4674,22 @@
       "published": true
     },
     {
+      "id": "ranking:setoka-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "setoka-citrus-cultivated-area",
+      "title": "せとか(かんきつ)の栽培面積",
+      "href": "/ranking/setoka-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:setoka-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "setoka-citrus-harvest-volume",
+      "title": "せとか(かんきつ)の収穫量",
+      "href": "/ranking/setoka-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:seven-or-more-person-household-ratio",
       "kind": "ranking",
       "key": "seven-or-more-person-household-ratio",
@@ -4938,6 +5106,14 @@
       "published": true
     },
     {
+      "id": "ranking:sheep-meat-inspection-head-count",
+      "kind": "ranking",
+      "key": "sheep-meat-inspection-head-count",
+      "title": "と畜検査を受けた羊の頭数",
+      "href": "/ranking/sheep-meat-inspection-head-count",
+      "published": false
+    },
+    {
       "id": "ranking:sheep-shipment-count",
       "kind": "ranking",
       "key": "sheep-shipment-count",
@@ -5218,6 +5394,22 @@
       "published": true
     },
     {
+      "id": "ranking:shinano-gold-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "shinano-gold-apple-cultivated-area",
+      "title": "シナノゴールド(りんご)の栽培面積",
+      "href": "/ranking/shinano-gold-apple-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:shinano-sweet-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "shinano-sweet-apple-cultivated-area",
+      "title": "シナノスイート(りんご)の栽培面積",
+      "href": "/ranking/shinano-sweet-apple-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:shine-muscat-grape-cultivated-area",
       "kind": "ranking",
       "key": "shine-muscat-grape-cultivated-area",
@@ -5370,6 +5562,14 @@
       "published": true
     },
     {
+      "id": "ranking:shirakaga-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "shirakaga-ume-cultivated-area",
+      "title": "白加賀(梅)の栽培面積",
+      "href": "/ranking/shirakaga-ume-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:shirakaga-ume-green-fruit-use-volume",
       "kind": "ranking",
       "key": "shirakaga-ume-green-fruit-use-volume",
@@ -5400,6 +5600,22 @@
       "title": "梅干し用の「白加賀」の量",
       "href": "/ranking/shirakaga-ume-pickling-use-volume",
       "published": true
+    },
+    {
+      "id": "ranking:shiranuhi-cultivated-area",
+      "kind": "ranking",
+      "key": "shiranuhi-cultivated-area",
+      "title": "不知火(デコポンの品種)の栽培面積",
+      "href": "/ranking/shiranuhi-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:shiranuhi-harvest-volume",
+      "kind": "ranking",
+      "key": "shiranuhi-harvest-volume",
+      "title": "不知火(デコポンの品種)の収穫量",
+      "href": "/ranking/shiranuhi-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:shiranui-citrus-price",
@@ -7546,6 +7762,14 @@
       "published": true
     },
     {
+      "id": "ranking:small-establishment-daily-working-hours",
+      "kind": "ranking",
+      "key": "small-establishment-daily-working-hours",
+      "title": "従業員1〜4人の事業所の1日の労働時間",
+      "href": "/ranking/small-establishment-daily-working-hours",
+      "published": false
+    },
+    {
       "id": "ranking:small-establishment-female-worker-share",
       "kind": "ranking",
       "key": "small-establishment-female-worker-share",
@@ -7706,6 +7930,14 @@
       "published": true
     },
     {
+      "id": "ranking:small-establishment-regular-employee-count",
+      "kind": "ranking",
+      "key": "small-establishment-regular-employee-count",
+      "title": "従業員1〜4人の事業所で働く人の数",
+      "href": "/ranking/small-establishment-regular-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:small-hospital-under-100-beds-share",
       "kind": "ranking",
       "key": "small-hospital-under-100-beds-share",
@@ -7728,6 +7960,14 @@
       "title": "床面積30㎡以下の新築住宅の割合",
       "href": "/ranking/small-new-dwelling-share",
       "published": true
+    },
+    {
+      "id": "ranking:small-poultry-processing-plant-count",
+      "kind": "ranking",
+      "key": "small-poultry-processing-plant-count",
+      "title": "小規模な食鳥処理場の数",
+      "href": "/ranking/small-poultry-processing-plant-count",
+      "published": false
     },
     {
       "id": "ranking:small-rural-settlement-share",
@@ -9512,6 +9752,14 @@
       "title": "飼料用ソルゴーの10a当たり収量",
       "href": "/ranking/sorghum-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:soshu-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "soshu-persimmon-cultivated-area",
+      "title": "早秋(柿)の栽培面積",
+      "href": "/ranking/soshu-persimmon-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:sound-information-production-company-headquarters-count",
@@ -12738,6 +12986,22 @@
       "published": true
     },
     {
+      "id": "ranking:star-fruit-cultivated-area",
+      "kind": "ranking",
+      "key": "star-fruit-cultivated-area",
+      "title": "スターフルーツの栽培面積",
+      "href": "/ranking/star-fruit-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:star-fruit-harvest-volume",
+      "kind": "ranking",
+      "key": "star-fruit-harvest-volume",
+      "title": "スターフルーツの収穫量",
+      "href": "/ranking/star-fruit-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:started-building-construction-cost",
       "kind": "ranking",
       "key": "started-building-construction-cost",
@@ -14330,12 +14594,52 @@
       "published": true
     },
     {
+      "id": "ranking:sudachi-cultivated-area",
+      "kind": "ranking",
+      "key": "sudachi-cultivated-area",
+      "title": "すだちの栽培面積",
+      "href": "/ranking/sudachi-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sudachi-harvest-volume",
+      "kind": "ranking",
+      "key": "sudachi-harvest-volume",
+      "title": "すだちの収穫量",
+      "href": "/ranking/sudachi-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:sudaidai-cultivated-area",
+      "kind": "ranking",
+      "key": "sudaidai-cultivated-area",
+      "title": "酢だいだいの栽培面積",
+      "href": "/ranking/sudaidai-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sudaidai-harvest-volume",
+      "kind": "ranking",
+      "key": "sudaidai-harvest-volume",
+      "title": "酢だいだいの収穫量",
+      "href": "/ranking/sudaidai-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:suffocation-death-count",
       "kind": "ranking",
       "key": "suffocation-death-count",
       "title": "窒息事故による死亡者数",
       "href": "/ranking/suffocation-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:sugar-beet-harvest-volume",
+      "kind": "ranking",
+      "key": "sugar-beet-harvest-volume",
+      "title": "てんさいの収穫量",
+      "href": "/ranking/sugar-beet-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:sugar-consumption-expenditure",
@@ -14520,6 +14824,14 @@
       "title": "工場の排ガスの硫黄酸化物の測定件数",
       "href": "/ranking/sulfur-oxide-measurement-inspection-count",
       "published": true
+    },
+    {
+      "id": "ranking:summer-angel-japanese-plum-cultivated-area",
+      "kind": "ranking",
+      "key": "summer-angel-japanese-plum-cultivated-area",
+      "title": "サマーエンジェル(すもも)の栽培面積",
+      "href": "/ranking/summer-angel-japanese-plum-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:summer-autumn-bell-pepper-harvest-volume",
@@ -15488,6 +15800,22 @@
       "title": "さつまいもの10a当たり収量",
       "href": "/ranking/sweet-potato-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:sweet-spring-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "sweet-spring-citrus-cultivated-area",
+      "title": "スイートスプリング(かんきつ)の栽培面積",
+      "href": "/ranking/sweet-spring-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sweet-spring-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "sweet-spring-citrus-harvest-volume",
+      "title": "スイートスプリング(かんきつ)の収穫量",
+      "href": "/ranking/sweet-spring-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:swimming-crab-fishery-output-value",

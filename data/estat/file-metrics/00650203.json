@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00650203",
+  "survey": "水質汚濁物質排出量総合調査",
+  "files": {
+    "000032187096": {
+      "sha256": "46fee64de56a35d2265963d193726ba957ae9dda91e0b8f91143de135397e020",
+      "table": "水質汚濁物質排出量総合調査_令和３年度"
+    }
+  },
+  "metrics": [
+    {
+      "key": "bod-pollution-load",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032187096",
+          "sheet": "3-4-4-1",
+          "column": 4,
+          "header": "負荷量(kg/日)"
+        }
+      ]
+    },
+    {
+      "key": "cod-pollution-load",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032187096",
+          "sheet": "3-4-4-2",
+          "column": 4,
+          "header": "負荷量(kg/日)"
+        }
+      ]
+    },
+    {
+      "key": "ss-pollution-load",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1,
+      "points": [
+        {
+          "year": 2021,
+          "file": "000032187096",
+          "sheet": "3-4-4-3",
+          "column": 4,
+          "header": "負荷量(kg/日)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "2024年度の回の都道府県別の汚濁負荷量",
+      "reason": "e-Stat の2024年度のファイルの値が2021年度のファイルと1の位まで同じで、2024年度の値と確かめられない"
+    },
+    {
+      "what": "燐含有量の負荷量・平均水質",
+      "reason": "全国の合計が窒素とほぼ同じ1日144万kgで、佐賀県だけで全国の3分の1を超え、単位か入力の誤りが疑われる"
+    },
+    {
+      "what": "窒素含有量の負荷量・平均水質",
+      "reason": "北海道が平均288mg/Lで全国の6割を占め、ほかの県と桁が違う。入力の誤りが疑われる"
+    },
+    {
+      "what": "BOD・COD・SS の平均水質、対象の事業場数・排水量",
+      "reason": "一部の事業場の測定値に左右される平均と、回収できた調査票の数で、県の水質や工場の数を表さない"
+    },
+    {
+      "what": "調査対象数・回収数・稼働別の事業場数",
+      "reason": "都道府県が所管する分だけで、政令市の分が別の行にあり県の合計にならない"
+    }
+  ]
+}

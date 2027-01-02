@@ -29,7 +29,7 @@ export const greenhouseDamagedShare: MetricConfig = {
   ],
   "supplementalSources": [
     {
-      "years": [2003, 2008, 2009],
+      "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -41,7 +41,8 @@ export const greenhouseDamagedShare: MetricConfig = {
     },
   ],
   "years": {
-    "years": [2003, 2008, 2009, 2014, 2015]
+    "from": 2003,
+    "to": 2015
   },
   "yearFormat": "fiscal",
   "visualization": {

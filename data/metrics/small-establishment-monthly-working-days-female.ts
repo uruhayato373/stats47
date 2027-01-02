@@ -22,6 +22,17 @@ export const smallEstablishmentMonthlyWorkingDaysFemale: MetricConfig = {
   "surveyId": "monthly-labour-survey",
   "supplementalSources": [
     {
+      "years": [2002, 2003, 2015, 2016, 2017, 2018, 2019, 2020],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「毎月勤労統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450071",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2004,
         2005,
@@ -42,15 +53,15 @@ export const smallEstablishmentMonthlyWorkingDaysFemale: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
+    "lastYear": 2020,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2020年が最後"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2004,
-    "to": 2014
+    "from": 2002,
+    "to": 2020
   },
   "yearFormat": "calendar",
   "visualization": {

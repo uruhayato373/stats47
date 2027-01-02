@@ -20,10 +20,10 @@ export const farmlandConversionToGolfCourseArea: MetricConfig = {
       "description": "ゴルフ場に転用した農地の面積の県別の値を、e-Stat の表計算ファイルから読む。",
       "provenance": {
         "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601",
-        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698843",
-        "table": "農地法による権利移動の各種構成別編（都道府県別、ブロック別）_10-6_用途別の農地等の転用 用途別の農地転用面積の合計",
-        "valueColumn": "商業サービス等用地/工鉱業/ゴルフ場/用地/等施設",
-        "dataYear": "2003〜2009年",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040414265",
+        "table": "農地法による権利移動の各種構成別編（都道府県別、ブロック別）_5-8_用途別の農地等の転用 用途別の農地転用面積の合計",
+        "valueColumn": "商業サービス等用地/ゴルフ場",
+        "dataYear": "2003〜2023年",
         "accessedAt": "2027-01-02",
         "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00500601 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
@@ -34,15 +34,14 @@ export const farmlandConversionToGolfCourseArea: MetricConfig = {
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
   },
   "seriesEnd": {
-    "lastYear": 2009,
-    "reason": "この調査の統計表は2009年の回を最後に e-Stat に無い"
+    "lastYear": 2023,
+    "reason": "農地の権利移動・借賃等調査の2023年の値が e-Stat にある最新の回"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2003,
-    "to": 2009
+    "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
   },
   "yearFormat": "calendar",
   "visualization": {

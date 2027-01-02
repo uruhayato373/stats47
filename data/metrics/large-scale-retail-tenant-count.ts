@@ -18,7 +18,7 @@ export const largeScaleRetailTenantCount: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [2004],
+      "years": [2002, 2004],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -54,7 +54,7 @@ export const largeScaleRetailTenantCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [2004, 2007, 2014]
+    "years": [2002, 2004, 2007, 2014]
   },
   "yearFormat": "calendar",
   "visualization": {

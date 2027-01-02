@@ -19,6 +19,17 @@ export const meatSellerNotifiedCount: MetricConfig = {
   "surveyId": "meat-inspection-survey",
   "supplementalSources": [
     {
+      "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「食肉検査等情報還元調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450192",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2016
       ],
@@ -49,11 +60,8 @@ export const meatSellerNotifiedCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2015,
-      2016,
-      2017
-    ]
+    "from": 2003,
+    "to": 2025
   },
   "yearFormat": "fiscal",
   "visualization": {

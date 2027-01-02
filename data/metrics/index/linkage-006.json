@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-diabetes-death-rate-female",
+      "pageId": null,
+      "title": "糖尿病の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249580"
+        },
+        "fetcherKey": "manual",
+        "configHash": "553684d7c65c807a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-diabetes-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-cooperative-corporation-count",
       "pageId": "ranking:agri-cooperative-corporation-count",
       "title": "農事組合法人の数",
@@ -457,10 +481,38 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d35733f5adc34b86"
+        "configHash": "9fe7bbb61a6c8019"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5397,6 +5449,30 @@
       "themes": []
     },
     {
+      "metricKey": "farmland-loan-total-area",
+      "pageId": null,
+      "title": "新しく貸し借りされた農地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040248026"
+        },
+        "fetcherKey": "manual",
+        "configHash": "db22d372df5cef05"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-loan-total-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "farmland-promotion-act-sale-count",
       "pageId": "ranking:farmland-promotion-act-sale-count",
       "title": "市町村の計画による農地の売買件数",
@@ -5436,7 +5512,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5448,7 +5535,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7f611af9d7bbbba6"
+        "configHash": "52805898af50043b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6150,6 +6237,30 @@
       "themes": []
     },
     {
+      "metricKey": "free-low-cost-elderly-facility-resident-count",
+      "pageId": null,
+      "title": "介護老人保健施設で無料低額の対象となった入所者の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031816616"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0875dfb80f3c26fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:free-low-cost-elderly-facility-resident-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "free-mail-magazine-user-rate",
       "pageId": "ranking:free-mail-magazine-user-rate",
       "title": "無料のメールマガジンを受け取る人の割合",
@@ -6368,10 +6479,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dd082c4bf4b93094"
+        "configHash": "a5fc5ad9a5246110"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9805,6 +9929,54 @@
       "themes": []
     },
     {
+      "metricKey": "land-gravel-sand-extraction-volume",
+      "pageId": null,
+      "title": "陸の平地で採取した砂利・砂の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-gravel-sand-extraction-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "land-sale-transaction-count",
+      "pageId": null,
+      "title": "土地の売買の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434463"
+        },
+        "fetcherKey": "manual",
+        "configHash": "19fb2682e458081d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-sale-transaction-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "laparoscopic-surgery-preoperative-length-of-stay",
       "pageId": "ranking:laparoscopic-surgery-preoperative-length-of-stay",
       "title": "腹腔鏡手術の手術前の平均在院日数",
@@ -10669,10 +10841,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "236930b5bfa40376"
+        "configHash": "98b2a645eb336330"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11137,6 +11322,30 @@
       "consumers": [
         {
           "pageId": "ranking:monthly-spending-gas-nsfie",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mutsu-apple-cultivated-area",
+      "pageId": null,
+      "title": "陸奥(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040266868"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2a6c61dc34f85a9f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mutsu-apple-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -12965,10 +13174,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2492db84a04c456f"
+        "configHash": "1bb6146c4f1e1e9f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15650,10 +15872,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f83423eccea2c377"
+        "configHash": "6b026fa6469a5685"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18361,6 +18597,54 @@
         },
         {
           "pageId": "ranking:women-class-lecture-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-leave-days-per-case",
+      "pageId": null,
+      "title": "労災の休業の給付1件当たりの日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270718"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e6f135e54406f6ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-leave-days-per-case",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-medical-benefit-per-day",
+      "pageId": null,
+      "title": "労災の治療1日当たりの治療費",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270718"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e6f135e54406f6ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-medical-benefit-per-day",
           "kind": "ranking"
         }
       ],

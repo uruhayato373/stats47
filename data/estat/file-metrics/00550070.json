@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00550070",
+  "survey": "特定機械設備統計調査",
+  "readerQuestions": [
+    {
+      "question": "工場にある金属工作機械の台数が多い都道府県は？",
+      "rankingKey": "metal-cutting-machine-tools-installed"
+    },
+    {
+      "question": "工場にある溶接機・溶断機の台数が多い都道府県は？",
+      "rankingKey": "welding-machines-installed"
+    },
+    {
+      "question": "工場にある自動組立装置の台数が多い都道府県は？",
+      "rankingKey": "automatic-assembly-machines-installed"
+    }
+  ],
+  "files": {
+    "000002311621": {
+      "sha256": "34a38cd92574f9392d9342fe711bca64e94936e66bf244e6ab7ec83a7121f200",
+      "table": "6_第6表"
+    }
+  },
+  "metrics": [
+    {
+      "key": "metal-cutting-machine-tools-installed",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 1994,
+          "file": "000002311621",
+          "sheet": "6表 地域別",
+          "column": 3,
+          "header": "金属工作機械/構成比"
+        }
+      ]
+    },
+    {
+      "key": "metal-forming-machines-installed",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 1994,
+          "file": "000002311621",
+          "sheet": "6表 地域別",
+          "column": 5,
+          "header": "第二次金属加工機械/構成比"
+        }
+      ]
+    },
+    {
+      "key": "welding-machines-installed",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 1994,
+          "file": "000002311621",
+          "sheet": "6表 地域別",
+          "column": 7,
+          "header": "溶接機及び溶断機/構成比"
+        }
+      ]
+    },
+    {
+      "key": "laser-processing-machines-installed",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 1994,
+          "file": "000002311621",
+          "sheet": "6表 地域別",
+          "column": 9,
+          "header": "レーザ加工機/構成比"
+        }
+      ]
+    },
+    {
+      "key": "automatic-assembly-machines-installed",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 1994,
+          "file": "000002311621",
+          "sheet": "6表 地域別",
+          "column": 11,
+          "header": "自動組立装置/構成比"
+        }
+      ]
+    },
+    {
+      "key": "industrial-robots-installed",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 1994,
+          "file": "000002311621",
+          "sheet": "6表 地域別",
+          "column": 13,
+          "header": "産業用ロボット/構成比"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "事業所数の列",
+      "reason": "調査の集計に入った工場の数で、県の特徴ではなく調べた数を表す"
+    },
+    {
+      "what": "構成比の列",
+      "reason": "全国の台数に占める割合で、台数の順位と同じになる"
+    },
+    {
+      "what": "第1表から第5表と第7表",
+      "reason": "業種別・規模別・機械の種類別の全国の表で、県の値が無い"
+    }
+  ]
+}

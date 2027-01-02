@@ -23,6 +23,17 @@ export const konjacPotatoYieldPer10a: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
+      "years": [1988, 1989, 1990, 1991, 1992, 1993],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2015
       ],
@@ -107,25 +118,7 @@ export const konjacPotatoYieldPer10a: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      1958,
-      1959,
-      1960,
-      1961,
-      1968,
-      1969,
-      1970,
-      1994,
-      1997,
-      2000,
-      2003,
-      2006,
-      2009,
-      2012,
-      2015,
-      2018,
-      2024
-    ]
+    "years": [1958, 1959, 1960, 1961, 1968, 1969, 1970, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1997, 2000, 2003, 2006, 2009, 2012, 2015, 2018, 2024]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500907",
+  "survey": "獣医学生就職状況調査",
+  "readerQuestions": [
+    {
+      "question": "獣医学の課程を卒業した学生が多い都道府県は？",
+      "rankingKey": "veterinary-student-graduate-count"
+    },
+    {
+      "question": "動物病院に就職した獣医学生が多い都道府県は？",
+      "rankingKey": "veterinary-graduate-pet-clinic-employment-count"
+    }
+  ],
+  "files": {
+    "000040530147": {
+      "sha256": "0726c8eccf6e5e7c0bab121530a63e36132b6cb4de1a749be102d83b8fb33c05",
+      "table": "獣医学生就職状況調査_1-1_就職先職種別就職状況（令和８年３月末時点）_男女計"
+    }
+  },
+  "metrics": [
+    {
+      "key": "veterinary-student-graduate-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2026,
+          "file": "000040530147",
+          "sheet": "１（１）",
+          "column": 1,
+          "header": "計/人"
+        }
+      ]
+    },
+    {
+      "key": "veterinary-graduate-pet-clinic-employment-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2026,
+          "file": "000040530147",
+          "sheet": "１（１）",
+          "column": 21,
+          "header": "動物診療施設/愛玩動物関係/人"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "1-1 の公務員・民間団体・産業動物の診療施設・進学などの就職先別の人数",
+      "reason": "就職先で分けると、ほとんどの大学の県で数人しかいない"
+    },
+    {
+      "what": "1-1 の男女別",
+      "reason": "男女別に分けても卒業生の総数と順位がほぼ同じになる"
+    },
+    {
+      "what": "1-2 就職先都道府県別就職状況（大学の県ごとの行）",
+      "reason": "大学の県と就職先の県の組み合わせの表で、行の合計は就職者の総数と同じ内容。就職先の県ごとの合計は列にあり、県別の行として読めない"
+    }
+  ]
+}

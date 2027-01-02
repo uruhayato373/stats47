@@ -19,6 +19,17 @@ export const riceFarmHouseholdYearEndStock: MetricConfig = {
   "surveyId": "producer-rice-stock-survey",
   "supplementalSources": [
     {
+      "years": [2010, 2011, 2012, 2013, 2014],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「生産者の米穀在庫等調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2016
       ],
@@ -53,7 +64,7 @@ export const riceFarmHouseholdYearEndStock: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2015,
+    "from": 2010,
     "to": 2017
   },
   "yearFormat": "fiscal",

@@ -5622,6 +5622,30 @@
       "themes": []
     },
     {
+      "metricKey": "hyuganatsu-harvest-volume",
+      "pageId": null,
+      "title": "日向夏の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hyuganatsu-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "in-prefecture-machinery-installation-prime-completed-construction",
       "pageId": "ranking:in-prefecture-machinery-installation-prime-completed-construction",
       "title": "県内で施工された機械装置などの工事の元請完成工事高",
@@ -7292,6 +7316,7 @@
           "retained": [
             {
               "years": [
+                2002,
                 2004
               ],
               "ingest": "estat-files",
@@ -7304,7 +7329,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b6ddd1ee6856832d"
+        "configHash": "c8f086fe5893ae41"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7943,10 +7968,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "284c2f2f2d49a09c"
+        "configHash": "63dea1cbe8902924"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9161,6 +9199,30 @@
       "consumers": [
         {
           "pageId": "ranking:metalworking-machinery-part-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "midwife-school-count",
+      "pageId": null,
+      "title": "助産師を養成する学校の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543246"
+        },
+        "fetcherKey": "manual",
+        "configHash": "679de12e59e11761"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:midwife-school-count",
           "kind": "ranking"
         }
       ],
@@ -12570,6 +12632,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-high-school-gymnasium-floor-area",
+      "pageId": null,
+      "title": "公立高校の体育館の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426141"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1256398cbb7c061f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-high-school-gymnasium-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-wifi-unused-area-rate",
       "pageId": "ranking:public-wifi-unused-area-rate",
       "title": "提供エリアが狭く公衆無線LANを使わない人の割合",
@@ -15239,6 +15325,30 @@
       "themes": []
     },
     {
+      "metricKey": "shiranuhi-harvest-volume",
+      "pageId": null,
+      "title": "不知火(デコポンの品種)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shiranuhi-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "silkworm-farm-household-count",
       "pageId": null,
       "title": "養蚕農家の数",
@@ -16023,6 +16133,30 @@
       "themes": []
     },
     {
+      "metricKey": "small-establishment-daily-working-hours",
+      "pageId": null,
+      "title": "従業員1〜4人の事業所の1日の労働時間",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032085580"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65922c3d8ff04f50"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:small-establishment-daily-working-hours",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "social-welfare-corporation-building-floor-area",
       "pageId": "ranking:social-welfare-corporation-building-floor-area",
       "title": "社会福祉法人が所有する建物の延べ床面積",
@@ -16264,10 +16398,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e530b0bc240f156f"
+        "configHash": "9fc872feeaa95675"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19333,6 +19480,30 @@
       "themes": []
     },
     {
+      "metricKey": "wild-grape-harvest-volume",
+      "pageId": null,
+      "title": "やまぶどうの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wild-grape-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "woody-biomass-self-use-generator-count",
       "pageId": "ranking:woody-biomass-self-use-generator-count",
       "title": "自家利用する木質バイオマス発電機の数",
@@ -19539,6 +19710,30 @@
       "consumers": [
         {
           "pageId": "ranking:woody-biomass-self-use-generator-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-construction",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-construction",
           "kind": "ranking"
         }
       ],

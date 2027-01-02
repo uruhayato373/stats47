@@ -594,6 +594,14 @@
       "published": true
     },
     {
+      "id": "ranking:active-consumer-coop-count",
+      "kind": "ranking",
+      "key": "active-consumer-coop-count",
+      "title": "活動している生協の数",
+      "href": "/ranking/active-consumer-coop-count",
+      "published": false
+    },
+    {
       "id": "ranking:active-job-opening-ratio",
       "kind": "ranking",
       "key": "active-job-opening-ratio",
@@ -1306,6 +1314,174 @@
       "published": true
     },
     {
+      "id": "ranking:age-adjusted-accident-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-accident-death-rate-female",
+      "title": "不慮の事故の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-accident-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-accident-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-accident-death-rate-male",
+      "title": "不慮の事故の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-accident-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-acute-myocardial-infarction-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-acute-myocardial-infarction-death-rate-female",
+      "title": "急性心筋梗塞の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-acute-myocardial-infarction-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-acute-myocardial-infarction-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-acute-myocardial-infarction-death-rate-male",
+      "title": "急性心筋梗塞の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-acute-myocardial-infarction-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-aortic-aneurysm-dissection-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-aortic-aneurysm-dissection-death-rate-female",
+      "title": "大動脈瘤・大動脈解離の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-aortic-aneurysm-dissection-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-aortic-aneurysm-dissection-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-aortic-aneurysm-dissection-death-rate-male",
+      "title": "大動脈瘤・大動脈解離の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-aortic-aneurysm-dissection-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-arrhythmia-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-arrhythmia-death-rate-female",
+      "title": "不整脈の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-arrhythmia-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-arrhythmia-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-arrhythmia-death-rate-male",
+      "title": "不整脈の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-arrhythmia-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-breast-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-breast-cancer-death-rate-female",
+      "title": "乳がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-breast-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-cancer-death-rate-female",
+      "title": "がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-cancer-death-rate-male",
+      "title": "がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-cerebral-infarction-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-cerebral-infarction-death-rate-female",
+      "title": "脳梗塞の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-cerebral-infarction-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-cerebral-infarction-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-cerebral-infarction-death-rate-male",
+      "title": "脳梗塞の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-cerebral-infarction-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-cerebrovascular-disease-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-cerebrovascular-disease-death-rate-female",
+      "title": "脳血管疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-cerebrovascular-disease-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-cerebrovascular-disease-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-cerebrovascular-disease-death-rate-male",
+      "title": "脳血管疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-cerebrovascular-disease-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-colon-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-colon-cancer-death-rate-female",
+      "title": "結腸がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-colon-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-colon-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-colon-cancer-death-rate-male",
+      "title": "結腸がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-colon-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-colorectal-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-colorectal-cancer-death-rate-female",
+      "title": "大腸がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-colorectal-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-colorectal-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-colorectal-cancer-death-rate-male",
+      "title": "大腸がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-colorectal-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-copd-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-copd-death-rate-female",
+      "title": "慢性閉塞性肺疾患（COPD）の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-copd-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-copd-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-copd-death-rate-male",
+      "title": "慢性閉塞性肺疾患（COPD）の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-copd-death-rate-male",
+      "published": false
+    },
+    {
       "id": "ranking:age-adjusted-death-rate-female-h27-per-1000",
       "kind": "ranking",
       "key": "age-adjusted-death-rate-female-h27-per-1000",
@@ -1338,6 +1514,214 @@
       "published": false
     },
     {
+      "id": "ranking:age-adjusted-diabetes-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-diabetes-death-rate-female",
+      "title": "糖尿病の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-diabetes-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-diabetes-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-diabetes-death-rate-male",
+      "title": "糖尿病の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-diabetes-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-esophageal-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-esophageal-cancer-death-rate-female",
+      "title": "食道がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-esophageal-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-esophageal-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-esophageal-cancer-death-rate-male",
+      "title": "食道がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-esophageal-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-gallbladder-bile-duct-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-gallbladder-bile-duct-cancer-death-rate-female",
+      "title": "胆のう・胆道がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-gallbladder-bile-duct-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-gallbladder-bile-duct-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-gallbladder-bile-duct-cancer-death-rate-male",
+      "title": "胆のう・胆道がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-gallbladder-bile-duct-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-heart-disease-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-heart-disease-death-rate-female",
+      "title": "心疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-heart-disease-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-heart-disease-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-heart-disease-death-rate-male",
+      "title": "心疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-heart-disease-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-heart-failure-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-heart-failure-death-rate-female",
+      "title": "心不全の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-heart-failure-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-heart-failure-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-heart-failure-death-rate-male",
+      "title": "心不全の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-heart-failure-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-hypertensive-disease-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-hypertensive-disease-death-rate-female",
+      "title": "高血圧性疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-hypertensive-disease-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-hypertensive-disease-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-hypertensive-disease-death-rate-male",
+      "title": "高血圧性疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-hypertensive-disease-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-intracerebral-hemorrhage-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-intracerebral-hemorrhage-death-rate-female",
+      "title": "脳内出血の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-intracerebral-hemorrhage-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-intracerebral-hemorrhage-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-intracerebral-hemorrhage-death-rate-male",
+      "title": "脳内出血の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-intracerebral-hemorrhage-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-ischemic-heart-disease-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-ischemic-heart-disease-death-rate-female",
+      "title": "虚血性心疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-ischemic-heart-disease-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-ischemic-heart-disease-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-ischemic-heart-disease-death-rate-male",
+      "title": "虚血性心疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-ischemic-heart-disease-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-kidney-failure-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-kidney-failure-death-rate-female",
+      "title": "腎不全の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-kidney-failure-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-kidney-failure-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-kidney-failure-death-rate-male",
+      "title": "腎不全の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-kidney-failure-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-leukemia-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-leukemia-death-rate-female",
+      "title": "白血病の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-leukemia-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-leukemia-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-leukemia-death-rate-male",
+      "title": "白血病の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-leukemia-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-liver-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-liver-cancer-death-rate-female",
+      "title": "肝臓がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-liver-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-liver-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-liver-cancer-death-rate-male",
+      "title": "肝臓がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-liver-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-liver-disease-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-liver-disease-death-rate-female",
+      "title": "肝疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-liver-disease-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-liver-disease-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-liver-disease-death-rate-male",
+      "title": "肝疾患の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-liver-disease-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-lung-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-lung-cancer-death-rate-female",
+      "title": "肺がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-lung-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-lung-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-lung-cancer-death-rate-male",
+      "title": "肺がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-lung-cancer-death-rate-male",
+      "published": false
+    },
+    {
       "id": "ranking:age-adjusted-mortality-female",
       "kind": "ranking",
       "key": "age-adjusted-mortality-female",
@@ -1359,6 +1743,110 @@
       "key": "age-adjusted-mortality-rate-old",
       "title": "年齢別死亡率",
       "href": "/ranking/age-adjusted-mortality-rate-old",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-pneumonia-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-pneumonia-death-rate-female",
+      "title": "肺炎の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-pneumonia-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-pneumonia-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-pneumonia-death-rate-male",
+      "title": "肺炎の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-pneumonia-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-prostate-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-prostate-cancer-death-rate-male",
+      "title": "前立腺がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-prostate-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-senility-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-senility-death-rate-female",
+      "title": "老衰の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-senility-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-senility-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-senility-death-rate-male",
+      "title": "老衰の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-senility-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-stomach-cancer-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-stomach-cancer-death-rate-female",
+      "title": "胃がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-stomach-cancer-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-stomach-cancer-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-stomach-cancer-death-rate-male",
+      "title": "胃がんの年齢調整死亡率",
+      "href": "/ranking/age-adjusted-stomach-cancer-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-subarachnoid-hemorrhage-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-subarachnoid-hemorrhage-death-rate-female",
+      "title": "くも膜下出血の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-subarachnoid-hemorrhage-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-subarachnoid-hemorrhage-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-subarachnoid-hemorrhage-death-rate-male",
+      "title": "くも膜下出血の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-subarachnoid-hemorrhage-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-suicide-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-suicide-death-rate-female",
+      "title": "自殺の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-suicide-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-suicide-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-suicide-death-rate-male",
+      "title": "自殺の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-suicide-death-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-traffic-accident-death-rate-female",
+      "kind": "ranking",
+      "key": "age-adjusted-traffic-accident-death-rate-female",
+      "title": "交通事故の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-traffic-accident-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-traffic-accident-death-rate-male",
+      "kind": "ranking",
+      "key": "age-adjusted-traffic-accident-death-rate-male",
+      "title": "交通事故の年齢調整死亡率",
+      "href": "/ranking/age-adjusted-traffic-accident-death-rate-male",
       "published": false
     },
     {
@@ -2554,12 +3042,44 @@
       "published": true
     },
     {
+      "id": "ranking:akatsuki-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "akatsuki-peach-cultivated-area",
+      "title": "あかつき(桃)の栽培面積",
+      "href": "/ranking/akatsuki-peach-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:akebi-cultivated-area",
+      "kind": "ranking",
+      "key": "akebi-cultivated-area",
+      "title": "あけびの栽培面積",
+      "href": "/ranking/akebi-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:akebi-harvest-volume",
+      "kind": "ranking",
+      "key": "akebi-harvest-volume",
+      "title": "あけびの収穫量",
+      "href": "/ranking/akebi-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:aki-queen-grape-cultivated-area",
       "kind": "ranking",
       "key": "aki-queen-grape-cultivated-area",
       "title": "安芸クイーン(ぶどう)の栽培面積",
       "href": "/ranking/aki-queen-grape-cultivated-area",
       "published": true
+    },
+    {
+      "id": "ranking:akibae-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "akibae-apple-cultivated-area",
+      "title": "秋映(りんご)の栽培面積",
+      "href": "/ranking/akibae-apple-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:akitakomachi-rice-5kg-price",
@@ -2832,6 +3352,22 @@
       "title": "アルツハイマー病の患者数",
       "href": "/ranking/alzheimer-disease-patient-count",
       "published": true
+    },
+    {
+      "id": "ranking:amakusa-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "amakusa-citrus-cultivated-area",
+      "title": "天草(かんきつ)の栽培面積",
+      "href": "/ranking/amakusa-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:amakusa-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "amakusa-citrus-harvest-volume",
+      "title": "天草(かんきつ)の収穫量",
+      "href": "/ranking/amakusa-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:ambulance-dispatch-count",
@@ -3122,6 +3658,14 @@
       "published": true
     },
     {
+      "id": "ranking:annual-agri-fishery-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-agri-fishery-freight-shipment-weight",
+      "title": "事業所から出荷された農水産品の重さ",
+      "href": "/ranking/annual-agri-fishery-freight-shipment-weight",
+      "published": false
+    },
+    {
       "id": "ranking:annual-agriculture-income-per-household",
       "kind": "ranking",
       "key": "annual-agriculture-income-per-household",
@@ -3130,12 +3674,28 @@
       "published": true
     },
     {
+      "id": "ranking:annual-air-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-air-freight-shipment-weight",
+      "title": "飛行機で出荷された荷物の重さ",
+      "href": "/ranking/annual-air-freight-shipment-weight",
+      "published": false
+    },
+    {
       "id": "ranking:annual-car-tax-burden",
       "kind": "ranking",
       "key": "annual-car-tax-burden",
       "title": "世帯が1年に払う自動車の税金",
       "href": "/ranking/annual-car-tax-burden",
       "published": true
+    },
+    {
+      "id": "ranking:annual-chemical-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-chemical-freight-shipment-weight",
+      "title": "事業所から出荷された化学工業品の重さ",
+      "href": "/ranking/annual-chemical-freight-shipment-weight",
+      "published": false
     },
     {
       "id": "ranking:annual-clear-days",
@@ -3154,6 +3714,14 @@
       "published": true
     },
     {
+      "id": "ranking:annual-commercial-truck-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-commercial-truck-freight-shipment-weight",
+      "title": "営業用トラックで出荷された荷物の重さ",
+      "href": "/ranking/annual-commercial-truck-freight-shipment-weight",
+      "published": false
+    },
+    {
       "id": "ranking:annual-disposable-income-all-households",
       "kind": "ranking",
       "key": "annual-disposable-income-all-households",
@@ -3168,6 +3736,30 @@
       "title": "年間救急出動件数",
       "href": "/ranking/annual-emergency-dispatches-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:annual-freight-arrival-weight",
+      "kind": "ranking",
+      "key": "annual-freight-arrival-weight",
+      "title": "事業所に届いた荷物の重さ",
+      "href": "/ranking/annual-freight-arrival-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-freight-import-weight",
+      "kind": "ranking",
+      "key": "annual-freight-import-weight",
+      "title": "事業所が海外から受け入れた荷物の重さ",
+      "href": "/ranking/annual-freight-import-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-freight-shipment-weight",
+      "title": "事業所から出荷された荷物の重さ",
+      "href": "/ranking/annual-freight-shipment-weight",
+      "published": false
     },
     {
       "id": "ranking:annual-health-insurance-premium-burden",
@@ -3394,12 +3986,60 @@
       "published": true
     },
     {
+      "id": "ranking:annual-light-industrial-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-light-industrial-freight-shipment-weight",
+      "title": "事業所から出荷された軽工業品の重さ",
+      "href": "/ranking/annual-light-industrial-freight-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-manufacturing-establishment-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-manufacturing-establishment-shipment-weight",
+      "title": "製造業の事業所から出荷された荷物の重さ",
+      "href": "/ranking/annual-manufacturing-establishment-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-metal-machinery-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-metal-machinery-freight-shipment-weight",
+      "title": "事業所から出荷された金属や機械の重さ",
+      "href": "/ranking/annual-metal-machinery-freight-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-mineral-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-mineral-freight-shipment-weight",
+      "title": "事業所から出荷された鉱産品の重さ",
+      "href": "/ranking/annual-mineral-freight-shipment-weight",
+      "published": false
+    },
+    {
       "id": "ranking:annual-minimum-relative-humidity",
       "kind": "ranking",
       "key": "annual-minimum-relative-humidity",
       "title": "年間最小相対湿度",
       "href": "/ranking/annual-minimum-relative-humidity",
       "published": true
+    },
+    {
+      "id": "ranking:annual-mining-establishment-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-mining-establishment-shipment-weight",
+      "title": "鉱業の事業所から出荷された荷物の重さ",
+      "href": "/ranking/annual-mining-establishment-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-misc-industrial-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-misc-industrial-freight-shipment-weight",
+      "title": "事業所から出荷された日用品など（雑工業品）の重さ",
+      "href": "/ranking/annual-misc-industrial-freight-shipment-weight",
+      "published": false
     },
     {
       "id": "ranking:annual-new-inpatients-general-hospital-per-100k",
@@ -3458,6 +4098,14 @@
       "published": true
     },
     {
+      "id": "ranking:annual-private-truck-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-private-truck-freight-shipment-weight",
+      "title": "自家用トラックで出荷された荷物の重さ",
+      "href": "/ranking/annual-private-truck-freight-shipment-weight",
+      "published": false
+    },
+    {
       "id": "ranking:annual-property-tax-burden",
       "kind": "ranking",
       "key": "annual-property-tax-burden",
@@ -3480,6 +4128,14 @@
       "title": "世帯が1年に払う公的年金の保険料",
       "href": "/ranking/annual-public-pension-premium-burden",
       "published": true
+    },
+    {
+      "id": "ranking:annual-rail-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-rail-freight-shipment-weight",
+      "title": "鉄道で出荷された荷物の重さ",
+      "href": "/ranking/annual-rail-freight-shipment-weight",
+      "published": false
     },
     {
       "id": "ranking:annual-remittance-income",
@@ -3538,6 +4194,14 @@
       "published": false
     },
     {
+      "id": "ranking:annual-sea-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-sea-freight-shipment-weight",
+      "title": "船で出荷された荷物の重さ",
+      "href": "/ranking/annual-sea-freight-shipment-weight",
+      "published": false
+    },
+    {
       "id": "ranking:annual-snow-days",
       "kind": "ranking",
       "key": "annual-snow-days",
@@ -3568,6 +4232,30 @@
       "title": "世帯が1年に払う税金と社会保険料",
       "href": "/ranking/annual-tax-and-social-insurance-burden",
       "published": true
+    },
+    {
+      "id": "ranking:annual-warehouse-establishment-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-warehouse-establishment-shipment-weight",
+      "title": "倉庫業の事業所から出荷された荷物の重さ",
+      "href": "/ranking/annual-warehouse-establishment-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-waste-freight-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-waste-freight-shipment-weight",
+      "title": "事業所から出荷された廃棄物など（排出物）の重さ",
+      "href": "/ranking/annual-waste-freight-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:annual-wholesale-establishment-shipment-weight",
+      "kind": "ranking",
+      "key": "annual-wholesale-establishment-shipment-weight",
+      "title": "卸売業の事業所から出荷された荷物の重さ",
+      "href": "/ranking/annual-wholesale-establishment-shipment-weight",
+      "published": false
     },
     {
       "id": "ranking:anpan-price",
@@ -4090,6 +4778,22 @@
       "published": true
     },
     {
+      "id": "ranking:apricot-cultivated-area",
+      "kind": "ranking",
+      "key": "apricot-cultivated-area",
+      "title": "あんずの栽培面積",
+      "href": "/ranking/apricot-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:apricot-harvest-volume",
+      "kind": "ranking",
+      "key": "apricot-harvest-volume",
+      "title": "あんずの収穫量",
+      "href": "/ranking/apricot-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:aquaculture-employed-persons",
       "kind": "ranking",
       "key": "aquaculture-employed-persons",
@@ -4514,6 +5218,14 @@
       "published": true
     },
     {
+      "id": "ranking:asbestos-special-survivor-pension-recipients",
+      "kind": "ranking",
+      "key": "asbestos-special-survivor-pension-recipients",
+      "title": "石綿（アスベスト）の特別遺族年金を受けている人の数",
+      "href": "/ranking/asbestos-special-survivor-pension-recipients",
+      "published": false
+    },
+    {
       "id": "ranking:asian-made-sneakers-price",
       "kind": "ranking",
       "key": "asian-made-sneakers-price",
@@ -4584,6 +5296,14 @@
       "title": "アスパラガスの10a当たり収量",
       "href": "/ranking/asparagus-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:asphalt-concrete-debris-generation",
+      "kind": "ranking",
+      "key": "asphalt-concrete-debris-generation",
+      "title": "アスファルト・コンクリート塊の発生量",
+      "href": "/ranking/asphalt-concrete-debris-generation",
+      "published": false
     },
     {
       "id": "ranking:asphalt-paving-mixture-producer-establishment-count",
@@ -4746,6 +5466,14 @@
       "published": true
     },
     {
+      "id": "ranking:assistant-nurse-applicant-ratio",
+      "kind": "ranking",
+      "key": "assistant-nurse-applicant-ratio",
+      "title": "准看護師養成所の入学競争率",
+      "href": "/ranking/assistant-nurse-applicant-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:assistant-nurse-capacity-fill-rate",
       "kind": "ranking",
       "key": "assistant-nurse-capacity-fill-rate",
@@ -4800,6 +5528,22 @@
       "title": "准看護師養成所の卒業生の県内就業率",
       "href": "/ranking/assistant-nurse-graduate-local-employment-rate",
       "published": true
+    },
+    {
+      "id": "ranking:assistant-nurse-graduates",
+      "kind": "ranking",
+      "key": "assistant-nurse-graduates",
+      "title": "准看護師養成所の卒業者数",
+      "href": "/ranking/assistant-nurse-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:assistant-nurse-graduates-employed-in-prefecture",
+      "kind": "ranking",
+      "key": "assistant-nurse-graduates-employed-in-prefecture",
+      "title": "准看護師養成所を出て県内で働く准看護師の数",
+      "href": "/ranking/assistant-nurse-graduates-employed-in-prefecture",
+      "published": false
     },
     {
       "id": "ranking:assistant-nurse-male-entrant-share",
@@ -4888,6 +5632,14 @@
       "title": "愛宕(日本なし)の栽培面積",
       "href": "/ranking/atago-japanese-pear-cultivated-area",
       "published": true
+    },
+    {
+      "id": "ranking:atago-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "atago-persimmon-cultivated-area",
+      "title": "柿の品種「愛宕」の栽培面積",
+      "href": "/ranking/atago-persimmon-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:athletics-stadium-count-private",
@@ -5200,6 +5952,14 @@
       "title": "オートロック付共同住宅率",
       "href": "/ranking/autolock-apartment-rate",
       "published": true
+    },
+    {
+      "id": "ranking:automatic-assembly-machines-installed",
+      "kind": "ranking",
+      "key": "automatic-assembly-machines-installed",
+      "title": "工場にある自動組立装置の台数",
+      "href": "/ranking/automatic-assembly-machines-installed",
+      "published": false
     },
     {
       "id": "ranking:automobile-acquisition-tax-grant-municipal",
@@ -7176,6 +7936,22 @@
       "title": "航空機燃料譲与税",
       "href": "/ranking/aviation-fuel-transfer-tax-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:avocado-cultivated-area",
+      "kind": "ranking",
+      "key": "avocado-cultivated-area",
+      "title": "アボカドの栽培面積",
+      "href": "/ranking/avocado-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:avocado-harvest-volume",
+      "kind": "ranking",
+      "key": "avocado-harvest-volume",
+      "title": "アボカドの収穫量",
+      "href": "/ranking/avocado-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:avocado-price",

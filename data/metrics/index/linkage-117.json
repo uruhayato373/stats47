@@ -1847,10 +1847,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7512c37aecd0fac9"
+        "configHash": "1e314416f777fef1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4170,6 +4183,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-average-standard-monthly-pay",
+      "pageId": null,
+      "title": "会社員の平均月収",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440450"
+        },
+        "fetcherKey": "manual",
+        "configHash": "912a3247c7a0adb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-standard-monthly-pay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employment-rate-15plus",
       "pageId": "ranking:employment-rate-15plus",
       "title": "働いている人の割合",
@@ -5862,6 +5899,30 @@
       "consumers": [
         {
           "pageId": "ranking:flood-damage-houses",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-children-in-international-schools-count",
+      "pageId": null,
+      "title": "外国人学校に通う外国人の子供の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478732"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7ffc68a7fbdbb36a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-children-in-international-schools-count",
           "kind": "ranking"
         }
       ],
@@ -10734,6 +10795,30 @@
       "themes": []
     },
     {
+      "metricKey": "marriage-duration-at-first-birth",
+      "pageId": null,
+      "title": "結婚から第1子が生まれるまでの年数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000032110019"
+        },
+        "fetcherKey": "manual",
+        "configHash": "33cca188a6a35973"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marriage-duration-at-first-birth",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "marriage-rate-japanese-husband-foreign-wife",
       "pageId": "ranking:marriage-rate-japanese-husband-foreign-wife",
       "title": "妻が外国人の結婚の割合",
@@ -10761,10 +10846,28 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1975,
+                1985,
+                1995,
+                2000,
+                2005,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5a1b7aebd30d843c"
+        "configHash": "10df6b5d82160662"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12951,6 +13054,30 @@
       "themes": []
     },
     {
+      "metricKey": "processed-grape-volume",
+      "pageId": null,
+      "title": "ワインやジュースなどの加工に使われたぶどうの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426380"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fe968167fe0d8f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:processed-grape-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "processed-meat-product-producer-establishment-count",
       "pageId": "ranking:processed-meat-product-producer-establishment-count",
       "title": "肉製品（ハム・ソーセージなど）の生産事業所数",
@@ -13533,6 +13660,30 @@
       "themes": []
     },
     {
+      "metricKey": "quarried-andesite-production-weight",
+      "pageId": null,
+      "title": "安山岩の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040267427"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d298bd700e7299fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:quarried-andesite-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ratio-65-plus-male",
       "pageId": null,
       "title": "65歳以上人口割合",
@@ -14053,6 +14204,30 @@
       "consumers": [
         {
           "pageId": "ranking:registered-drug-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "reikou-citrus-harvest-volume",
+      "pageId": null,
+      "title": "麗紅(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:reikou-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -14928,10 +15103,27 @@
                 "cdCat01": "006"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5abd1b7a7e116a09"
+        "configHash": "f3a452b1ea5bc616"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15802,6 +15994,30 @@
       "themes": []
     },
     {
+      "metricKey": "tonewase-persimmon-cultivated-area",
+      "pageId": null,
+      "title": "刀根早生(柿)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426401"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f21c6f3d803f61c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tonewase-persimmon-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "toy-wholesale-sales",
       "pageId": "ranking:toy-wholesale-sales",
       "title": "娯楽用品・おもちゃの卸売の年間販売額",
@@ -16490,10 +16706,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e0f835d53e948c00"
+        "configHash": "7f3be1cd922c32ae"
       },
       "dependencies": [],
       "normalizationDependencies": [

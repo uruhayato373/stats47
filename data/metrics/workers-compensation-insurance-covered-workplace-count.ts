@@ -17,6 +17,19 @@ export const workersCompensationInsuranceCoveredWorkplaceCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2024],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「労働者災害補償保険事業年報」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450582",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": "all",
   "yearFormat": "fiscal",
   "visualization": {

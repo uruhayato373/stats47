@@ -242,6 +242,14 @@
       "published": true
     },
     {
+      "id": "survey:coastal-shipping-transport-statistics",
+      "kind": "survey",
+      "key": "coastal-shipping-transport-statistics",
+      "title": "内航船舶輸送統計調査",
+      "href": "/survey/coastal-shipping-transport-statistics",
+      "published": false
+    },
+    {
       "id": "survey:commercial-dynamics-survey",
       "kind": "survey",
       "key": "commercial-dynamics-survey",
@@ -290,6 +298,14 @@
       "published": true
     },
     {
+      "id": "survey:construction-byproduct-survey",
+      "kind": "survey",
+      "key": "construction-byproduct-survey",
+      "title": "建設副産物実態調査",
+      "href": "/survey/construction-byproduct-survey",
+      "published": false
+    },
+    {
       "id": "survey:construction-orders-statistics",
       "kind": "survey",
       "key": "construction-orders-statistics",
@@ -304,6 +320,14 @@
       "title": "建設工事施工統計調査報告",
       "href": "/survey/construction-work-statistics",
       "published": true
+    },
+    {
+      "id": "survey:consumer-cooperative-survey",
+      "kind": "survey",
+      "key": "consumer-cooperative-survey",
+      "title": "消費生活協同組合（連合会）実態調査",
+      "href": "/survey/consumer-cooperative-survey",
+      "published": false
     },
     {
       "id": "survey:corporate-building-survey",
@@ -362,6 +386,14 @@
       "published": true
     },
     {
+      "id": "survey:dentistless-district-survey",
+      "kind": "survey",
+      "key": "dentistless-district-survey",
+      "title": "無歯科医地区等調査",
+      "href": "/survey/dentistless-district-survey",
+      "published": false
+    },
+    {
       "id": "survey:deposit-statistics",
       "kind": "survey",
       "key": "deposit-statistics",
@@ -376,6 +408,14 @@
       "title": "無医地区等調査",
       "href": "/survey/doctorless-district-survey",
       "published": true
+    },
+    {
+      "id": "survey:dpc-introduction-impact-survey",
+      "kind": "survey",
+      "key": "dpc-introduction-impact-survey",
+      "title": "DPC導入の影響評価に係る調査",
+      "href": "/survey/dpc-introduction-impact-survey",
+      "published": false
     },
     {
       "id": "survey:dv-consultation-report",
@@ -448,6 +488,14 @@
       "title": "救急・救助の現況",
       "href": "/survey/emergency-rescue-status",
       "published": true
+    },
+    {
+      "id": "survey:employees-pension-covered-establishment-survey",
+      "kind": "survey",
+      "key": "employees-pension-covered-establishment-survey",
+      "title": "厚生年金保険適用状況調査（業態別・規模別適用状況調）",
+      "href": "/survey/employees-pension-covered-establishment-survey",
+      "published": false
     },
     {
       "id": "survey:employment-insurance-annual-report",
@@ -594,6 +642,14 @@
       "published": false
     },
     {
+      "id": "survey:fishery-structure-dynamics-survey",
+      "kind": "survey",
+      "key": "fishery-structure-dynamics-survey",
+      "title": "漁業構造動態調査",
+      "href": "/survey/fishery-structure-dynamics-survey",
+      "published": false
+    },
+    {
       "id": "survey:fixed-asset-tax-land-statistics",
       "kind": "survey",
       "key": "fixed-asset-tax-land-statistics",
@@ -639,6 +695,22 @@
       "key": "food-supply-statistics-yearbook",
       "title": "食糧統計年報",
       "href": "/survey/food-supply-statistics-yearbook",
+      "published": false
+    },
+    {
+      "id": "survey:foreign-affiliated-company-survey",
+      "kind": "survey",
+      "key": "foreign-affiliated-company-survey",
+      "title": "外資系企業動向調査",
+      "href": "/survey/foreign-affiliated-company-survey",
+      "published": false
+    },
+    {
+      "id": "survey:foreign-children-schooling-survey",
+      "kind": "survey",
+      "key": "foreign-children-schooling-survey",
+      "title": "外国人の子供の就学状況等調査",
+      "href": "/survey/foreign-children-schooling-survey",
       "published": false
     },
     {
@@ -698,6 +770,14 @@
       "published": false
     },
     {
+      "id": "survey:free-low-cost-medical-service-report",
+      "kind": "survey",
+      "key": "free-low-cost-medical-service-report",
+      "title": "無料低額診療事業等に係る実施状況の報告",
+      "href": "/survey/free-low-cost-medical-service-report",
+      "published": false
+    },
+    {
       "id": "survey:freight-regional-flow-survey",
       "kind": "survey",
       "key": "freight-regional-flow-survey",
@@ -738,6 +818,14 @@
       "published": true
     },
     {
+      "id": "survey:gravel-extraction-report",
+      "kind": "survey",
+      "key": "gravel-extraction-report",
+      "title": "砂利採取業務状況報告書集計",
+      "href": "/survey/gravel-extraction-report",
+      "published": false
+    },
+    {
       "id": "survey:greenhouse-mutual-aid-statistics",
       "kind": "survey",
       "key": "greenhouse-mutual-aid-statistics",
@@ -770,6 +858,14 @@
       "published": true
     },
     {
+      "id": "survey:health-insurance-insured-survey",
+      "kind": "survey",
+      "key": "health-insurance-insured-survey",
+      "title": "健康保険・船員保険被保険者実態調査",
+      "href": "/survey/health-insurance-insured-survey",
+      "published": false
+    },
+    {
       "id": "survey:health-insurance-society-annual-report",
       "kind": "survey",
       "key": "health-insurance-society-annual-report",
@@ -792,6 +888,14 @@
       "title": "中山間地域等直接支払制度の実施状況",
       "href": "/survey/hilly-area-direct-payment-report",
       "published": true
+    },
+    {
+      "id": "survey:home-based-work-survey",
+      "kind": "survey",
+      "key": "home-based-work-survey",
+      "title": "家内労働概況調査",
+      "href": "/survey/home-based-work-survey",
+      "published": false
     },
     {
       "id": "survey:home-visit-nursing-expense-survey",
@@ -962,6 +1066,14 @@
       "published": true
     },
     {
+      "id": "survey:japanese-language-education-survey",
+      "kind": "survey",
+      "key": "japanese-language-education-survey",
+      "title": "日本語教育実態調査",
+      "href": "/survey/japanese-language-education-survey",
+      "published": false
+    },
+    {
       "id": "survey:japanese-language-instruction-survey",
       "kind": "survey",
       "key": "japanese-language-instruction-survey",
@@ -1026,6 +1138,14 @@
       "published": false
     },
     {
+      "id": "survey:land-ownership-dynamics-survey",
+      "kind": "survey",
+      "key": "land-ownership-dynamics-survey",
+      "title": "土地保有・動態調査",
+      "href": "/survey/land-ownership-dynamics-survey",
+      "published": false
+    },
+    {
       "id": "survey:land-ownership-transfer-survey",
       "kind": "survey",
       "key": "land-ownership-transfer-survey",
@@ -1071,6 +1191,14 @@
       "key": "liquor-industry-survey",
       "title": "酒類業実態調査",
       "href": "/survey/liquor-industry-survey",
+      "published": false
+    },
+    {
+      "id": "survey:lithium-battery-disposal-survey",
+      "kind": "survey",
+      "key": "lithium-battery-disposal-survey",
+      "title": "リチウムイオン電池等の回収・処分の実施状況に関する調査",
+      "href": "/survey/lithium-battery-disposal-survey",
       "published": false
     },
     {
@@ -1162,6 +1290,14 @@
       "published": true
     },
     {
+      "id": "survey:local-government-financial-statements",
+      "kind": "survey",
+      "key": "local-government-financial-statements",
+      "title": "統一的な基準による財務書類から得られる情報に関する調査",
+      "href": "/survey/local-government-financial-statements",
+      "published": false
+    },
+    {
       "id": "survey:local-government-gender-equality-policy-status",
       "kind": "survey",
       "key": "local-government-gender-equality-policy-status",
@@ -1226,6 +1362,14 @@
       "published": false
     },
     {
+      "id": "survey:medical-assistance-statistics",
+      "kind": "survey",
+      "key": "medical-assistance-statistics",
+      "title": "医療扶助実態統計",
+      "href": "/survey/medical-assistance-statistics",
+      "published": false
+    },
+    {
       "id": "survey:medical-benefit-survey",
       "kind": "survey",
       "key": "medical-benefit-survey",
@@ -1272,6 +1416,14 @@
       "title": "国土数値情報",
       "href": "/survey/mlit-ksj",
       "published": true
+    },
+    {
+      "id": "survey:monozukuri-meister-count",
+      "kind": "survey",
+      "key": "monozukuri-meister-count",
+      "title": "ものづくりマイスター認定件数",
+      "href": "/survey/monozukuri-meister-count",
+      "published": false
     },
     {
       "id": "survey:monthly-labour-survey",
@@ -1466,6 +1618,14 @@
       "published": true
     },
     {
+      "id": "survey:net-freight-flow-census",
+      "kind": "survey",
+      "key": "net-freight-flow-census",
+      "title": "全国貨物純流動調査（物流センサス）",
+      "href": "/survey/net-freight-flow-census",
+      "published": false
+    },
+    {
       "id": "survey:newborn-longitudinal-survey-2001",
       "kind": "survey",
       "key": "newborn-longitudinal-survey-2001",
@@ -1495,6 +1655,14 @@
       "key": "nursing-school-enrolment-survey",
       "title": "看護師等学校養成所入学状況及び卒業生就業状況調査",
       "href": "/survey/nursing-school-enrolment-survey",
+      "published": false
+    },
+    {
+      "id": "survey:odor-prevention-law-status-survey",
+      "kind": "survey",
+      "key": "odor-prevention-law-status-survey",
+      "title": "悪臭防止法等施行状況調査",
+      "href": "/survey/odor-prevention-law-status-survey",
       "published": false
     },
     {
@@ -1583,6 +1751,14 @@
       "key": "pharmaceutical-production-statistics",
       "title": "薬事工業生産動態統計調査",
       "href": "/survey/pharmaceutical-production-statistics",
+      "published": false
+    },
+    {
+      "id": "survey:physician-shortage-area-certified-doctor-survey",
+      "kind": "survey",
+      "key": "physician-shortage-area-certified-doctor-survey",
+      "title": "医師少数区域経験認定医師に関する調査",
+      "href": "/survey/physician-shortage-area-certified-doctor-survey",
       "published": false
     },
     {
@@ -1754,11 +1930,27 @@
       "published": false
     },
     {
+      "id": "survey:public-school-facilities-survey",
+      "kind": "survey",
+      "key": "public-school-facilities-survey",
+      "title": "公立学校施設の実態調査",
+      "href": "/survey/public-school-facilities-survey",
+      "published": false
+    },
+    {
       "id": "survey:public-works-disaster-statistics",
       "kind": "survey",
       "key": "public-works-disaster-statistics",
       "title": "災害統計",
       "href": "/survey/public-works-disaster-statistics",
+      "published": false
+    },
+    {
+      "id": "survey:quarrying-operations-report",
+      "kind": "survey",
+      "key": "quarrying-operations-report",
+      "title": "採石業者の業務の状況に関する報告書",
+      "href": "/survey/quarrying-operations-report",
       "published": false
     },
     {
@@ -1906,12 +2098,28 @@
       "published": true
     },
     {
+      "id": "survey:school-library-survey",
+      "kind": "survey",
+      "key": "school-library-survey",
+      "title": "学校図書館の現状に関する調査",
+      "href": "/survey/school-library-survey",
+      "published": false
+    },
+    {
       "id": "survey:school-lunch-survey",
       "kind": "survey",
       "key": "school-lunch-survey",
       "title": "学校給食実施状況等調査",
       "href": "/survey/school-lunch-survey",
       "published": true
+    },
+    {
+      "id": "survey:school-staff-personnel-administration-survey",
+      "kind": "survey",
+      "key": "school-staff-personnel-administration-survey",
+      "title": "公立学校教職員の人事行政状況調査",
+      "href": "/survey/school-staff-personnel-administration-survey",
+      "published": false
     },
     {
       "id": "survey:school-teachers-survey",
@@ -1927,6 +2135,14 @@
       "key": "science-technology-research-survey",
       "title": "科学技術研究調査",
       "href": "/survey/science-technology-research-survey",
+      "published": false
+    },
+    {
+      "id": "survey:sdgs-local-government-survey",
+      "kind": "survey",
+      "key": "sdgs-local-government-survey",
+      "title": "SDGsに関する全国アンケート調査",
+      "href": "/survey/sdgs-local-government-survey",
       "published": false
     },
     {
@@ -2042,6 +2258,14 @@
       "published": false
     },
     {
+      "id": "survey:specified-machinery-equipment-survey",
+      "kind": "survey",
+      "key": "specified-machinery-equipment-survey",
+      "title": "特定機械設備統計調査",
+      "href": "/survey/specified-machinery-equipment-survey",
+      "published": false
+    },
+    {
       "id": "survey:specified-service-industries-survey",
       "kind": "survey",
       "key": "specified-service-industries-survey",
@@ -2120,6 +2344,22 @@
       "title": "自動車保有車両数",
       "href": "/survey/vehicle-registration-statistics",
       "published": true
+    },
+    {
+      "id": "survey:veterinary-nurse-employment-survey",
+      "kind": "survey",
+      "key": "veterinary-nurse-employment-survey",
+      "title": "愛玩動物看護師就職状況等調査",
+      "href": "/survey/veterinary-nurse-employment-survey",
+      "published": false
+    },
+    {
+      "id": "survey:veterinary-student-employment-survey",
+      "kind": "survey",
+      "key": "veterinary-student-employment-survey",
+      "title": "獣医学生就職状況調査",
+      "href": "/survey/veterinary-student-employment-survey",
+      "published": false
     },
     {
       "id": "survey:vital-statistics",

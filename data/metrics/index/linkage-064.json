@@ -75,6 +75,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-subarachnoid-hemorrhage-death-rate-male",
+      "pageId": null,
+      "title": "くも膜下出血の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249589"
+        },
+        "fetcherKey": "manual",
+        "configHash": "526e301e42e88ae9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-subarachnoid-hemorrhage-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "asparagus-yield-per-10a",
       "pageId": "ranking:asparagus-yield-per-10a",
       "title": "アスパラガスの10a当たり収量",
@@ -13317,10 +13341,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4fd87ce31128c31a"
+        "configHash": "82474707807e38ca"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13484,6 +13521,30 @@
         },
         {
           "pageId": "ranking:pig-farm-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-benjamin-fig-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのベンジャミンの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-benjamin-fig-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -14641,6 +14702,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-research-institute-research-support-staff-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-school-staff-administrative-lawsuit-count",
+      "pageId": null,
+      "title": "公立学校の教職員をめぐる係争中の行政訴訟の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031943431"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a70e139e82832c61"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-staff-administrative-lawsuit-count",
           "kind": "ranking"
         }
       ],
@@ -17693,10 +17778,54 @@
           "cdCat02": "1004"
         },
         "ops": {
-          "areaTables": "crop-harvest-six-row-barley"
+          "areaTables": "crop-harvest-six-row-barley",
+          "retained": [
+            {
+              "years": [
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c4dc3b513f1d03a4"
+        "configHash": "48e44e6f424ba3da"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18004,10 +18133,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "71b8041988304db8"
+        "configHash": "d328bc2fc33b4462"
       },
       "dependencies": [],
       "normalizationDependencies": [

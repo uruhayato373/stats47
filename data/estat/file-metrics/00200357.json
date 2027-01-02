@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00200357",
+  "survey": "情報通信業基本調査",
+  "files": {
+    "000031813832": {
+      "sha256": "0c87bd6bb1d4b705639d3d5a820d2a416fefb1521353ce7a9cf158019214cbf6",
+      "table": "H30-1-1_第1章 情報通信業を営む企業の概要 第1節 アクティビティベース結果"
+    },
+    "000031813844": {
+      "sha256": "b2397e0d8032686430b7d43a15ed03cd5085316c0d258f0ae35072230d033287",
+      "table": "H30-2_第2章 電気通信業、放送業"
+    },
+    "000031925317": {
+      "sha256": "dbf7ea11e79696fd676e2cdb27a491383ae538ff83a7b298189536a568440e3d",
+      "table": "2019-2_第2章 電気通信業、放送業"
+    },
+    "000031925319": {
+      "sha256": "a32ee685938d83d9ded331e7d260d24ac29b5a15100b107ff74ec19c7649fdd2",
+      "table": "2019-1-1_第1章 情報通信業を営む企業の概要 第1節 アクティビティベース結果"
+    },
+    "000032089813": {
+      "sha256": "bb9edcbd8f2fc199ffb815a5b64010f19c9da7ed0584fa081cc47d5080b85754",
+      "table": "2020-1-1_第1章 情報通信業を営む企業の概要 第1節 アクティビティベース結果",
+      "kind": 4
+    },
+    "000032089815": {
+      "sha256": "eb08fc7431d34b7ac6c5b656a3f9baeae94a07b4413ac20d854de6c57915421f",
+      "table": "2020-2_第2章 電気通信業、放送業",
+      "kind": 4
+    },
+    "000032181015": {
+      "sha256": "767dc0134d0232baa7108477e30c20050ad4172f96a914e416ef13a8936c7e98",
+      "table": "2021-1-1_第1章 情報通信業を営む企業の概要 第1節 アクティビティベース結果",
+      "kind": 4
+    },
+    "000032181017": {
+      "sha256": "b293776734baaee213765c50b1fc19c98ae319bfbc652ee625d337df926bf8b5",
+      "table": "2021-2_第2章 電気通信業、放送業",
+      "kind": 4
+    }
+  },
+  "metrics": [
+    {
+      "key": "information-communication-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 6,
+          "header": "全体"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 6,
+          "header": "全体"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 6,
+          "header": "全体"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 6,
+          "header": "全体"
+        }
+      ]
+    },
+    {
+      "key": "telecommunications-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 7,
+          "header": "電気通信業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 7,
+          "header": "電気通信業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 7,
+          "header": "電気通信業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 7,
+          "header": "電気通信業"
+        }
+      ]
+    },
+    {
+      "key": "commercial-broadcasting-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 8,
+          "header": "民間放送業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 8,
+          "header": "民間放送業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 8,
+          "header": "民間放送業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 8,
+          "header": "民間放送業"
+        }
+      ]
+    },
+    {
+      "key": "cable-broadcasting-company-headquarters-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 9,
+          "header": "有線放送業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 9,
+          "header": "有線放送業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 9,
+          "header": "有線放送業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 9,
+          "header": "有線放送業"
+        }
+      ]
+    },
+    {
+      "key": "software-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 10,
+          "header": "ソフトウェア業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 10,
+          "header": "ソフトウェア業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 10,
+          "header": "ソフトウェア業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 10,
+          "header": "ソフトウェア業"
+        }
+      ]
+    },
+    {
+      "key": "information-processing-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 11,
+          "header": "情報処理・提供サービス業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 11,
+          "header": "情報処理・提供サービス業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 11,
+          "header": "情報処理・提供サービス業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 11,
+          "header": "情報処理・提供サービス業"
+        }
+      ]
+    },
+    {
+      "key": "internet-services-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 12,
+          "header": "インターネット附随サービス業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 12,
+          "header": "インターネット附随サービス業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 12,
+          "header": "インターネット附随サービス業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 12,
+          "header": "インターネット附随サービス業"
+        }
+      ]
+    },
+    {
+      "key": "video-production-headquartered-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 13,
+          "header": "映像情報制作・配給業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 13,
+          "header": "映像情報制作・配給業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 13,
+          "header": "映像情報制作・配給業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 13,
+          "header": "映像情報制作・配給業"
+        }
+      ]
+    },
+    {
+      "key": "sound-information-production-company-headquarters-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 14,
+          "header": "音声情報制作業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 14,
+          "header": "音声情報制作業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 14,
+          "header": "音声情報制作業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 14,
+          "header": "音声情報制作業"
+        }
+      ]
+    },
+    {
+      "key": "newspaper-company-headquarters-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 15,
+          "header": "新聞業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 15,
+          "header": "新聞業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 15,
+          "header": "新聞業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 15,
+          "header": "新聞業"
+        }
+      ]
+    },
+    {
+      "key": "publishing-company-headquarters-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 16,
+          "header": "出版業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 16,
+          "header": "出版業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 16,
+          "header": "出版業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 16,
+          "header": "出版業"
+        }
+      ]
+    },
+    {
+      "key": "advertising-production-company-headquarters-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 17,
+          "header": "広告制作業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 17,
+          "header": "広告制作業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 17,
+          "header": "広告制作業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 17,
+          "header": "広告制作業"
+        }
+      ]
+    },
+    {
+      "key": "tv-radio-program-production-company-headquarters-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813832",
+          "sheet": "第14表",
+          "column": 19,
+          "header": "(単位:社、人、百万円)/(再掲)/テレビジョン・ラジオ番組制作業"
+        },
+        {
+          "year": 2019,
+          "file": "000031925319",
+          "sheet": "第14表",
+          "column": 19,
+          "header": "(単位:社、人、百万円)/(再掲)/テレビジョン・ラジオ番組制作業"
+        },
+        {
+          "year": 2020,
+          "file": "000032089813",
+          "sheet": "第14表",
+          "column": 19,
+          "header": "(単位:社、人、百万円)/(再掲)/テレビジョン・ラジオ番組制作業"
+        },
+        {
+          "year": 2021,
+          "file": "000032181015",
+          "sheet": "第14表",
+          "column": 19,
+          "header": "(単位:社、人、百万円)/(再掲)/テレビジョン・ラジオ番組制作業"
+        }
+      ]
+    },
+    {
+      "key": "telecom-broadcasting-business-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813844",
+          "sheet": "第19表",
+          "column": 3,
+          "header": "通信・放送業全体/(社)"
+        },
+        {
+          "year": 2019,
+          "file": "000031925317",
+          "sheet": "第19表",
+          "column": 3,
+          "header": "通信・放送業全体/(社)"
+        },
+        {
+          "year": 2020,
+          "file": "000032089815",
+          "sheet": "第19表",
+          "column": 3,
+          "header": "通信・放送業全体/(社)"
+        },
+        {
+          "year": 2021,
+          "file": "000032181017",
+          "sheet": "第19表",
+          "column": 3,
+          "header": "通信・放送業全体/(社)"
+        }
+      ]
+    },
+    {
+      "key": "telecom-business-company-count",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000031813844",
+          "sheet": "第19表",
+          "column": 5,
+          "header": "通信・放送業全体/電気通信事業/(社)"
+        },
+        {
+          "year": 2019,
+          "file": "000031925317",
+          "sheet": "第19表",
+          "column": 5,
+          "header": "通信・放送業全体/電気通信事業/(社)"
+        },
+        {
+          "year": 2020,
+          "file": "000032089815",
+          "sheet": "第19表",
+          "column": 5,
+          "header": "通信・放送業全体/電気通信事業/(社)"
+        },
+        {
+          "year": 2021,
+          "file": "000032181017",
+          "sheet": "第19表",
+          "column": 5,
+          "header": "通信・放送業全体/電気通信事業/(社)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "従業者数・売上高・付加価値額 (産業別、本社の所在地別)",
+      "reason": "全国の事業所の値を本社の県にまとめて計上するため、県の活動を表さない"
+    },
+    {
+      "what": "主業格付けの企業数・資産・負債・利益など (第12表)",
+      "reason": "本社の所在地にまとめた金額で、企業数は公開中の指標と同じ内容"
+    },
+    {
+      "what": "事業別の従業者数 (第19表)",
+      "reason": "秘匿の県が多く、本社の所在地で数えている"
+    },
+    {
+      "what": "映像・音声・文字情報制作に附帯するサービス業、放送事業の内訳の企業数",
+      "reason": "区分の名前が読者に伝わらないか、民間放送業・有線放送業の指標と同じ内容"
+    }
+  ]
+}

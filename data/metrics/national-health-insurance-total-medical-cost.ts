@@ -22,8 +22,21 @@ export const nationalHealthInsuranceTotalMedicalCost: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2010, 2011, 2012],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「医療給付実態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2013,
+    "from": 2010,
     "to": 2023
   },
   "yearFormat": "fiscal",

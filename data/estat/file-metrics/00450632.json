@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450632",
+  "survey": "ものづくりマイスター認定件数",
+  "readerQuestions": [
+    {
+      "question": "ものづくりマイスターが多い都道府県は？",
+      "rankingKey": "monozukuri-meister-count"
+    },
+    {
+      "question": "建築大工のマイスターが多い都道府県は？",
+      "rankingKey": "monozukuri-meister-carpentry-count"
+    },
+    {
+      "question": "ものづくりマイスターの人数（造園）が多い都道府県は？",
+      "rankingKey": "monozukuri-meister-landscaping-count"
+    }
+  ],
+  "files": {
+    "000032076199": {
+      "sha256": "1ce8200134d3af8676a8bbf9e68284376ead58f6bac53c32cef26ac6a923f818",
+      "table": "ものづくりマイスター認定件数一覧"
+    }
+  },
+  "metrics": [
+    {
+      "key": "monozukuri-meister-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 4,
+          "header": "認定実人数"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-machining-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 13,
+          "header": "機械加工"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-building-sheet-metal-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 18,
+          "header": "建築板金"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-carpentry-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 75,
+          "header": "建築大工"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-landscaping-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 6,
+          "header": "造園"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-tatami-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 84,
+          "header": "畳製作"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-plastering-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 79,
+          "header": "左官"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-mounting-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 106,
+          "header": "表装"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-painting-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 107,
+          "header": "塗装"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-kimono-sewing-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 51,
+          "header": "和裁"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-confectionery-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 68,
+          "header": "菓子製造"
+        }
+      ]
+    },
+    {
+      "key": "monozukuri-meister-seal-engraving-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032076199",
+          "sheet": "<認定数>都道府県別×職種別",
+          "column": 105,
+          "header": "印章彫刻"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "R2年度認定数",
+      "reason": "1年間の新しい認定だけで、累計の人数と内容が重なる"
+    },
+    {
+      "what": "認定延べ人数",
+      "reason": "認定実人数とほぼ同じ順位になる"
+    },
+    {
+      "what": "ほかの職種（金属溶解、電気溶接など）",
+      "reason": "認定された人が少なく値のある県が限られるか、題だけで仕事の内容が伝わりにくい"
+    }
+  ]
+}

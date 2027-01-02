@@ -378,6 +378,22 @@
       "published": true
     },
     {
+      "id": "ranking:raspberry-cultivated-area",
+      "kind": "ranking",
+      "key": "raspberry-cultivated-area",
+      "title": "ラズベリーの栽培面積",
+      "href": "/ranking/raspberry-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:raspberry-harvest-volume",
+      "kind": "ranking",
+      "key": "raspberry-harvest-volume",
+      "title": "ラズベリーの収穫量",
+      "href": "/ranking/raspberry-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:ratio-65-plus",
       "kind": "ranking",
       "key": "ratio-65-plus",
@@ -602,6 +618,54 @@
       "published": true
     },
     {
+      "id": "ranking:ready-mixed-concrete-cement-consumption",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-cement-consumption",
+      "title": "生コンクリートに使うセメントの量",
+      "href": "/ranking/ready-mixed-concrete-cement-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-civil-works-shipment-share",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-civil-works-shipment-share",
+      "title": "生コンクリートの出荷のうち土木工事向けの割合",
+      "href": "/ranking/ready-mixed-concrete-civil-works-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-crushed-sand-consumption",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-crushed-sand-consumption",
+      "title": "生コンクリートに使う砕いた砂の量",
+      "href": "/ranking/ready-mixed-concrete-crushed-sand-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-crushed-stone-consumption",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-crushed-stone-consumption",
+      "title": "生コンクリートに使う砕石の量",
+      "href": "/ranking/ready-mixed-concrete-crushed-stone-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-gravel-consumption",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-gravel-consumption",
+      "title": "生コンクリートに使う砂利の量",
+      "href": "/ranking/ready-mixed-concrete-gravel-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-housing-shipment-volume",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-housing-shipment-volume",
+      "title": "住宅向けの生コンクリートの出荷量",
+      "href": "/ranking/ready-mixed-concrete-housing-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:ready-mixed-concrete-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "ready-mixed-concrete-manufacturing-industry-employee-count",
@@ -626,11 +690,35 @@
       "published": false
     },
     {
+      "id": "ranking:ready-mixed-concrete-natural-sand-consumption",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-natural-sand-consumption",
+      "title": "生コンクリートに使う天然の砂の量",
+      "href": "/ranking/ready-mixed-concrete-natural-sand-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-nonresidential-shipment-volume",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-nonresidential-shipment-volume",
+      "title": "店や工場などの建築向けの生コンクリートの出荷量",
+      "href": "/ranking/ready-mixed-concrete-nonresidential-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:ready-mixed-concrete-plant-count",
       "kind": "ranking",
       "key": "ready-mixed-concrete-plant-count",
       "title": "生コンクリートの製造設備の数",
       "href": "/ranking/ready-mixed-concrete-plant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-port-airport-shipment-volume",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-port-airport-shipment-volume",
+      "title": "港と空港の工事向けの生コンクリートの出荷量",
+      "href": "/ranking/ready-mixed-concrete-port-airport-shipment-volume",
       "published": false
     },
     {
@@ -642,12 +730,28 @@
       "published": true
     },
     {
+      "id": "ranking:ready-mixed-concrete-road-shipment-volume",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-road-shipment-volume",
+      "title": "道路工事向けの生コンクリートの出荷量",
+      "href": "/ranking/ready-mixed-concrete-road-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:ready-mixed-concrete-shipment-value",
       "kind": "ranking",
       "key": "ready-mixed-concrete-shipment-value",
       "title": "生コンクリートの出荷額",
       "href": "/ranking/ready-mixed-concrete-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-shipment-volume",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-shipment-volume",
+      "title": "生コンクリートの出荷量",
+      "href": "/ranking/ready-mixed-concrete-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:real-balance-amount-prefecture",
@@ -1514,6 +1618,14 @@
       "published": true
     },
     {
+      "id": "ranking:regional-consumer-coop-count",
+      "kind": "ranking",
+      "key": "regional-consumer-coop-count",
+      "title": "地域の生協の数",
+      "href": "/ranking/regional-consumer-coop-count",
+      "published": false
+    },
+    {
       "id": "ranking:regional-cooperation-pharmacy-rate",
       "kind": "ranking",
       "key": "regional-cooperation-pharmacy-rate",
@@ -2296,6 +2408,22 @@
       "title": "正社員から非正規に転職した人の割合",
       "href": "/ranking/regular-to-non-regular-job-change-rate",
       "published": true
+    },
+    {
+      "id": "ranking:reikou-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "reikou-citrus-cultivated-area",
+      "title": "麗紅(かんきつ)の栽培面積",
+      "href": "/ranking/reikou-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:reikou-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "reikou-citrus-harvest-volume",
+      "title": "麗紅(かんきつ)の収穫量",
+      "href": "/ranking/reikou-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:reinforced-concrete-dwelling-rate",
@@ -4042,6 +4170,22 @@
       "published": true
     },
     {
+      "id": "ranking:retail-stores-6000sqm-or-more-count",
+      "kind": "ranking",
+      "key": "retail-stores-6000sqm-or-more-count",
+      "title": "売場面積6000㎡以上の小売店の数",
+      "href": "/ranking/retail-stores-6000sqm-or-more-count",
+      "published": false
+    },
+    {
+      "id": "ranking:retail-stores-6000sqm-or-more-sales",
+      "kind": "ranking",
+      "key": "retail-stores-6000sqm-or-more-sales",
+      "title": "売場面積6000㎡以上の小売店の年間販売額",
+      "href": "/ranking/retail-stores-6000sqm-or-more-sales",
+      "published": false
+    },
+    {
       "id": "ranking:retail-stores-establishment-census",
       "kind": "ranking",
       "key": "retail-stores-establishment-census",
@@ -4050,11 +4194,27 @@
       "published": true
     },
     {
+      "id": "ranking:retail-stores-open-24-hours-sales",
+      "kind": "ranking",
+      "key": "retail-stores-open-24-hours-sales",
+      "title": "24時間営業の小売店の年間販売額",
+      "href": "/ranking/retail-stores-open-24-hours-sales",
+      "published": false
+    },
+    {
       "id": "ranking:retail-stores-per",
       "kind": "ranking",
       "key": "retail-stores-per",
       "title": "小売店数",
       "href": "/ranking/retail-stores-per",
+      "published": false
+    },
+    {
+      "id": "ranking:retail-stores-under-8-hours-count",
+      "kind": "ranking",
+      "key": "retail-stores-under-8-hours-count",
+      "title": "営業時間が8時間未満の小売店の数",
+      "href": "/ranking/retail-stores-under-8-hours-count",
       "published": false
     },
     {
@@ -4216,6 +4376,14 @@
       "title": "レトルト食品の出荷額",
       "href": "/ranking/retort-food-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:reused-soil-use-rate",
+      "kind": "ranking",
+      "key": "reused-soil-use-rate",
+      "title": "工事で使う土砂の再生資源利用率",
+      "href": "/ranking/reused-soil-use-rate",
+      "published": false
     },
     {
       "id": "ranking:revenue-to-be-carried-over-prefecture",
@@ -4466,6 +4634,22 @@
       "published": true
     },
     {
+      "id": "ranking:rice-damage-loss-rate",
+      "kind": "ranking",
+      "key": "rice-damage-loss-rate",
+      "title": "水稲の被害で減った収穫量の割合",
+      "href": "/ranking/rice-damage-loss-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-damage-loss-volume",
+      "kind": "ranking",
+      "key": "rice-damage-loss-volume",
+      "title": "水稲の被害で減った収穫量",
+      "href": "/ranking/rice-damage-loss-volume",
+      "published": false
+    },
+    {
       "id": "ranking:rice-drying-contract-area",
       "kind": "ranking",
       "key": "rice-drying-contract-area",
@@ -4698,12 +4882,28 @@
       "published": true
     },
     {
+      "id": "ranking:rice-grain-count-per-square-meter",
+      "kind": "ranking",
+      "key": "rice-grain-count-per-square-meter",
+      "title": "水稲の1㎡当たりのもみの数",
+      "href": "/ranking/rice-grain-count-per-square-meter",
+      "published": false
+    },
+    {
       "id": "ranking:rice-grain-retail-goods-seller-count",
       "kind": "ranking",
       "key": "rice-grain-retail-goods-seller-count",
       "title": "米穀類を売る店の数",
       "href": "/ranking/rice-grain-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "ranking:rice-grains-per-panicle",
+      "kind": "ranking",
+      "key": "rice-grains-per-panicle",
+      "title": "水稲の1本の穂につくもみの数",
+      "href": "/ranking/rice-grains-per-panicle",
+      "published": false
     },
     {
       "id": "ranking:rice-grains-retail-item-sales",
@@ -4736,6 +4936,14 @@
       "title": "水稲収穫量",
       "href": "/ranking/rice-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:rice-hill-count-per-square-meter",
+      "kind": "ranking",
+      "key": "rice-hill-count-per-square-meter",
+      "title": "水稲の1㎡当たりの株の数",
+      "href": "/ranking/rice-hill-count-per-square-meter",
+      "published": false
     },
     {
       "id": "ranking:rice-irrigation-cost-per-10a",
@@ -4906,6 +5114,14 @@
       "published": true
     },
     {
+      "id": "ranking:rice-panicle-count-per-square-meter",
+      "kind": "ranking",
+      "key": "rice-panicle-count-per-square-meter",
+      "title": "水稲の1㎡当たりの穂の数",
+      "href": "/ranking/rice-panicle-count-per-square-meter",
+      "published": false
+    },
+    {
       "id": "ranking:rice-pest-control-contract-area",
       "kind": "ranking",
       "key": "rice-pest-control-contract-area",
@@ -5048,6 +5264,14 @@
       "title": "米屋で働く人の数",
       "href": "/ranking/rice-store-workers",
       "published": true
+    },
+    {
+      "id": "ranking:rice-thousand-grain-weight",
+      "kind": "ranking",
+      "key": "rice-thousand-grain-weight",
+      "title": "玄米1000粒の重さ",
+      "href": "/ranking/rice-thousand-grain-weight",
+      "published": false
     },
     {
       "id": "ranking:rice-tillage-contract-area",
@@ -5208,6 +5432,14 @@
       "title": "河川の漁獲量",
       "href": "/ranking/river-fishery-catch",
       "published": true
+    },
+    {
+      "id": "ranking:river-gravel-sand-extraction-volume",
+      "kind": "ranking",
+      "key": "river-gravel-sand-extraction-volume",
+      "title": "川で採取した砂利・砂の量",
+      "href": "/ranking/river-gravel-sand-extraction-volume",
+      "published": false
     },
     {
       "id": "ranking:river-length",
@@ -5874,6 +6106,14 @@
       "published": true
     },
     {
+      "id": "ranking:roundwood-beech-production-volume",
+      "kind": "ranking",
+      "key": "roundwood-beech-production-volume",
+      "title": "ぶなの丸太の生産量",
+      "href": "/ranking/roundwood-beech-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:roundwood-broadleaf-production-volume",
       "kind": "ranking",
       "key": "roundwood-broadleaf-production-volume",
@@ -5888,6 +6128,14 @@
       "title": "チップ用の丸太の生産量",
       "href": "/ranking/roundwood-chip-production-volume",
       "published": true
+    },
+    {
+      "id": "ranking:roundwood-conifer-production-volume",
+      "kind": "ranking",
+      "key": "roundwood-conifer-production-volume",
+      "title": "針葉樹の丸太の生産量",
+      "href": "/ranking/roundwood-conifer-production-volume",
+      "published": false
     },
     {
       "id": "ranking:roundwood-demand-volume",
@@ -5906,6 +6154,14 @@
       "published": true
     },
     {
+      "id": "ranking:roundwood-fir-hemlock-production-volume",
+      "kind": "ranking",
+      "key": "roundwood-fir-hemlock-production-volume",
+      "title": "もみ・つがの丸太の生産量",
+      "href": "/ranking/roundwood-fir-hemlock-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:roundwood-hinoki-production-volume",
       "kind": "ranking",
       "key": "roundwood-hinoki-production-volume",
@@ -5922,12 +6178,36 @@
       "published": true
     },
     {
+      "id": "ranking:roundwood-oak-production-volume",
+      "kind": "ranking",
+      "key": "roundwood-oak-production-volume",
+      "title": "ならの丸太の生産量",
+      "href": "/ranking/roundwood-oak-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:roundwood-other-prefecture-demand-volume",
+      "kind": "ranking",
+      "key": "roundwood-other-prefecture-demand-volume",
+      "title": "工場に入る他県産の丸太の量",
+      "href": "/ranking/roundwood-other-prefecture-demand-volume",
+      "published": false
+    },
+    {
       "id": "ranking:roundwood-other-prefecture-share",
       "kind": "ranking",
       "key": "roundwood-other-prefecture-share",
       "title": "工場に入る丸太のうち他県産材の割合",
       "href": "/ranking/roundwood-other-prefecture-share",
       "published": true
+    },
+    {
+      "id": "ranking:roundwood-own-prefecture-demand-volume",
+      "kind": "ranking",
+      "key": "roundwood-own-prefecture-demand-volume",
+      "title": "工場に入る地元県産の丸太の量",
+      "href": "/ranking/roundwood-own-prefecture-demand-volume",
+      "published": false
     },
     {
       "id": "ranking:roundwood-own-prefecture-share",
@@ -5962,12 +6242,28 @@
       "published": true
     },
     {
+      "id": "ranking:roundwood-pulp-production-volume",
+      "kind": "ranking",
+      "key": "roundwood-pulp-production-volume",
+      "title": "パルプ用の丸太の生産量",
+      "href": "/ranking/roundwood-pulp-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:roundwood-sawlog-production-volume",
       "kind": "ranking",
       "key": "roundwood-sawlog-production-volume",
       "title": "製材用の丸太の生産量",
       "href": "/ranking/roundwood-sawlog-production-volume",
       "published": true
+    },
+    {
+      "id": "ranking:roundwood-spruce-todo-fir-production-volume",
+      "kind": "ranking",
+      "key": "roundwood-spruce-todo-fir-production-volume",
+      "title": "えぞまつ・とどまつの丸太の生産量",
+      "href": "/ranking/roundwood-spruce-todo-fir-production-volume",
+      "published": false
     },
     {
       "id": "ranking:roundwood-sugi-production-volume",
@@ -6832,6 +7128,14 @@
       "title": "竜峡小梅(梅)の収穫量",
       "href": "/ranking/ryukyo-koume-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:ryukyo-koume-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "ryukyo-koume-ume-cultivated-area",
+      "title": "竜峡小梅(梅)の栽培面積",
+      "href": "/ranking/ryukyo-koume-ume-cultivated-area",
+      "published": false
     }
   ]
 }

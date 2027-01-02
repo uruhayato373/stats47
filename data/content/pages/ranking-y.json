@@ -218,6 +218,22 @@
       "published": true
     },
     {
+      "id": "ranking:yamamomo-cultivated-area",
+      "kind": "ranking",
+      "key": "yamamomo-cultivated-area",
+      "title": "やまももの栽培面積",
+      "href": "/ranking/yamamomo-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:yamamomo-harvest-volume",
+      "kind": "ranking",
+      "key": "yamamomo-harvest-volume",
+      "title": "やまももの収穫量",
+      "href": "/ranking/yamamomo-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:yamanari-dried-shiitake-production",
       "kind": "ranking",
       "key": "yamanari-dried-shiitake-production",
@@ -384,6 +400,14 @@
       "title": "ようかんの価格",
       "href": "/ranking/yokan-price",
       "published": true
+    },
+    {
+      "id": "ranking:yoko-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "yoko-apple-cultivated-area",
+      "title": "陽光(りんご)の栽培面積",
+      "href": "/ranking/yoko-apple-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:young-agri-researcher-share",
@@ -658,12 +682,44 @@
       "published": true
     },
     {
+      "id": "ranking:yuko-cultivated-area",
+      "kind": "ranking",
+      "key": "yuko-cultivated-area",
+      "title": "ゆこうの栽培面積",
+      "href": "/ranking/yuko-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:yuko-harvest-volume",
+      "kind": "ranking",
+      "key": "yuko-harvest-volume",
+      "title": "ゆこうの収穫量",
+      "href": "/ranking/yuko-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:yura-wase-satsuma-mandarin-cultivated-area",
       "kind": "ranking",
       "key": "yura-wase-satsuma-mandarin-cultivated-area",
       "title": "ゆら早生(みかん)の栽培面積",
       "href": "/ranking/yura-wase-satsuma-mandarin-cultivated-area",
       "published": true
+    },
+    {
+      "id": "ranking:yuzu-cultivated-area",
+      "kind": "ranking",
+      "key": "yuzu-cultivated-area",
+      "title": "ゆずの栽培面積",
+      "href": "/ranking/yuzu-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:yuzu-harvest-volume",
+      "kind": "ranking",
+      "key": "yuzu-harvest-volume",
+      "title": "ゆずの収穫量",
+      "href": "/ranking/yuzu-harvest-volume",
+      "published": false
     }
   ]
 }

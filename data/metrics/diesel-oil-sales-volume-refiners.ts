@@ -22,6 +22,17 @@ export const dieselOilSalesVolumeRefiners: MetricConfig = {
   },
   "supplementalSources": [
     {
+      "years": [2010, 2011, 2012],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "経済産業省「経済産業省生産動態統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2009
       ],
@@ -42,17 +53,14 @@ export const dieselOilSalesVolumeRefiners: MetricConfig = {
   "denominator": "none",
   "surveyId": "industrial-production-statistics",
   "seriesEnd": {
-    "lastYear": 2009,
-    "reason": "e-Stat のデータベースに、2009年より後の県別の表が無い"
+    "lastYear": 2012,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2012年が最後"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2007,
-      2009
-    ]
+    "years": [2007, 2009, 2010, 2011, 2012]
   },
   "yearFormat": "calendar",
   "visualization": {

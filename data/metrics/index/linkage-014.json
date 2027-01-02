@@ -9389,6 +9389,30 @@
       "themes": []
     },
     {
+      "metricKey": "kawachi-bankan-harvest-volume",
+      "pageId": null,
+      "title": "河内晩柑の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kawachi-bankan-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "land-development-fund-balance-prefecture",
       "pageId": "ranking:land-development-fund-balance-prefecture",
       "title": "土地開発基金の残高",
@@ -14580,10 +14604,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "28947063a2c6838a"
+        "configHash": "d952015782bc1ca0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15409,6 +15451,30 @@
       "themes": []
     },
     {
+      "metricKey": "quarried-rock-production-weight",
+      "pageId": null,
+      "title": "採石場の岩石の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040267427"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d298bd700e7299fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:quarried-rock-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ratio-of-general-households-to-national",
       "pageId": "ranking:ratio-of-general-households-to-national",
       "title": "全国一般世帯に占める一般世帯割合",
@@ -16026,10 +16092,41 @@
           "cdCat02": "1001"
         },
         "ops": {
-          "areaTables": "crop-harvest-rush"
+          "areaTables": "crop-harvest-rush",
+          "retained": [
+            {
+              "years": [
+                1964,
+                1965,
+                1966,
+                1967,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1993
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "226c2af7a1898662"
+        "configHash": "0c834fe599e20c52"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16182,8 +16279,28 @@
           "cdCat02": "100",
           "cdTab": "220"
         },
-        "derived": false,
-        "configHash": "065034a7d22f7706"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2cb8e1de27e6404d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19165,10 +19282,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bc6634fe60ab18b9"
+        "configHash": "1b70b232df010659"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19220,6 +19350,30 @@
       "consumers": [
         {
           "pageId": "ranking:wireless-earphones-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-survivor-lump-sum-cases",
+      "pageId": null,
+      "title": "労災保険の遺族の一時金の支払件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-survivor-lump-sum-cases",
           "kind": "ranking"
         }
       ],

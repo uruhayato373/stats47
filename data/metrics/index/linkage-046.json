@@ -1291,8 +1291,25 @@
           "cdCat01": "001300",
           "cdTab": "10350"
         },
-        "derived": false,
-        "configHash": "5fd93147796f0f8a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1995,
+                2000,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "9c02b87b3dc7acd2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2382,8 +2399,27 @@
           "cdCat01": "180",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "942fbb5f81368868"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2883b40b77e77440"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2594,6 +2630,30 @@
       "consumers": [
         {
           "pageId": "ranking:corporate-landowner-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "corporate-warehouse-building-count",
+      "pageId": null,
+      "title": "法人が所有する倉庫の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-warehouse-building-count",
           "kind": "ranking"
         }
       ],
@@ -3276,6 +3336,30 @@
       "consumers": [
         {
           "pageId": "ranking:delicatessen-bento-store-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dpc-discharged-patients-circulatory",
+      "pageId": null,
+      "title": "心臓や血管の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-circulatory",
           "kind": "ranking"
         }
       ],
@@ -8128,10 +8212,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d5e2a333c9427530"
+        "configHash": "86008eeba79083da"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10181,8 +10279,43 @@
           "statsDataId": "0003360892",
           "cdCat01": "100"
         },
-        "derived": false,
-        "configHash": "fa13ca11f51a74f6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「食肉検査等情報還元調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450192"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b4e2cb786625996b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11396,10 +11529,27 @@
                 "cdCat01": "003"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "667359b47b8aa52f"
+        "configHash": "b13755032429f3a0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12266,10 +12416,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d2a79d5b53b36e3e"
+        "configHash": "00a4ea2b67b622a2"
       },
       "dependencies": [],
       "normalizationDependencies": [

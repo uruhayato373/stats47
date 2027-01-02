@@ -2,6 +2,54 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-arrhythmia-death-rate-female",
+      "pageId": null,
+      "title": "不整脈の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249586"
+        },
+        "fetcherKey": "manual",
+        "configHash": "825315ad5ca90200"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-arrhythmia-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "age-adjusted-suicide-death-rate-female",
+      "pageId": null,
+      "title": "自殺の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249601"
+        },
+        "fetcherKey": "manual",
+        "configHash": "19ca2b7136c031d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-suicide-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agri-research-institute-planning-staff",
       "pageId": "ranking:agri-research-institute-planning-staff",
       "title": "農林水産の試験研究機関の企画調整の職員数",
@@ -1256,8 +1304,24 @@
           "statsDataId": "0003008489",
           "cdCat01": "003"
         },
-        "derived": false,
-        "configHash": "850f970273995fc5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2004,
+                2005
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "21ae56c56775d828"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1419,6 +1483,30 @@
       "consumers": [
         {
           "pageId": "ranking:building-metal-product-wholesale-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "buntan-cultivated-area",
+      "pageId": null,
+      "title": "文旦の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:buntan-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -1651,10 +1739,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "782bb7e5e8f6e222"
+        "configHash": "1ccdc8ade2d1fab6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1851,10 +1952,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a3d36ddfff6dd30c"
+        "configHash": "ef246a335cee0156"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2297,10 +2411,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "685f0a95f312ec32"
+        "configHash": "8b775f11bf524576"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6896,10 +7023,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "22157cd6deff4e21"
+        "configHash": "86a1c6f04319dd5b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6965,10 +7105,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "b301798029ff9fa3"
+        "configHash": "5da698c77ae067c0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10003,10 +10166,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2ea6abba525908ad"
+        "configHash": "e5cbebda70678ec9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10604,10 +10780,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "05c5259751c2b148"
+        "configHash": "793a420fb28e96a0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12584,10 +12773,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "f65daa5e44b81bad"
+        "configHash": "bbb5f344f7fc2e57"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13027,10 +13230,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c92ddbc944a50b54"
+        "configHash": "399408cfdcf0eb78"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13398,10 +13619,38 @@
             "denominatorCodes": [
               "120"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "9af895fb1c62d450"
+        "configHash": "d444e308f627e9e3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14350,6 +14599,30 @@
       "consumers": [
         {
           "pageId": "ranking:pollution-complaints-caused-by-pet-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-denphale-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのデンファレ1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-denphale-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -19436,10 +19709,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "77362ccf5f0bdb28"
+        "configHash": "59fa11fb9913654c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -20583,7 +20869,9 @@
             {
               "years": [
                 2000,
-                2003
+                2003,
+                2006,
+                2008
               ],
               "ingest": "estat-files",
               "source": {
@@ -20595,7 +20883,7 @@
           ]
         },
         "derived": true,
-        "configHash": "3cdcf87c4beffeef"
+        "configHash": "8f86aeea00c19889"
       },
       "dependencies": [],
       "normalizationDependencies": [

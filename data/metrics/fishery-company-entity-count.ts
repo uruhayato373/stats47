@@ -24,6 +24,17 @@ export const fisheryCompanyEntityCount: MetricConfig = {
   "surveyId": "fishery-census",
   "supplementalSources": [
     {
+      "years": [2001],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「漁業構造動態調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2018
       ],
@@ -85,13 +96,7 @@ export const fisheryCompanyEntityCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2003,
-      2008,
-      2013,
-      2018,
-      2023
-    ]
+    "years": [2001, 2003, 2008, 2013, 2018, 2023]
   },
   "yearFormat": "calendar",
   "visualization": {

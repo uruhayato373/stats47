@@ -306,19 +306,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "safetyenvironment",
     "representatives": [
       {
-        "rankingKey": "agriculture-forestry-fishery-nitrogen-oxide-emissions",
-        "title": "農林漁業から出る窒素酸化物の量",
-        "readerLabel": "農林漁業から出る窒素酸化物の量"
-      },
-      {
-        "rankingKey": "bathhouse-nitrogen-oxide-emissions",
-        "title": "浴場業から出る窒素酸化物の量",
-        "readerLabel": "浴場業から出る窒素酸化物の量"
-      },
-      {
         "rankingKey": "bathhouse-soot-dust-emissions",
         "title": "浴場業から出るばいじんの量",
         "readerLabel": "浴場業から出るばいじんの量"
+      },
+      {
+        "rankingKey": "bathhouse-sulfur-oxide-emissions",
+        "title": "浴場業から出る硫黄酸化物の量",
+        "readerLabel": "浴場業から出る硫黄酸化物の量"
+      },
+      {
+        "rankingKey": "boiler-nitrogen-oxide-emissions",
+        "title": "ボイラーから出る窒素酸化物の量",
+        "readerLabel": "ボイラーから出る窒素酸化物の量"
       }
     ]
   },
@@ -737,19 +737,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "construction",
     "representatives": [
       {
-        "rankingKey": "corporate-building-owner-count",
-        "title": "建物を所有する法人の数",
-        "readerLabel": "建物を所有する法人の数"
+        "rankingKey": "corporate-inventory-land-area",
+        "title": "法人が販売用に持つ土地の面積",
+        "readerLabel": "法人が販売用に持つ土地の面積"
       },
       {
-        "rankingKey": "corporate-farmland-owner-count",
-        "title": "事業用の農地を所有する法人の数",
-        "readerLabel": "事業用の農地を所有する法人の数"
+        "rankingKey": "corporate-office-site-area",
+        "title": "法人が所有する事務所用地の面積",
+        "readerLabel": "法人が所有する事務所用地の面積"
       },
       {
-        "rankingKey": "corporate-forest-owner-count",
-        "title": "事業用の林地を所有する法人の数",
-        "readerLabel": "事業用の林地を所有する法人の数"
+        "rankingKey": "corporate-owned-farmland-area",
+        "title": "法人が所有する農地の面積",
+        "readerLabel": "法人が所有する農地の面積"
       }
     ]
   },
@@ -1171,19 +1171,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "farmland-conversion-notified-area",
-        "title": "届出で転用した農地の面積",
-        "readerLabel": "届出で転用した農地の面積"
+        "rankingKey": "dry-field-conversion-area",
+        "title": "畑の転用面積",
+        "readerLabel": "畑の転用面積"
       },
       {
-        "rankingKey": "farmland-conversion-permitted-area",
-        "title": "許可を受けて転用した農地の面積",
-        "readerLabel": "許可を受けて転用した農地の面積"
+        "rankingKey": "farmland-act-gratuitous-transfer-area",
+        "title": "農地の無償の所有権移転面積",
+        "readerLabel": "農地の無償の所有権移転面積"
       },
       {
-        "rankingKey": "farmland-promotion-act-sale-count",
-        "title": "市町村の計画による農地の売買件数",
-        "readerLabel": "市町村の計画による農地の売買件数"
+        "rankingKey": "farmland-act-gratuitous-transfer-count",
+        "title": "農地の無償の所有権移転件数",
+        "readerLabel": "農地の無償の所有権移転件数"
       }
     ]
   },
@@ -1566,19 +1566,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "chestnut-mutual-aid-insured-farm-count",
-        "title": "くりの果樹共済に加入する農家の数",
-        "readerLabel": "くりの果樹共済に加入する農家の数"
+        "rankingKey": "fruit-tree-mutual-aid-insured-amount",
+        "title": "果樹共済の補償の限度額",
+        "readerLabel": "果樹共済の補償の限度額"
       },
       {
-        "rankingKey": "chestnut-mutual-aid-payout-amount",
-        "title": "くりの果樹共済で支払われた共済金",
-        "readerLabel": "くりの果樹共済で支払われた共済金"
+        "rankingKey": "fruit-tree-mutual-aid-insured-area",
+        "title": "果樹共済に加入する園地の面積",
+        "readerLabel": "果樹共済に加入する園地の面積"
       },
       {
-        "rankingKey": "peach-mutual-aid-insured-farm-count",
-        "title": "ももの果樹共済に加入する農家の数",
-        "readerLabel": "ももの果樹共済に加入する農家の数"
+        "rankingKey": "fruit-tree-mutual-aid-insured-farm-count",
+        "title": "果樹共済に加入する農家の延べ数",
+        "readerLabel": "果樹共済に加入する農家の延べ数"
       }
     ]
   },
@@ -1802,19 +1802,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "construction",
     "representatives": [
       {
-        "rankingKey": "household-average-land-asset-value",
-        "title": "1世帯当たりの土地資産額",
-        "readerLabel": "1世帯当たりの土地資産額"
-      },
-      {
-        "rankingKey": "household-factory-warehouse-site-area",
-        "title": "世帯が持つ工場・倉庫の敷地面積",
-        "readerLabel": "世帯が持つ工場・倉庫の敷地面積"
-      },
-      {
         "rankingKey": "household-farmland-asset-value",
         "title": "世帯が持つ農地の資産額",
         "readerLabel": "世帯が持つ農地の資産額"
+      },
+      {
+        "rankingKey": "household-forest-asset-value",
+        "title": "世帯が持つ山林の資産額",
+        "readerLabel": "世帯が持つ山林の資産額"
+      },
+      {
+        "rankingKey": "household-home-site-asset-value",
+        "title": "世帯が持つ住まいの敷地の資産額",
+        "readerLabel": "世帯が持つ住まいの敷地の資産額"
       }
     ]
   },
@@ -3382,14 +3382,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "重油などを運ぶタンクローリーの台数"
       },
       {
-        "rankingKey": "petroleum-tank-truck-count",
-        "title": "石油製品を運ぶタンクローリーの台数",
-        "readerLabel": "石油製品を運ぶタンクローリーの台数"
-      },
-      {
         "rankingKey": "lpg-tank-truck-count",
         "title": "LPガスを運ぶタンクローリーの台数",
         "readerLabel": "LPガスを運ぶタンクローリーの台数"
+      },
+      {
+        "rankingKey": "lpg-tank-truck-capacity",
+        "title": "LPガスを運ぶタンクローリーの積める量",
+        "readerLabel": "LPガスを運ぶタンクローリーの積める量"
       }
     ]
   },
@@ -3764,14 +3764,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "socialsecurity",
     "representatives": [
       {
-        "rankingKey": "public-pension-category2-share",
-        "title": "公的年金加入者に占める会社員・公務員の割合",
-        "readerLabel": "公的年金加入者に占める会社員・公務員の割合"
-      },
-      {
         "rankingKey": "public-pension-enrolled-rate-age-60-64",
         "title": "60〜64歳で公的年金に加入している人の割合",
         "readerLabel": "60〜64歳で公的年金に加入している人の割合"
+      },
+      {
+        "rankingKey": "public-pension-recipient-rate-age-60-64",
+        "title": "60〜64歳で公的年金を受け取っている人の割合",
+        "readerLabel": "60〜64歳で公的年金を受け取っている人の割合"
       },
       {
         "rankingKey": "public-pension-recipient-rate-age-65-plus",
@@ -4385,14 +4385,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "テレビ広告の年間売上高"
       },
       {
-        "rankingKey": "cinema-screen-count",
-        "title": "映画館のスクリーン数",
-        "readerLabel": "映画館のスクリーン数"
+        "rankingKey": "construction-machine-rental-sales",
+        "title": "土木・建設機械のレンタル売上高",
+        "readerLabel": "土木・建設機械のレンタル売上高"
       },
       {
-        "rankingKey": "private-tutoring-other-lesson-business-employee-count",
-        "title": "家庭教師などその他の教室の従業者数",
-        "readerLabel": "家庭教師などその他の教室の従業者数"
+        "rankingKey": "contract-software-development-sales",
+        "title": "受注ソフトウェア開発の年間売上高",
+        "readerLabel": "受注ソフトウェア開発の年間売上高"
       }
     ]
   },

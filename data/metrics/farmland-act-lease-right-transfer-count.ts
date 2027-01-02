@@ -24,7 +24,7 @@ export const farmlandActLeaseRightTransferCount: MetricConfig = {
   ],
   "supplementalSources": [
     {
-      "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009],
+      "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
@@ -36,7 +36,8 @@ export const farmlandActLeaseRightTransferCount: MetricConfig = {
     },
   ],
   "years": {
-    "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2014, 2015, 2016]
+    "from": 2003,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {
@@ -53,7 +54,7 @@ export const farmlandActLeaseRightTransferCount: MetricConfig = {
   },
   "isActive": true,
   "seriesEnd": {
-    "lastYear": 2016,
-    "reason": "e-Stat のデータベースに、2016年より後の県別の表が無い"
+    "lastYear": 2023,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2023年が最後"
   }
 };

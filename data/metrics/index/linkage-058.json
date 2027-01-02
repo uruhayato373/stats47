@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-colorectal-cancer-death-rate-male",
+      "pageId": null,
+      "title": "大腸がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249566"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8d169dcff7aa8166"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-colorectal-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-cooperative-workers",
       "pageId": "ranking:agricultural-cooperative-workers",
       "title": "農業協同組合の事業所で働く人の数",
@@ -2360,8 +2384,27 @@
           "cdCat01": "200",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "b10f33b968031296"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0ba692e147c50826"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2807,10 +2850,23 @@
                 "cdCat02": "000"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "af37215bd34249a2"
+        "configHash": "d2764fffb2613192"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4462,6 +4518,30 @@
       ]
     },
     {
+      "metricKey": "employees-pension-average-standard-bonus-male",
+      "pageId": null,
+      "title": "会社員の賞与1回当たりの平均額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440451"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eff9a996e2bc85fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-standard-bonus-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "factory-resale-income",
       "pageId": "ranking:factory-resale-income",
       "title": "工場の仕入れた品を売った収入",
@@ -5153,10 +5233,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5ea27439c5ed410c"
+        "configHash": "25dab1bd4fdaebde"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8132,6 +8229,30 @@
       "themes": []
     },
     {
+      "metricKey": "home-based-worker-count",
+      "pageId": null,
+      "title": "家内労働者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040440892"
+        },
+        "fetcherKey": "manual",
+        "configHash": "982611254284d238"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-based-worker-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "home-network-household-rate",
       "pageId": "ranking:home-network-household-rate",
       "title": "家庭内LANを構築している世帯の割合",
@@ -8876,10 +8997,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b76f6f5d2686dc68"
+        "configHash": "166bcb3d784ff984"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10428,10 +10562,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e470dfd03ab53dfb"
+        "configHash": "17db35fa2c2648a5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11425,6 +11573,30 @@
       "consumers": [
         {
           "pageId": "ranking:lighting-fixture-part-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lime-cultivated-area",
+      "pageId": null,
+      "title": "ライムの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lime-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -12624,10 +12796,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b2e3a0058b27e5e2"
+        "configHash": "59627939656bc67c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14090,8 +14275,27 @@
           "cdCat01": "280",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "50c95af03b943083"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a848dc3e7cb97775"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15195,6 +15399,30 @@
         },
         {
           "pageId": "ranking:projected-population-2050",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-pension-category2-insured-count",
+      "pageId": null,
+      "title": "会社員や公務員として年金に加入する人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040194608"
+        },
+        "fetcherKey": "manual",
+        "configHash": "78e46410fdecec13"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-pension-category2-insured-count",
           "kind": "ranking"
         }
       ],
@@ -16307,6 +16535,30 @@
         },
         {
           "pageId": "ranking:rented-home-monthly-common-service-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "retail-stores-under-8-hours-count",
+      "pageId": null,
+      "title": "営業時間が8時間未満の小売店の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002266908"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8ecd3ee9c7df3280"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:retail-stores-under-8-hours-count",
           "kind": "ranking"
         }
       ],
@@ -17866,10 +18118,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "402ebb114df4ab28"
+        "configHash": "85d72531c07310a4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19810,6 +20075,30 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-annual-days-children",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "walnut-harvest-volume",
+      "pageId": null,
+      "title": "くるみの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032060694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2afe6ebcaeaa7b6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:walnut-harvest-volume",
           "kind": "ranking"
         }
       ],

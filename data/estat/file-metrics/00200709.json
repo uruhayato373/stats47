@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00200709",
+  "survey": "リチウムイオン電池等の回収・処分の実施状況に関する調査",
+  "readerQuestions": [
+    {
+      "question": "リチウムイオン電池を回収していない市区町村が多い都道府県は？",
+      "rankingKey": "lithium-battery-no-collection-municipality-count"
+    },
+    {
+      "question": "リチウムイオン電池を決まった曜日に集める市区町村が多い都道府県は？",
+      "rankingKey": "lithium-battery-curbside-collection-municipality-count"
+    },
+    {
+      "question": "壊れたモバイルバッテリーを回収していない市区町村の数が多い都道府県は？",
+      "rankingKey": "damaged-mobile-battery-no-collection-municipality-count"
+    }
+  ],
+  "files": {
+    "000040293645": {
+      "sha256": "7620d882f0493022ff2eb946ff62c8a6e8e365cc4dcc59d30ece4a14557bc0dc",
+      "table": "リチウムイオン電池等及びその使用製品の回収・処分の実施状況に関する調査"
+    }
+  },
+  "metrics": [
+    {
+      "key": "lithium-battery-curbside-collection-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "１ (１)",
+          "column": 4,
+          "header": "1(1)回収の実施状況/iリチウムイオン電池等/定日回収を実施している(1~8のいずれか)"
+        }
+      ]
+    },
+    {
+      "key": "lithium-battery-dropoff-collection-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "１ (１)",
+          "column": 17,
+          "header": "1(1)回収の実施状況/iリチウムイオン電池等/拠点回収を実施している(10~14のいずれか)"
+        }
+      ]
+    },
+    {
+      "key": "lithium-battery-no-collection-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "１ (１)",
+          "column": 25,
+          "header": "1(1)回収の実施状況/iリチウムイオン電池等/いずれの回収も実施していない(9かつ15)"
+        }
+      ]
+    },
+    {
+      "key": "mobile-battery-no-collection-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "１ (１)",
+          "column": 47,
+          "header": "1(1)回収の実施状況/iiモバイルバッテリー/いずれの回収も実施していない(9かつ15)"
+        }
+      ]
+    },
+    {
+      "key": "damaged-mobile-battery-no-collection-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "１ (１)",
+          "column": 157,
+          "header": "1(1)回収の実施状況/vii電池が破損・膨張したモバイルバッテリー/いずれの回収も実施していない(9かつ15)"
+        }
+      ]
+    },
+    {
+      "key": "heated-tobacco-device-no-collection-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "１ (１)",
+          "column": 113,
+          "header": "1(1)回収の実施状況/v加熱式たばこ/いずれの回収も実施していない(9かつ15)"
+        }
+      ]
+    },
+    {
+      "key": "lithium-battery-landfill-incineration-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "２ (１)",
+          "column": 9,
+          "header": "2(1)処分の実施状況/iリチウムイオン電池等/(再掲)5埋め立てまたは6焼却、その両方をしている"
+        }
+      ]
+    },
+    {
+      "key": "heated-tobacco-device-landfill-incineration-municipality-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2024,
+          "file": "000040293645",
+          "sheet": "２ (１)",
+          "column": 53,
+          "header": "2(1)処分の実施状況/v加熱式たばこ/(再掲)5埋め立てまたは6焼却、その両方をしている"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "電気かみそり・コードレス掃除機・ワイヤレスイヤホン・破損したスマートフォンの回収",
+      "reason": "モバイルバッテリーや加熱式たばこと同じ問いの製品違いで、順位もほぼ同じになる"
+    },
+    {
+      "what": "回収していない理由・埋め立てや焼却をしている理由",
+      "reason": "理由ごとの市区町村の数が少なく、県ごとには0〜数市区町村しか無い"
+    },
+    {
+      "what": "回収の方法の細かい内訳・処分の委託先",
+      "reason": "回収箱の種類や委託先の制度の区分で、題だけで意味が伝わらない"
+    },
+    {
+      "what": "市区町村数・有効回答数・有効回答率",
+      "reason": "調査の回収の状況で、県の特徴を表さない"
+    }
+  ]
+}

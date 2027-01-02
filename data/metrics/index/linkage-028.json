@@ -621,10 +621,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d56d2c6ae03c0c35"
+        "configHash": "0914a90a9c0cc851"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5402,7 +5415,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5414,7 +5438,7 @@
           ]
         },
         "derived": true,
-        "configHash": "ee6d2fcd15aaf1f6"
+        "configHash": "adfe6f54cd559667"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6548,10 +6572,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "da6ff5b192c5ae80"
+        "configHash": "42510179293e7680"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9886,6 +9923,54 @@
       "themes": []
     },
     {
+      "metricKey": "iyokan-harvest-volume",
+      "pageId": null,
+      "title": "いよかんの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:iyokan-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "jabara-harvest-volume",
+      "pageId": null,
+      "title": "じゃばらの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:jabara-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "japanese-pear-farm-entity-count",
       "pageId": "ranking:japanese-pear-farm-entity-count",
       "title": "日本なしを栽培する農業経営体の数",
@@ -10415,6 +10500,30 @@
       ]
     },
     {
+      "metricKey": "large-poultry-processing-plant-count",
+      "pageId": null,
+      "title": "大規模な食鳥処理場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513216"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d70240d4228e26ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-poultry-processing-plant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "m9-apple-rootstock-area",
       "pageId": "ranking:m9-apple-rootstock-area",
       "title": "木を低く育てる台木「M9」のりんごの栽培面積",
@@ -10435,8 +10544,28 @@
           "cdCat01": "260",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "017b7fe76b5f82bc"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "64b68ad8867953c3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10555,10 +10684,32 @@
                 "cdTab": "360"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1991,
+                1992,
+                1993,
+                1994,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d7ca1f60714914a3"
+        "configHash": "4ead9ebf78745d04"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12088,6 +12239,30 @@
       "consumers": [
         {
           "pageId": "ranking:mounted-circuit-board-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "navel-orange-harvest-volume",
+      "pageId": null,
+      "title": "ネーブルオレンジの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:navel-orange-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -16028,10 +16203,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "203bd33baebc23c2"
+        "configHash": "851a902bbca298f6"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16348,10 +16536,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ff6e4bcf012104ca"
+        "configHash": "c6eb13edf42e2cb0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16825,10 +17027,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6f2bdce996331550"
+        "configHash": "8fae75cb18833f04"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18038,10 +18258,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e06ffd078a5d1fda"
+        "configHash": "0e38fb6bc6f38fe8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20113,6 +20351,30 @@
       "themes": [
         "population-dynamics"
       ]
+    },
+    {
+      "metricKey": "yuzu-cultivated-area",
+      "pageId": null,
+      "title": "ゆずの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yuzu-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

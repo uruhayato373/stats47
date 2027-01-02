@@ -2,6 +2,54 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-heart-disease-death-rate-male",
+      "pageId": null,
+      "title": "心疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249582"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6a522ef1172d4fc4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-heart-disease-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "akebi-cultivated-area",
+      "pageId": null,
+      "title": "あけびの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657227"
+        },
+        "fetcherKey": "manual",
+        "configHash": "37dccfef8a5327ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:akebi-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "architectural-engineer-count",
       "pageId": "ranking:architectural-engineer-count",
       "title": "建築技術者の人数",
@@ -5123,6 +5171,30 @@
       "themes": []
     },
     {
+      "metricKey": "dpc-discharged-patients-eye",
+      "pageId": null,
+      "title": "目の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-eye",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "drugstore-format-annual-sales",
       "pageId": "ranking:drugstore-format-annual-sales",
       "title": "ドラッグストアの年間商品販売額",
@@ -6506,10 +6578,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "614f90e02f0c8223"
+        "configHash": "0efcfe67ac93f880"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7543,8 +7638,26 @@
           "cdCat01": "230",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "3be0e413588f79d4"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "05cfff1ee52becb5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7848,8 +7961,32 @@
           "statsDataId": "0003364040",
           "cdCat01": "140"
         },
-        "derived": false,
-        "configHash": "e51dfcda4571cfc1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ca6d28bf732e8f68"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8746,6 +8883,30 @@
       "consumers": [
         {
           "pageId": "ranking:general-warehouse-stored-electrical-machinery-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ginkgo-nut-harvest-volume",
+      "pageId": null,
+      "title": "ぎんなんの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ginkgo-nut-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -11777,10 +11938,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1969,
+                1970
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e05b23717635b134"
+        "configHash": "5e8a8b28ec0e4f03"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11896,6 +12071,30 @@
       "consumers": [
         {
           "pageId": "ranking:kikurage-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "land-sale-area-by-corporations",
+      "pageId": null,
+      "title": "法人が売った土地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434467"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3a691486a73b0cf9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-sale-area-by-corporations",
           "kind": "ranking"
         }
       ],
@@ -12802,6 +13001,30 @@
       "themes": []
     },
     {
+      "metricKey": "muscat-bailey-a-grape-cultivated-area",
+      "pageId": null,
+      "title": "マスカット・ベリーA(ぶどう)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426390"
+        },
+        "fetcherKey": "manual",
+        "configHash": "07bc3ca010fdf00b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:muscat-bailey-a-grape-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-medical-cost-treatment",
       "pageId": "ranking:national-health-insurance-medical-cost-treatment",
       "title": "国民健康保険医療費金額",
@@ -13602,6 +13825,30 @@
       "consumers": [
         {
           "pageId": "ranking:online-purchase-ringtone-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-citrus-processing-use-volume",
+      "pageId": null,
+      "title": "加工に回されたみかん以外のかんきつの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426409"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1fa3d3b51a960b18"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-citrus-processing-use-volume",
           "kind": "ranking"
         }
       ],
@@ -14807,6 +15054,30 @@
       "consumers": [
         {
           "pageId": "ranking:postnatal-health-guidance-count-health-center",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-chrysanthemum-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えの菊の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-chrysanthemum-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -19088,10 +19359,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "53b2a88b83a1ef06"
+        "configHash": "fb383ebd2c5d001a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

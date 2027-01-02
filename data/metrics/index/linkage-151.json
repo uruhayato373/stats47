@@ -446,6 +446,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-waste-freight-shipment-weight",
+      "pageId": null,
+      "title": "事業所から出荷された廃棄物など（排出物）の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041164"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6f09f854bebfcfff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-waste-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apple-fuji-yield-per-10a",
       "pageId": "ranking:apple-fuji-yield-per-10a",
       "title": "ふじ(りんご)の10a当たり収量",
@@ -1287,6 +1311,30 @@
         },
         {
           "pageId": "ranking:block-park-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "blueberry-harvest-volume",
+      "pageId": null,
+      "title": "ブルーベリーの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:blueberry-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -6705,7 +6753,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -6717,7 +6776,7 @@
           ]
         },
         "derived": true,
-        "configHash": "3b6eb577e9cc932c"
+        "configHash": "f3c5938281e68385"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9665,6 +9724,30 @@
       "consumers": [
         {
           "pageId": "ranking:gross-fixed-capital-formation-nominal-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "haruka-apple-cultivated-area",
+      "pageId": null,
+      "title": "りんごの品種「はるか」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:haruka-apple-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -13888,10 +13971,28 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1975,
+                1985,
+                1995,
+                2000,
+                2005,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cd87847c837d6f6f"
+        "configHash": "122e6456a860ad39"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14651,10 +14752,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d8b75645e0b6e406"
+        "configHash": "78fa5a911b1cd06c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14739,6 +14853,30 @@
       "consumers": [
         {
           "pageId": "ranking:mobile-fictitious-billing-anxiety-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "monozukuri-meister-confectionery-count",
+      "pageId": null,
+      "title": "ものづくりマイスターの人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032076199"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3af9de5d713ff434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:monozukuri-meister-confectionery-count",
           "kind": "ranking"
         }
       ],
@@ -14924,6 +15062,30 @@
         },
         {
           "pageId": "ranking:night-soil-treatment-population-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nijisseiki-japanese-pear-cultivated-area",
+      "pageId": null,
+      "title": "二十世紀(日本なし)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426391"
+        },
+        "fetcherKey": "manual",
+        "configHash": "143749d1cc010950"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nijisseiki-japanese-pear-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -17774,10 +17936,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2dc3231d16191504"
+        "configHash": "c32d647979bb23a0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -21744,10 +21919,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ed926720d7c6c93b"
+        "configHash": "11deb64ef5c864dd"
       },
       "dependencies": [],
       "normalizationDependencies": [

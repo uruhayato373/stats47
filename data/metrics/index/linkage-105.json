@@ -275,6 +275,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-ischemic-heart-disease-death-rate-male",
+      "pageId": null,
+      "title": "虚血性心疾患の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249584"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6abd0293380e2d86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-ischemic-heart-disease-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "aquaculture-harvest",
       "pageId": "ranking:aquaculture-harvest",
       "title": "養殖収獲量",
@@ -1216,10 +1240,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5007110d89279a9e"
+        "configHash": "f7d054796c2f3dfe"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1258,8 +1295,25 @@
           "cdCat01": "130",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "acb5744372c9070c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2005,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "474114af1b5b7290"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3733,6 +3787,30 @@
         },
         {
           "pageId": "ranking:employees-municipal-economic-census-basic",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employees-pension-average-standard-monthly-pay-male",
+      "pageId": null,
+      "title": "会社員の平均月収",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440450"
+        },
+        "fetcherKey": "manual",
+        "configHash": "912a3247c7a0adb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-standard-monthly-pay-male",
           "kind": "ranking"
         }
       ],
@@ -7420,8 +7498,27 @@
           "cdCat01": "310",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "116c1f4e87ea9501"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a4bca574b9d6841f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7806,10 +7903,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c0911f33ffe565a4"
+        "configHash": "fb80c9471e9e8794"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9792,10 +9902,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "24d0ae948c819907"
+        "configHash": "10ba8024b3f2f8af"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11154,8 +11277,39 @@
           "cdCat02": "120",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "5413db8743ded378"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "07185d6a37d11ca9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11195,15 +11349,43 @@
             "axis": "cat02",
             "codes": [
               "120",
-              "130",
               "190",
               "200",
               "210"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cea8dae1f9e6bff6"
+        "configHash": "42c437bb358ebd30"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14915,10 +15097,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7604eac69ec060cd"
+        "configHash": "77ce5702479658f5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17024,10 +17219,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "308877157e1848a2"
+        "configHash": "8d6370b192a49142"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17898,10 +18106,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6217fef8ff14826b"
+        "configHash": "311a2ddcc6e8534f"
       },
       "dependencies": [],
       "normalizationDependencies": [],

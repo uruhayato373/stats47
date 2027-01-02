@@ -251,6 +251,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-rail-freight-shipment-weight",
+      "pageId": null,
+      "title": "鉄道で出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041169"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f897809133cefe80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-rail-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "asbestos-renovation-work-count",
       "pageId": "ranking:asbestos-renovation-work-count",
       "title": "アスベスト（石綿）を使った建物の改修作業の届出件数",
@@ -2914,10 +2938,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d1330e434f96c6b2"
+        "configHash": "03a8df16c11b22e9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4415,6 +4453,30 @@
       ]
     },
     {
+      "metricKey": "dpc-discharged-patients-breast",
+      "pageId": null,
+      "title": "乳房の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-breast",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "drinking-glass-price",
       "pageId": "ranking:drinking-glass-price",
       "title": "ガラスコップの価格",
@@ -5251,7 +5313,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5263,13 +5336,37 @@
           ]
         },
         "derived": true,
-        "configHash": "6415feb200f51921"
+        "configHash": "f3ca2bc9c87aa4e0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farmland-act-rights-transfer-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-gift-total-count",
+      "pageId": null,
+      "title": "耕作のために無償で譲られた農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040414187"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9d3520c72e8d8806"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-gift-total-count",
           "kind": "ranking"
         }
       ],
@@ -6140,6 +6237,30 @@
       "themes": []
     },
     {
+      "metricKey": "fruit-tree-mutual-aid-insured-tree-count",
+      "pageId": null,
+      "title": "果樹共済に加入する果樹の本数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000030149375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d5334b1e63d73419"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-tree-mutual-aid-insured-tree-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fuel-oil-total-sales-volume-refiners",
       "pageId": "ranking:fuel-oil-total-sales-volume-refiners",
       "title": "燃料油の販売量",
@@ -6187,10 +6308,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「経済産業省生産動態統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00551020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "95a632add526d224"
+        "configHash": "fcae67e9432e3784"
       },
       "dependencies": [],
       "normalizationDependencies": [

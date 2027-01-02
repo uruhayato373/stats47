@@ -18,8 +18,8 @@ export const appleJonagoldYieldPer10a: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2009,
-    "reason": "e-Stat のデータベースに2009年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2023,
+    "reason": "e-Stat にある県別の値は、2023年が最後"
   },
   "entities": [
     "prefecture"

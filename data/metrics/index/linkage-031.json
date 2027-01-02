@@ -876,8 +876,26 @@
           "cdCat01": "300",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "0e248797accaa0ac"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4c1852ae303a8be9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3023,6 +3041,30 @@
       "consumers": [
         {
           "pageId": "ranking:farmland-sale-reason-aging-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-sale-total-count",
+      "pageId": null,
+      "title": "耕作のために売買された農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040414185"
+        },
+        "fetcherKey": "manual",
+        "configHash": "416ffb614ea102b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-total-count",
           "kind": "ranking"
         }
       ],
@@ -5817,10 +5859,24 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "650d26a13f43b264"
+        "configHash": "0ea39bfd73b0b852"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8185,10 +8241,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d8944253b4e014f6"
+        "configHash": "48031e73ed960998"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8593,6 +8662,30 @@
         },
         {
           "pageId": "ranking:ordinary-tax-local",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-citrus-harvest-volume",
+      "pageId": null,
+      "title": "みかん以外のかんきつの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426409"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1fa3d3b51a960b18"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:other-citrus-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -9918,6 +10011,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-high-school-wooden-building-floor-area",
+      "pageId": null,
+      "title": "公立高校の木造校舎の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426141"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1256398cbb7c061f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-high-school-wooden-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-sports-foreign-language-sign-facility-count",
       "pageId": "ranking:public-sports-foreign-language-sign-facility-count",
       "title": "外国人向けの表示がある公共スポーツ施設の数",
@@ -10159,6 +10276,30 @@
       "consumers": [
         {
           "pageId": "ranking:rainbow-trout-stocking-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-shipment-volume",
+      "pageId": null,
+      "title": "生コンクリートの出荷量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-shipment-volume",
           "kind": "ranking"
         }
       ],
@@ -10552,10 +10693,23 @@
                 "cdCat02": "5896"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "83965c4b96368e44"
+        "configHash": "0cf2b8610b8e1234"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10790,6 +10944,30 @@
       "themes": [
         "freight-logistics"
       ]
+    },
+    {
+      "metricKey": "roundwood-conifer-production-volume",
+      "pageId": null,
+      "title": "針葉樹の丸太の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "87d4c1c5a7b4812c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roundwood-conifer-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "rural-settlement-renewable-energy-activity-count",
@@ -15713,6 +15891,30 @@
       "consumers": [
         {
           "pageId": "ranking:work-hours-increase-wish-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-manufacturing",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "60a7b50e1dd084e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-manufacturing",
           "kind": "ranking"
         }
       ],

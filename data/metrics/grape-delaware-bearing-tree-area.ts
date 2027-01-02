@@ -20,8 +20,8 @@ export const grapeDelawareBearingTreeArea: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2006,
+    "reason": "e-Stat にある県別の値は、2006年が最後"
   },
   "entities": [
     "prefecture"

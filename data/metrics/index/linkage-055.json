@@ -393,6 +393,54 @@
       "themes": []
     },
     {
+      "metricKey": "annual-mining-establishment-shipment-weight",
+      "pageId": null,
+      "title": "鉱業の事業所から出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041160"
+        },
+        "fetcherKey": "manual",
+        "configHash": "57077e98d801a1f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-mining-establishment-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "assistant-nurse-applicant-ratio",
+      "pageId": null,
+      "title": "准看護師養成所の入学競争率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040543269"
+        },
+        "fetcherKey": "manual",
+        "configHash": "04a95a87fb3955ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:assistant-nurse-applicant-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "autumn-carrot-planted-area",
       "pageId": "ranking:autumn-carrot-planted-area",
       "title": "秋にんじんの作付面積",
@@ -4606,10 +4654,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6c5fe63b6e159bd0"
+        "configHash": "1eb532d39f4cdc5e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4866,7 +4927,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4878,7 +4950,7 @@
           ]
         },
         "derived": true,
-        "configHash": "33a0cc85e1717622"
+        "configHash": "1c52caccf6be0ed7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4922,7 +4994,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -4934,7 +5017,7 @@
           ]
         },
         "derived": true,
-        "configHash": "4c40599a7a64f791"
+        "configHash": "7d741d51da31729c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5045,7 +5128,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5057,7 +5151,7 @@
           ]
         },
         "derived": true,
-        "configHash": "3b8180c3566d545c"
+        "configHash": "6edb4fa6b4e04151"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5498,10 +5592,27 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "43678eeff66c4926"
+        "configHash": "86f9664344e1ee1c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7661,6 +7772,30 @@
       "consumers": [
         {
           "pageId": "ranking:hobby-annual-days-diy",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "horse-meat-inspection-head-count",
+      "pageId": null,
+      "title": "と畜検査を受けた馬の頭数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513213"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c901fe49c131d600"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:horse-meat-inspection-head-count",
           "kind": "ranking"
         }
       ],
@@ -11768,6 +11903,30 @@
       "themes": []
     },
     {
+      "metricKey": "older-bride-first-marriage-rate",
+      "pageId": null,
+      "title": "妻が年上の結婚の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000031521707"
+        },
+        "fetcherKey": "manual",
+        "configHash": "18dfae252186fd40"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:older-bride-first-marriage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-skin-under-treatment-person-count",
       "pageId": "ranking:other-skin-under-treatment-person-count",
       "title": "アトピー性皮膚炎以外の皮膚の病気で通院している人の数",
@@ -13637,6 +13796,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-junior-high-school-teacher-librarian-small-school-rate",
+      "pageId": null,
+      "title": "小規模な公立中学校で司書教諭を置く学校の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032125093"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b5d2e55980244ccc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-junior-high-school-teacher-librarian-small-school-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-museum-designated-manager-rate",
       "pageId": "ranking:public-museum-designated-manager-rate",
       "title": "指定管理者が運営する公立博物館の割合",
@@ -14111,6 +14294,30 @@
       "consumers": [
         {
           "pageId": "ranking:resident-domestic-travel-spending",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "retail-stores-6000sqm-or-more-count",
+      "pageId": null,
+      "title": "売場面積6000㎡以上の小売店の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002266908"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8ecd3ee9c7df3280"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:retail-stores-6000sqm-or-more-count",
           "kind": "ranking"
         }
       ],

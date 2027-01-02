@@ -20,8 +20,8 @@ export const agriculturalZoneFarmlandArea: MetricConfig = {
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "seriesEnd": {
-    "lastYear": 2005,
-    "reason": "e-Stat のデータベースに2005年より後の県別の表が無い"
+    "lastYear": 2007,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2007年が最後"
   },
   "entities": [
     "prefecture"

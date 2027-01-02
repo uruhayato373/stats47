@@ -73,6 +73,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-lung-cancer-death-rate-female",
+      "pageId": null,
+      "title": "肺がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249572"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0b289ca0b359c143"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-lung-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "basic-materials-machinery-manufacturing-establishment-count",
       "pageId": "ranking:basic-materials-machinery-manufacturing-establishment-count",
       "title": "鋳造・化学・プラスチック加工用の機械製造業の事業所数",
@@ -546,6 +570,30 @@
       "consumers": [
         {
           "pageId": "ranking:bulletin-board-viewing-user-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "campbell-early-grape-cultivated-area",
+      "pageId": null,
+      "title": "キャンベルアーリー(ぶどう)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426390"
+        },
+        "fetcherKey": "manual",
+        "configHash": "07bc3ca010fdf00b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:campbell-early-grape-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -1855,6 +1903,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-wood-waste-recycling-rate",
+      "pageId": null,
+      "title": "建設発生木材の再資源化・縮減率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-wood-waste-recycling-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "crude-steel-wholesale-workers",
       "pageId": "ranking:crude-steel-wholesale-workers",
       "title": "鉄鋼の粗製品の卸売事業所で働く人の数",
@@ -2680,10 +2752,28 @@
                 "cdTab": "180"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c3dd8da8d983412b"
+        "configHash": "20df42bcda36c9b7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3156,6 +3246,30 @@
       "themes": []
     },
     {
+      "metricKey": "farmland-sale-total-area",
+      "pageId": null,
+      "title": "耕作のために売買された農地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040414185"
+        },
+        "fetcherKey": "manual",
+        "configHash": "416ffb614ea102b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-total-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishery-method-catch-trolling",
       "pageId": "ranking:fishery-method-catch-trolling",
       "title": "ひき縄釣漁業の漁獲量",
@@ -3520,6 +3634,30 @@
       "consumers": [
         {
           "pageId": "ranking:flower-bulb-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-affiliated-company-foreign-employee-count",
+      "pageId": null,
+      "title": "外資系企業の事業所で働く外国人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032102920"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bad11845c968c158"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-affiliated-company-foreign-employee-count",
           "kind": "ranking"
         }
       ],
@@ -5728,6 +5866,30 @@
       "themes": []
     },
     {
+      "metricKey": "long-term-care-consumer-coop-count",
+      "pageId": null,
+      "title": "介護保険のサービスを行う生協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040460940"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e602ae47177e859e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:long-term-care-consumer-coop-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "marine-aquaculture-harvest-striped-jack",
       "pageId": "ranking:marine-aquaculture-harvest-striped-jack",
       "title": "養殖しまあじの収獲量",
@@ -7363,10 +7525,26 @@
           "cdCat02": "100"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d56cc68cbab2a33f"
+        "configHash": "fa3404a21bd7406d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7664,8 +7842,39 @@
           "cdCat03": "100",
           "cdTab": "160"
         },
-        "derived": false,
-        "configHash": "afc498c8817de183"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0ba90b31249527d0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9204,6 +9413,30 @@
       "themes": []
     },
     {
+      "metricKey": "private-works-contract-amount",
+      "pageId": null,
+      "title": "民間工事の請負契約額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040456415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28b60959015c49b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-works-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "protection-facility-capacity",
       "pageId": "ranking:protection-facility-capacity",
       "title": "保護施設定員数",
@@ -10064,10 +10297,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c239af99c527e514"
+        "configHash": "c77ca3cfcd9740a8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13025,6 +13276,30 @@
       "themes": []
     },
     {
+      "metricKey": "veterinary-student-graduate-count",
+      "pageId": null,
+      "title": "獣医学の課程を卒業した学生の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040530147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7fbce52e0889aea5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:veterinary-student-graduate-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "video-sharing-on-demand-viewer-rate",
       "pageId": "ranking:video-sharing-on-demand-viewer-rate",
       "title": "投稿型の動画共有サービスを見る人の割合",
@@ -13319,6 +13594,30 @@
       "consumers": [
         {
           "pageId": "ranking:wild-boar-thigh-sales-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-leave-benefit-days",
+      "pageId": null,
+      "title": "労災保険の休業の給付の日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-leave-benefit-days",
           "kind": "ranking"
         }
       ],

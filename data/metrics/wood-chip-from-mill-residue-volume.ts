@@ -27,6 +27,17 @@ export const woodChipFromMillResidueVolume: MetricConfig = {
   },
   "supplementalSources": [
     {
+      "years": [2004, 2005, 2006, 2007],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500219",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2014
       ],
@@ -301,7 +312,7 @@ export const woodChipFromMillResidueVolume: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2008,
+    "from": 2004,
     "to": 2021
   },
   "yearFormat": "calendar",

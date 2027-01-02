@@ -20,10 +20,10 @@ export const landPurchaseAmountByIndividuals: MetricConfig = {
       "description": "個人が買った土地の取引額の県別の値を、e-Stat の表計算ファイルから読む。",
       "provenance": {
         "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00600490",
-        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808495",
-        "table": "３ 金額ベース集計_3-26_取引土地所在地都道府県区分別－買主区分別土地取引金額",
-        "valueColumn": "取引金額/個人",
-        "dataYear": "2007〜2018年",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434465",
+        "table": "取引土地所在地分析_4-6_取引土地所在地（55区分），買主区分（3区分）及び買主所在圏域（5区分）別土地取引金額",
+        "valueColumn": "買主区分(3区分),買主所在圏域(5区分)/全国/個人/千円",
+        "dataYear": "2007〜2025年",
         "accessedAt": "2027-01-02",
         "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00600490 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
         "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
@@ -34,14 +34,14 @@ export const landPurchaseAmountByIndividuals: MetricConfig = {
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600490"
   },
   "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "この調査の統計表は2018年の回を最後に e-Stat に無い"
+    "lastYear": 2025,
+    "reason": "土地保有・動態調査の2025年の回が e-Stat にある最新の回"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018]
+    "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -23,6 +23,17 @@ export const kidneyBeanYieldPer10a: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
+      "years": [1969, 1970],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2018
       ],
@@ -105,43 +116,7 @@ export const kidneyBeanYieldPer10a: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      1948,
-      1949,
-      1950,
-      1951,
-      1952,
-      1953,
-      1954,
-      1955,
-      1956,
-      1957,
-      1958,
-      1959,
-      1960,
-      1961,
-      1962,
-      1963,
-      1964,
-      1965,
-      1966,
-      1967,
-      1968,
-      1982,
-      1985,
-      1988,
-      1991,
-      1995,
-      1998,
-      2001,
-      2003,
-      2006,
-      2009,
-      2012,
-      2015,
-      2018,
-      2024
-    ]
+    "years": [1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1982, 1985, 1988, 1991, 1995, 1998, 2001, 2003, 2006, 2009, 2012, 2015, 2018, 2024]
   },
   "yearFormat": "calendar",
   "visualization": {

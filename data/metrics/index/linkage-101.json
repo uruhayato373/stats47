@@ -3949,6 +3949,30 @@
       "themes": []
     },
     {
+      "metricKey": "encore-citrus-cultivated-area",
+      "pageId": null,
+      "title": "アンコール(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040139814"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cf7ac687fb21b4b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:encore-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "family-workers-female",
       "pageId": "ranking:family-workers-female",
       "title": "家族従業者数",
@@ -4760,10 +4784,29 @@
               "190"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e28845c3a80cf3ce"
+        "configHash": "dfeaad44609177f7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8813,10 +8856,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d21f168fff0799be"
+        "configHash": "caac3f355c4d1458"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8825,6 +8882,30 @@
       "consumers": [
         {
           "pageId": "ranking:industrial-machinery-rental-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "japanese-language-volunteer-teacher-count",
+      "pageId": null,
+      "title": "ボランティアで日本語を教える人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040365062"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51b31974fd9b5547"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japanese-language-volunteer-teacher-count",
           "kind": "ranking"
         }
       ],
@@ -11738,10 +11819,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c39b4305439d4844"
+        "configHash": "006713c1466416f8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13988,6 +14082,30 @@
       ]
     },
     {
+      "metricKey": "sansa-apple-cultivated-area",
+      "pageId": null,
+      "title": "さんさ(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sansa-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "schoolwork-time-students",
       "pageId": "ranking:schoolwork-time-students",
       "title": "学業をする日の学業時間",
@@ -14674,10 +14792,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fa3da33d3de22d10"
+        "configHash": "290064eba6b10696"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16020,6 +16152,30 @@
       "consumers": [
         {
           "pageId": "ranking:womens-winter-coat-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yamamomo-harvest-volume",
+      "pageId": null,
+      "title": "やまももの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008563287"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa1318ed3116e8a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yamamomo-harvest-volume",
           "kind": "ranking"
         }
       ],

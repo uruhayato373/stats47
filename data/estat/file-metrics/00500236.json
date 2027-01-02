@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500236",
+  "survey": "農業構造動態調査",
+  "files": {
+    "000001209990": {
+      "sha256": "78eed0cd3cd41fde03bf3d140e2377f7d23e72908fec76439da58e1a118b82bb",
+      "table": "参考_都道府県別販売農家数"
+    },
+    "000004589371": {
+      "sha256": "e18f610925bbf21f3e0dc9a5a52050841d88f0593dddd962cb860e2b0e5eb6cf",
+      "table": "農業構造動態調査_参考_都道府県別販売農家数"
+    },
+    "000007368949": {
+      "sha256": "78354f8d7ffa909178bc8b4bacfba871affe030963cb508f6982180902a933ed",
+      "table": "農業構造動態調査_3_（参考）都道府県別販売農家数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "commercial-farm-households",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 30000,
+      "scale": 1000,
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001209990",
+          "sheet": "P70",
+          "column": 10,
+          "header": "販売農家数"
+        },
+        {
+          "year": 2007,
+          "file": "000004589371",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "単位:千戸/販売農家数"
+        },
+        {
+          "year": 2008,
+          "file": "000007368949",
+          "sheet": "P76",
+          "column": 10,
+          "header": "販売農家数"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "新規就農者・農業経営体の全国・地域別の表",
+      "reason": "県の値が無い"
+    }
+  ]
+}

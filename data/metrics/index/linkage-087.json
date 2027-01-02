@@ -225,8 +225,25 @@
           "cdCat01": "160",
           "cdTab": "130"
         },
-        "derived": false,
-        "configHash": "90047fec38017817"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "139b6bb8af2c5deb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3389,6 +3406,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-average-standard-monthly-pay-female",
+      "pageId": null,
+      "title": "会社員の平均月収",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040440450"
+        },
+        "fetcherKey": "manual",
+        "configHash": "912a3247c7a0adb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-standard-monthly-pay-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-professional-scientific-technical",
       "pageId": "ranking:employees-professional-scientific-technical",
       "title": "従業者数",
@@ -3526,8 +3567,27 @@
           "cdCat01": "100",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "4a1a717582b28e26"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "61f568252405514a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5716,6 +5776,30 @@
       "themes": []
     },
     {
+      "metricKey": "hassaku-prefecture-report-cultivated-area",
+      "pageId": null,
+      "title": "県の報告によるはっさくの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hassaku-prefecture-report-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "healthcare-expenditure-worker-households-kakei",
       "pageId": "ranking:healthcare-expenditure-worker-households-kakei",
       "title": "保健医療費",
@@ -6290,8 +6374,26 @@
           "cdCat01": "160",
           "cdTab": "100"
         },
-        "derived": false,
-        "configHash": "3d703f46520aa24d"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2a39da51a1713b84"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7617,10 +7719,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "06a087af4cb7d7e8"
+        "configHash": "5086411fe2496bba"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7659,8 +7774,27 @@
           "cdCat01": "150",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "825351c0a2b3377b"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f067f1b672770739"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8556,10 +8690,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b623a16a9508a279"
+        "configHash": "af9f67f65cb081f1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9972,10 +10119,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8d18d2884f7dec2b"
+        "configHash": "d7fc27b62117d631"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13406,6 +13571,30 @@
       "themes": []
     },
     {
+      "metricKey": "sudaidai-harvest-volume",
+      "pageId": null,
+      "title": "酢だいだいの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sudaidai-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sundry-goods-store-workers",
       "pageId": "ranking:sundry-goods-store-workers",
       "title": "荒物店（日用雑貨の店）で働く人の数",
@@ -13928,10 +14117,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "605d1eadd6106482"
+        "configHash": "90243f217ff9d01a"
       },
       "dependencies": [],
       "normalizationDependencies": [

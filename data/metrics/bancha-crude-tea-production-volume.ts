@@ -19,6 +19,17 @@ export const banchaCrudeTeaProductionVolume: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
+      "years": [2005, 2006, 2007, 2008, 2010],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2004
       ],
@@ -38,17 +49,15 @@ export const banchaCrudeTeaProductionVolume: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2009,
-    "reason": "e-Stat のデータベースに2009年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2010,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2010年が最後"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2004,
-      2009
-    ]
+    "from": 2004,
+    "to": 2010
   },
   "yearFormat": "calendar",
   "visualization": {

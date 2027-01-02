@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00551020",
+  "survey": "経済産業省生産動態統計調査",
+  "files": {
+    "000031374133": {
+      "sha256": "09ebc0af55afb83e42c4a45dee5ed6d75d031910e320cac9b5c3bb226e046c82",
+      "table": "資源・エネルギー統計年報_年報"
+    },
+    "000031374134": {
+      "sha256": "875236e27f21a13d798cca45879076e565b224d36745a6e645ea9b61a4b7b25c",
+      "table": "資源・エネルギー統計年報_年報"
+    },
+    "000031374135": {
+      "sha256": "944ed1056198263e4e3d40e5b730ce53febf474573007b2450546a4309242b18",
+      "table": "資源・エネルギー統計年報_年報"
+    },
+    "000031374138": {
+      "sha256": "8e7f1f4ae1b9ccd8847552699df9a45eadb3c3197f491f4cdae87266b7d674b8",
+      "table": "資源・エネルギー統計年報_年報"
+    }
+  },
+  "metrics": [
+    {
+      "key": "fuel-oil-total-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 3,
+          "header": "燃料油"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 3,
+          "header": "燃料油"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 3,
+          "header": "燃料油"
+        }
+      ]
+    },
+    {
+      "key": "jet-fuel-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 6,
+          "header": "燃料油/ジェット燃料油"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 6,
+          "header": "燃料油/ジェット燃料油"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 6,
+          "header": "燃料油/ジェット燃料油"
+        }
+      ]
+    },
+    {
+      "key": "kerosene-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 7,
+          "header": "燃料油/灯油"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 7,
+          "header": "燃料油/灯油"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 7,
+          "header": "燃料油/灯油"
+        }
+      ]
+    },
+    {
+      "key": "diesel-oil-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 8,
+          "header": "燃料油/軽油"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 8,
+          "header": "燃料油/軽油"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 8,
+          "header": "燃料油/軽油"
+        }
+      ]
+    },
+    {
+      "key": "heavy-oil-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 9,
+          "header": "料ForReference/燃料油/重油"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 9,
+          "header": "料ForReference/燃料油/重油"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 9,
+          "header": "料ForReference/燃料油/重油"
+        }
+      ]
+    },
+    {
+      "key": "heavy-oil-a-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 10,
+          "header": "料ForReference/燃料油/重油/A"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 10,
+          "header": "料ForReference/燃料油/重油/A"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 10,
+          "header": "料ForReference/燃料油/重油/A"
+        }
+      ]
+    },
+    {
+      "key": "heavy-oil-bc-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 11,
+          "header": "料ForReference/燃料油/重油/B・C"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 11,
+          "header": "料ForReference/燃料油/重油/B・C"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 11,
+          "header": "料ForReference/燃料油/重油/B・C"
+        }
+      ]
+    },
+    {
+      "key": "lubricating-oil-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 12,
+          "header": "料ForReference/潤滑油/重油/B・C"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 12,
+          "header": "料ForReference/潤滑油/重油/B・C"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 12,
+          "header": "料ForReference/潤滑油/重油/B・C"
+        }
+      ]
+    },
+    {
+      "key": "asphalt-sales-volume-refiners",
+      "mode": "add-years",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 13,
+          "header": "料ForReference/アスファルト/重油/B・C"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 13,
+          "header": "料ForReference/アスファルト/重油/B・C"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 13,
+          "header": "料ForReference/アスファルト/重油/B・C"
+        }
+      ]
+    },
+    {
+      "key": "naphtha-sales-volume-refiners",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 50,
+      "points": [
+        {
+          "year": 2007,
+          "file": "000031374138",
+          "sheet": "P148-P151",
+          "column": 4,
+          "header": "ナフサ"
+        },
+        {
+          "year": 2010,
+          "file": "000031374135",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 5,
+          "header": "燃料油/ナフサ"
+        },
+        {
+          "year": 2011,
+          "file": "000031374134",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 5,
+          "header": "燃料油/ナフサ"
+        },
+        {
+          "year": 2012,
+          "file": "000031374133",
+          "sheet": "参考資料１(1)経済産業局別、都道府県別販売暦年",
+          "column": 5,
+          "header": "燃料油/ナフサ"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "ガソリンの販売量",
+      "reason": "既存の指標 gasoline-sales-volume が同じ内容と年を持つ"
+    },
+    {
+      "what": "年度の販売量 (同じ表の年度版)",
+      "reason": "既存の指標が暦年の値なので、暦年だけを使った"
+    },
+    {
+      "what": "グリース・パラフィンの販売量",
+      "reason": "量がごく少なく、何に使うかが題だけでは読者に伝わらない"
+    },
+    {
+      "what": "原油・天然ガスの生産 (月別)",
+      "reason": "値が公表される県は、原油も天然ガスも5つに満たない（ほかの県は伏せ字）"
+    }
+  ]
+}

@@ -754,10 +754,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ddbd96d27ddb2c19"
+        "configHash": "ccab185e51380539"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2032,10 +2045,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f47cc040c36dc553"
+        "configHash": "889f0d3032bc07d3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3105,10 +3131,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8cb67d124a2f2731"
+        "configHash": "43db1b597c157de8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4158,10 +4198,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e7875b74751d132f"
+        "configHash": "788618431abb9934"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4912,10 +4975,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6148f2363f96b6a5"
+        "configHash": "14cdb18043cf9e1b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5462,10 +5538,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "021105d9ee6cab9e"
+        "configHash": "25d5c703c593ca4e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6992,6 +7081,30 @@
       "themes": []
     },
     {
+      "metricKey": "land-buying-corporation-count",
+      "pageId": null,
+      "title": "県内の土地を買った法人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040434415"
+        },
+        "fetcherKey": "manual",
+        "configHash": "267103bdc9510198"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-buying-corporation-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-stage-elderly-inpatient-medical-cost",
       "pageId": "ranking:late-stage-elderly-inpatient-medical-cost",
       "title": "後期高齢者医療の入院医療費の総額",
@@ -7013,10 +7126,26 @@
           "cdCat02": "100"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "897dfba881e7159b"
+        "configHash": "ca1c71c60a819ab5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7594,6 +7723,54 @@
       "themes": []
     },
     {
+      "metricKey": "mango-cultivated-area",
+      "pageId": null,
+      "title": "マンゴーの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426411"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96093f228d92b971"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mango-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "marital-fertility-rate",
+      "pageId": null,
+      "title": "結婚している女性の出生率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040484212"
+        },
+        "fetcherKey": "manual",
+        "configHash": "781f0daf0d1012ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marital-fertility-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "marriage-rate-wife-surname",
       "pageId": "ranking:marriage-rate-wife-surname",
       "title": "妻の名字を選んだ結婚の割合",
@@ -7621,10 +7798,26 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1975,
+                1985,
+                1995,
+                2005
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "df1895259d7f9996"
+        "configHash": "aca716eeb8c5f071"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10651,6 +10844,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-carnation-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのカーネーションの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-carnation-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefecture-national-disbursement-road",
       "pageId": "ranking:prefecture-national-disbursement-road",
       "title": "道路の事業に国が出した支出金",
@@ -11137,6 +11354,30 @@
       "consumers": [
         {
           "pageId": "ranking:public-hall-large-building-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-school-community-collaboration-facility-count",
+      "pageId": null,
+      "title": "地域と学校の連携施設がある公立小中学校の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426146"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2a251da7b2e6a862"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-school-community-collaboration-facility-count",
           "kind": "ranking"
         }
       ],
@@ -15237,6 +15478,30 @@
       "themes": []
     },
     {
+      "metricKey": "wood-chip-from-demolition-waste-volume",
+      "pageId": null,
+      "title": "建物の解体材や廃材からつくる木材チップの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031324656"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9708599c0021de47"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wood-chip-from-demolition-waste-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "wooden-structure-building-floor-area-starts",
       "pageId": "ranking:wooden-structure-building-floor-area-starts",
       "title": "木造の建築物の着工床面積",
@@ -15400,6 +15665,30 @@
       "consumers": [
         {
           "pageId": "ranking:work-hours-reduction-wish-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-nursing-care-benefit-cases",
+      "pageId": null,
+      "title": "労災保険の介護の給付の支払件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270712"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da429313ca37bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-nursing-care-benefit-cases",
           "kind": "ranking"
         }
       ],

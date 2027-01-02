@@ -180,6 +180,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-freight-arrival-weight",
+      "pageId": null,
+      "title": "事業所に届いた荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041165"
+        },
+        "fetcherKey": "manual",
+        "configHash": "790a9c8572ecd144"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-freight-arrival-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apartment-floor-area-per-dwelling",
       "pageId": "ranking:apartment-floor-area-per-dwelling",
       "title": "共同住宅の1戸あたりの延べ面積",
@@ -2147,6 +2171,30 @@
       "themes": []
     },
     {
+      "metricKey": "blackberry-cultivated-area",
+      "pageId": null,
+      "title": "ブラックベリーの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040042784"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da00fe75b2075550"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:blackberry-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "blouse-short-sleeve-price",
       "pageId": "ranking:blouse-short-sleeve-price",
       "title": "ブラウスの価格",
@@ -2837,8 +2885,27 @@
           "cdCat01": "200",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "4b1646f8b72e0fa3"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ea295ecee14f836d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6327,10 +6394,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1968e1c1bb83f100"
+        "configHash": "defd557da056aa5c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7633,7 +7713,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -7645,7 +7736,7 @@
           ]
         },
         "derived": true,
-        "configHash": "0a9c266db9c93a46"
+        "configHash": "dec826743fac7737"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8927,6 +9018,30 @@
       "themes": []
     },
     {
+      "metricKey": "harehime-citrus-harvest-volume",
+      "pageId": null,
+      "title": "はれひめ(かんきつ)の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:harehime-citrus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-supplement-price",
       "pageId": "ranking:health-supplement-price",
       "title": "サプリメントの価格",
@@ -9023,8 +9138,24 @@
           "cdCat02": "100",
           "cdTab": "300"
         },
-        "derived": false,
-        "configHash": "c297f01de8fe0ee6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「世帯土地統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600475"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "660b538a63e765a5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18902,6 +19033,30 @@
       "themes": []
     },
     {
+      "metricKey": "toki-apple-cultivated-area",
+      "pageId": null,
+      "title": "トキ(りんご)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426389"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fbce2caeba33a8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:toki-apple-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "university-graduates-hired-male",
       "pageId": "ranking:university-graduates-hired-male",
       "title": "男性の大学卒業者のうち就職者数",
@@ -19479,6 +19634,30 @@
         },
         {
           "pageId": "ranking:widowed-population-male-age-70-74",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wood-chip-production-cubic-volume",
+      "pageId": null,
+      "title": "木材チップの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007056936"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9b2b92c219e68191"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wood-chip-production-cubic-volume",
           "kind": "ranking"
         }
       ],

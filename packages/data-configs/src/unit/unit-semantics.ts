@@ -196,6 +196,8 @@ const BASE_UNITS: ReadonlyArray<readonly [string, string]> = [
   ["打席", "count"],
   ["ゲーム", "count"],
   ["箱", "count"],
+  // 水稲の1㎡当たりの株の数 (作物統計調査の標本筆調査)
+  ["株", "count"],
   // 学校教員統計調査の週の授業時数。授業 1 コマを 1 と数え、60 分の「時間」とは換算しない
   ["単位時間", "teaching-hours"],
   // 働いた人と日数の積。人とも日とも換算しない

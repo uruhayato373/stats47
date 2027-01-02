@@ -26,8 +26,21 @@ export const greenhouseInsuranceMemberPremiumPerArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2011, 2012, 2013],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「園芸施設共済統計表」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2014,
+    "from": 2011,
     "to": 2016
   },
   "yearFormat": "fiscal",

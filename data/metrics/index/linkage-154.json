@@ -1028,10 +1028,27 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5657865bf79e7b7a"
+        "configHash": "8f6880909d4da03b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5031,7 +5048,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5043,7 +5071,7 @@
           ]
         },
         "derived": true,
-        "configHash": "acbcf359e71a6072"
+        "configHash": "6c7dff7883694b63"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5079,10 +5107,33 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "dc22686c97d6addf"
+        "configHash": "beb3e79bd9649ac4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5134,7 +5185,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5146,7 +5208,7 @@
           ]
         },
         "derived": true,
-        "configHash": "393933de9843f919"
+        "configHash": "693541cd6f918c04"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5679,10 +5741,23 @@
                 "cdTab": "390"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f128482a108865a9"
+        "configHash": "b3375a2f4082f902"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6110,10 +6185,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001,
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1869cb8593142b58"
+        "configHash": "9fcbc8887a450993"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6356,10 +6445,44 @@
                 "cdCat01": "00100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f0901004c21059ef"
+        "configHash": "f8c2d8642aef706f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6657,10 +6780,32 @@
           "cdCat01": "310"
         },
         "ops": {
-          "valueScale": 1e-8
+          "valueScale": 1e-8,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「果樹共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500606"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "68cb90201bb07ed3"
+        "configHash": "527759f06cb3133b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8821,10 +8966,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7769ce40fbf3644b"
+        "configHash": "40b2b17a89112431"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9168,8 +9326,39 @@
           "cdCat03": "100",
           "cdTab": "160"
         },
-        "derived": false,
-        "configHash": "5fa05d9b6c6755f4"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d69b26d6d0d770a1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9252,6 +9441,30 @@
       "consumers": [
         {
           "pageId": "ranking:miso-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mountain-gravel-sand-extraction-volume",
+      "pageId": null,
+      "title": "山で採取した砂利・砂の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040420305"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65e62cac43b481ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mountain-gravel-sand-extraction-volume",
           "kind": "ranking"
         }
       ],
@@ -9662,6 +9875,30 @@
       "themes": []
     },
     {
+      "metricKey": "odor-regulated-municipality-share",
+      "pageId": null,
+      "title": "悪臭の規制地域がある市区町村の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040428957"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f6e9b28f35a339fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:odor-regulated-municipality-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "online-purchase-daily-goods-rate",
       "pageId": "ranking:online-purchase-daily-goods-rate",
       "title": "ネットで日用雑貨を買う人の割合",
@@ -9847,10 +10084,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5086812188d4cabc"
+        "configHash": "9885b4f5fe371336"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13135,6 +13390,30 @@
       "consumers": [
         {
           "pageId": "ranking:roundwood-chip-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sasebo-satsuma-mandarin-cultivated-area",
+      "pageId": null,
+      "title": "させぼ温州(みかん)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426388"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6708b69f8dd24e72"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sasebo-satsuma-mandarin-cultivated-area",
           "kind": "ranking"
         }
       ],

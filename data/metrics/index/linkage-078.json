@@ -26,6 +26,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-colon-cancer-death-rate-male",
+      "pageId": null,
+      "title": "結腸がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249567"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5cc5519e641300e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-colon-cancer-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "appetite-loss-symptom-person-count",
       "pageId": "ranking:appetite-loss-symptom-person-count",
       "title": "食欲不振の自覚症状がある人の数",
@@ -8699,6 +8723,30 @@
       "themes": []
     },
     {
+      "metricKey": "kara-citrus-cultivated-area",
+      "pageId": null,
+      "title": "カラ(かんきつ)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031807738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "38bf8ed3ac52cc1e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kara-citrus-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "large-supermarket-sales",
       "pageId": "ranking:large-supermarket-sales",
       "title": "大きなスーパーの販売額",
@@ -9571,10 +9619,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "abaed1ca6dd92879"
+        "configHash": "ffae5bd2a5b8a001"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9753,8 +9814,26 @@
           "cdCat01": "00110",
           "cdCat02": "00110"
         },
-        "derived": false,
-        "configHash": "9f27172c60bca37f"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1990,
+                2000,
+                2004,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "9c6827eab60e4559"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10778,6 +10857,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-gentian-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのりんどう1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-gentian-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "processed-farm-product-output-national-share",
       "pageId": "ranking:processed-farm-product-output-national-share",
       "title": "加工農産物の産出額の全国シェア",
@@ -11148,10 +11251,25 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2004,
+                2016,
+                2022
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「公的年金加入状況等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450461"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c4fd5bfb1aeebdba"
+        "configHash": "30d19fe63b1a66e9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12716,6 +12834,30 @@
       "consumers": [
         {
           "pageId": "ranking:tax-cut-compensation-bond-balance-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "timber-dealer-imported-sawnwood-purchase-volume",
+      "pageId": null,
+      "title": "木材販売業者が仕入れた輸入製材品の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006423820"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51629c3fd1836df6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:timber-dealer-imported-sawnwood-purchase-volume",
           "kind": "ranking"
         }
       ],
@@ -14569,6 +14711,54 @@
       "consumers": [
         {
           "pageId": "ranking:wood-preservation-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-designated-hospitals-clinics",
+      "pageId": null,
+      "title": "労災保険の指定病院・診療所の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270840"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d8217be17e5773b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-designated-hospitals-clinics",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-new-recipients-commuting",
+      "pageId": null,
+      "title": "労災保険の給付を新しく受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270716"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c4bc1557060e7f82"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-new-recipients-commuting",
           "kind": "ranking"
         }
       ],

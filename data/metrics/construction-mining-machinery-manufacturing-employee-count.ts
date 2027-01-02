@@ -17,6 +17,17 @@ export const constructionMiningMachineryManufacturingEmployeeCount: MetricConfig
   },
   "supplementalSources": [
     {
+      "years": [1999],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "総務省統計局「事業所・企業統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2009
       ],
@@ -178,17 +189,7 @@ export const constructionMiningMachineryManufacturingEmployeeCount: MetricConfig
   "surveyId": "economic-census-basic",
   "entities": ["prefecture", "city"],
   "years": {
-    "years": [
-      2001,
-      2004,
-      2006,
-      2009,
-      2012,
-      2014,
-      2016,
-      2021,
-      2024
-    ]
+    "years": [1999, 2001, 2004, 2006, 2009, 2012, 2014, 2016, 2021, 2024]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -314,10 +314,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a5ecfaa13e1f719a"
+        "configHash": "41bb8531148466b2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2124,6 +2137,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-waste-plastic-generation",
+      "pageId": null,
+      "title": "建設工事の廃プラスチックの発生量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040556480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "767935300207ae0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-waste-plastic-generation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cooperative-farmers-market-sales",
       "pageId": "ranking:cooperative-farmers-market-sales",
       "title": "農協などの直売所の販売金額",
@@ -2380,10 +2417,23 @@
           "cdTab": "150"
         },
         "ops": {
-          "valueScale": 10
+          "valueScale": 10,
+          "retained": [
+            {
+              "years": [
+                2018
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "d0f44925babb2498"
+        "configHash": "71e8241152892024"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2763,6 +2813,30 @@
       "consumers": [
         {
           "pageId": "ranking:deaths-age-65-69",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dentistless-district-elderly-household-share",
+      "pageId": null,
+      "title": "無歯科医地区などの高齢者世帯の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482555"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d75319f9f1bf6e30"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dentistless-district-elderly-household-share",
           "kind": "ranking"
         }
       ],
@@ -6968,8 +7042,27 @@
           "cdCat01": "140",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "d82a0c21bbe1a162"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a9330869f844fe56"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8844,10 +8937,39 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e691fb880026196b"
+        "configHash": "e24fc102290360ad"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9844,6 +9966,54 @@
       "themes": []
     },
     {
+      "metricKey": "potted-kalanchoe-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのカランコエの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895634"
+        },
+        "fetcherKey": "manual",
+        "configHash": "96083d73b12e045e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-kalanchoe-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-elementary-school-teacher-librarian-small-school-rate",
+      "pageId": null,
+      "title": "小規模な公立小学校で司書教諭を置く学校の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000032125093"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b5d2e55980244ccc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-elementary-school-teacher-librarian-small-school-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-indoor-tennis-court-count",
       "pageId": "ranking:public-indoor-tennis-court-count",
       "title": "公共の屋内テニスコートの数",
@@ -10087,6 +10257,54 @@
       "consumers": [
         {
           "pageId": "ranking:public-kindergarten-teacher-under-30-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-cement-consumption",
+      "pageId": null,
+      "title": "生コンクリートに使うセメントの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-cement-consumption",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-crushed-stone-consumption",
+      "pageId": null,
+      "title": "生コンクリートに使う砕石の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-crushed-stone-consumption",
           "kind": "ranking"
         }
       ],
@@ -11929,10 +12147,26 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1969,
+                1970,
+                1974,
+                1977
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "63da334eea0d3a1d"
+        "configHash": "9942894efae4c089"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14199,10 +14433,23 @@
                 "cdCat02": "6082"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6253a64352c25ff8"
+        "configHash": "d3688f0f1b98488a"
       },
       "dependencies": [],
       "normalizationDependencies": [

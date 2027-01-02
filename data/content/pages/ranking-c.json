@@ -522,6 +522,14 @@
       "published": true
     },
     {
+      "id": "ranking:campbell-early-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "campbell-early-grape-cultivated-area",
+      "title": "キャンベルアーリー(ぶどう)の栽培面積",
+      "href": "/ranking/campbell-early-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:campground-count-private",
       "kind": "ranking",
       "key": "campground-count-private",
@@ -8266,6 +8274,22 @@
       "published": true
     },
     {
+      "id": "ranking:commercial-establishments-two-or-fewer-workers-count",
+      "kind": "ranking",
+      "key": "commercial-establishments-two-or-fewer-workers-count",
+      "title": "従業者2人以下の卸売・小売の事業所の数",
+      "href": "/ranking/commercial-establishments-two-or-fewer-workers-count",
+      "published": false
+    },
+    {
+      "id": "ranking:commercial-establishments-without-branches-count",
+      "kind": "ranking",
+      "key": "commercial-establishments-without-branches-count",
+      "title": "支店を持たない卸売・小売の事業所の数",
+      "href": "/ranking/commercial-establishments-without-branches-count",
+      "published": false
+    },
+    {
       "id": "ranking:commercial-farm-count-over-10ha",
       "kind": "ranking",
       "key": "commercial-farm-count-over-10ha",
@@ -10394,6 +10418,14 @@
       "published": true
     },
     {
+      "id": "ranking:company-with-out-of-prefecture-branch-count",
+      "kind": "ranking",
+      "key": "company-with-out-of-prefecture-branch-count",
+      "title": "他県にも支所を持つ企業の数",
+      "href": "/ranking/company-with-out-of-prefecture-branch-count",
+      "published": false
+    },
+    {
       "id": "ranking:complainant-count",
       "kind": "ranking",
       "key": "complainant-count",
@@ -10824,6 +10856,14 @@
       "title": "下水などの処理で出た濃縮汚泥の量",
       "href": "/ranking/concentrated-sludge-volume",
       "published": true
+    },
+    {
+      "id": "ranking:concrete-debris-generation",
+      "kind": "ranking",
+      "key": "concrete-debris-generation",
+      "title": "コンクリート塊の発生量",
+      "href": "/ranking/concrete-debris-generation",
+      "published": false
     },
     {
       "id": "ranking:concrete-product-manufacturing-industry-employee-count",
@@ -11506,6 +11546,14 @@
       "published": false
     },
     {
+      "id": "ranking:construction-debris-crushing-facility-count",
+      "kind": "ranking",
+      "key": "construction-debris-crushing-facility-count",
+      "title": "建設廃材の破砕施設の数",
+      "href": "/ranking/construction-debris-crushing-facility-count",
+      "published": false
+    },
+    {
       "id": "ranking:construction-employed-age30to54",
       "kind": "ranking",
       "key": "construction-employed-age30to54",
@@ -11576,6 +11624,14 @@
       "title": "建設業の従業者に占める役員の割合",
       "href": "/ranking/construction-executive-share",
       "published": true
+    },
+    {
+      "id": "ranking:construction-gypsum-board-waste-generation",
+      "kind": "ranking",
+      "key": "construction-gypsum-board-waste-generation",
+      "title": "建設工事の廃石膏ボードの発生量",
+      "href": "/ranking/construction-gypsum-board-waste-generation",
+      "published": false
     },
     {
       "id": "ranking:construction-industry-count",
@@ -11674,6 +11730,14 @@
       "published": true
     },
     {
+      "id": "ranking:construction-metal-scrap-generation",
+      "kind": "ranking",
+      "key": "construction-metal-scrap-generation",
+      "title": "建設工事の金属くずの発生量",
+      "href": "/ranking/construction-metal-scrap-generation",
+      "published": false
+    },
+    {
       "id": "ranking:construction-mining-machinery-manufacturing-employee-count",
       "kind": "ranking",
       "key": "construction-mining-machinery-manufacturing-employee-count",
@@ -11712,6 +11776,14 @@
       "title": "建設・採掘従事者数",
       "href": "/ranking/construction-mining-workers-from2010",
       "published": true
+    },
+    {
+      "id": "ranking:construction-mixed-waste-generation",
+      "kind": "ranking",
+      "key": "construction-mixed-waste-generation",
+      "title": "建設混合廃棄物の発生量",
+      "href": "/ranking/construction-mixed-waste-generation",
+      "published": false
     },
     {
       "id": "ranking:construction-monthly-work-days",
@@ -11810,6 +11882,22 @@
       "published": true
     },
     {
+      "id": "ranking:construction-sludge-generation",
+      "kind": "ranking",
+      "key": "construction-sludge-generation",
+      "title": "建設汚泥の発生量",
+      "href": "/ranking/construction-sludge-generation",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-sludge-recycling-rate",
+      "kind": "ranking",
+      "key": "construction-sludge-recycling-rate",
+      "title": "建設汚泥の再資源化・縮減率",
+      "href": "/ranking/construction-sludge-recycling-rate",
+      "published": false
+    },
+    {
       "id": "ranking:construction-smoke-facility-count",
       "kind": "ranking",
       "key": "construction-smoke-facility-count",
@@ -11842,12 +11930,28 @@
       "published": true
     },
     {
+      "id": "ranking:construction-surplus-soil-outflow",
+      "kind": "ranking",
+      "key": "construction-surplus-soil-outflow",
+      "title": "建設発生土の搬出量",
+      "href": "/ranking/construction-surplus-soil-outflow",
+      "published": false
+    },
+    {
       "id": "ranking:construction-temporary-day-worker-count",
       "kind": "ranking",
       "key": "construction-temporary-day-worker-count",
       "title": "建設業者の臨時・日雇の労働者数",
       "href": "/ranking/construction-temporary-day-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:construction-waste-final-disposal",
+      "kind": "ranking",
+      "key": "construction-waste-final-disposal",
+      "title": "建設廃棄物の最終処分量",
+      "href": "/ranking/construction-waste-final-disposal",
+      "published": false
     },
     {
       "id": "ranking:construction-waste-fuel-chip-share",
@@ -11864,6 +11968,54 @@
       "title": "建設廃材から作った燃料チップの量",
       "href": "/ranking/construction-waste-fuel-chip-use",
       "published": true
+    },
+    {
+      "id": "ranking:construction-waste-generation",
+      "kind": "ranking",
+      "key": "construction-waste-generation",
+      "title": "建設廃棄物の発生量",
+      "href": "/ranking/construction-waste-generation",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-waste-plastic-generation",
+      "kind": "ranking",
+      "key": "construction-waste-plastic-generation",
+      "title": "建設工事の廃プラスチックの発生量",
+      "href": "/ranking/construction-waste-plastic-generation",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-waste-recycling-rate",
+      "kind": "ranking",
+      "key": "construction-waste-recycling-rate",
+      "title": "建設廃棄物の再資源化・縮減率",
+      "href": "/ranking/construction-waste-recycling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-wood-chip-facility-count",
+      "kind": "ranking",
+      "key": "construction-wood-chip-facility-count",
+      "title": "建設発生木材のチップ化施設の数",
+      "href": "/ranking/construction-wood-chip-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-wood-waste-generation",
+      "kind": "ranking",
+      "key": "construction-wood-waste-generation",
+      "title": "建設発生木材の発生量",
+      "href": "/ranking/construction-wood-waste-generation",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-wood-waste-recycling-rate",
+      "kind": "ranking",
+      "key": "construction-wood-waste-recycling-rate",
+      "title": "建設発生木材の再資源化・縮減率",
+      "href": "/ranking/construction-wood-waste-recycling-rate",
+      "published": false
     },
     {
       "id": "ranking:construction-work-started-value",
@@ -13034,6 +13186,14 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-derelict-building-count",
+      "kind": "ranking",
+      "key": "corporate-derelict-building-count",
+      "title": "法人が所有する使えない建物の数",
+      "href": "/ranking/corporate-derelict-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-derelict-building-floor-area",
       "kind": "ranking",
       "key": "corporate-derelict-building-floor-area",
@@ -13048,6 +13208,14 @@
       "title": "法人所有地のうち廃屋などが残る土地の面積",
       "href": "/ranking/corporate-derelict-building-site-area",
       "published": true
+    },
+    {
+      "id": "ranking:corporate-educational-building-count",
+      "kind": "ranking",
+      "key": "corporate-educational-building-count",
+      "title": "法人が所有する文教用施設の建物の数",
+      "href": "/ranking/corporate-educational-building-count",
+      "published": false
     },
     {
       "id": "ranking:corporate-educational-facility-building-floor-area",
@@ -13210,6 +13378,14 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-hotel-building-count",
+      "kind": "ranking",
+      "key": "corporate-hotel-building-count",
+      "title": "法人が所有するホテル・旅館の建物の数",
+      "href": "/ranking/corporate-hotel-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-hotel-building-floor-area",
       "kind": "ranking",
       "key": "corporate-hotel-building-floor-area",
@@ -13232,6 +13408,14 @@
       "title": "法人が持つホテル・旅館の土地の資産額",
       "href": "/ranking/corporate-hotel-site-asset-value",
       "published": true
+    },
+    {
+      "id": "ranking:corporate-housing-building-count",
+      "kind": "ranking",
+      "key": "corporate-housing-building-count",
+      "title": "法人が所有する住宅の建物の数",
+      "href": "/ranking/corporate-housing-building-count",
+      "published": false
     },
     {
       "id": "ranking:corporate-housing-building-floor-area",
@@ -13354,6 +13538,14 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-medical-welfare-building-count",
+      "kind": "ranking",
+      "key": "corporate-medical-welfare-building-count",
+      "title": "法人が所有する医療・福祉施設の建物の数",
+      "href": "/ranking/corporate-medical-welfare-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-multistory-parking-building-floor-area",
       "kind": "ranking",
       "key": "corporate-multistory-parking-building-floor-area",
@@ -13392,6 +13584,14 @@
       "title": "法人が所有する事務所の資産額",
       "href": "/ranking/corporate-office-building-asset-value",
       "published": true
+    },
+    {
+      "id": "ranking:corporate-office-building-count",
+      "kind": "ranking",
+      "key": "corporate-office-building-count",
+      "title": "法人が所有する事務所の建物の数",
+      "href": "/ranking/corporate-office-building-count",
+      "published": false
     },
     {
       "id": "ranking:corporate-office-building-floor-area",
@@ -13570,6 +13770,14 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-religious-building-count",
+      "kind": "ranking",
+      "key": "corporate-religious-building-count",
+      "title": "法人が所有する宗教用施設の建物の数",
+      "href": "/ranking/corporate-religious-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-religious-facility-building-floor-area",
       "kind": "ranking",
       "key": "corporate-religious-facility-building-floor-area",
@@ -13666,6 +13874,14 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-shop-building-count",
+      "kind": "ranking",
+      "key": "corporate-shop-building-count",
+      "title": "法人が所有する店舗の建物の数",
+      "href": "/ranking/corporate-shop-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-shop-building-floor-area",
       "kind": "ranking",
       "key": "corporate-shop-building-floor-area",
@@ -13728,6 +13944,14 @@
       "title": "法人の宅地のうち空き地の割合",
       "href": "/ranking/corporate-vacant-land-share",
       "published": true
+    },
+    {
+      "id": "ranking:corporate-warehouse-building-count",
+      "kind": "ranking",
+      "key": "corporate-warehouse-building-count",
+      "title": "法人が所有する倉庫の数",
+      "href": "/ranking/corporate-warehouse-building-count",
+      "published": false
     },
     {
       "id": "ranking:corporate-warehouse-building-floor-area",
@@ -14111,6 +14335,14 @@
       "key": "cowpea-cultivated-area",
       "title": "ささげの作付面積",
       "href": "/ranking/cowpea-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:cowpea-harvest-volume",
+      "kind": "ranking",
+      "key": "cowpea-harvest-volume",
+      "title": "ささげの収穫量",
+      "href": "/ranking/cowpea-harvest-volume",
       "published": false
     },
     {
@@ -15866,6 +16098,54 @@
       "published": false
     },
     {
+      "id": "ranking:cut-cymbidium-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-cymbidium-wholesale-price",
+      "title": "卸売市場での切り花のシンビジウム1本の価格",
+      "href": "/ranking/cut-cymbidium-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-cymbidium-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-cymbidium-wholesale-volume",
+      "title": "卸売市場で売られた切り花のシンビジウムの数",
+      "href": "/ranking/cut-cymbidium-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-denphale-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-denphale-wholesale-price",
+      "title": "卸売市場での切り花のデンファレ1本の価格",
+      "href": "/ranking/cut-denphale-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-denphale-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-denphale-wholesale-volume",
+      "title": "卸売市場で売られた切り花のデンファレの数",
+      "href": "/ranking/cut-denphale-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-easter-lily-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-easter-lily-wholesale-price",
+      "title": "卸売市場での切り花の鉄砲ゆり1本の価格",
+      "href": "/ranking/cut-easter-lily-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-easter-lily-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-easter-lily-wholesale-volume",
+      "title": "卸売市場で売られた切り花の鉄砲ゆりの数",
+      "href": "/ranking/cut-easter-lily-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-flower-area",
       "kind": "ranking",
       "key": "cut-flower-area",
@@ -16074,6 +16354,22 @@
       "published": false
     },
     {
+      "id": "ranking:cut-gladiolus-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-gladiolus-wholesale-price",
+      "title": "卸売市場での切り花のグラジオラス1本の価格",
+      "href": "/ranking/cut-gladiolus-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-gladiolus-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-gladiolus-wholesale-volume",
+      "title": "卸売市場で売られた切り花のグラジオラスの数",
+      "href": "/ranking/cut-gladiolus-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-gypsophila-wholesale-price",
       "kind": "ranking",
       "key": "cut-gypsophila-wholesale-price",
@@ -16202,11 +16498,27 @@
       "published": false
     },
     {
+      "id": "ranking:cut-spray-chrysanthemum-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-spray-chrysanthemum-wholesale-volume",
+      "title": "卸売市場で売られた切り花のスプレーぎくの数",
+      "href": "/ranking/cut-spray-chrysanthemum-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-standard-chrysanthemum-wholesale-price",
       "kind": "ranking",
       "key": "cut-standard-chrysanthemum-wholesale-price",
       "title": "卸売市場での切り花の輪ぎく1本の価格",
       "href": "/ranking/cut-standard-chrysanthemum-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-standard-chrysanthemum-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-standard-chrysanthemum-wholesale-volume",
+      "title": "卸売市場で売られた切り花の輪ぎくの数",
+      "href": "/ranking/cut-standard-chrysanthemum-wholesale-volume",
       "published": false
     },
     {

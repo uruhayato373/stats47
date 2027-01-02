@@ -1985,6 +1985,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-debris-crushing-facility-count",
+      "pageId": null,
+      "title": "建設廃材の破砕施設の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040557935"
+        },
+        "fetcherKey": "manual",
+        "configHash": "43db8adaaf0dcc59"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-debris-crushing-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-leased-building-floor-area",
       "pageId": "ranking:corporate-leased-building-floor-area",
       "title": "法人が貸し出している建物の延べ床面積",
@@ -2005,8 +2029,24 @@
           "cdCat01": "100",
           "cdTab": "500"
         },
-        "derived": false,
-        "configHash": "1f17477edee673b5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d60a7e2a964f4b95"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3594,6 +3634,30 @@
         },
         {
           "pageId": "ranking:domestic-necktie-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dpc-discharged-patients-injury-poisoning",
+      "pageId": null,
+      "title": "けが・やけど・中毒で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-injury-poisoning",
           "kind": "ranking"
         }
       ],
@@ -5232,10 +5296,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "61b5f305fb32d6b2"
+        "configHash": "6ba74aa2d9db1e25"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5287,7 +5370,18 @@
                 2006,
                 2007,
                 2008,
-                2009
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
               ],
               "ingest": "estat-files",
               "source": {
@@ -5299,7 +5393,7 @@
           ]
         },
         "derived": true,
-        "configHash": "858d48c835127dfb"
+        "configHash": "ef8eac1b9d963e26"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8319,6 +8413,30 @@
       "themes": []
     },
     {
+      "metricKey": "kabosu-cultivated-area",
+      "pageId": null,
+      "title": "かぼすの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kabosu-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kimono-washing-dyeing-shop-workers",
       "pageId": "ranking:kimono-washing-dyeing-shop-workers",
       "title": "着物の洗い張り・染め直しの店で働く人の数",
@@ -9082,10 +9200,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cff9ac7fcd1ad8b4"
+        "configHash": "beb611517f604fcc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11051,8 +11182,39 @@
           "cdCat03": "100",
           "cdTab": "170"
         },
-        "derived": false,
-        "configHash": "40287c17594e6e04"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「看護師等学校養成所入学状況及び卒業生就業状況調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450141"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "92e1c8fed33ebfbd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11910,10 +12072,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cdc0ca32283082e5"
+        "configHash": "ecfcff9cb712629f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12465,10 +12640,44 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c7661b6042ad4f53"
+        "configHash": "230d5dfaf0ad0b9d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12594,10 +12803,31 @@
                 "cdCat02": "140"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c2e613b88689ce7b"
+        "configHash": "5d7463f2c9322dad"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13052,6 +13282,30 @@
       "consumers": [
         {
           "pageId": "ranking:seasoned-nori-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "second-residential-land-owner-household-count",
+      "pageId": null,
+      "title": "自宅の敷地以外に宅地を持つ世帯の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349035"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b127f3ede241d10c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:second-residential-land-owner-household-count",
           "kind": "ranking"
         }
       ],
@@ -14241,10 +14495,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1747e52afbeb4f19"
+        "configHash": "6c6ea1ec2e2540c7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14417,10 +14684,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fdb166f7a79248e2"
+        "configHash": "2a4be551d7e71172"
       },
       "dependencies": [],
       "normalizationDependencies": [

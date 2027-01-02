@@ -41,6 +41,30 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-breast-cancer-death-rate-female",
+      "pageId": null,
+      "title": "乳がんの年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249573"
+        },
+        "fetcherKey": "manual",
+        "configHash": "17a3a9d16441c224"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-breast-cancer-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apple-farm-entity-count",
       "pageId": "ranking:apple-farm-entity-count",
       "title": "りんごを栽培する農業経営体の数",
@@ -630,10 +654,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0308c2daf1b55da9"
+        "configHash": "be060506ba89fcb1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -672,8 +709,26 @@
           "cdCat01": "220",
           "cdTab": "140"
         },
-        "derived": false,
-        "configHash": "5e4d84822095a559"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "9e25740bb3cfd5c2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1214,8 +1269,27 @@
           "cdCat01": "270",
           "cdTab": "110"
         },
-        "derived": false,
-        "configHash": "f195de8df66d4b9a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2005,
+                2017,
+                2020,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "環境省「大気汚染物質排出量総合調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00650202"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8b3dad452c08b05a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2829,6 +2903,30 @@
       "themes": []
     },
     {
+      "metricKey": "corporate-hotel-building-count",
+      "pageId": null,
+      "title": "法人が所有するホテル・旅館の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-hotel-building-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-owned-land-area-share",
       "pageId": "ranking:corporate-owned-land-area-share",
       "title": "県の面積に占める法人所有地の割合",
@@ -2849,8 +2947,24 @@
           "cdCat01": "100",
           "cdTab": "840"
         },
-        "derived": false,
-        "configHash": "8e5b4b3fe3995c90"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "30366b816d53502a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4920,10 +5034,23 @@
                 "coverage": "coastal"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「漁業構造動態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500213"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1306dd85f530305c"
+        "configHash": "dd250fa293de8919"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5028,6 +5155,30 @@
       "consumers": [
         {
           "pageId": "ranking:food-retail-store-count-per-1000-alt",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-children-schooling-unknown-count",
+      "pageId": null,
+      "title": "就学の状況を市区町村が確認できない外国人の子供の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040478732"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7ffc68a7fbdbb36a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-children-schooling-unknown-count",
           "kind": "ranking"
         }
       ],
@@ -8378,10 +8529,28 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d70627d15b211c48"
+        "configHash": "e3d08cd5e677f0d6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13924,10 +14093,27 @@
                 "cdCat01": "012"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1287baddf20c6678"
+        "configHash": "889f60a2c7a3be81"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14252,6 +14438,30 @@
       "consumers": [
         {
           "pageId": "ranking:sesame-dressing-former-spec-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shirakaga-ume-cultivated-area",
+      "pageId": null,
+      "title": "白加賀(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shirakaga-ume-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -17876,10 +18086,26 @@
                 "cdTab": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省「情報通信業基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "139b0853a95626ce"
+        "configHash": "0233877fb3b2f33e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19168,10 +19394,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c8ad950467ddc067"
+        "configHash": "dc842fd000c6af1b"
       },
       "dependencies": [],
       "normalizationDependencies": [

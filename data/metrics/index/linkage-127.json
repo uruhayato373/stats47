@@ -2216,10 +2216,24 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "国土交通省「法人土地・建物基本調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00600470"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f12e85e59e875952"
+        "configHash": "75bb9724babfd38f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3776,6 +3790,30 @@
       "themes": []
     },
     {
+      "metricKey": "dentistless-district-drive-time-to-dentist",
+      "pageId": null,
+      "title": "無歯科医地区から最寄りの歯科まで車でかかる時間",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031950322"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1b3b75e6cfe014"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dentistless-district-drive-time-to-dentist",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "disaster-bridge-restoration-site-count",
       "pageId": "ranking:disaster-bridge-restoration-site-count",
       "title": "橋の災害復旧工事の箇所数",
@@ -4164,10 +4202,28 @@
                 "cdTab": "100"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "74b33b73642e9bba"
+        "configHash": "e366e6e15883f246"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9674,10 +9730,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「医療給付実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450389"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "83b8a975886b952e"
+        "configHash": "5692023907e3a26c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13125,6 +13195,30 @@
       "consumers": [
         {
           "pageId": "ranking:retired-elderly-couple-monthly-consumption-nsfie",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-panicle-count-per-square-meter",
+      "pageId": null,
+      "title": "水稲の1㎡当たりの穂の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000014311378"
+        },
+        "fetcherKey": "manual",
+        "configHash": "086f5de6e7f51051"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-panicle-count-per-square-meter",
           "kind": "ranking"
         }
       ],

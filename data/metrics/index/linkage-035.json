@@ -34,6 +34,30 @@
       "themes": []
     },
     {
+      "metricKey": "annual-commercial-truck-freight-shipment-weight",
+      "pageId": null,
+      "title": "営業用トラックで出荷された荷物の重さ",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040041169"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f897809133cefe80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:annual-commercial-truck-freight-shipment-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "autumn-carrot-harvest-volume",
       "pageId": "ranking:autumn-carrot-harvest-volume",
       "title": "秋にんじんの収穫量",
@@ -1695,10 +1719,24 @@
                 "cdTab": "110"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2018,
+                2020
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「特産果樹生産動態等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500503"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "660ba2ad5424f3c8"
+        "configHash": "3ceedb37ab39c3b4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2825,6 +2863,30 @@
       "themes": []
     },
     {
+      "metricKey": "corporate-office-building-count",
+      "pageId": null,
+      "title": "法人が所有する事務所の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-office-building-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cut-burn-symptom-person-count",
       "pageId": "ranking:cut-burn-symptom-person-count",
       "title": "切り傷ややけどの自覚症状がある人の数",
@@ -3291,10 +3353,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "50d9fc4c39de0a5f"
+        "configHash": "5e2f26d477771f1f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3339,6 +3414,30 @@
       "consumers": [
         {
           "pageId": "ranking:deaths-respiratory-diseases-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dried-pea-harvest-volume",
+      "pageId": null,
+      "title": "乾燥えんどうの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519130"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f4e7a36d4190c6d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-pea-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -4161,16 +4260,63 @@
               "180"
             ]
           },
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500609"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "456fb382983b9799"
+        "configHash": "0ced88bdae4d1a30"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farmland-conversion-self-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "feijoa-cultivated-area",
+      "pageId": null,
+      "title": "フェイジョアの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657228"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f284f45c67e73377"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:feijoa-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -4809,6 +4955,30 @@
         },
         {
           "pageId": "ranking:firefighting-expenditure-ratio-pref-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fish-poultry-byproduct-manufacturing-plant-count",
+      "pageId": null,
+      "title": "魚や鳥のあらを加工する施設の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513222"
+        },
+        "fetcherKey": "manual",
+        "configHash": "30198695e8620ec4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fish-poultry-byproduct-manufacturing-plant-count",
           "kind": "ranking"
         }
       ],
@@ -9171,6 +9341,30 @@
       "themes": []
     },
     {
+      "metricKey": "lime-harvest-volume",
+      "pageId": null,
+      "title": "ライムの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lime-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "loan-balance-commerce-industry",
       "pageId": "ranking:loan-balance-commerce-industry",
       "title": "商工関係の貸付金残高",
@@ -11621,10 +11815,26 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1966,
+                1967,
+                1969,
+                1970
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "be7dc8108bf58f03"
+        "configHash": "16af4dd8df23923b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17997,6 +18207,30 @@
       "consumers": [
         {
           "pageId": "ranking:worker-household-monthly-mortgage-repayment-nsfie",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yuko-harvest-volume",
+      "pageId": null,
+      "title": "ゆこうの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657225"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14881249a00e84b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yuko-harvest-volume",
           "kind": "ranking"
         }
       ],

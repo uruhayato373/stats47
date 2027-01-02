@@ -122,6 +122,14 @@
       "published": true
     },
     {
+      "id": "ranking:taishu-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "taishu-persimmon-cultivated-area",
+      "title": "太秋(柿)の栽培面積",
+      "href": "/ranking/taishu-persimmon-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:taiyo-japanese-plum-cultivated-area",
       "kind": "ranking",
       "key": "taiyo-japanese-plum-cultivated-area",
@@ -194,6 +202,14 @@
       "published": true
     },
     {
+      "id": "ranking:tamaryokucha-crude-tea-production-volume",
+      "kind": "ranking",
+      "key": "tamaryokucha-crude-tea-production-volume",
+      "title": "玉緑茶の荒茶の生産量",
+      "href": "/ranking/tamaryokucha-crude-tea-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:tamba-chestnut-cultivated-area",
       "kind": "ranking",
       "key": "tamba-chestnut-cultivated-area",
@@ -216,6 +232,30 @@
       "title": "たもぎたけの生産者の数",
       "href": "/ranking/tamogitake-producer-count",
       "published": true
+    },
+    {
+      "id": "ranking:tanaka-loquat-cultivated-area",
+      "kind": "ranking",
+      "key": "tanaka-loquat-cultivated-area",
+      "title": "田中(びわ)の栽培面積",
+      "href": "/ranking/tanaka-loquat-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tankan-cultivated-area",
+      "kind": "ranking",
+      "key": "tankan-cultivated-area",
+      "title": "たんかんの栽培面積",
+      "href": "/ranking/tankan-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tankan-harvest-volume",
+      "kind": "ranking",
+      "key": "tankan-harvest-volume",
+      "title": "たんかんの収穫量",
+      "href": "/ranking/tankan-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:tanned-leather-manufacturing-employee-count",
@@ -776,6 +816,14 @@
       "title": "製茶・コーヒー焙煎の製造所で働く人の数",
       "href": "/ranking/tea-coffee-manufacturer-workers",
       "published": true
+    },
+    {
+      "id": "ranking:tea-cumulative-picked-area",
+      "kind": "ranking",
+      "key": "tea-cumulative-picked-area",
+      "title": "茶を摘み取った延べ面積",
+      "href": "/ranking/tea-cumulative-picked-area",
+      "published": false
     },
     {
       "id": "ranking:tea-drink-consumption-expenditure",
@@ -1736,6 +1784,14 @@
       "title": "着工床面積に占める10階建て以上の建物の割合",
       "href": "/ranking/ten-story-or-higher-floor-area-share",
       "published": true
+    },
+    {
+      "id": "ranking:tencha-crude-tea-production-volume",
+      "kind": "ranking",
+      "key": "tencha-crude-tea-production-volume",
+      "title": "てん茶の荒茶の生産量",
+      "href": "/ranking/tencha-crude-tea-production-volume",
+      "published": false
     },
     {
       "id": "ranking:tendon-eating-out-price",
@@ -3178,6 +3234,14 @@
       "published": true
     },
     {
+      "id": "ranking:third-flush-crude-tea-production-volume",
+      "kind": "ranking",
+      "key": "third-flush-crude-tea-production-volume",
+      "title": "三番茶の荒茶の生産量",
+      "href": "/ranking/third-flush-crude-tea-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:third-or-later-birth-rate",
       "kind": "ranking",
       "key": "third-or-later-birth-rate",
@@ -3344,6 +3408,54 @@
       "title": "あまだい類の漁業産出額",
       "href": "/ranking/tilefish-fishery-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:timber-dealer-establishment-count",
+      "kind": "ranking",
+      "key": "timber-dealer-establishment-count",
+      "title": "木材販売業者の事業所数",
+      "href": "/ranking/timber-dealer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:timber-dealer-imported-sawnwood-purchase-volume",
+      "kind": "ranking",
+      "key": "timber-dealer-imported-sawnwood-purchase-volume",
+      "title": "木材販売業者が仕入れた輸入製材品の量",
+      "href": "/ranking/timber-dealer-imported-sawnwood-purchase-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:timber-dealer-laminated-wood-sales-volume",
+      "kind": "ranking",
+      "key": "timber-dealer-laminated-wood-sales-volume",
+      "title": "木材販売業者が売った集成材の量",
+      "href": "/ranking/timber-dealer-laminated-wood-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:timber-dealer-log-purchase-volume",
+      "kind": "ranking",
+      "key": "timber-dealer-log-purchase-volume",
+      "title": "木材販売業者が仕入れた丸太の量",
+      "href": "/ranking/timber-dealer-log-purchase-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:timber-dealer-plywood-sales-volume",
+      "kind": "ranking",
+      "key": "timber-dealer-plywood-sales-volume",
+      "title": "木材販売業者が売った普通合板の量",
+      "href": "/ranking/timber-dealer-plywood-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:timber-dealer-sawnwood-sales-volume",
+      "kind": "ranking",
+      "key": "timber-dealer-sawnwood-sales-volume",
+      "title": "木材販売業者が売った製材品の量",
+      "href": "/ranking/timber-dealer-sawnwood-sales-volume",
+      "published": false
     },
     {
       "id": "ranking:timber-recycling-forest-area",
@@ -3698,6 +3810,14 @@
       "published": true
     },
     {
+      "id": "ranking:toki-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "toki-apple-cultivated-area",
+      "title": "トキ(りんご)の栽培面積",
+      "href": "/ranking/toki-apple-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:toll-road-fee-consumption-expenditure",
       "kind": "ranking",
       "key": "toll-road-fee-consumption-expenditure",
@@ -3816,6 +3936,14 @@
       "title": "化粧水の価格",
       "href": "/ranking/toner-lotion-self-select-price",
       "published": true
+    },
+    {
+      "id": "ranking:tonewase-persimmon-cultivated-area",
+      "kind": "ranking",
+      "key": "tonewase-persimmon-cultivated-area",
+      "title": "刀根早生(柿)の栽培面積",
+      "href": "/ranking/tonewase-persimmon-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:tonkatsu-set-eating-out-price",
@@ -6402,6 +6530,14 @@
       "published": true
     },
     {
+      "id": "ranking:tropical-roundwood-volume",
+      "kind": "ranking",
+      "key": "tropical-roundwood-volume",
+      "title": "工場に入る南洋材の丸太の量",
+      "href": "/ranking/tropical-roundwood-volume",
+      "published": false
+    },
+    {
       "id": "ranking:trout-egg-sales-count",
       "kind": "ranking",
       "key": "trout-egg-sales-count",
@@ -6512,6 +6648,38 @@
       "title": "津波避難タワー等数",
       "href": "/ranking/tsunami-evacuation-tower-count",
       "published": true
+    },
+    {
+      "id": "ranking:tsunokagayaki-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "tsunokagayaki-citrus-cultivated-area",
+      "title": "津之輝(かんきつ)の栽培面積",
+      "href": "/ranking/tsunokagayaki-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tsunokagayaki-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "tsunokagayaki-citrus-harvest-volume",
+      "title": "津之輝(かんきつ)の収穫量",
+      "href": "/ranking/tsunokagayaki-citrus-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:tsunokaori-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "tsunokaori-citrus-cultivated-area",
+      "title": "津之香(かんきつ)の栽培面積",
+      "href": "/ranking/tsunokaori-citrus-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tsunokaori-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "tsunokaori-citrus-harvest-volume",
+      "title": "津之香(かんきつ)の収穫量",
+      "href": "/ranking/tsunokaori-citrus-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:tsutsugamushi-disease-patients",

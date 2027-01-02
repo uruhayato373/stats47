@@ -714,6 +714,38 @@
       "published": true
     },
     {
+      "id": "ranking:odor-assessor-license-holder-count",
+      "kind": "ranking",
+      "key": "odor-assessor-license-holder-count",
+      "title": "臭気判定士の人数",
+      "href": "/ranking/odor-assessor-license-holder-count",
+      "published": false
+    },
+    {
+      "id": "ranking:odor-complaint-count",
+      "kind": "ranking",
+      "key": "odor-complaint-count",
+      "title": "悪臭の苦情の件数",
+      "href": "/ranking/odor-complaint-count",
+      "published": false
+    },
+    {
+      "id": "ranking:odor-regulated-municipality-count",
+      "kind": "ranking",
+      "key": "odor-regulated-municipality-count",
+      "title": "悪臭の規制地域がある市区町村の数",
+      "href": "/ranking/odor-regulated-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:odor-regulated-municipality-share",
+      "kind": "ranking",
+      "key": "odor-regulated-municipality-share",
+      "title": "悪臭の規制地域がある市区町村の割合",
+      "href": "/ranking/odor-regulated-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:office-copy-paper-price",
       "kind": "ranking",
       "key": "office-copy-paper-price",
@@ -1090,12 +1122,28 @@
       "published": true
     },
     {
+      "id": "ranking:okusankichi-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "okusankichi-japanese-pear-cultivated-area",
+      "title": "晩三吉(日本なし)の栽培面積",
+      "href": "/ranking/okusankichi-japanese-pear-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:old-population-index",
       "kind": "ranking",
       "key": "old-population-index",
       "title": "老年人口指数",
       "href": "/ranking/old-population-index",
       "published": true
+    },
+    {
+      "id": "ranking:older-bride-first-marriage-rate",
+      "kind": "ranking",
+      "key": "older-bride-first-marriage-rate",
+      "title": "妻が年上の結婚の割合",
+      "href": "/ranking/older-bride-first-marriage-rate",
+      "published": false
     },
     {
       "id": "ranking:older-workers-active-job-seekers-age-55-over",
@@ -1122,12 +1170,28 @@
       "published": true
     },
     {
+      "id": "ranking:olive-cultivated-area",
+      "kind": "ranking",
+      "key": "olive-cultivated-area",
+      "title": "オリーブの栽培面積",
+      "href": "/ranking/olive-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:olive-flounder-fishery-output-value",
       "kind": "ranking",
       "key": "olive-flounder-fishery-output-value",
       "title": "ひらめの漁業産出額",
       "href": "/ranking/olive-flounder-fishery-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:olive-harvest-volume",
+      "kind": "ranking",
+      "key": "olive-harvest-volume",
+      "title": "オリーブの収穫量",
+      "href": "/ranking/olive-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:omine-chestnut-cultivated-area",
@@ -2354,6 +2418,14 @@
       "published": true
     },
     {
+      "id": "ranking:orin-apple-cultivated-area",
+      "kind": "ranking",
+      "key": "orin-apple-cultivated-area",
+      "title": "王林(りんご)の栽培面積",
+      "href": "/ranking/orin-apple-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:ornamental-cabbage-bedding-plant-area",
       "kind": "ranking",
       "key": "ornamental-cabbage-bedding-plant-area",
@@ -2392,6 +2464,14 @@
       "title": "OSやブラウザを更新している世帯の割合",
       "href": "/ranking/os-browser-update-household-rate",
       "published": true
+    },
+    {
+      "id": "ranking:oshuku-ume-cultivated-area",
+      "kind": "ranking",
+      "key": "oshuku-ume-cultivated-area",
+      "title": "鶯宿(梅)の栽培面積",
+      "href": "/ranking/oshuku-ume-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:oshuku-ume-green-fruit-use-volume",
@@ -2658,6 +2738,14 @@
       "published": true
     },
     {
+      "id": "ranking:other-citrus-cultivated-area",
+      "kind": "ranking",
+      "key": "other-citrus-cultivated-area",
+      "title": "みかん以外のかんきつの栽培面積",
+      "href": "/ranking/other-citrus-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:other-citrus-cultivated-area-census",
       "kind": "ranking",
       "key": "other-citrus-cultivated-area-census",
@@ -2674,12 +2762,28 @@
       "published": true
     },
     {
+      "id": "ranking:other-citrus-harvest-volume",
+      "kind": "ranking",
+      "key": "other-citrus-harvest-volume",
+      "title": "みかん以外のかんきつの収穫量",
+      "href": "/ranking/other-citrus-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:other-citrus-orchard-area",
       "kind": "ranking",
       "key": "other-citrus-orchard-area",
       "title": "温州みかん以外のかんきつ類の栽培面積",
       "href": "/ranking/other-citrus-orchard-area",
       "published": true
+    },
+    {
+      "id": "ranking:other-citrus-processing-use-volume",
+      "kind": "ranking",
+      "key": "other-citrus-processing-use-volume",
+      "title": "加工に回されたみかん以外のかんきつの量",
+      "href": "/ranking/other-citrus-processing-use-volume",
+      "published": false
     },
     {
       "id": "ranking:other-clothing-group-consumption-expenditure",

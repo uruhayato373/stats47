@@ -19,15 +19,28 @@ export const telecomBusinessCompanyCount: MetricConfig = {
   "denominator": "none",
   "surveyId": "information-communications-industry-survey",
   "seriesEnd": {
-    "lastYear": 2017,
-    "reason": "e-Stat のデータベースに2017年度より後の県別の表が無い"
+    "lastYear": 2021,
+    "reason": "e-Stat にある県別の値は、表計算ファイルも含めて2021年度が最後"
   },
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2018, 2019, 2020, 2021],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "総務省「情報通信業基本調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200357",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
     "from": 2010,
-    "to": 2017
+    "to": 2021
   },
   "yearFormat": "fiscal",
   "visualization": {

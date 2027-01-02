@@ -285,6 +285,30 @@
       ]
     },
     {
+      "metricKey": "age-adjusted-diabetes-death-rate-male",
+      "pageId": null,
+      "title": "糖尿病の年齢調整死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040249580"
+        },
+        "fetcherKey": "manual",
+        "configHash": "553684d7c65c807a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-diabetes-death-rate-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apple-jonagold-harvest-volume",
       "pageId": "ranking:apple-jonagold-harvest-volume",
       "title": "ジョナゴールド(りんご)の収穫量",
@@ -978,10 +1002,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "af3657ecc9ee9bb7"
+        "configHash": "150a48aa122e6455"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2438,10 +2475,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "17706e7428a7b557"
+        "configHash": "0ebe1498ffc8af83"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4143,6 +4193,30 @@
       "themes": []
     },
     {
+      "metricKey": "corporate-medical-welfare-building-count",
+      "pageId": null,
+      "title": "法人が所有する医療・福祉施設の建物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031862599"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c891370733a60016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-medical-welfare-building-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "crude-tea-production-volume",
       "pageId": "ranking:crude-tea-production-volume",
       "title": "荒茶の生産量",
@@ -4329,10 +4403,35 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1994,
+                1995,
+                1997,
+                1998,
+                2000,
+                2001,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「作物統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "470254495b017a5a"
+        "configHash": "deb156c55e0a34c8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5304,6 +5403,30 @@
       "consumers": [
         {
           "pageId": "ranking:disabled-children-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dpc-discharged-patients-mental",
+      "pageId": null,
+      "title": "精神の病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-mental",
           "kind": "ranking"
         }
       ],
@@ -9188,10 +9311,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6596cbaa48019bf1"
+        "configHash": "d9534014c30157ef"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11235,6 +11371,30 @@
       "themes": []
     },
     {
+      "metricKey": "kyokai-kenpo-dependents-per-insured-male",
+      "pageId": null,
+      "title": "協会けんぽの加入者1人が扶養する家族の人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040537563"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f2877f458385c19c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kyokai-kenpo-dependents-per-insured-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "labor-dispute-count",
       "pageId": "ranking:labor-dispute-count",
       "title": "労働争議件数",
@@ -11493,10 +11653,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b2d93a10d802ab6b"
+        "configHash": "0244e5e06769732b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13149,10 +13322,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1c2cfcb5a4cc7f1e"
+        "configHash": "969638655cb44848"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15723,6 +15909,30 @@
       "themes": []
     },
     {
+      "metricKey": "permitted-animal-shed-count-chicken",
+      "pageId": null,
+      "title": "許可を受けた鶏やあひるの飼育施設の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040513224"
+        },
+        "fetcherKey": "manual",
+        "configHash": "02fcf5bf9087221e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:permitted-animal-shed-count-chicken",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pharmacy-pharmacist-count",
       "pageId": "ranking:pharmacy-pharmacist-count",
       "title": "薬局薬剤師数",
@@ -16351,10 +16561,24 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                2016,
+                2022
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「公的年金加入状況等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450461"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "1574570897f41a5b"
+        "configHash": "ee4d4a293d146f0e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16784,10 +17008,27 @@
                 "cdCat01": "011"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ebe69b3440063c4f"
+        "configHash": "918aa785d4f3ec02"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16941,6 +17182,30 @@
       "consumers": [
         {
           "pageId": "ranking:salvia-bedding-plant-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sansho-pepper-cultivated-area",
+      "pageId": null,
+      "title": "さんしょうの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426410"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c65a8b5352497c0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sansho-pepper-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -19276,6 +19541,30 @@
       "themes": []
     },
     {
+      "metricKey": "sudachi-harvest-volume",
+      "pageId": null,
+      "title": "すだちの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426408"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e1204448ba1df87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sudachi-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tractor-owning-farm-entity-count",
       "pageId": "ranking:tractor-owning-farm-entity-count",
       "title": "トラクターを持つ農業経営体の数",
@@ -19566,6 +19855,30 @@
       "consumers": [
         {
           "pageId": "ranking:wholesale-branch-establishment-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-injury-medical-fee-per-case",
+      "pageId": null,
+      "title": "労災の診療費1件当たりの金額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040270817"
+        },
+        "fetcherKey": "manual",
+        "configHash": "07e616fd0eecaeb4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-injury-medical-fee-per-case",
           "kind": "ranking"
         }
       ],

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00400204",
+  "survey": "学校図書館の現状に関する調査",
+  "readerQuestions": [
+    {
+      "question": "公立小学校で学校司書を置く割合が高い都道府県は？",
+      "rankingKey": "public-elementary-school-librarian-placement-rate"
+    },
+    {
+      "question": "公立高校で学校司書を置く割合が高い都道府県は？",
+      "rankingKey": "public-high-school-librarian-placement-rate"
+    },
+    {
+      "question": "公立中学校で学校司書を置く学校の割合が高い都道府県は？",
+      "rankingKey": "public-junior-high-school-librarian-placement-rate"
+    }
+  ],
+  "files": {
+    "000032125093": {
+      "sha256": "3d37276341c2ab6237e48b5fd2c7e467d2efd375e317f65d2ba993104a0d175b",
+      "table": "20_公立学校における司書教諭発令状況及び学校司書配置状況（都道府県別）（令和2年5月1日現在）",
+      "kind": 4
+    }
+  },
+  "metrics": [
+    {
+      "key": "public-elementary-school-librarian-placement-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032125093",
+          "sheet": "①-１学校段階別司書教諭発令状況（公立小学校）",
+          "column": 12,
+          "header": "※令和2年5月1日現在/学校司書/割合(%)/発令率(%)"
+        }
+      ]
+    },
+    {
+      "key": "public-elementary-school-teacher-librarian-small-school-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032125093",
+          "sheet": "①-１学校段階別司書教諭発令状況（公立小学校）",
+          "column": 9,
+          "header": "※令和2年5月1日現在/司書教諭/11学級以下の学校/発令率(%)"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-librarian-placement-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032125093",
+          "sheet": "①-２学校段階別司書教諭発令状況（公立中学校）",
+          "column": 12,
+          "header": "※令和2年5月1日現在/学校司書/割合(%)/発令率(%)"
+        }
+      ]
+    },
+    {
+      "key": "public-junior-high-school-teacher-librarian-small-school-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032125093",
+          "sheet": "①-２学校段階別司書教諭発令状況（公立中学校）",
+          "column": 9,
+          "header": "※令和2年5月1日現在/司書教諭/11学級以下の学校/発令率(%)"
+        }
+      ]
+    },
+    {
+      "key": "public-high-school-librarian-placement-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032125093",
+          "sheet": "①-３学校段階別司書教諭発令状況（公立高等学校）",
+          "column": 12,
+          "header": "※令和2年5月1日現在/学校司書/割合(%)/発令率(%)"
+        }
+      ]
+    },
+    {
+      "key": "public-high-school-teacher-librarian-small-school-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2020,
+          "file": "000032125093",
+          "sheet": "①-３学校段階別司書教諭発令状況（公立高等学校）",
+          "column": 9,
+          "header": "※令和2年5月1日現在/司書教諭/11学級以下の学校/発令率(%)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "12学級以上の学校の司書教諭の発令率",
+      "reason": "ほとんどの県が100%に近く、順位に意味が出ない"
+    },
+    {
+      "what": "学校数、司書教諭発令学校数、学校司書配置学校数",
+      "reason": "学校の数は既存の指標にあり、発令や配置の数は割合と学校数から分かる"
+    }
+  ]
+}

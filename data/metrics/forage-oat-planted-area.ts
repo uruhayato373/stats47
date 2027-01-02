@@ -25,42 +25,22 @@ export const forageOatPlantedArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [1992, 1993, 1995, 1996, 1998, 1999, 2000, 2001, 2002, 2003],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「作物統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500221",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "years": [
-      1964,
-      1965,
-      1966,
-      1967,
-      1968,
-      1969,
-      1970,
-      1971,
-      1972,
-      1973,
-      1974,
-      1975,
-      1976,
-      1977,
-      1978,
-      1979,
-      1980,
-      1981,
-      1982,
-      1983,
-      1984,
-      1985,
-      1986,
-      1987,
-      1988,
-      1989,
-      1990,
-      1991,
-      1994,
-      1997,
-      2004,
-      2005,
-      2006
-    ]
+    "from": 1964,
+    "to": 2006
   },
   "yearFormat": "calendar",
   "visualization": {

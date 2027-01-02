@@ -1,0 +1,825 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600010",
+  "survey": "建設副産物実態調査",
+  "readerQuestions": [
+    {
+      "question": "建設廃棄物が多く出る都道府県はどこか",
+      "rankingKey": "construction-waste-generation"
+    },
+    {
+      "question": "建設廃棄物を再利用する割合が高いのはどの都道府県か",
+      "rankingKey": "construction-waste-recycling-rate"
+    },
+    {
+      "question": "建設汚泥の再資源化・縮減率が高い都道府県は？",
+      "rankingKey": "construction-sludge-recycling-rate"
+    }
+  ],
+  "files": {
+    "000001208558": {
+      "sha256": "7df26315b206ab5a1c1c4eec4cd7db99d4826a48b400a9ce2a5e9badb3efe4a4",
+      "table": "調査結果詳細データ（建設廃棄物）"
+    },
+    "000031743311": {
+      "sha256": "18d2e62597749b463068aeef32bdc8ac06bf05af69d7dcbe20450a2077b5001b",
+      "table": "調査結果詳細データ（建設廃棄物）"
+    },
+    "000040387529": {
+      "sha256": "6cd64fff9a14a896814aab442d685193cf422856fb6e8b5b40aa9d41162dafec",
+      "table": "調査結果詳細データ（建設発生土）"
+    },
+    "000040387534": {
+      "sha256": "8a18a454ee81129a5207d09f66cb1fbaa4ecc038f2d1422dcc082c1e91cacb15",
+      "table": "調査結果詳細データ（建設発生土）"
+    },
+    "000040387538": {
+      "sha256": "d6e92b41d25b092ff810e9401e41411ef3f2264ad73c30f8ec352367eeac6c47",
+      "table": "調査結果詳細データ（建設副産物）"
+    },
+    "000040387539": {
+      "sha256": "de657fca5ac16bfe46f20619146077179dc74041f3a44d6753566f95a729fe05",
+      "table": "調査結果詳細データ（建設発生土）"
+    },
+    "000040388651": {
+      "sha256": "c0c2e743c7da89b81a951cfc13e517cf08b13b500949fe341a8bc37c75b7afda",
+      "table": "建設副産物発生量総括表"
+    },
+    "000040388652": {
+      "sha256": "b7e5f9d98473c4e9be886074b814ccd5a868c0757f5cfcff1849e0bad85fd3a4",
+      "table": "建設副産物搬出量総括表"
+    },
+    "000040388654": {
+      "sha256": "5d65d1a155dda4924a064e325f969b31eec4100e74e38138f673faa38e3b0760",
+      "table": "資材利用量及び再生資源利用率総括表（現場内利用を除く）"
+    },
+    "000040388669": {
+      "sha256": "dad0f831269237cf367385c83e9a12aa0d53fa75d0686307fc39aad503e2a120",
+      "table": "建設副産物の再資源化施設等の設置状況"
+    },
+    "000040388672": {
+      "sha256": "84604fcc6be5b897a7e5d846a7e4b6fb32e5dff1832063c885206fc74b0187aa",
+      "table": "建設廃棄物の再資源化等率"
+    },
+    "000040556480": {
+      "sha256": "9f692c79e52f258cbc24ba2b855be56851f470209485675ed72d9088a1de3748",
+      "table": "工事場所別−建設廃棄物の再資源化等率"
+    },
+    "000040556913": {
+      "sha256": "cc305372781d51305c6f6eec233d5ed60a9462630ceb6e3aaa200e571345952e",
+      "table": "建設副産物発生量総括表"
+    },
+    "000040557329": {
+      "sha256": "9c7d83118cb01590323ee2365f9f86fc6a57105c909f1e45fc41d20908c94b35",
+      "table": "建設副産物搬出量総括表"
+    },
+    "000040557331": {
+      "sha256": "caf838f8049d63603e9ee8939dbf9597ebf98123656439b37a83f558d399f36c",
+      "table": "資材利用量及び再生資源利用率総括表（現場内利用除く）"
+    },
+    "000040557935": {
+      "sha256": "46b2a166266f8d52a26352d9a14b2f17f15cf9aa4add5cfdfc65860eb0faf5c8",
+      "table": "建設副産物の再資源化施設等の設置状況"
+    }
+  },
+  "metrics": [
+    {
+      "key": "construction-waste-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設廃棄物計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設廃棄物計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "廃棄物計",
+          "block": 16,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "廃棄物計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "廃棄物計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-waste-recycling-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設廃棄物計",
+          "block": 17,
+          "column": 17,
+          "header": "発生量ベース/再資源化等(縮減を含む)/率/小計/(8)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設廃棄物計",
+          "block": 17,
+          "column": 17,
+          "header": "発生量ベース/再資源化等(縮減を含む)/率/小計/(8)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "廃棄物計",
+          "block": 16,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "廃棄物計",
+          "block": 17,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "廃棄物計",
+          "block": 17,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        }
+      ]
+    },
+    {
+      "key": "construction-waste-final-disposal",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設廃棄物計",
+          "block": 17,
+          "column": 15,
+          "header": "発生量(千t)/搬出量/最終処分/小計/(7)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設廃棄物計",
+          "block": 17,
+          "column": 15,
+          "header": "発生量(千t)/搬出量/最終処分/小計/(7)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "廃棄物計",
+          "block": 16,
+          "column": 15,
+          "header": "発生量(千t)/搬出量/最終処分/小計/(7)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "廃棄物計",
+          "block": 17,
+          "column": 15,
+          "header": "発生量(千t)/搬出量/最終処分/小計/(7)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "廃棄物計",
+          "block": 17,
+          "column": 15,
+          "header": "発生量(千t)/搬出量/最終処分/小計/(7)"
+        }
+      ]
+    },
+    {
+      "key": "concrete-debris-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "コンクリート塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "コンクリート塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "Co塊",
+          "block": 16,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "Co塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "Co塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "asphalt-concrete-debris-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "アスファルト・コンクリート塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "アスファルト・コンクリート塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "As塊",
+          "block": 16,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "As塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "As塊",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-sludge-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "汚泥",
+          "block": 16,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-sludge-recycling-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 17,
+          "header": "発生量ベース/再資源化等(縮減を含む)/率/小計/(8)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 17,
+          "header": "発生量ベース/再資源化等(縮減を含む)/率/小計/(8)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "汚泥",
+          "block": 16,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "建設汚泥",
+          "block": 17,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        }
+      ]
+    },
+    {
+      "key": "construction-mixed-waste-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設混合廃棄物",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設混合廃棄物",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "混廃",
+          "block": 16,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "混合廃棄物",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "混合廃棄物",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-wood-waste-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設発生木材（伐木材・除根材等含む）",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設発生木材計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "木材計",
+          "block": 16,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "木材計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "木材計",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-wood-waste-recycling-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001208558",
+          "sheet": "建設発生木材（伐木材・除根材等含む）",
+          "block": 17,
+          "column": 17,
+          "header": "発生量ベース/再資源化等(縮減を含む)/率/小計/(8)/(1)"
+        },
+        {
+          "year": 2008,
+          "file": "000031743311",
+          "sheet": "建設発生木材計",
+          "block": 17,
+          "column": 17,
+          "header": "発生量ベース/再資源化等(縮減を含む)/率/小計/(8)/(1)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387538",
+          "sheet": "木材計",
+          "block": 16,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "木材計",
+          "block": 17,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "木材計",
+          "block": 17,
+          "column": 17,
+          "header": "搬出量ベース/再資源化等(縮減を含む)/率/小計/(10)/(4)"
+        }
+      ]
+    },
+    {
+      "key": "construction-metal-scrap-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "金属くず",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "金属くず",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-waste-plastic-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "廃プラ",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "廃プラ",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-gypsum-board-waste-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388672",
+          "sheet": "廃石膏ボード",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        },
+        {
+          "year": 2024,
+          "file": "000040556480",
+          "sheet": "廃石膏ボード",
+          "block": 17,
+          "column": 1,
+          "header": "発生量(千t)/(1)"
+        }
+      ]
+    },
+    {
+      "key": "construction-surplus-soil-outflow",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000040387529",
+          "sheet": "建設発生土",
+          "block": 17,
+          "column": 2,
+          "header": "1場外排出量/(千m3)"
+        },
+        {
+          "year": 2008,
+          "file": "000040387534",
+          "sheet": "建設発生土",
+          "block": 11,
+          "column": 2,
+          "header": "1場外排出量/(千m3)"
+        },
+        {
+          "year": 2012,
+          "file": "000040387539",
+          "sheet": "発生土",
+          "block": 16,
+          "column": 1,
+          "header": "1場外搬出量/(千m3)"
+        },
+        {
+          "year": 2018,
+          "file": "000040388652",
+          "sheet": "建設発生土",
+          "column": 18,
+          "header": "品目:建設発生土単位:千m3/建築/工事/計"
+        },
+        {
+          "year": 2024,
+          "file": "000040557329",
+          "sheet": "建設発生土",
+          "column": 18,
+          "header": "品目:建設発生土単位:千m3/建築/工事/計"
+        }
+      ]
+    },
+    {
+      "key": "building-demolition-waste-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388651",
+          "sheet": "廃棄物計",
+          "column": 15,
+          "header": "品目:建設廃棄物計(建設発生土を除く)単位:千トン/建築(解体)/木造/計"
+        },
+        {
+          "year": 2024,
+          "file": "000040556913",
+          "sheet": "廃棄物計",
+          "column": 15,
+          "header": "品目:建設廃棄物計(建設発生土を除く)単位:千トン/建築(解体)/木造/計"
+        }
+      ]
+    },
+    {
+      "key": "public-civil-engineering-waste-generation",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388651",
+          "sheet": "廃棄物計",
+          "column": 7,
+          "header": "品目:建設廃棄物計(建設発生土を除く)単位:千トン/公共土木工事/その他/計"
+        },
+        {
+          "year": 2024,
+          "file": "000040556913",
+          "sheet": "廃棄物計",
+          "column": 7,
+          "header": "品目:建設廃棄物計(建設発生土を除く)単位:千トン/公共土木工事/その他/計"
+        }
+      ]
+    },
+    {
+      "key": "reused-soil-use-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388654",
+          "sheet": "土砂",
+          "column": 55,
+          "header": "表5(2)/資材利用量及び再生資源利用率総括表(品目:土砂単位:千m3)/【現場内利用を除く】/合計/計/うち再利用材/利用率/都道府県"
+        },
+        {
+          "year": 2024,
+          "file": "000040557331",
+          "sheet": "土砂",
+          "column": 55,
+          "header": "表5(2)/資材利用量及び再生資源利用率総括表(品目:土砂単位:千m3)/【現場内利用を除く】/合計/計/うち再利用材/利用率/都道府県"
+        }
+      ]
+    },
+    {
+      "key": "construction-debris-crushing-facility-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388669",
+          "sheet": "施設数",
+          "column": 4,
+          "header": "建設廃材施設/破砕/建設発生土受入地"
+        },
+        {
+          "year": 2024,
+          "file": "000040557935",
+          "sheet": "施設数",
+          "column": 4,
+          "header": "建設廃材施設/破砕/建設発生土受入地"
+        }
+      ]
+    },
+    {
+      "key": "construction-wood-chip-facility-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2018,
+          "file": "000040388669",
+          "sheet": "施設数",
+          "column": 14,
+          "header": "建設発生木材処理施設/建設汚泥処理施設/チップ化"
+        },
+        {
+          "year": 2024,
+          "file": "000040557935",
+          "sheet": "施設数",
+          "column": 8,
+          "header": "建設発生木材処理施設/再生/チップ化"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "2000年度と2002年度の処理・処分の量",
+      "reason": "発生量の列が無く搬出量だけで、再資源化率の計算のしかたも表から確かめられない"
+    },
+    {
+      "what": "発注者別・工事種類別の搬出量と資材の利用量",
+      "reason": "品目と発注者や工事種類の掛け合わせで、品目の合計と土木・解体の合計で足りる"
+    },
+    {
+      "what": "発生原単位・搬出原単位・運搬距離・受入料金",
+      "reason": "工事の種類や土の質ごとの専門的な値で、合計の列が無い"
+    },
+    {
+      "what": "搬出先の都道府県・地域別の量と広域の運搬",
+      "reason": "搬出元と搬出先の行列で、県ごとの1つの値にならない"
+    },
+    {
+      "what": "アンケートの回収工事件数",
+      "reason": "調査の回答の数で、工事の数ではない"
+    },
+    {
+      "what": "紙くず・廃塩化ビニル管・伐木材の発生量、ほかの種類の処理施設の数",
+      "reason": "全国の量や施設が少なく、多くの県が0か1桁の値になる"
+    }
+  ]
+}

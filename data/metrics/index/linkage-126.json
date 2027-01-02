@@ -1805,6 +1805,30 @@
       "themes": []
     },
     {
+      "metricKey": "bungo-ume-cultivated-area",
+      "pageId": null,
+      "title": "豊後(梅)の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040426399"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7cab12093c9cc418"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bungo-ume-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "child-obesity-rate-age-9-female",
       "pageId": "ranking:child-obesity-rate-age-9-female",
       "title": "肥満傾向の子どもの割合",
@@ -2631,8 +2655,43 @@
           "statsDataId": "0003360896",
           "cdCat01": "100"
         },
-        "derived": false,
-        "configHash": "07e9bf3dadd147c2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「食肉検査等情報還元調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450192"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a2f319ecda1c0da7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2857,6 +2916,30 @@
       "themes": []
     },
     {
+      "metricKey": "detached-home-site-average-area",
+      "pageId": null,
+      "title": "一戸建て住宅の敷地の1世帯当たり面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000040349054"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e8e147fa8ff3e195"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:detached-home-site-average-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "divorce-by-mediation-rate",
       "pageId": "ranking:divorce-by-mediation-rate",
       "title": "調停離婚の割合",
@@ -2881,10 +2964,24 @@
             "denominatorCodes": [
               "00100"
             ]
-          }
+          },
+          "retained": [
+            {
+              "years": [
+                1998,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「人口動態統計」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450013"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "3c856b7552a65886"
+        "configHash": "6979834564f40cea"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3248,6 +3345,30 @@
       "themes": [
         "aging-society"
       ]
+    },
+    {
+      "metricKey": "dpc-discharged-patients-ear-nose-throat",
+      "pageId": null,
+      "title": "耳・鼻・のどの病気で入院し退院した患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000032089517"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f1253dd65b2b084"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dpc-discharged-patients-ear-nose-throat",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "elderly-care-support-center-count",
@@ -8332,10 +8453,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7ef4580256cfdb3d"
+        "configHash": "6abb849216d0cfed"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9744,10 +9878,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8fb1a9004744ff2b"
+        "configHash": "c99085b09c94a6cb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11476,10 +11623,27 @@
                 "cdCat01": "006"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「生産者の米穀在庫等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500244"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9a489c69d9b7dea8"
+        "configHash": "08ad1f5c3b621d17"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12574,10 +12738,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1999
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "総務省統計局「事業所・企業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1738d4ad94ea9072"
+        "configHash": "745b2be5cb355f1a"
       },
       "dependencies": [],
       "normalizationDependencies": [
