@@ -163,6 +163,23 @@ test('年を足す指標は、公開中の年を変えずに、足す年だけ�
   assert.throws(() => assertMetric(ledgers[0].metrics[0], { ...config, supplementalSources: [] }, [{ areaName: '北海道', yearCode: '2016', value: 1 }]), /supplementalSources years/);
 });
 
+test('同じ指標が 2 つの台帳にあるとき、両方の年を合わせて 1 回だけ書く', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'estat-files-'));
+  const bytes = csv(sheet);
+  fs.writeFileSync(path.join(dir, 'f'), bytes);
+  const { createHash } = await import('node:crypto');
+  const ledgers = [...ledger({ mode: 'add-years', points: [{ ...point, year: 2015 }] }), ...ledger({ mode: 'add-years', points: [point] })];
+  for (const l of ledgers) l.files.f.sha256 = createHash('sha256').update(bytes).digest('hex');
+  const config = { key: 'm', unit: '人', yearFormat: 'calendar', entities: ['prefecture'], years: { from: 2018, to: 2018 }, source: { kind: 'external', fetcherKey: 'manual' },
+    supplementalSources: [{ years: [2015, 2016], source: { kind: 'retained-published', ingest: 'estat-files' }, reason: 'x' }] };
+  const published = async () => PREFECTURES.map((p) => ({ areaName: p.prefName, yearCode: '2018', value: 7 }));
+  const report = await ingest({ ledgers, srcDir: dir, stageDir: path.join(dir, 'out'), loadConfig: () => config, published });
+  assert.equal(report.metrics, 1);
+  assert.equal(report.files.length, 1);
+  const rows = JSON.parse(fs.readFileSync(report.files[0].path, 'utf8')).rows;
+  assert.deepEqual([...new Set(rows.map((r) => r.yearCode))].sort(), ['2015', '2016', '2018']);
+});
+
 test('数式の結果が 0 のセルを、値なしにしない', async () => {
   const workbook = new ExcelJS.Workbook();
   const ws = workbook.addWorksheet('S');

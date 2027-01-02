@@ -53,6 +53,10 @@ SSDS (社会・人口統計体系) 由来の未使用指標を**継続的にラ�
 6. **計測**: 公開追跡開始日の翌日から 28 日分が確定後、保存済みの GSC を確認 → `node .claude/scripts/estat/measure-expansion-impact.mjs`
    でキューに gsc 反映 → build 再実行で categoryTraffic 更新。計測は追加投資の判断に使い、候補の生成は止めない。
 
+## 社会・人口統計体系以外の表
+
+採否の台帳 (`data/estat/table-decisions/decisions.json`) で `pending` の表は、`npm run estat:expand` (`.claude/scripts/estat/expand.mjs`) で指標にする。`worklist` で単位を作り、`tables`・`meta` で表を読み、指標の定義を spec の JSON に書いて `try` (取り込みと同じ計算。R2 には書かない) を通し、`gen` で `data/metrics/` に書く。残りは `npm run estat:pending` で数える。原票は ESTAT-EXPAND-ALL-01。
+
 ## 禁止事項
 | NG | OK |
 |---|---|

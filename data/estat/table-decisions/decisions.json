@@ -1625,8 +1625,8 @@
     {
       "statCode": "00500238",
       "statName": "集落営農実態調査",
-      "decision": "covered",
-      "reason": "全国農業地域別・地域類型別・市区町村別の表か、累年の表と、上の指標と同じ集落営農の別の切り口の表で、県の値は作成した指標で足りる。",
+      "decision": "pending",
+      "reason": "全国農業地域別・地域類型別・市区町村別の表か、累年の表と、上の指標と同じ集落営農の別の切り口の表で、県の値は作成した指標で足りる。 市区町村の値はまだ展開していない (2027-01-02)",
       "metricKeys": [
         "community-farming-count",
         "community-farming-managed-area",
@@ -4810,8 +4810,8 @@
       "statCode": "00550020",
       "statName": "商業統計調査",
       "match": "区市郡別|町村別",
-      "decision": "covered",
-      "reason": "市区町村の内訳の表で、県の値は都道府県の表から作った指標と社会・人口統計体系の公開中の指標がある。",
+      "decision": "pending",
+      "reason": "市区町村の内訳の表で、県の値は都道府県の表から作った指標と社会・人口統計体系の公開中の指標がある。 市区町村の値はまだ展開していない (2027-01-02)",
       "count": 6
     },
     {
@@ -4844,8 +4844,8 @@
       "statCode": "00550010",
       "statName": "工業統計調査",
       "match": "市区町村|市町村",
-      "decision": "covered",
-      "reason": "市区町村の内訳の表で、県の値は都道府県の表から作った指標と社会・人口統計体系の公開中の指標がある。",
+      "decision": "pending",
+      "reason": "市区町村の内訳の表で、県の値は都道府県の表から作った指標と社会・人口統計体系の公開中の指標がある。 市区町村の値はまだ展開していない (2027-01-02)",
       "count": 4
     },
     {
@@ -5374,8 +5374,8 @@
     {
       "statCode": "00500238",
       "statName": "集落営農実態調査",
-      "decision": "covered",
-      "reason": "全国農業地域別・地域類型別・市区町村別の表か、累年の表と、上の指標と同じ集落営農の別の切り口の表で、県の値は作成した指標で足りる。",
+      "decision": "pending",
+      "reason": "全国農業地域別・地域類型別・市区町村別の表か、累年の表と、上の指標と同じ集落営農の別の切り口の表で、県の値は作成した指標で足りる。 市区町村の値はまだ展開していない (2027-01-02)",
       "metricKeys": [
         "community-farming-count",
         "community-farming-managed-area",
@@ -5849,16 +5849,16 @@
       "statCode": "00500215",
       "statName": "作物統計調査",
       "match": "累年",
-      "decision": "covered",
-      "reason": "累年の表は市町村別か年を項目に持つ形で指標の元にできないため、県の値は年ごとの表から指標にしたか、公開中の指標にある",
+      "decision": "pending",
+      "reason": "累年の表は市町村別か年を項目に持つ形で指標の元にできないため、県の値は年ごとの表から指標にしたか、公開中の指標にある 市区町村の値はまだ展開していない (2027-01-02)",
       "count": 139
     },
     {
       "statCode": "00500215",
       "statName": "作物統計調査",
       "match": "市町村",
-      "decision": "covered",
-      "reason": "市町村別の表で、県の値は都道府県別の表から指標にしたか、公開中の指標にある",
+      "decision": "pending",
+      "reason": "市町村別の表で、県の値は都道府県別の表から指標にしたか、公開中の指標にある 市区町村の値はまだ展開していない (2027-01-02)",
       "count": 23
     },
     {
@@ -11036,8 +11036,8 @@
       "statCode": "00200572",
       "statName": "全国物価統計調査",
       "match": "平成4年全国物価統計調査.*県内ブロック",
-      "decision": "covered",
-      "reason": "都道府県の表と同じ品目の平均価格を市町村や県内ブロックまで分けた表。",
+      "decision": "pending",
+      "reason": "都道府県の表と同じ品目の平均価格を市町村や県内ブロックまで分けた表。 市区町村の値はまだ展開していない (2027-01-02)",
       "count": 8
     },
     {
@@ -12024,8 +12024,8 @@
       "statCode": "00400004",
       "statName": "社会教育調査",
       "match": "閲覧公表",
-      "decision": "covered",
-      "reason": "市町村ごとの一覧で、県の合計は公開中の社会教育施設の指標にある。",
+      "decision": "pending",
+      "reason": "市町村ごとの一覧で、県の合計は公開中の社会教育施設の指標にある。 市区町村の値はまだ展開していない (2027-01-02)",
       "metricKeys": [
         "public-hall-count",
         "museum-facility-count",
@@ -12132,8 +12132,8 @@
     {
       "statCode": "00200502",
       "statName": "社会・人口統計体系",
-      "decision": "covered",
-      "reason": "市区町村の基礎データで、県の値は公開中の指標にある。",
+      "decision": "pending",
+      "reason": "市区町村の基礎データで、県の値は公開中の指標にある。 市区町村の値はまだ展開していない (2027-01-02)",
       "metricKeys": [
         "traffic-accident-count",
         "criminal-recognition-count"
@@ -13596,8 +13596,8 @@
       "statCode": "00400202",
       "statName": "地方教育費調査",
       "match": "教育長|教育委員|事務局|教育委員会",
-      "decision": "covered",
-      "reason": "教育長・教育委員・事務局職員の主な項目は指標にした。年齢や経歴の区分ごとの内訳は作らず、市町村の教育委員会の数は市町村の数と重なる。",
+      "decision": "pending",
+      "reason": "教育長・教育委員・事務局職員の主な項目は指標にした。年齢や経歴の区分ごとの内訳は作らず、市町村の教育委員会の数は市町村の数と重なる。 市区町村の値はまだ展開していない (2027-01-02)",
       "metricKeys": [
         "municipal-superintendent-average-age",
         "municipal-board-of-education-female-member-share",

@@ -243,10 +243,14 @@ export async function ingest({ ledgers, srcDir, root = ROOT, writeLocal = false,
   const rowsByKey = await buildRows(ledgers, read);
   const metrics = ledgers.flatMap((l) => l.metrics);
   const ready = [];
+  // 同じ指標が 2 つの調査の台帳にあるとき、行は buildRows が 1 つに合わせている。書くのは 1 回だけにする
+  const queued = new Set();
   for (const metric of metrics) {
     const config = loadConfig(metric.key, root);
     const rows = rowsByKey.get(metric.key);
     assertMetric(metric, config, rows);
+    if (queued.has(metric.key)) continue;
+    queued.add(metric.key);
     if (metric.mode !== 'add-years') { ready.push({ metric, config, rows }); continue; }
     const added = new Set(rows.map((r) => r.yearCode));
     const kept = (await published(metric.key)).filter((r) => r.value !== null && !added.has(r.yearCode));

@@ -259,15 +259,15 @@ updated: 2026-12-15
 - **停止条件** 本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。Worker の大きさが 61,440 KiB に近づいたら止める (前回の測定は 51,045 KiB。1,446指標を足した後は未測定)。
 - **完了条件** R2 の値が定義の年とそろい、1,446指標が公開の一覧にあって、県の値と画像の欠けが 0。
 
-### [ESTAT-EXPAND-ALL-01] e-Stat の値を、県も市区町村もすべて展開する (展開待ち 28,328)
+### [ESTAT-EXPAND-ALL-01] e-Stat の値を、県も市区町村もすべて展開する (展開待ちは `npm run estat:pending`)
 タグ: [インフラ・計測] [種類:制作] [実行:対話] [起票:2027-01-02] [領域:データ]
 
 2027-01-02 にオーナーが「展開できるものは全て展開」と決めた。それまでは、区分の掛け合わせ・内訳の細かさ・標本の小ささ・題の伝わりにくさ・本社の所在地・市区町村の表であることなどを理由に外していた。どれもオーナーが示した外す理由 (定義が違う・値が誤り・値が無い) に入らないので、採否の台帳で `pending` に戻した。決まりは `.claude/rules/estat-api.md`「展開の採否」、件数は `npm run estat:pending`。
 
 - **担当工程** [M] `ranking-expander` と `data-ingester` 次の順で進める。調査ごとに分業し、1 束ごとに生成・検査・コミットする。
-  1. サイトの容量を先に広げる。指標の定義は 22,415 件で JSON が 44.7MB、Worker の中で展開すると約 86MB を使う (2027-01-02 に `apps/web/webpack/pack-metric-registry-loader.cjs` と同じ方法で実測)。うち 19.5MB は `supplementalSources` で、同じ出典を年ごとに 1 件ずつ繰り返している。年をまとめて書く形にし、サイトが使わない取り込み用の項目を束から外す。Worker のメモリの上限は着手時に Cloudflare の公式の上限表 (https://developers.cloudflare.com/workers/platform/limits/) で確かめる。
+  1. サイトの容量を先に広げる。指標の定義は 22,415 件で JSON が 44.7MB、展開したときのメモリは 2 回の測定で 44MB と 86MB だった (2027-01-02 に `apps/web/webpack/pack-metric-registry-loader.cjs` と同じ読み方で測定。幅の理由は未確認)。JSON のうち 19.5MB は `supplementalSources`。同じ出典の年をまとめても 0.9MB しか減らない (まとめられる指標は 504 件)。試し計算は「主出典も同じ年を持つ」と警告する指標があり、要らない `supplementalSources` が残っている可能性がある (例: `akizuki-japanese-pear-cultivated-area` の 2003〜2016 年)。件数を数えて外す。サイトの実行時は `buildRecipe` でこの項目を読む (`apps/web/src/components/stat-charts/services/fetchEstatData.ts`) ので、束から一律には外せない。Worker のメモリの上限は着手時に Cloudflare の公式の上限表 (https://developers.cloudflare.com/workers/platform/limits/) で確かめる。
   2. 1 で足りない分は、定義を Worker に束ねず R2 から引く形に変える。展開待ちの表は約 2.7 万で、1 表から複数の指標ができるため、いまの束ね方では入りきらない。
-  3. データベースの表から指標の定義を作る道具 (項目の一覧 → `data/metrics/`) を repo に置く。いまは社会・人口統計体系用 (`gen-ssds-configs.mjs`) しか無い。
+  3. データベースの表から指標の定義を作る道具は `npm run estat:expand` (`.claude/scripts/estat/expand.mjs`。単位の一覧・表の軸・試し計算・書き出し)。単位と表の対応は、表の年だけで新旧を分ける近似なので、`npm run estat:tables -- --work .local/estat-table-classes --fetch` (全表の軸の取得。数時間) が終わったら区分を使う形に直す。
   4. 市区町村を展開する。データベースの市区町村の表 (事業所・企業統計 255・地方財政状況調査 198・医療施設調査 53 など) と、表計算ファイルの市区町村の表 (23 調査・題で数えて 7,421 件)。ファイルの読み取り (`packages/ops/src/open-data/lib/prefecture-file-table.mjs`) は県しか読めないので、市区町村の行を読めるようにする。
   5. 都道府県の残りを展開する。107 調査・12,619 表と、個別の 447 表。多い順に農林業センサス 2,756・漁業センサス 1,766・作物統計調査 1,310・国勢調査 1,093・事業所・企業統計調査 604。掛け合わせと内訳は親の指標の `series` に足す。
   6. 機械の区分 `part-region` の 14,274 表を分け直す。`packages/ops/src/estat/table-classification.mjs` が、47 都道府県か 47 以上の市区町村がそろわない表を中身を見ずに外している。地方ブロックだけの表 (値が無い) と、一部の県・市だけの表 (展開する) に分ける。
