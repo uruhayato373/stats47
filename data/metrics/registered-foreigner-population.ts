@@ -12,10 +12,11 @@ export const registeredForeignerPopulation: MetricConfig = {
     "statsDataId": "0000010101",
     "cdCat01": "A3100",
     "displayName": "社会・人口統計体系",
-    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -39,33 +40,48 @@ export const registeredForeignerPopulation: MetricConfig = {
       2008,
       2009,
       2010,
-      2011,
-    ],
+      2011
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
-    "decimalPlaces": 0,
+    "decimalPlaces": 0
   },
   "calculation": {
     "isCalculated": false,
     "normalizationOptions": [
       {
-        "denominator": { "kind": "population", "per": 100000 },
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
         "unit": "人/10万人",
-        "decimalPlaces": 1,
+        "decimalPlaces": 1
       },
       {
-        "denominator": { "kind": "area", "per": 100 },
+        "denominator": {
+          "kind": "area",
+          "per": 100
+        },
         "unit": "人/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
+        "decimalPlaces": 2
+      }
+    ]
   },
   "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003147223",
+    "cdTab": "101",
+    "cdCat01": "000",
+    "displayName": "在留外国人統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003147223"
+  },
+  "note": "市区町村の値は市と区だけで、町と村の値は無い。市区町村の値がある年は2006〜2011年。"
 };

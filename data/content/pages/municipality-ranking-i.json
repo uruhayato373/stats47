@@ -50,6 +50,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:ict-equipment-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "ict-equipment-manufacturing-establishments-10-299-employees",
+      "title": "情報通信機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/ict-equipment-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:ict-equipment-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "ict-equipment-manufacturing-establishments-30-299-employees",
@@ -63,6 +71,14 @@
       "key": "ict-equipment-manufacturing-establishments-300-plus-employees",
       "title": "情報通信機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/ict-equipment-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ict-equipment-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "ict-equipment-manufacturing-fixed-assets-10plus",
+      "title": "情報通信機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/ict-equipment-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -258,6 +274,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:industrial-machinery-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-group-wholesale-goods-sales",
+      "title": "産業機械器具の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-group-wholesale-goods-seller-count",
+      "title": "産業機械器具の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:industrial-machinery-leasing-employee-count",
       "kind": "municipality-ranking",
       "key": "industrial-machinery-leasing-employee-count",
@@ -280,6 +312,14 @@
       "title": "産業機械の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-machinery-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:industrial-machinery-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "industrial-machinery-wholesale-inventory",
+      "title": "産業機械の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/industrial-machinery-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:industrial-machinery-wholesale-sales",
@@ -343,6 +383,14 @@
       "key": "infant-deaths",
       "title": "乳児死亡数の市区町村ランキング",
       "href": "/municipalities/ranking/infant-deaths",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:infectious-disease-bed-count",
+      "kind": "municipality-ranking",
+      "key": "infectious-disease-bed-count",
+      "title": "感染症病床数の市区町村ランキング",
+      "href": "/municipalities/ranking/infectious-disease-bed-count",
       "published": false
     },
     {
@@ -866,6 +914,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:interior-textile-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "interior-textile-wholesale-goods-sales",
+      "title": "室内装飾繊維品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/interior-textile-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:interior-textile-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "interior-textile-wholesale-goods-seller-count",
+      "title": "室内装飾繊維品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/interior-textile-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:internet-service-employee-count",
       "kind": "municipality-ranking",
       "key": "internet-service-employee-count",
@@ -922,6 +986,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:iron-scrap-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "iron-scrap-wholesale-goods-sales",
+      "title": "鉄スクラップの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/iron-scrap-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:iron-scrap-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "iron-scrap-wholesale-goods-seller-count",
+      "title": "鉄スクラップを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/iron-scrap-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:iron-steel-manufacturing-cash-wages",
       "kind": "municipality-ranking",
       "key": "iron-steel-manufacturing-cash-wages",
@@ -946,6 +1026,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:iron-steel-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "iron-steel-manufacturing-establishments-10-299-employees",
+      "title": "鉄鋼業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/iron-steel-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:iron-steel-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "iron-steel-manufacturing-establishments-30-299-employees",
@@ -959,6 +1047,14 @@
       "key": "iron-steel-manufacturing-establishments-300-plus-employees",
       "title": "鉄鋼業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/iron-steel-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:iron-steel-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "iron-steel-manufacturing-fixed-assets-10plus",
+      "title": "鉄鋼業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/iron-steel-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {

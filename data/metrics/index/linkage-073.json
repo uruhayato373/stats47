@@ -63,6 +63,49 @@
       "themes": []
     },
     {
+      "metricKey": "amusement-machine-manufacturing-industry-personnel-cost",
+      "pageId": null,
+      "title": "パチンコ台など娯楽用機械の製造業の人件費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9640",
+            "cdCat01": "9040"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "9040",
+          "cdTab": "9640"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "1dcaa5dfb35c73b0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:amusement-machine-manufacturing-industry-personnel-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "architectural-metal-product-manufacturing-industry-employee-count",
       "pageId": "ranking:architectural-metal-product-manufacturing-industry-employee-count",
       "title": "建築用金属製品製造業の従業者数",
@@ -887,6 +930,49 @@
       "themes": []
     },
     {
+      "metricKey": "barrel-tub-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "たる・おけ製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "3800"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "3800",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "775e2150acd1ecbb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:barrel-tub-manufacturing-industry-4plus-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "beverage-tobacco-worker-count",
       "pageId": "ranking:beverage-tobacco-worker-count",
       "title": "飲料・たばこをつくる仕事の人の人数",
@@ -1516,6 +1602,49 @@
       "themes": []
     },
     {
+      "metricKey": "brush-painting-supplies-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "10950"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10950",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "9a7e0db029563363"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:brush-painting-supplies-manufacturing-industry-material-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "business-machinery-manufacturing-establishments-300-plus-employees",
       "pageId": null,
       "title": "業務用機械製造業の事業所数",
@@ -1622,6 +1751,160 @@
           },
           "years": [
             2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003130818",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003152821",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031586",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086631",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094919",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097908",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097907",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "27"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003325927",
+          "filters": {
+            "cdCat01": "32000090",
+            "cdCat02": "27"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003395318",
+          "filters": {
+            "cdCat01": "32000090",
+            "cdCat02": "27"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003433001",
+          "filters": {
+            "cdCat01": "32000090",
+            "cdCat02": "27"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389789",
+          "filters": {
+            "cdCat01": "120",
+            "cdCat02": "8930"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389420",
+          "filters": {
+            "cdCat01": "120",
+            "cdCat02": "07600"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389421",
+          "filters": {
+            "cdCat01": "120",
+            "cdCat02": "07600"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389420",
+          "filters": {
+            "cdCat01": "120",
+            "cdCat02": "07600"
+          },
+          "years": [
+            2016
           ]
         }
       ],
@@ -1731,11 +2014,218 @@
                 "cdCat01": "010020000",
                 "cdCat02": "27"
               }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003130818",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003152821",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031586",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086631",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094919",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097908",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097907",
+                "cdCat01": "010020000",
+                "cdCat02": "27"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003325927",
+                "cdCat01": "32000090",
+                "cdCat02": "27"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0003395318",
+                "cdCat01": "32000090",
+                "cdCat02": "27"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003433001",
+                "cdCat01": "32000090",
+                "cdCat02": "27"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003389789",
+                "cdCat01": "120",
+                "cdCat02": "8930"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -1
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389420",
+                "cdCat01": "120",
+                "cdCat02": "07600"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389421",
+                "cdCat01": "120",
+                "cdCat02": "07600"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389420",
+                "cdCat01": "120",
+                "cdCat02": "07600"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "04560b8f28ee5f74"
+        "configHash": "dbfd9d01ccecd216"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1746,6 +2236,49 @@
         },
         {
           "pageId": "ranking:business-machinery-manufacturing-establishments-300-plus-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "button-manufacturing-industry-personnel-cost",
+      "pageId": null,
+      "title": "ボタン製造業の人件費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9640",
+            "cdCat01": "10780"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10780",
+          "cdTab": "9640"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "3008a2306150553b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:button-manufacturing-industry-personnel-cost",
           "kind": "ranking"
         }
       ],
@@ -5829,6 +6362,28 @@
           "years": [
             2012
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014408",
+          "filters": {
+            "cdCat01": "010000000",
+            "cdCat02": "541"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003149505",
+          "filters": {
+            "cdCat01": "0010200",
+            "cdCat02": "551"
+          },
+          "years": [
+            2014
+          ]
         }
       ],
       "recipe": {
@@ -5919,6 +6474,32 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014408",
+                "cdCat01": "010000000",
+                "cdCat02": "541"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003149505",
+                "cdCat01": "0010200",
+                "cdCat02": "551"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ],
           "retained": [
@@ -5936,7 +6517,7 @@
           ]
         },
         "derived": true,
-        "configHash": "14cdb18043cf9e1b"
+        "configHash": "4ea0c3b0822682b3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6392,6 +6973,28 @@
           "years": [
             2012
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014408",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "575"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003149505",
+          "filters": {
+            "cdCat01": "0031000",
+            "cdCat02": "582"
+          },
+          "years": [
+            2014
+          ]
         }
       ],
       "recipe": {
@@ -6482,6 +7085,32 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014408",
+                "cdCat01": "030000000",
+                "cdCat02": "575"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003149505",
+                "cdCat01": "0031000",
+                "cdCat02": "582"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ],
           "retained": [
@@ -6499,7 +7128,7 @@
           ]
         },
         "derived": true,
-        "configHash": "25d5c703c593ca4e"
+        "configHash": "b6dd8eff0413d94a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6512,6 +7141,49 @@
         },
         {
           "pageId": "ranking:greengrocer-fruit-store-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hat-manufacturing-industry-value-added",
+      "pageId": null,
+      "title": "帽子製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9760",
+            "cdCat01": "3420"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "3420",
+          "cdTab": "9760"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "467449ba849d4525"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hat-manufacturing-industry-value-added",
           "kind": "ranking"
         }
       ],
@@ -11102,6 +11774,49 @@
       "themes": []
     },
     {
+      "metricKey": "natural-resin-wood-chemical-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "天然樹脂製品・木材化学製品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "5080"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "5080",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "46a397a22fc02191"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:natural-resin-wood-chemical-manufacturing-industry-4plus-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "net-migration-rate-age-60to64",
       "pageId": "ranking:net-migration-rate-age-60to64",
       "title": "60〜64歳の転入超過率",
@@ -11527,6 +12242,49 @@
       "themes": []
     },
     {
+      "metricKey": "offset-printing-manufacturing-industry-value-added",
+      "pageId": null,
+      "title": "オフセット印刷業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9760",
+            "cdCat01": "4430"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "4430",
+          "cdTab": "9760"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "bad42b5c17a82607"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:offset-printing-manufacturing-industry-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "oil-storage-location-grant-prefecture",
       "pageId": "ranking:oil-storage-location-grant-prefecture",
       "title": "石油貯蔵施設立地対策交付金",
@@ -11630,6 +12388,331 @@
       "consumers": [
         {
           "pageId": "ranking:other-bedding-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-chemical-industry-manufacturing-industry-employee-count",
+      "pageId": null,
+      "title": "ほかに分類されない化学工業製品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "812",
+            "cdCat01": "5100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "5100",
+          "cdTab": "812"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "da0c0400a0641ab3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-chemical-industry-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-chemical-product-2014-wholesale-goods-seller-count",
+      "pageId": null,
+      "title": "その他の化学製品を扱う卸売事業所の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004003265",
+          "filters": {
+            "cdTab": "701-2021",
+            "cdCat01": "53299"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003149507",
+          "filters": {
+            "cdCat01": "0010200",
+            "cdCat02": "53299"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004003265",
+          "cdCat01": "53299",
+          "cdTab": "701-2021"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003149507",
+                "cdCat01": "0010200",
+                "cdCat02": "53299"
+              },
+              "entities": [
+                "city",
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "51749bca8bbf4ae1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:other-chemical-product-2014-wholesale-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:other-chemical-product-2014-wholesale-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-hardware-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "その他の金物類製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "7760"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7760",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "c230e3ffb1884f38"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-hardware-manufacturing-industry-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-heating-cooking-equipment-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "その他の暖房・調理装置製造業（電気機械器具、ガス機器、石油機器を除く）の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "7820"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7820",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "f3db6e867e5206a5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-heating-cooking-equipment-manufacturing-industry-material-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-household-goods-manufacturing-industry-capital-investment",
+      "pageId": null,
+      "title": "その他の生活雑貨製品製造業の設備投資額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9790",
+            "cdCat01": "11060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "11060",
+          "cdTab": "9790"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "204df294f92127a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-household-goods-manufacturing-industry-capital-investment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-iron-steel-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "ほかに分類されない鉄鋼業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "7250"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7250",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "9f6991a7f24a4fb2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-iron-steel-manufacturing-industry-4plus-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-musical-instrument-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "その他の楽器・楽器部品・同材料製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "10860"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10860",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "9f466bd6b7b2bc55"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-musical-instrument-manufacturing-industry-shipment-value",
           "kind": "ranking"
         }
       ],
@@ -11825,6 +12908,49 @@
         },
         {
           "pageId": "ranking:peach-farm-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "personal-computer-manufacturing-industry-value-added",
+      "pageId": null,
+      "title": "パーソナルコンピュータ製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9760",
+            "cdCat01": "10260"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10260",
+          "cdTab": "9760"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "fc1844ca79bea8b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:personal-computer-manufacturing-industry-value-added",
           "kind": "ranking"
         }
       ],
@@ -12630,6 +13756,65 @@
       "consumers": [
         {
           "pageId": "ranking:potted-carnation-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prefectural-board-of-education-office-staff-head-office",
+      "pageId": null,
+      "title": "都道府県の教育委員会事務局の職員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003363899",
+          "filters": {
+            "cdCat01": "00000100",
+            "cdCat02": "110"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003363922",
+          "filters": {
+            "cdCat01": "00000100",
+            "cdCat02": "110"
+          },
+          "years": [
+            2015
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003363899",
+          "cdCat01": "00000100",
+          "cdCat02": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003363922",
+                "cdCat01": "00000100",
+                "cdCat02": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3896248c8cfabf87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-board-of-education-office-staff-head-office",
           "kind": "ranking"
         }
       ],
@@ -13923,6 +15108,49 @@
       ]
     },
     {
+      "metricKey": "rice-barley-milling-manufacturing-industry-value-added",
+      "pageId": null,
+      "title": "精米・精麦業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9760",
+            "cdCat01": "2140"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "2140",
+          "cdTab": "9760"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "3cfe48de5bd385b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-barley-milling-manufacturing-industry-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "road-expense-expenditure-breakdown-total-unemployment-measures-municipal",
       "pageId": null,
       "title": "道路関係経費",
@@ -13995,6 +15223,49 @@
       "consumers": [
         {
           "pageId": "ranking:sanitation-assistance-cost-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "seaweed-processing-manufacturing-industry-production-value",
+      "pageId": null,
+      "title": "のり・わかめなど海藻の加工業の生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9740",
+            "cdCat01": "1900"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "1900",
+          "cdTab": "9740"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "a1dcdbfdc5d7ee46"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:seaweed-processing-manufacturing-industry-production-value",
           "kind": "ranking"
         }
       ],
@@ -14901,6 +16172,49 @@
       "consumers": [
         {
           "pageId": "ranking:statice-cut-flower-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "steel-frame-manufacturing-industry-capital-investment",
+      "pageId": null,
+      "title": "鉄骨製造業の設備投資額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9790",
+            "cdCat01": "7850"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7850",
+          "cdTab": "9790"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "29e09794e2d75227"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:steel-frame-manufacturing-industry-capital-investment",
           "kind": "ranking"
         }
       ],
@@ -15900,6 +17214,149 @@
           "years": [
             2014
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003130818",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003152821",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014158",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "30"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031586",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086631",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094919",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097908",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097907",
+          "filters": {
+            "cdCat01": "020000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003325927",
+          "filters": {
+            "cdCat01": "32000095",
+            "cdCat02": "31"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003395318",
+          "filters": {
+            "cdCat01": "32000095",
+            "cdCat02": "31"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003433001",
+          "filters": {
+            "cdCat01": "32000095",
+            "cdCat02": "31"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389421",
+          "filters": {
+            "cdCat01": "130",
+            "cdCat02": "08750"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389420",
+          "filters": {
+            "cdCat01": "130",
+            "cdCat02": "08750"
+          },
+          "years": [
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -16288,11 +17745,200 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003130818",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003152821",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014158",
+                "cdCat01": "020000000",
+                "cdCat02": "30"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031586",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086631",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094919",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097908",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097907",
+                "cdCat01": "020000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003325927",
+                "cdCat01": "32000095",
+                "cdCat02": "31"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0003395318",
+                "cdCat01": "32000095",
+                "cdCat02": "31"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003433001",
+                "cdCat01": "32000095",
+                "cdCat02": "31"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "code-name"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389421",
+                "cdCat01": "130",
+                "cdCat02": "08750"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389420",
+                "cdCat01": "130",
+                "cdCat02": "08750"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c9788ddc64f77b57"
+        "configHash": "177201463905ec35"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16484,6 +18130,49 @@
       "consumers": [
         {
           "pageId": "ranking:treatment-rate-liver-disease-outpatient",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "twisted-yarn-manufacturing-industry-capital-investment",
+      "pageId": null,
+      "title": "ねん糸製造業の設備投資額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9790",
+            "cdCat01": "2810"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "2810",
+          "cdTab": "9790"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "1105c21f2e04c334"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:twisted-yarn-manufacturing-industry-capital-investment",
           "kind": "ranking"
         }
       ],
@@ -17813,6 +19502,49 @@
       "themes": []
     },
     {
+      "metricKey": "wire-drawing-manufacturing-industry-personnel-cost",
+      "pageId": null,
+      "title": "金属線をつくる伸線業の人件費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9640",
+            "cdCat01": "7070"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7070",
+          "cdTab": "9640"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "f6c3c8fcbd143f87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:wire-drawing-manufacturing-industry-personnel-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "womens-spring-suit-price",
       "pageId": "ranking:womens-spring-suit-price",
       "title": "女性用の春物スーツの価格",
@@ -18121,6 +19853,49 @@
       "consumers": [
         {
           "pageId": "ranking:work-injury-nursing-care-benefit-cases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "woven-underwear-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "織物製下着製造業の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "3310"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "3310",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "bdaf3c4437b71c7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:woven-underwear-manufacturing-industry-material-cost",
           "kind": "ranking"
         }
       ],

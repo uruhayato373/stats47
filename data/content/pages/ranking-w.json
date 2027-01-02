@@ -178,12 +178,60 @@
       "published": true
     },
     {
+      "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wallpaper-fusuma-paper-manufacturing-industry-4plus-establishments",
+      "title": "壁紙・ふすま紙製造業の事業所数",
+      "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wallpaper-fusuma-paper-manufacturing-industry-employee-count",
       "title": "壁紙・ふすま紙製造業の従業者数",
       "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wallpaper-fusuma-paper-manufacturing-industry-material-cost",
+      "title": "壁紙・ふすま紙製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wallpaper-fusuma-paper-manufacturing-industry-personnel-cost",
+      "title": "壁紙・ふすま紙製造業の人件費",
+      "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wallpaper-fusuma-paper-manufacturing-industry-production-value",
+      "title": "壁紙・ふすま紙製造業の生産額",
+      "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wallpaper-fusuma-paper-manufacturing-industry-shipment-value",
+      "title": "壁紙・ふすま紙製造業の出荷額",
+      "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wallpaper-fusuma-paper-manufacturing-industry-value-added",
+      "title": "壁紙・ふすま紙製造業の付加価値額",
+      "href": "/ranking/wallpaper-fusuma-paper-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wallpaper-replacement-fee",
@@ -258,12 +306,124 @@
       "published": true
     },
     {
+      "id": "ranking:warm-air-heater-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-4plus-establishments",
+      "title": "温風・温水暖房装置製造業の事業所数",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:warm-air-heater-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-employee-count",
+      "title": "温風・温水暖房装置製造業の従業者数",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:warm-air-heater-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-material-cost",
+      "title": "温風・温水暖房装置製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:warm-air-heater-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-personnel-cost",
+      "title": "温風・温水暖房装置製造業の人件費",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:warm-air-heater-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-production-value",
+      "title": "温風・温水暖房装置製造業の生産額",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:warm-air-heater-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-shipment-value",
+      "title": "温風・温水暖房装置製造業の出荷額",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:warm-air-heater-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "warm-air-heater-manufacturing-industry-value-added",
+      "title": "温風・温水暖房装置製造業の付加価値額",
+      "href": "/ranking/warm-air-heater-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:warm-water-bidet-toilet-seat-household-ownership-rate",
       "kind": "ranking",
       "key": "warm-water-bidet-toilet-seat-household-ownership-rate",
       "title": "温水洗浄便座の普及率",
       "href": "/ranking/warm-water-bidet-toilet-seat-household-ownership-rate",
       "published": true
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-4plus-establishments",
+      "title": "たて編ニット生地製造業の事業所数",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-employee-count",
+      "title": "たて編ニット生地製造業の従業者数",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-material-cost",
+      "title": "たて編ニット生地製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-personnel-cost",
+      "title": "たて編ニット生地製造業の人件費",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-production-value",
+      "title": "たて編ニット生地製造業の生産額",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-shipment-value",
+      "title": "たて編ニット生地製造業の出荷額",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:warp-knit-fabric-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "warp-knit-fabric-manufacturing-industry-value-added",
+      "title": "たて編ニット生地製造業の付加価値額",
+      "href": "/ranking/warp-knit-fabric-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wasabi-cultivated-area",
@@ -610,6 +770,22 @@
       "published": true
     },
     {
+      "id": "ranking:waste-paper-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "waste-paper-wholesale-goods-sales",
+      "title": "古紙の卸売販売額",
+      "href": "/ranking/waste-paper-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-paper-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "waste-paper-wholesale-goods-seller-count",
+      "title": "古紙を扱う卸売事業所の数",
+      "href": "/ranking/waste-paper-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:waste-paper-wholesale-sales",
       "kind": "ranking",
       "key": "waste-paper-wholesale-sales",
@@ -760,6 +936,14 @@
       "title": "時計店・眼鏡店の売場面積",
       "href": "/ranking/watch-glasses-store-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:watch-glasses-store-inventory",
+      "kind": "ranking",
+      "key": "watch-glasses-store-inventory",
+      "title": "時計店・眼鏡店の商品手持額",
+      "href": "/ranking/watch-glasses-store-inventory",
+      "published": false
     },
     {
       "id": "ranking:watch-glasses-store-sales",
@@ -1290,6 +1474,86 @@
       "published": true
     },
     {
+      "id": "ranking:weapon-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-4plus-establishments",
+      "title": "武器製造業の事業所数",
+      "href": "/ranking/weapon-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-capital-investment",
+      "title": "武器製造業の設備投資額",
+      "href": "/ranking/weapon-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-employee-count",
+      "title": "武器製造業の従業者数",
+      "href": "/ranking/weapon-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-material-cost",
+      "title": "武器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/weapon-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-personnel-cost",
+      "title": "武器製造業の人件費",
+      "href": "/ranking/weapon-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-production-value",
+      "title": "武器製造業の生産額",
+      "href": "/ranking/weapon-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-shipment-value",
+      "title": "武器製造業の出荷額",
+      "href": "/ranking/weapon-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:weapon-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "weapon-manufacturing-industry-value-added",
+      "title": "武器製造業の付加価値額",
+      "href": "/ranking/weapon-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:weaving-knitting-machinery-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "weaving-knitting-machinery-manufacturing-industry-4plus-establishments",
+      "title": "製織機械・編組機械製造業の事業所数",
+      "href": "/ranking/weaving-knitting-machinery-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:weaving-knitting-machinery-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "weaving-knitting-machinery-manufacturing-industry-employee-count",
+      "title": "製織機械・編組機械製造業の従業者数",
+      "href": "/ranking/weaving-knitting-machinery-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:weaving-mill-establishments",
       "kind": "ranking",
       "key": "weaving-mill-establishments",
@@ -1552,6 +1816,70 @@
       "title": "平日の朝6時前に起きる人の割合",
       "href": "/ranking/weekday-wake-before-6-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-4plus-establishments",
+      "title": "はかり製造業の事業所数",
+      "href": "/ranking/weighing-scale-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-capital-investment",
+      "title": "はかり製造業の設備投資額",
+      "href": "/ranking/weighing-scale-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-employee-count",
+      "title": "はかり製造業の従業者数",
+      "href": "/ranking/weighing-scale-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-material-cost",
+      "title": "はかり製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/weighing-scale-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-personnel-cost",
+      "title": "はかり製造業の人件費",
+      "href": "/ranking/weighing-scale-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-production-value",
+      "title": "はかり製造業の生産額",
+      "href": "/ranking/weighing-scale-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-shipment-value",
+      "title": "はかり製造業の出荷額",
+      "href": "/ranking/weighing-scale-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:weighing-scale-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "weighing-scale-manufacturing-industry-value-added",
+      "title": "はかり製造業の付加価値額",
+      "href": "/ranking/weighing-scale-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:welder-annual-income",
@@ -1938,12 +2266,132 @@
       "published": true
     },
     {
+      "id": "ranking:western-tableware-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-4plus-establishments",
+      "title": "洋食器製造業の事業所数",
+      "href": "/ranking/western-tableware-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-capital-investment",
+      "title": "洋食器製造業の設備投資額",
+      "href": "/ranking/western-tableware-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-employee-count",
+      "title": "洋食器製造業の従業者数",
+      "href": "/ranking/western-tableware-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-material-cost",
+      "title": "洋食器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/western-tableware-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-personnel-cost",
+      "title": "洋食器製造業の人件費",
+      "href": "/ranking/western-tableware-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-production-value",
+      "title": "洋食器製造業の生産額",
+      "href": "/ranking/western-tableware-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-shipment-value",
+      "title": "洋食器製造業の出荷額",
+      "href": "/ranking/western-tableware-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:western-tableware-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "western-tableware-manufacturing-industry-value-added",
+      "title": "洋食器製造業の付加価値額",
+      "href": "/ranking/western-tableware-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-4plus-establishments",
+      "title": "洋紙・機械すき和紙製造業の事業所数",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-capital-investment",
+      "title": "洋紙・機械すき和紙製造業の設備投資額",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:western-washi-paper-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "western-washi-paper-manufacturing-industry-employee-count",
       "title": "洋紙・機械すき和紙製造業の従業者数",
       "href": "/ranking/western-washi-paper-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-material-cost",
+      "title": "洋紙・機械すき和紙製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-personnel-cost",
+      "title": "洋紙・機械すき和紙製造業の人件費",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-production-value",
+      "title": "洋紙・機械すき和紙製造業の生産額",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-shipment-value",
+      "title": "洋紙・機械すき和紙製造業の出荷額",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:western-washi-paper-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "western-washi-paper-manufacturing-industry-value-added",
+      "title": "洋紙・機械すき和紙製造業の付加価値額",
+      "href": "/ranking/western-washi-paper-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wet-cat-food-former-spec-2-price",
@@ -3666,12 +4114,68 @@
       "published": true
     },
     {
+      "id": "ranking:wire-drawing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-4plus-establishments",
+      "title": "金属線をつくる伸線業の事業所数",
+      "href": "/ranking/wire-drawing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wire-drawing-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-capital-investment",
+      "title": "金属線をつくる伸線業の設備投資額",
+      "href": "/ranking/wire-drawing-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:wire-drawing-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wire-drawing-manufacturing-industry-employee-count",
       "title": "金属線をつくる伸線業の従業者数",
       "href": "/ranking/wire-drawing-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wire-drawing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-material-cost",
+      "title": "金属線をつくる伸線業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wire-drawing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wire-drawing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-personnel-cost",
+      "title": "金属線をつくる伸線業の人件費",
+      "href": "/ranking/wire-drawing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wire-drawing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-production-value",
+      "title": "金属線をつくる伸線業の生産額",
+      "href": "/ranking/wire-drawing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wire-drawing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-shipment-value",
+      "title": "金属線をつくる伸線業の出荷額",
+      "href": "/ranking/wire-drawing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wire-drawing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wire-drawing-manufacturing-industry-value-added",
+      "title": "金属線をつくる伸線業の付加価値額",
+      "href": "/ranking/wire-drawing-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wire-product-manufacturing-employee-count",
@@ -3698,6 +4202,22 @@
       "published": true
     },
     {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-4plus-establishments",
+      "title": "有線通信機械器具製造業の事業所数",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-capital-investment",
+      "title": "有線通信機械器具製造業の設備投資額",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:wired-communication-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wired-communication-equipment-manufacturing-industry-employee-count",
@@ -3706,12 +4226,108 @@
       "published": true
     },
     {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-material-cost",
+      "title": "有線通信機械器具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-personnel-cost",
+      "title": "有線通信機械器具製造業の人件費",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-production-value",
+      "title": "有線通信機械器具製造業の生産額",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-shipment-value",
+      "title": "有線通信機械器具製造業の出荷額",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wired-communication-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wired-communication-equipment-manufacturing-industry-value-added",
+      "title": "有線通信機械器具製造業の付加価値額",
+      "href": "/ranking/wired-communication-equipment-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-4plus-establishments",
+      "title": "無線通信機械器具製造業の事業所数",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-capital-investment",
+      "title": "無線通信機械器具製造業の設備投資額",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:wireless-communication-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wireless-communication-equipment-manufacturing-industry-employee-count",
       "title": "無線通信機械器具製造業の従業者数",
       "href": "/ranking/wireless-communication-equipment-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-material-cost",
+      "title": "無線通信機械器具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-personnel-cost",
+      "title": "無線通信機械器具製造業の人件費",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-production-value",
+      "title": "無線通信機械器具製造業の生産額",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-shipment-value",
+      "title": "無線通信機械器具製造業の出荷額",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wireless-communication-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wireless-communication-equipment-manufacturing-industry-value-added",
+      "title": "無線通信機械器具製造業の付加価値額",
+      "href": "/ranking/wireless-communication-equipment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wireless-earphones-price",
@@ -3770,12 +4386,68 @@
       "published": true
     },
     {
+      "id": "ranking:wiring-device-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-4plus-establishments",
+      "title": "配線器具・配線附属品製造業の事業所数",
+      "href": "/ranking/wiring-device-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wiring-device-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-capital-investment",
+      "title": "配線器具・配線附属品製造業の設備投資額",
+      "href": "/ranking/wiring-device-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:wiring-device-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wiring-device-manufacturing-industry-employee-count",
       "title": "配線器具・配線附属品製造業の従業者数",
       "href": "/ranking/wiring-device-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wiring-device-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-material-cost",
+      "title": "配線器具・配線附属品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wiring-device-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wiring-device-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-personnel-cost",
+      "title": "配線器具・配線附属品製造業の人件費",
+      "href": "/ranking/wiring-device-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wiring-device-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-production-value",
+      "title": "配線器具・配線附属品製造業の生産額",
+      "href": "/ranking/wiring-device-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wiring-device-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-shipment-value",
+      "title": "配線器具・配線附属品製造業の出荷額",
+      "href": "/ranking/wiring-device-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wiring-device-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wiring-device-manufacturing-industry-value-added",
+      "title": "配線器具・配線附属品製造業の付加価値額",
+      "href": "/ranking/wiring-device-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:within-prefecture-job-placements-general-annual-total",
@@ -4034,6 +4706,14 @@
       "published": true
     },
     {
+      "id": "ranking:womens-childrens-clothing-store-inventory",
+      "kind": "ranking",
+      "key": "womens-childrens-clothing-store-inventory",
+      "title": "婦人服・子供服の店の商品手持額",
+      "href": "/ranking/womens-childrens-clothing-store-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:womens-childrens-clothing-store-sales",
       "kind": "ranking",
       "key": "womens-childrens-clothing-store-sales",
@@ -4056,6 +4736,22 @@
       "title": "婦人服・子供服の卸売事業所の数",
       "href": "/ranking/womens-childrens-clothing-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:womens-childrens-clothing-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "womens-childrens-clothing-wholesale-goods-sales",
+      "title": "婦人・子供服の卸売販売額",
+      "href": "/ranking/womens-childrens-clothing-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-childrens-clothing-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "womens-childrens-clothing-wholesale-goods-seller-count",
+      "title": "婦人・子供服を扱う卸売事業所の数",
+      "href": "/ranking/womens-childrens-clothing-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:womens-childrens-clothing-wholesale-sales",
@@ -4570,12 +5266,60 @@
       "published": true
     },
     {
+      "id": "ranking:wood-chip-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wood-chip-manufacturing-industry-4plus-establishments",
+      "title": "木材チップ製造業の事業所数",
+      "href": "/ranking/wood-chip-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:wood-chip-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wood-chip-manufacturing-industry-employee-count",
       "title": "木材チップ製造業の従業者数",
       "href": "/ranking/wood-chip-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wood-chip-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wood-chip-manufacturing-industry-material-cost",
+      "title": "木材チップ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wood-chip-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-chip-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wood-chip-manufacturing-industry-personnel-cost",
+      "title": "木材チップ製造業の人件費",
+      "href": "/ranking/wood-chip-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-chip-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wood-chip-manufacturing-industry-production-value",
+      "title": "木材チップ製造業の生産額",
+      "href": "/ranking/wood-chip-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-chip-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wood-chip-manufacturing-industry-shipment-value",
+      "title": "木材チップ製造業の出荷額",
+      "href": "/ranking/wood-chip-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-chip-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wood-chip-manufacturing-industry-value-added",
+      "title": "木材チップ製造業の付加価値額",
+      "href": "/ranking/wood-chip-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wood-chip-plant-count",
@@ -4754,12 +5498,60 @@
       "published": true
     },
     {
+      "id": "ranking:wood-preservation-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wood-preservation-manufacturing-industry-4plus-establishments",
+      "title": "木材の防腐・防虫などの薬品処理業の事業所数",
+      "href": "/ranking/wood-preservation-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:wood-preservation-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wood-preservation-manufacturing-industry-employee-count",
       "title": "木材の防腐・防虫などの薬品処理業の従業者数",
       "href": "/ranking/wood-preservation-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wood-preservation-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wood-preservation-manufacturing-industry-material-cost",
+      "title": "木材の防腐・防虫などの薬品処理業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wood-preservation-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-preservation-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wood-preservation-manufacturing-industry-personnel-cost",
+      "title": "木材の防腐・防虫などの薬品処理業の人件費",
+      "href": "/ranking/wood-preservation-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-preservation-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wood-preservation-manufacturing-industry-production-value",
+      "title": "木材の防腐・防虫などの薬品処理業の生産額",
+      "href": "/ranking/wood-preservation-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-preservation-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wood-preservation-manufacturing-industry-shipment-value",
+      "title": "木材の防腐・防虫などの薬品処理業の出荷額",
+      "href": "/ranking/wood-preservation-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-preservation-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wood-preservation-manufacturing-industry-value-added",
+      "title": "木材の防腐・防虫などの薬品処理業の付加価値額",
+      "href": "/ranking/wood-preservation-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wood-processing-researcher-count",
@@ -4842,12 +5634,68 @@
       "published": true
     },
     {
+      "id": "ranking:wooden-box-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-4plus-establishments",
+      "title": "木箱製造業の事業所数",
+      "href": "/ranking/wooden-box-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-box-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-capital-investment",
+      "title": "木箱製造業の設備投資額",
+      "href": "/ranking/wooden-box-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:wooden-box-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wooden-box-manufacturing-industry-employee-count",
       "title": "木箱製造業の従業者数",
       "href": "/ranking/wooden-box-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wooden-box-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-material-cost",
+      "title": "木箱製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wooden-box-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-box-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-personnel-cost",
+      "title": "木箱製造業の人件費",
+      "href": "/ranking/wooden-box-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-box-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-production-value",
+      "title": "木箱製造業の生産額",
+      "href": "/ranking/wooden-box-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-box-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-shipment-value",
+      "title": "木箱製造業の出荷額",
+      "href": "/ranking/wooden-box-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-box-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wooden-box-manufacturing-industry-value-added",
+      "title": "木箱製造業の付加価値額",
+      "href": "/ranking/wooden-box-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wooden-box-producer-establishment-count",
@@ -4946,12 +5794,68 @@
       "published": true
     },
     {
+      "id": "ranking:wooden-furniture-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-4plus-establishments",
+      "title": "木製家具製造業の事業所数",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-furniture-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-capital-investment",
+      "title": "木製家具製造業の設備投資額",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:wooden-furniture-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "wooden-furniture-manufacturing-industry-employee-count",
       "title": "木製家具製造業の従業者数",
       "href": "/ranking/wooden-furniture-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:wooden-furniture-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-material-cost",
+      "title": "木製家具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-furniture-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-personnel-cost",
+      "title": "木製家具製造業の人件費",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-furniture-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-production-value",
+      "title": "木製家具製造業の生産額",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-furniture-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-shipment-value",
+      "title": "木製家具製造業の出荷額",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-furniture-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wooden-furniture-manufacturing-industry-value-added",
+      "title": "木製家具製造業の付加価値額",
+      "href": "/ranking/wooden-furniture-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wooden-house-builder-establishments",
@@ -5106,12 +6010,60 @@
       "published": true
     },
     {
+      "id": "ranking:woodworking-machinery-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "woodworking-machinery-manufacturing-industry-4plus-establishments",
+      "title": "木材加工機械製造業の事業所数",
+      "href": "/ranking/woodworking-machinery-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:woodworking-machinery-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "woodworking-machinery-manufacturing-industry-employee-count",
       "title": "木材加工機械製造業の従業者数",
       "href": "/ranking/woodworking-machinery-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:woodworking-machinery-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "woodworking-machinery-manufacturing-industry-material-cost",
+      "title": "木材加工機械製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/woodworking-machinery-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woodworking-machinery-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "woodworking-machinery-manufacturing-industry-personnel-cost",
+      "title": "木材加工機械製造業の人件費",
+      "href": "/ranking/woodworking-machinery-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woodworking-machinery-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "woodworking-machinery-manufacturing-industry-production-value",
+      "title": "木材加工機械製造業の生産額",
+      "href": "/ranking/woodworking-machinery-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woodworking-machinery-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "woodworking-machinery-manufacturing-industry-shipment-value",
+      "title": "木材加工機械製造業の出荷額",
+      "href": "/ranking/woodworking-machinery-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woodworking-machinery-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "woodworking-machinery-manufacturing-industry-value-added",
+      "title": "木材加工機械製造業の付加価値額",
+      "href": "/ranking/woodworking-machinery-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:woody-biomass-boiler-count",
@@ -5200,6 +6152,182 @@
       "title": "蒸気タービン式の木質バイオマス発電機の数",
       "href": "/ranking/woody-biomass-steam-turbine-generator-count",
       "published": true
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-4plus-establishments",
+      "title": "毛織物機械染色整理業の事業所数",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-employee-count",
+      "title": "毛織物機械染色整理業の従業者数",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-material-cost",
+      "title": "毛織物機械染色整理業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-personnel-cost",
+      "title": "毛織物機械染色整理業の人件費",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-production-value",
+      "title": "毛織物機械染色整理業の生産額",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-shipment-value",
+      "title": "毛織物機械染色整理業の出荷額",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-dyeing-finishing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wool-dyeing-finishing-manufacturing-industry-value-added",
+      "title": "毛織物機械染色整理業の付加価値額",
+      "href": "/ranking/wool-dyeing-finishing-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-4plus-establishments",
+      "title": "毛紡績業の事業所数",
+      "href": "/ranking/wool-spinning-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-employee-count",
+      "title": "毛紡績業の従業者数",
+      "href": "/ranking/wool-spinning-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-material-cost",
+      "title": "毛紡績業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wool-spinning-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-personnel-cost",
+      "title": "毛紡績業の人件費",
+      "href": "/ranking/wool-spinning-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-production-value",
+      "title": "毛紡績業の生産額",
+      "href": "/ranking/wool-spinning-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-shipment-value",
+      "title": "毛紡績業の出荷額",
+      "href": "/ranking/wool-spinning-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-spinning-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wool-spinning-manufacturing-industry-value-added",
+      "title": "毛紡績業の付加価値額",
+      "href": "/ranking/wool-spinning-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-4plus-establishments",
+      "title": "毛織物業の事業所数",
+      "href": "/ranking/wool-weaving-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-capital-investment",
+      "title": "毛織物業の設備投資額",
+      "href": "/ranking/wool-weaving-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-employee-count",
+      "title": "毛織物業の従業者数",
+      "href": "/ranking/wool-weaving-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-material-cost",
+      "title": "毛織物業の原材料・燃料・電力の使用額",
+      "href": "/ranking/wool-weaving-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-personnel-cost",
+      "title": "毛織物業の人件費",
+      "href": "/ranking/wool-weaving-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-production-value",
+      "title": "毛織物業の生産額",
+      "href": "/ranking/wool-weaving-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-shipment-value",
+      "title": "毛織物業の出荷額",
+      "href": "/ranking/wool-weaving-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:wool-weaving-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "wool-weaving-manufacturing-industry-value-added",
+      "title": "毛織物業の付加価値額",
+      "href": "/ranking/wool-weaving-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wool-yarn-price",
@@ -5824,6 +6952,70 @@
       "title": "仕事をする日の仕事時間",
       "href": "/ranking/work-time-workers",
       "published": true
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-4plus-establishments",
+      "title": "作業工具製造業の事業所数",
+      "href": "/ranking/work-tool-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-capital-investment",
+      "title": "作業工具製造業の設備投資額",
+      "href": "/ranking/work-tool-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-employee-count",
+      "title": "作業工具製造業の従業者数",
+      "href": "/ranking/work-tool-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-material-cost",
+      "title": "作業工具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/work-tool-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-personnel-cost",
+      "title": "作業工具製造業の人件費",
+      "href": "/ranking/work-tool-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-production-value",
+      "title": "作業工具製造業の生産額",
+      "href": "/ranking/work-tool-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-shipment-value",
+      "title": "作業工具製造業の出荷額",
+      "href": "/ranking/work-tool-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:work-tool-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "work-tool-manufacturing-industry-value-added",
+      "title": "作業工具製造業の付加価値額",
+      "href": "/ranking/work-tool-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:work-uniform-clothing-producer-establishment-count",
@@ -6570,12 +7762,92 @@
       "published": true
     },
     {
+      "id": "ranking:woven-babywear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "woven-babywear-manufacturing-industry-4plus-establishments",
+      "title": "乳幼児用の服（織物製）製造業の事業所数",
+      "href": "/ranking/woven-babywear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:woven-babywear-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "woven-babywear-manufacturing-industry-employee-count",
       "title": "乳幼児用の服（織物製）製造業の従業者数",
       "href": "/ranking/woven-babywear-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:woven-babywear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "woven-babywear-manufacturing-industry-material-cost",
+      "title": "乳幼児用の服（織物製）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/woven-babywear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-babywear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "woven-babywear-manufacturing-industry-personnel-cost",
+      "title": "乳幼児用の服（織物製）製造業の人件費",
+      "href": "/ranking/woven-babywear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-babywear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "woven-babywear-manufacturing-industry-production-value",
+      "title": "乳幼児用の服（織物製）製造業の生産額",
+      "href": "/ranking/woven-babywear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-babywear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "woven-babywear-manufacturing-industry-shipment-value",
+      "title": "乳幼児用の服（織物製）製造業の出荷額",
+      "href": "/ranking/woven-babywear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-babywear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "woven-babywear-manufacturing-industry-value-added",
+      "title": "乳幼児用の服（織物製）製造業の付加価値額",
+      "href": "/ranking/woven-babywear-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-fabric-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "woven-fabric-wholesale-goods-sales",
+      "title": "織物（室内装飾繊維品を除く）の卸売販売額",
+      "href": "/ranking/woven-fabric-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-fabric-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "woven-fabric-wholesale-goods-seller-count",
+      "title": "織物（室内装飾繊維品を除く）を扱う卸売事業所の数",
+      "href": "/ranking/woven-fabric-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-menswear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-4plus-establishments",
+      "title": "男性・少年用の服（織物製）製造業の事業所数",
+      "href": "/ranking/woven-menswear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-menswear-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-capital-investment",
+      "title": "男性・少年用の服（織物製）製造業の設備投資額",
+      "href": "/ranking/woven-menswear-manufacturing-industry-capital-investment",
+      "published": false
     },
     {
       "id": "ranking:woven-menswear-manufacturing-industry-employee-count",
@@ -6586,6 +7858,62 @@
       "published": true
     },
     {
+      "id": "ranking:woven-menswear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-material-cost",
+      "title": "男性・少年用の服（織物製）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/woven-menswear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-menswear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-personnel-cost",
+      "title": "男性・少年用の服（織物製）製造業の人件費",
+      "href": "/ranking/woven-menswear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-menswear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-production-value",
+      "title": "男性・少年用の服（織物製）製造業の生産額",
+      "href": "/ranking/woven-menswear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-menswear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-shipment-value",
+      "title": "男性・少年用の服（織物製）製造業の出荷額",
+      "href": "/ranking/woven-menswear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-menswear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "woven-menswear-manufacturing-industry-value-added",
+      "title": "男性・少年用の服（織物製）製造業の付加価値額",
+      "href": "/ranking/woven-menswear-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-shirt-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-4plus-establishments",
+      "title": "織物製シャツ製造業の事業所数",
+      "href": "/ranking/woven-shirt-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-shirt-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-capital-investment",
+      "title": "織物製シャツ製造業の設備投資額",
+      "href": "/ranking/woven-shirt-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:woven-shirt-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "woven-shirt-manufacturing-industry-employee-count",
@@ -6594,12 +7922,164 @@
       "published": true
     },
     {
+      "id": "ranking:woven-shirt-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-material-cost",
+      "title": "織物製シャツ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/woven-shirt-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-shirt-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-personnel-cost",
+      "title": "織物製シャツ製造業の人件費",
+      "href": "/ranking/woven-shirt-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-shirt-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-production-value",
+      "title": "織物製シャツ製造業の生産額",
+      "href": "/ranking/woven-shirt-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-shirt-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-shipment-value",
+      "title": "織物製シャツ製造業の出荷額",
+      "href": "/ranking/woven-shirt-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-shirt-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "woven-shirt-manufacturing-industry-value-added",
+      "title": "織物製シャツ製造業の付加価値額",
+      "href": "/ranking/woven-shirt-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-4plus-establishments",
+      "title": "織物製下着製造業の事業所数",
+      "href": "/ranking/woven-underwear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-employee-count",
+      "title": "織物製下着製造業の従業者数",
+      "href": "/ranking/woven-underwear-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-material-cost",
+      "title": "織物製下着製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/woven-underwear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-personnel-cost",
+      "title": "織物製下着製造業の人件費",
+      "href": "/ranking/woven-underwear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-production-value",
+      "title": "織物製下着製造業の生産額",
+      "href": "/ranking/woven-underwear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-shipment-value",
+      "title": "織物製下着製造業の出荷額",
+      "href": "/ranking/woven-underwear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-underwear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "woven-underwear-manufacturing-industry-value-added",
+      "title": "織物製下着製造業の付加価値額",
+      "href": "/ranking/woven-underwear-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-4plus-establishments",
+      "title": "女性・少女用の服（織物製）製造業の事業所数",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-capital-investment",
+      "title": "女性・少女用の服（織物製）製造業の設備投資額",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:woven-womenswear-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "woven-womenswear-manufacturing-industry-employee-count",
       "title": "女性・少女用の服（織物製）製造業の従業者数",
       "href": "/ranking/woven-womenswear-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-material-cost",
+      "title": "女性・少女用の服（織物製）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-personnel-cost",
+      "title": "女性・少女用の服（織物製）製造業の人件費",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-production-value",
+      "title": "女性・少女用の服（織物製）製造業の生産額",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-shipment-value",
+      "title": "女性・少女用の服（織物製）製造業の出荷額",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:woven-womenswear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "woven-womenswear-manufacturing-industry-value-added",
+      "title": "女性・少女用の服（織物製）製造業の付加価値額",
+      "href": "/ranking/woven-womenswear-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:wristwatch-consumption-expenditure",

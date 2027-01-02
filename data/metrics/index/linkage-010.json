@@ -2,6 +2,49 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "aircraft-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "航空機製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "10530"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10530",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "6ed019e22b3706d1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:aircraft-manufacturing-industry-4plus-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "annual-income-decile-7-8-worker-households",
       "pageId": "ranking:annual-income-decile-7-8-worker-households",
       "title": "年間収入十分位階級（VII・VIII）",
@@ -1316,6 +1359,85 @@
       "consumers": [
         {
           "pageId": "ranking:broiler-meat-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "bullying-survey-municipality-total-inquiry-board",
+      "pageId": null,
+      "title": "いじめの調査で数えた市町村の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003408968",
+          "filters": {
+            "cdTab": "240",
+            "cdCat01": "100",
+            "cdCat02": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003408968",
+          "cdCat01": "100",
+          "cdCat02": "100",
+          "cdTab": "240"
+        },
+        "derived": false,
+        "configHash": "979f469ae631899d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bullying-survey-municipality-total-inquiry-board",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "canvas-product-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "テント・シートなど帆布製品の製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "3490"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "3490",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "6d8e531112a61b2c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:canvas-product-manufacturing-industry-4plus-establishments",
           "kind": "ranking"
         }
       ],
@@ -2742,6 +2864,49 @@
       "themes": []
     },
     {
+      "metricKey": "coated-waterproof-fabric-manufacturing-industry-employee-count",
+      "pageId": null,
+      "title": "上塗りした織物・防水した織物製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "812",
+            "cdCat01": "3160"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "3160",
+          "cdTab": "812"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "ef5fe11492fef32f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:coated-waterproof-fabric-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cold-storage-stored-farm-product-weight",
       "pageId": null,
       "title": "冷蔵倉庫に預けられている農産物の量",
@@ -4155,6 +4320,49 @@
       "themes": []
     },
     {
+      "metricKey": "farm-implement-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "農業用器具製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "7750"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7750",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "aed62bec39fb50ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:farm-implement-manufacturing-industry-4plus-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "farm-non-family-successor-share",
       "pageId": "ranking:farm-non-family-successor-share",
       "title": "親族以外に農業を継がせる予定の経営体の割合",
@@ -4203,6 +4411,49 @@
         },
         {
           "pageId": "ranking:farm-non-family-successor-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ferroalloy-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "フェロアロイ製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "6950"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "6950",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "8500a5a77c51617c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ferroalloy-manufacturing-industry-shipment-value",
           "kind": "ranking"
         }
       ],
@@ -4592,6 +4843,49 @@
       "themes": []
     },
     {
+      "metricKey": "forging-manufacturing-industry-personnel-cost",
+      "pageId": null,
+      "title": "鍛造品製造業の人件費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9640",
+            "cdCat01": "7180"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7180",
+          "cdTab": "9640"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "3b969350876af963"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:forging-manufacturing-industry-personnel-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "freezer-bag-former-spec-price",
       "pageId": "ranking:freezer-bag-former-spec-price",
       "title": "冷凍用保存袋の価格",
@@ -4675,6 +4969,17 @@
           "years": [
             2021
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014455",
+          "filters": {
+            "cdCat01": "010000000",
+            "cdCat02": "57521"
+          },
+          "years": [
+            2007
+          ]
         }
       ],
       "recipe": {
@@ -4724,6 +5029,19 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014455",
+                "cdCat01": "010000000",
+                "cdCat02": "57521"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ],
           "retained": [
@@ -4741,7 +5059,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7c6ee86af2751d09"
+        "configHash": "ec0de0b653496655"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4754,6 +5072,106 @@
         },
         {
           "pageId": "ranking:fruit-retail-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "furniture-utensil-machinery-retail-2007-sales",
+      "pageId": null,
+      "title": "家具・じゅう器・機械器具の小売店の年間販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003014349",
+          "filters": {
+            "cdCat01": "020010000",
+            "cdCat02": "030000000",
+            "cdCat03": "59"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003014408",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "59"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014408",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "59"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014409",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "59"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003014349",
+          "cdCat01": "020010000",
+          "cdCat02": "030000000",
+          "cdCat03": "59"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014408",
+                "cdCat01": "030000000",
+                "cdCat02": "59"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014409",
+                "cdCat01": "030000000",
+                "cdCat02": "59"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1014ac5c7722c49f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:furniture-utensil-machinery-retail-2007-sales",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:furniture-utensil-machinery-retail-2007-sales",
           "kind": "ranking"
         }
       ],
@@ -5299,6 +5717,49 @@
       "consumers": [
         {
           "pageId": "ranking:government-managed-health-insurance-benefit-amount-insured",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "grinding-wheel-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "研削砥石製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "6680"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "6680",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "76f23d930e38aace"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:grinding-wheel-manufacturing-industry-4plus-establishments",
           "kind": "ranking"
         }
       ],
@@ -6196,6 +6657,49 @@
       "consumers": [
         {
           "pageId": "ranking:hospital-count-20-49-beds",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hot-dip-galvanizing-manufacturing-industry-production-value",
+      "pageId": null,
+      "title": "溶融めっき業の生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9740",
+            "cdCat01": "7990"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7990",
+          "cdTab": "9740"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "768c89645df612a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hot-dip-galvanizing-manufacturing-industry-production-value",
           "kind": "ranking"
         }
       ],
@@ -7975,6 +8479,49 @@
       "consumers": [
         {
           "pageId": "ranking:in-prefecture-public-civil-engineering-completed-construction",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "industrial-pattern-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "工業用模型製造業の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "11130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "11130",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "e52964e95558e1dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:industrial-pattern-manufacturing-industry-material-cost",
           "kind": "ranking"
         }
       ],
@@ -10021,6 +10568,49 @@
       ]
     },
     {
+      "metricKey": "machine-blade-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "機械刃物製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "7710"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7710",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "0eb5822e855b1a2d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:machine-blade-manufacturing-industry-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "machine-cutting-tool-manufacturing-industry-employee-count",
       "pageId": "ranking:machine-cutting-tool-manufacturing-industry-employee-count",
       "title": "機械工具製造業の従業者数",
@@ -11423,6 +12013,49 @@
       "themes": []
     },
     {
+      "metricKey": "medical-rubber-products-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "医療・衛生用ゴム製品製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "5890"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "5890",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "8cc92d5fdacce850"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:medical-rubber-products-manufacturing-industry-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mental-disability-certificates-issued-grade1",
       "pageId": "ranking:mental-disability-certificates-issued-grade1",
       "title": "精神障害保健福祉手帳交付件数",
@@ -12772,6 +13405,49 @@
       "themes": []
     },
     {
+      "metricKey": "non-paper-printing-manufacturing-industry-personnel-cost",
+      "pageId": null,
+      "title": "紙以外の印刷業の人件費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9640",
+            "cdCat01": "4450"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "4450",
+          "cdTab": "9640"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "fc9b8087d1b4b5c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:non-paper-printing-manufacturing-industry-personnel-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "non-regular-side-job-rate",
       "pageId": "ranking:non-regular-side-job-rate",
       "title": "非正規雇用で働く人の副業率",
@@ -12894,6 +13570,178 @@
       "consumers": [
         {
           "pageId": "ranking:ocean-going-merchant-ship-port-call-tonnage",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-aircraft-parts-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "その他の航空機部分品・補助装置製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "10550"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10550",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "94bc9dc65f1aabf9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-aircraft-parts-manufacturing-industry-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-grain-milling-manufacturing-industry-employee-count",
+      "pageId": null,
+      "title": "その他の精穀・製粉業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "812",
+            "cdCat01": "2160"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "2160",
+          "cdTab": "812"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "9133690d9419782c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-grain-milling-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-metal-wire-products-manufacturing-industry-capital-investment",
+      "pageId": null,
+      "title": "その他の金属線製品製造業の設備投資額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9790",
+            "cdCat01": "8070"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "8070",
+          "cdTab": "9790"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "4d137683d147d940"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-metal-wire-products-manufacturing-industry-capital-investment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "other-refractory-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "その他の耐火物製造業の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "6600"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "6600",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "1315f2fdadc27e42"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:other-refractory-manufacturing-industry-material-cost",
           "kind": "ranking"
         }
       ],
@@ -13182,6 +14030,49 @@
       "themes": []
     },
     {
+      "metricKey": "plastic-resin-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "プラスチック原料（合成樹脂）製造業の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "4770"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "4770",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "5d40e58783edec94"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:plastic-resin-manufacturing-industry-material-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pollution-complaints-source-entertainment-count",
       "pageId": "ranking:pollution-complaints-source-entertainment-count",
       "title": "娯楽業が発生源の公害苦情の件数",
@@ -13323,6 +14214,49 @@
       "themes": []
     },
     {
+      "metricKey": "power-supply-unit-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "電源ユニット・高周波ユニット・コントロールユニット製造業の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "9580"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "9580",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "b099c79fa200a1f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:power-supply-unit-manufacturing-industry-material-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "precision-machinery-manufacturing-shipment-location-quotient",
       "pageId": null,
       "title": "精密機械器具製造業の出荷額の特化係数",
@@ -13351,6 +14285,294 @@
       "consumers": [
         {
           "pageId": "ranking:precision-machinery-manufacturing-shipment-location-quotient",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prefectural-education-board-count-size-7",
+      "pageId": null,
+      "title": "都道府県の教育委員会の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003363877",
+          "filters": {
+            "cdCat01": "00001400",
+            "cdCat02": "00000200"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003363900",
+          "filters": {
+            "cdCat01": "00001400",
+            "cdCat02": "00000200"
+          },
+          "years": [
+            2015
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003363877",
+          "cdCat01": "00001400",
+          "cdCat02": "00000200"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003363900",
+                "cdCat01": "00001400",
+                "cdCat02": "00000200"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "88b38604146280ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-education-board-count-size-7",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "printer-device-manufacturing-industry-value-added",
+      "pageId": null,
+      "title": "印刷装置製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9760",
+            "cdCat01": "10280"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10280",
+          "cdTab": "9760"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "4b4e765cc3f556d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:printer-device-manufacturing-industry-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "printing-machinery-manufacturing-industry-personnel-cost",
+      "pageId": null,
+      "title": "印刷・製本・紙工機械製造業の人件費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9640",
+            "cdCat01": "8680"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "8680",
+          "cdTab": "9640"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "bd2a3f5a27c8f90d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:printing-machinery-manufacturing-industry-personnel-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "printing-related-service-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "印刷関連サービス業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "4540"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "4540",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "ea6d24226dbd4079"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:printing-related-service-manufacturing-industry-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "processed-food-beverage-wholesale-inventory",
+      "pageId": null,
+      "title": "加工食品・飲料・酒類の卸売の商品手持額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389829",
+          "filters": {
+            "cdCat01": "340",
+            "cdCat02": "12830"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003389835",
+          "filters": {
+            "cdTab": "10040",
+            "cdCat01": "12830"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014349",
+          "filters": {
+            "cdCat01": "020010000",
+            "cdCat02": "050000000",
+            "cdCat03": "512"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014408",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "512"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389829",
+          "cdCat01": "340",
+          "cdCat02": "12830"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014349",
+                "cdCat01": "020010000",
+                "cdCat02": "050000000",
+                "cdCat03": "512"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014408",
+                "cdCat01": "050000000",
+                "cdCat02": "512"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "71247f05a5d3dec8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:processed-food-beverage-wholesale-inventory",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:processed-food-beverage-wholesale-inventory",
           "kind": "ranking"
         }
       ],
@@ -13902,6 +15124,49 @@
       "themes": []
     },
     {
+      "metricKey": "retread-tire-manufacturing-industry-production-value",
+      "pageId": null,
+      "title": "更生タイヤ製造業の生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9740",
+            "cdCat01": "5910"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "5910",
+          "cdTab": "9740"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "e9deb3126b2d0aa1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:retread-tire-manufacturing-industry-production-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "road-expense-expenditure-breakdown-recurring-expense-debt-service-municipal",
       "pageId": null,
       "title": "道路関係経費",
@@ -13974,6 +15239,49 @@
         },
         {
           "pageId": "ranking:road-funding-general-revenue-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rope-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "ロープ・綱製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "3090"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "3090",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "ead1ae551716c44e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:rope-manufacturing-industry-shipment-value",
           "kind": "ranking"
         }
       ],
@@ -14466,6 +15774,92 @@
       "themes": []
     },
     {
+      "metricKey": "sanitary-ware-manufacturing-industry-employee-count",
+      "pageId": null,
+      "title": "衛生陶器製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "812",
+            "cdCat01": "6470"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "6470",
+          "cdTab": "812"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "d17633f35a01fe96"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:sanitary-ware-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sanitary-ware-manufacturing-industry-material-cost",
+      "pageId": null,
+      "title": "衛生陶器製造業の原材料・燃料・電力の使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9650",
+            "cdCat01": "6470"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "6470",
+          "cdTab": "9650"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "75c0a1bee16c645d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:sanitary-ware-manufacturing-industry-material-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "school-fiber-internet-connection-rate-high-school",
       "pageId": "ranking:school-fiber-internet-connection-rate-high-school",
       "title": "学校の光ファイバー回線接続率",
@@ -14617,6 +16011,49 @@
         },
         {
           "pageId": "ranking:senior-member-households-without-child-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shipbuilding-repair-manufacturing-industry-shipment-value",
+      "pageId": null,
+      "title": "船舶製造・修理業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9700",
+            "cdCat01": "10470"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "10470",
+          "cdTab": "9700"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "679d1ee10313a814"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:shipbuilding-repair-manufacturing-industry-shipment-value",
           "kind": "ranking"
         }
       ],
@@ -15889,6 +17326,49 @@
         },
         {
           "pageId": "ranking:standard-land-price-residential",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "starch-manufacturing-industry-4plus-establishments",
+      "pageId": null,
+      "title": "でんぷん製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "811",
+            "cdCat01": "2300"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "2300",
+          "cdTab": "811"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "6d948ee824009bdb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:starch-manufacturing-industry-4plus-establishments",
           "kind": "ranking"
         }
       ],
@@ -17193,6 +18673,49 @@
       "themes": []
     },
     {
+      "metricKey": "warm-air-heater-manufacturing-industry-employee-count",
+      "pageId": null,
+      "title": "温風・温水暖房装置製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "812",
+            "cdCat01": "7810"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "7810",
+          "cdTab": "812"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "5084c0accf6bab5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:warm-air-heater-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
       "pageId": null,
       "title": "地域福祉基金を使うソフト事業の事業費",
@@ -17631,6 +19154,49 @@
         },
         {
           "pageId": "ranking:women-education-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "x-ray-equipment-manufacturing-industry-production-value",
+      "pageId": null,
+      "title": "Ｘ線装置製造業の生産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003389798",
+          "filters": {
+            "cdTab": "9740",
+            "cdCat01": "9950"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003389798",
+          "cdCat01": "9950",
+          "cdTab": "9740"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name",
+            "yearOffset": -1
+          }
+        },
+        "derived": true,
+        "configHash": "5ca1149228618139"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:x-ray-equipment-manufacturing-industry-production-value",
           "kind": "ranking"
         }
       ],

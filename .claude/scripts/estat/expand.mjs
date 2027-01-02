@@ -45,6 +45,28 @@ export function configFromSpec(m) {
   };
 }
 
+/**
+ * 既存の指標に set を当てる。補完の出典と年の一覧だけは置き換えずに足し合わせる: spec は書いた時点の定義を元にしているので、
+ * 別の単位が同じ指標に足した出典と年を、後から書き出した spec が消してしまう (2027-01-02 に工業統計と経済センサスの単位で発生)
+ */
+function mergeEdit(current, set) {
+  const merged = { ...current, ...set };
+  if (set.supplementalSources && current.supplementalSources) {
+    // 同じ表・同じ座標の出典は 1 つにまとめ、年だけを足し合わせる (年の違う 2 つに分けると同じ年を二重に読む)
+    const bySource = new Map();
+    for (const { years, ...source } of [...current.supplementalSources, ...set.supplementalSources]) {
+      const key = JSON.stringify(source);
+      const prev = bySource.get(key);
+      bySource.set(key, { ...source, ...(years || prev?.years ? { years: [...new Set([...(prev?.years ?? []), ...(years ?? [])])].sort((a, b) => a - b) } : {}) });
+    }
+    merged.supplementalSources = [...bySource.values()];
+  }
+  if (Array.isArray(set.years?.years) && Array.isArray(current.years?.years)) {
+    merged.years = { ...set.years, years: [...new Set([...current.years.years, ...set.years.years])].sort((a, b) => a - b) };
+  }
+  return merged;
+}
+
 function allRules() {
   const ledger = readJson(datasetPath("estat.table-decisions"));
   return ["rules", "oldRules"].flatMap((section) => ledger[section].map((rule, index) => ({ id: `${section}-${index}`, section, ...rule })));
@@ -149,7 +171,7 @@ if (command === "worklist") {
   const edited = (spec.edits ?? []).map(({ key, set }) => {
     if (!fs.existsSync(fileOf(key))) throw new Error(`edits: 指標が無い: ${key}`);
     const current = Object.values(tsRequire(fileOf(key), import.meta.url)).find((v) => v && typeof v === "object" && v.key === key);
-    return { ...current, ...set };
+    return mergeEdit(current, set);
   });
   const keys = [...added, ...edited].map((c) => c.key);
   if (new Set(keys).size !== keys.length) throw new Error("spec の中でキーが重なっている");

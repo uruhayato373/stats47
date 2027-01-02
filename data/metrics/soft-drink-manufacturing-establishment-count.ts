@@ -476,5 +476,6 @@ export const softDrinkManufacturingEstablishmentCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

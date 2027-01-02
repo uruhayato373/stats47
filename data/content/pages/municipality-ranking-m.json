@@ -66,6 +66,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:machinery-goods-group-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "machinery-goods-group-retail-goods-seller-count",
+      "title": "機械器具の商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/machinery-goods-group-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:machinery-goods-group-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "machinery-goods-group-retail-item-sales",
+      "title": "機械器具の商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/machinery-goods-group-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:machinery-installation-work-employee-count",
       "kind": "municipality-ranking",
       "key": "machinery-installation-work-employee-count",
@@ -80,6 +96,14 @@
       "title": "エレベーターや機械の据え付け工事業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/machinery-installation-work-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:machinery-retail-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "machinery-retail-group-establishments",
+      "title": "自動車・自転車・家電などの小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/machinery-retail-group-establishments",
+      "published": false
     },
     {
       "id": "municipality-ranking:machinery-retail-group-floor-area",
@@ -98,6 +122,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:machinery-retail-group-workers",
+      "kind": "municipality-ranking",
+      "key": "machinery-retail-group-workers",
+      "title": "自動車・自転車・家電などの小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/machinery-retail-group-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:machinery-store-count",
       "kind": "municipality-ranking",
       "key": "machinery-store-count",
@@ -112,6 +144,14 @@
       "title": "機械器具の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/machinery-wholesale-group-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:machinery-wholesale-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "machinery-wholesale-group-inventory",
+      "title": "機械器具の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/machinery-wholesale-group-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:machinery-wholesale-group-sales",
@@ -498,6 +538,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-establishments-10-299-employees",
+      "title": "製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "manufacturing-establishments-30-299-employees",
@@ -512,6 +560,14 @@
       "title": "従業者300人以上の工場の数の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-establishments-300-plus-employees",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-fixed-assets-10plus",
+      "title": "製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-fixed-assets-10plus",
+      "published": false
     },
     {
       "id": "municipality-ranking:manufacturing-gross-value-added",
@@ -1082,6 +1138,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:meat-egg-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "meat-egg-store-inventory",
+      "title": "精肉店・卵の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/meat-egg-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:meat-egg-store-sales",
       "kind": "municipality-ranking",
       "key": "meat-egg-store-sales",
@@ -1112,6 +1176,22 @@
       "title": "食肉の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/meat-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:meat-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "meat-wholesale-goods-sales",
+      "title": "食肉の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/meat-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:meat-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "meat-wholesale-goods-seller-count",
+      "title": "食肉を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/meat-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:media-production-employees",
@@ -1234,6 +1314,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:medical-equipment-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "medical-equipment-wholesale-goods-sales",
+      "title": "医療用機械器具（歯科用機械器具を含む）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-equipment-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-equipment-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "medical-equipment-wholesale-goods-seller-count",
+      "title": "医療用機械器具（歯科用機械器具を含む）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-equipment-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:medical-facility-within-500m-household-ratio",
       "kind": "municipality-ranking",
       "key": "medical-facility-within-500m-household-ratio",
@@ -1256,6 +1352,22 @@
       "title": "病院や診療所などの医療業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/medical-industry-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:medical-supply-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "medical-supply-wholesale-goods-sales",
+      "title": "医療用品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-supply-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-supply-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "medical-supply-wholesale-goods-seller-count",
+      "title": "医療用品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-supply-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:medical-support-service-employee-count",
@@ -1362,12 +1474,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:medicine-cosmetics-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "medicine-cosmetics-group-wholesale-goods-sales",
+      "title": "医薬品・化粧品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/medicine-cosmetics-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medicine-cosmetics-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "medicine-cosmetics-group-wholesale-goods-seller-count",
+      "title": "医薬品・化粧品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/medicine-cosmetics-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:medicine-cosmetics-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "medicine-cosmetics-wholesale-establishments",
       "title": "医薬品・化粧品の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/medicine-cosmetics-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:medicine-cosmetics-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "medicine-cosmetics-wholesale-inventory",
+      "title": "医薬品・化粧品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/medicine-cosmetics-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:medicine-cosmetics-wholesale-sales",
@@ -1450,6 +1586,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:mens-clothing-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "mens-clothing-store-inventory",
+      "title": "紳士服店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/mens-clothing-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:mens-clothing-store-sales",
       "kind": "municipality-ranking",
       "key": "mens-clothing-store-sales",
@@ -1464,6 +1608,22 @@
       "title": "紳士服店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/mens-clothing-store-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:mens-clothing-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "mens-clothing-wholesale-goods-sales",
+      "title": "男子服の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/mens-clothing-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mens-clothing-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "mens-clothing-wholesale-goods-seller-count",
+      "title": "男子服を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/mens-clothing-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:mens-undershirt-china-2pack-price",
@@ -1554,6 +1714,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:metalworking-machinery-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "metalworking-machinery-wholesale-goods-sales",
+      "title": "金属加工機械の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/metalworking-machinery-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:metalworking-machinery-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "metalworking-machinery-wholesale-goods-seller-count",
+      "title": "金属加工機械を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/metalworking-machinery-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:microwave-ownership-multi-person-households-per-1000",
       "kind": "municipality-ranking",
       "key": "microwave-ownership-multi-person-households-per-1000",
@@ -1586,6 +1762,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:milk-dairy-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "milk-dairy-wholesale-goods-sales",
+      "title": "牛乳・乳製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/milk-dairy-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:milk-dairy-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "milk-dairy-wholesale-goods-seller-count",
+      "title": "牛乳・乳製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/milk-dairy-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:milk-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "milk-retail-goods-seller-count",
@@ -1608,6 +1800,54 @@
       "title": "牛乳の特売価格の市区町村ランキング",
       "href": "/municipalities/ranking/milk-special-sale-price",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:mineral-metal-group-2007-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "mineral-metal-group-2007-wholesale-goods-sales",
+      "title": "鉱物・金属材料の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/mineral-metal-group-2007-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mineral-metal-group-2007-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "mineral-metal-group-2007-wholesale-goods-seller-count",
+      "title": "鉱物・金属材料の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/mineral-metal-group-2007-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mineral-metal-material-wholesale-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "mineral-metal-material-wholesale-2007-establishments",
+      "title": "鉱物・金属材料の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/mineral-metal-material-wholesale-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mineral-metal-material-wholesale-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "mineral-metal-material-wholesale-2007-inventory",
+      "title": "鉱物・金属材料の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/mineral-metal-material-wholesale-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mineral-metal-material-wholesale-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "mineral-metal-material-wholesale-2007-sales",
+      "title": "鉱物・金属材料の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/mineral-metal-material-wholesale-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mineral-metal-material-wholesale-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "mineral-metal-material-wholesale-2007-workers",
+      "title": "鉱物・金属材料の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/mineral-metal-material-wholesale-2007-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:minicar-count",
@@ -1730,12 +1970,44 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:miscellaneous-goods-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "miscellaneous-goods-retail-goods-seller-count",
+      "title": "その他の品目を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/miscellaneous-goods-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:miscellaneous-goods-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "miscellaneous-goods-retail-item-sales",
+      "title": "その他の品目の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/miscellaneous-goods-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:miscellaneous-revenue-municipal",
       "kind": "municipality-ranking",
       "key": "miscellaneous-revenue-municipal",
       "title": "諸収入の市区町村ランキング",
       "href": "/municipalities/ranking/miscellaneous-revenue-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:miscellaneous-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "miscellaneous-wholesale-goods-sales",
+      "title": "その他の品目の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/miscellaneous-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:miscellaneous-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "miscellaneous-wholesale-goods-seller-count",
+      "title": "その他の品目を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/miscellaneous-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:miso-soy-sauce-wholesale-goods-sales",
@@ -2111,6 +2383,22 @@
       "key": "motorcycle-scooter-ownership-multi-person-households",
       "title": "オートバイ・スクーター所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/motorcycle-scooter-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:motorcycle-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "motorcycle-wholesale-goods-sales",
+      "title": "バイクの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/motorcycle-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:motorcycle-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "motorcycle-wholesale-goods-seller-count",
+      "title": "バイクを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/motorcycle-wholesale-goods-seller-count",
       "published": false
     },
     {

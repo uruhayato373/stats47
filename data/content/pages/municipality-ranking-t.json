@@ -58,6 +58,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:tanned-leather-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "tanned-leather-wholesale-goods-sales",
+      "title": "なめし革の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/tanned-leather-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tanned-leather-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "tanned-leather-wholesale-goods-seller-count",
+      "title": "なめし革を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tanned-leather-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:taro-growing-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "taro-growing-farm-entity-count",
@@ -192,6 +208,22 @@
       "title": "畳の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/tatami-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:tatami-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "tatami-wholesale-goods-sales",
+      "title": "畳の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/tatami-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tatami-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "tatami-wholesale-goods-seller-count",
+      "title": "畳を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tatami-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:tax-accountant-office-establishments-census",
@@ -408,6 +440,22 @@
       "title": "茶葉・コーヒー豆などを売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/tea-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:tea-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "tea-wholesale-goods-sales",
+      "title": "茶類の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/tea-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tea-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "tea-wholesale-goods-seller-count",
+      "title": "茶類を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tea-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:teacher-administrative-computer-provision-rate-all",
@@ -778,12 +826,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:textile-apparel-group-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "textile-apparel-group-retail-goods-seller-count",
+      "title": "織物・衣服・身の回り品の商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-apparel-group-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-apparel-group-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "textile-apparel-group-retail-item-sales",
+      "title": "織物・衣服・身の回り品の商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-apparel-group-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-apparel-wholesale-group-establishments",
       "kind": "municipality-ranking",
       "key": "textile-apparel-wholesale-group-establishments",
       "title": "繊維・衣服の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-apparel-wholesale-group-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:textile-apparel-wholesale-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "textile-apparel-wholesale-group-inventory",
+      "title": "繊維・衣服の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-apparel-wholesale-group-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:textile-apparel-wholesale-group-sales",
@@ -890,6 +962,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:textile-machinery-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "textile-machinery-wholesale-goods-sales",
+      "title": "紡績機や織機などの繊維機械の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-machinery-wholesale-goods-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-machinery-wholesale-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "textile-machinery-wholesale-goods-seller-count",
@@ -922,6 +1002,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:textile-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-establishments-10-299-employees",
+      "title": "繊維工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "textile-manufacturing-establishments-30-299-employees",
@@ -935,6 +1023,14 @@
       "key": "textile-manufacturing-establishments-300-plus-employees",
       "title": "繊維工業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-fixed-assets-10plus",
+      "title": "繊維工業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -978,12 +1074,36 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:textile-material-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "textile-material-group-wholesale-goods-sales",
+      "title": "繊維品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-material-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-material-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "textile-material-group-wholesale-goods-seller-count",
+      "title": "繊維品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-material-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-material-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "textile-material-wholesale-establishments",
       "title": "繊維品（衣服を除く）の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-material-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:textile-material-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "textile-material-wholesale-inventory",
+      "title": "繊維品（衣服を除く）の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-material-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:textile-material-wholesale-sales",
@@ -1074,6 +1194,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:tobacco-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "tobacco-wholesale-goods-sales",
+      "title": "たばこの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/tobacco-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tobacco-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "tobacco-wholesale-goods-seller-count",
+      "title": "たばこを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tobacco-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:tofu-fish-paste-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "tofu-fish-paste-retail-goods-seller-count",
@@ -1112,6 +1248,22 @@
       "title": "再生紙トイレットペーパーの価格の市区町村ランキング",
       "href": "/municipalities/ranking/toilet-paper-recycled-12-price",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:toiletry-notion-goods-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "toiletry-notion-goods-2007-retail-goods-seller-count",
+      "title": "小間物・化粧道具を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/toiletry-notion-goods-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:toiletry-notion-goods-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "toiletry-notion-goods-2007-retail-item-sales",
+      "title": "小間物・化粧道具の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/toiletry-notion-goods-2007-retail-item-sales",
+      "published": false
     },
     {
       "id": "municipality-ranking:tomato-growing-farm-entity-count",
@@ -1256,6 +1408,14 @@
       "title": "おもちゃ・娯楽用品を売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/toy-entertainment-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:toy-recreation-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "toy-recreation-2007-retail-item-sales",
+      "title": "がん具・娯楽用品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/toy-recreation-2007-retail-item-sales",
+      "published": false
     },
     {
       "id": "municipality-ranking:toy-sports-equipment-maker-establishments",
@@ -2554,6 +2714,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:transport-equipment-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-establishments-10-299-employees",
+      "title": "輸送用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:transport-equipment-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "transport-equipment-manufacturing-establishments-30-299-employees",
@@ -2567,6 +2735,14 @@
       "key": "transport-equipment-manufacturing-establishments-300-plus-employees",
       "title": "輸送用機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/transport-equipment-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-fixed-assets-10plus",
+      "title": "輸送用機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2800,6 +2976,22 @@
       "title": "トラックを扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/truck-wholesale-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:tuberculosis-bed-count",
+      "kind": "municipality-ranking",
+      "key": "tuberculosis-bed-count",
+      "title": "結核の患者のための病床数の市区町村ランキング",
+      "href": "/municipalities/ranking/tuberculosis-bed-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tuberculosis-sanatorium-count",
+      "kind": "municipality-ranking",
+      "key": "tuberculosis-sanatorium-count",
+      "title": "結核療養所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tuberculosis-sanatorium-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:two-by-four-apartment-housing-starts",

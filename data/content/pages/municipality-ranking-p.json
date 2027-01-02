@@ -90,6 +90,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:paint-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "paint-wholesale-goods-sales",
+      "title": "塗料の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/paint-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:paint-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "paint-wholesale-goods-seller-count",
+      "title": "塗料を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/paint-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:painting-contractor-establishments",
       "kind": "municipality-ranking",
       "key": "painting-contractor-establishments",
@@ -146,6 +162,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:paper-product-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "paper-product-group-wholesale-goods-sales",
+      "title": "紙・紙製品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/paper-product-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:paper-product-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "paper-product-group-wholesale-goods-seller-count",
+      "title": "紙・紙製品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/paper-product-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:paper-product-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "paper-product-manufacturing-employee-count",
@@ -168,6 +200,22 @@
       "title": "紙・紙製品の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/paper-product-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:paper-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "paper-product-wholesale-goods-sales",
+      "title": "紙製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/paper-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:paper-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "paper-product-wholesale-goods-seller-count",
+      "title": "紙製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/paper-product-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:paper-product-wholesale-sales",
@@ -200,6 +248,22 @@
       "title": "紙・文房具の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/paper-stationery-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:paper-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "paper-wholesale-goods-sales",
+      "title": "紙の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/paper-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:paper-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "paper-wholesale-goods-seller-count",
+      "title": "紙を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/paper-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:park-amusement-park-employee-count",
@@ -440,6 +504,22 @@
       "title": "柿を栽培する農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/persimmon-farm-entity-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:personal-goods-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "personal-goods-group-wholesale-goods-sales",
+      "title": "身の回り品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/personal-goods-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:personal-goods-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "personal-goods-group-wholesale-goods-seller-count",
+      "title": "身の回り品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/personal-goods-group-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:personal-goods-wholesale-establishments",
@@ -1026,6 +1106,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:petroleum-coal-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "petroleum-coal-manufacturing-establishments-10-299-employees",
+      "title": "石油・石炭製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/petroleum-coal-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:petroleum-coal-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "petroleum-coal-manufacturing-establishments-30-299-employees",
@@ -1039,6 +1127,14 @@
       "key": "petroleum-coal-manufacturing-establishments-300-plus-employees",
       "title": "石油・石炭製品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/petroleum-coal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:petroleum-coal-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "petroleum-coal-manufacturing-fixed-assets-10plus",
+      "title": "石油・石炭製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/petroleum-coal-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -1079,6 +1175,22 @@
       "key": "petroleum-coal-manufacturing-tangible-fixed-assets",
       "title": "石油・石炭製品製造業の有形固定資産額の市区町村ランキング",
       "href": "/municipalities/ranking/petroleum-coal-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:petroleum-mineral-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "petroleum-mineral-group-wholesale-goods-sales",
+      "title": "石油・鉱物の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/petroleum-mineral-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:petroleum-mineral-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "petroleum-mineral-group-wholesale-goods-seller-count",
+      "title": "石油・鉱物の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/petroleum-mineral-group-wholesale-goods-seller-count",
       "published": false
     },
     {
@@ -1128,6 +1240,22 @@
       "title": "医薬品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/pharmaceutical-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:pharmaceutical-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "pharmaceutical-wholesale-goods-sales",
+      "title": "医薬品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/pharmaceutical-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:pharmaceutical-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "pharmaceutical-wholesale-goods-seller-count",
+      "title": "医薬品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/pharmaceutical-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:pharmacist-count",
@@ -1402,6 +1530,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:plastic-products-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "plastic-products-manufacturing-establishments-10-299-employees",
+      "title": "プラスチック製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/plastic-products-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:plastic-products-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "plastic-products-manufacturing-establishments-30-299-employees",
@@ -1415,6 +1551,14 @@
       "key": "plastic-products-manufacturing-establishments-300-plus-employees",
       "title": "プラスチック製品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/plastic-products-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:plastic-products-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "plastic-products-manufacturing-fixed-assets-10plus",
+      "title": "プラスチック製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/plastic-products-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -1455,6 +1599,22 @@
       "key": "plastic-products-manufacturing-tangible-fixed-assets",
       "title": "プラスチック製品製造業の有形固定資産額の市区町村ランキング",
       "href": "/municipalities/ranking/plastic-products-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:plastic-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "plastic-wholesale-goods-sales",
+      "title": "プラスチックの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/plastic-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:plastic-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "plastic-wholesale-goods-seller-count",
+      "title": "プラスチックを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/plastic-wholesale-goods-seller-count",
       "published": false
     },
     {
@@ -3322,6 +3482,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:primary-steel-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "primary-steel-product-wholesale-goods-sales",
+      "title": "鉄鋼一次製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/primary-steel-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:primary-steel-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "primary-steel-product-wholesale-goods-seller-count",
+      "title": "鉄鋼一次製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/primary-steel-product-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:pringles-price",
       "kind": "municipality-ranking",
       "key": "pringles-price",
@@ -3354,6 +3530,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:printing-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "printing-manufacturing-establishments-10-299-employees",
+      "title": "印刷業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/printing-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:printing-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "printing-manufacturing-establishments-30-299-employees",
@@ -3367,6 +3551,14 @@
       "key": "printing-manufacturing-establishments-300-plus-employees",
       "title": "印刷業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/printing-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:printing-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "printing-manufacturing-fixed-assets-10plus",
+      "title": "印刷業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/printing-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -3938,6 +4130,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:processed-food-beverage-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "processed-food-beverage-wholesale-inventory",
+      "title": "加工食品・飲料・酒類の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/processed-food-beverage-wholesale-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:processed-food-beverage-wholesale-sales",
       "kind": "municipality-ranking",
       "key": "processed-food-beverage-wholesale-sales",
@@ -4002,6 +4202,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:production-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "production-machinery-manufacturing-establishments-10-299-employees",
+      "title": "生産用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/production-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:production-machinery-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "production-machinery-manufacturing-establishments-30-299-employees",
@@ -4015,6 +4223,14 @@
       "key": "production-machinery-manufacturing-establishments-300-plus-employees",
       "title": "生産用機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/production-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:production-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "production-machinery-manufacturing-fixed-assets-10plus",
+      "title": "生産用機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/production-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -4682,6 +4898,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:psychiatric-bed-count",
+      "kind": "municipality-ranking",
+      "key": "psychiatric-bed-count",
+      "title": "精神病床数の市区町村ランキング",
+      "href": "/municipalities/ranking/psychiatric-bed-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:psychiatric-hospital-count",
       "kind": "municipality-ranking",
       "key": "psychiatric-hospital-count",
@@ -5338,6 +5562,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:pulp-paper-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "pulp-paper-manufacturing-establishments-10-299-employees",
+      "title": "紙・パルプ製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/pulp-paper-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:pulp-paper-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "pulp-paper-manufacturing-establishments-30-299-employees",
@@ -5351,6 +5583,14 @@
       "key": "pulp-paper-manufacturing-establishments-300-plus-employees",
       "title": "紙・パルプ製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/pulp-paper-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:pulp-paper-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "pulp-paper-manufacturing-fixed-assets-10plus",
+      "title": "紙・パルプ製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/pulp-paper-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {

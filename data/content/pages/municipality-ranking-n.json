@@ -1778,6 +1778,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:non-home-electrical-equipment-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "non-home-electrical-equipment-wholesale-goods-sales",
+      "title": "電気機械器具（家庭用電気機械器具を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/non-home-electrical-equipment-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-home-electrical-equipment-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "non-home-electrical-equipment-wholesale-goods-seller-count",
+      "title": "電気機械器具（家庭用電気機械器具を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-home-electrical-equipment-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:non-labor-force-housework",
       "kind": "municipality-ranking",
       "key": "non-labor-force-housework",
@@ -1842,6 +1858,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:non-petroleum-mineral-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "non-petroleum-mineral-wholesale-goods-sales",
+      "title": "鉱物（石油を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/non-petroleum-mineral-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-petroleum-mineral-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "non-petroleum-mineral-wholesale-goods-seller-count",
+      "title": "鉱物（石油を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-petroleum-mineral-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:non-refrigerated-warehousing-employee-count",
       "kind": "municipality-ranking",
       "key": "non-refrigerated-warehousing-employee-count",
@@ -1872,6 +1904,14 @@
       "title": "貸事務所・土地賃貸などの不動産賃貸業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/non-residential-property-leasing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:non-store-retail-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "non-store-retail-group-establishments",
+      "title": "店舗を持たない小売（通信販売・訪問販売など）の事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-store-retail-group-establishments",
+      "published": false
     },
     {
       "id": "municipality-ranking:non-store-retail-group-sales",
@@ -1962,6 +2002,38 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:nonferrous-metal-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-group-wholesale-goods-sales",
+      "title": "非鉄金属の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-group-wholesale-goods-seller-count",
+      "title": "非鉄金属の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-ingot-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-ingot-wholesale-goods-sales",
+      "title": "非鉄金属地金の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-ingot-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-ingot-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-ingot-wholesale-goods-seller-count",
+      "title": "非鉄金属地金を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-ingot-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nonferrous-metal-manufacturing-cash-wages",
       "kind": "municipality-ranking",
       "key": "nonferrous-metal-manufacturing-cash-wages",
@@ -1986,6 +2058,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-establishments-10-299-employees",
+      "title": "非鉄金属製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nonferrous-metal-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "nonferrous-metal-manufacturing-establishments-30-299-employees",
@@ -1999,6 +2079,14 @@
       "key": "nonferrous-metal-manufacturing-establishments-300-plus-employees",
       "title": "非鉄金属製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-fixed-assets-10plus",
+      "title": "非鉄金属製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2042,6 +2130,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:nonferrous-metal-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-product-wholesale-goods-sales",
+      "title": "非鉄金属製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-product-wholesale-goods-seller-count",
+      "title": "非鉄金属製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-product-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nonferrous-metal-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "nonferrous-metal-wholesale-establishments",
@@ -2080,6 +2184,22 @@
       "title": "アルミニウムや銅など非鉄金属の圧延・押出加工業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/nonferrous-rolling-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:nonferrous-scrap-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-scrap-wholesale-goods-sales",
+      "title": "非鉄金属スクラップの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-scrap-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-scrap-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-scrap-wholesale-goods-seller-count",
+      "title": "非鉄金属スクラップを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-scrap-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:nonferrous-secondary-refining-employee-count",

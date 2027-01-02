@@ -79,15 +79,23 @@ export const recordedInformationGoodsManufacturingEstablishmentCount: MetricConf
   ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": ["prefecture"],
+  "entities": [
+    "prefecture"
+  ],
   "years": {
-    "years": [1994, 2014, 2016, 2021, 2024]
+    "years": [
+      1994,
+      2014,
+      2016,
+      2021,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -106,5 +114,6 @@ export const recordedInformationGoodsManufacturingEstablishmentCount: MetricConf
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

@@ -178,6 +178,62 @@
       "published": true
     },
     {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-4plus-establishments",
+      "title": "日用紙製品製造業の事業所数",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-employee-count",
+      "title": "日用紙製品製造業の従業者数",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-material-cost",
+      "title": "日用紙製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-personnel-cost",
+      "title": "日用紙製品製造業の人件費",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-production-value",
+      "title": "日用紙製品製造業の生産額",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-shipment-value",
+      "title": "日用紙製品製造業の出荷額",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:daily-paper-goods-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "daily-paper-goods-manufacturing-industry-value-added",
+      "title": "日用紙製品製造業の付加価値額",
+      "href": "/ranking/daily-paper-goods-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:daily-sns-user-rate",
       "kind": "ranking",
       "key": "daily-sns-user-rate",
@@ -514,12 +570,68 @@
       "published": true
     },
     {
+      "id": "ranking:dairy-product-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-4plus-establishments",
+      "title": "乳製品製造業の事業所数",
+      "href": "/ranking/dairy-product-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-product-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-capital-investment",
+      "title": "乳製品製造業の設備投資額",
+      "href": "/ranking/dairy-product-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:dairy-product-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "dairy-product-manufacturing-industry-employee-count",
       "title": "乳製品製造業の従業者数",
       "href": "/ranking/dairy-product-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:dairy-product-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-material-cost",
+      "title": "乳製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/dairy-product-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-product-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-personnel-cost",
+      "title": "乳製品製造業の人件費",
+      "href": "/ranking/dairy-product-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-product-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-production-value",
+      "title": "乳製品製造業の生産額",
+      "href": "/ranking/dairy-product-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-product-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-shipment-value",
+      "title": "乳製品製造業の出荷額",
+      "href": "/ranking/dairy-product-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-product-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "dairy-product-manufacturing-industry-value-added",
+      "title": "乳製品製造業の付加価値額",
+      "href": "/ranking/dairy-product-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:dairy-product-plant-count",
@@ -4466,6 +4578,70 @@
       "published": false
     },
     {
+      "id": "ranking:dental-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-4plus-establishments",
+      "title": "歯科用機械器具製造業の事業所数",
+      "href": "/ranking/dental-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-capital-investment",
+      "title": "歯科用機械器具製造業の設備投資額",
+      "href": "/ranking/dental-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-employee-count",
+      "title": "歯科用機械器具製造業の従業者数",
+      "href": "/ranking/dental-equipment-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-material-cost",
+      "title": "歯科用機械器具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/dental-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-personnel-cost",
+      "title": "歯科用機械器具製造業の人件費",
+      "href": "/ranking/dental-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-production-value",
+      "title": "歯科用機械器具製造業の生産額",
+      "href": "/ranking/dental-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-shipment-value",
+      "title": "歯科用機械器具製造業の出荷額",
+      "href": "/ranking/dental-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "dental-equipment-manufacturing-industry-value-added",
+      "title": "歯科用機械器具製造業の付加価値額",
+      "href": "/ranking/dental-equipment-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:dental-extraoral-vacuum-clinic-rate",
       "kind": "ranking",
       "key": "dental-extraoral-vacuum-clinic-rate",
@@ -4666,12 +4842,68 @@
       "published": true
     },
     {
+      "id": "ranking:dental-material-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-4plus-establishments",
+      "title": "歯科材料製造業の事業所数",
+      "href": "/ranking/dental-material-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-material-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-capital-investment",
+      "title": "歯科材料製造業の設備投資額",
+      "href": "/ranking/dental-material-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:dental-material-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "dental-material-manufacturing-industry-employee-count",
       "title": "歯科材料製造業の従業者数",
       "href": "/ranking/dental-material-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:dental-material-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-material-cost",
+      "title": "歯科材料製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/dental-material-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-material-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-personnel-cost",
+      "title": "歯科材料製造業の人件費",
+      "href": "/ranking/dental-material-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-material-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-production-value",
+      "title": "歯科材料製造業の生産額",
+      "href": "/ranking/dental-material-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-material-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-shipment-value",
+      "title": "歯科材料製造業の出荷額",
+      "href": "/ranking/dental-material-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-material-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "dental-material-manufacturing-industry-value-added",
+      "title": "歯科材料製造業の付加価値額",
+      "href": "/ranking/dental-material-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:dental-medical-expense",
@@ -5066,6 +5298,22 @@
       "published": true
     },
     {
+      "id": "ranking:department-gms-industry-establishments",
+      "kind": "ranking",
+      "key": "department-gms-industry-establishments",
+      "title": "百貨店・総合スーパーの数",
+      "href": "/ranking/department-gms-industry-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:department-gms-industry-inventory",
+      "kind": "ranking",
+      "key": "department-gms-industry-inventory",
+      "title": "百貨店・総合スーパーの商品手持額",
+      "href": "/ranking/department-gms-industry-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:department-gms-industry-sales-floor-area",
       "kind": "ranking",
       "key": "department-gms-industry-sales-floor-area",
@@ -5074,12 +5322,68 @@
       "published": true
     },
     {
+      "id": "ranking:department-store-accessory-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-accessory-retail-goods-seller-count",
+      "title": "身の回り品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-accessory-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-accessory-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-accessory-retail-item-sales",
+      "title": "百貨店・総合スーパーの身の回り品の販売額",
+      "href": "/ranking/department-store-accessory-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-all-items-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-all-items-retail-goods-seller-count",
+      "title": "百貨店・総合スーパーが扱う品目の延べ数",
+      "href": "/ranking/department-store-all-items-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-appliance-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-appliance-retail-goods-seller-count",
+      "title": "家庭用電気機械器具を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-appliance-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-appliance-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-appliance-retail-item-sales",
+      "title": "百貨店・総合スーパーの家庭用電気機械器具の販売額",
+      "href": "/ranking/department-store-appliance-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "ranking:department-store-count-per-100k",
       "kind": "ranking",
       "key": "department-store-count-per-100k",
       "title": "百貨店数",
       "href": "/ranking/department-store-count-per-100k",
       "published": true
+    },
+    {
+      "id": "ranking:department-store-food-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-food-retail-goods-seller-count",
+      "title": "飲食料品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-food-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-food-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-food-retail-item-sales",
+      "title": "百貨店・総合スーパーの飲食料品の販売額",
+      "href": "/ranking/department-store-food-retail-item-sales",
+      "published": false
     },
     {
       "id": "ranking:department-store-food-sales",
@@ -5122,12 +5426,92 @@
       "published": true
     },
     {
+      "id": "ranking:department-store-furniture-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-furniture-retail-goods-seller-count",
+      "title": "家具を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-furniture-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-furniture-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-furniture-retail-item-sales",
+      "title": "百貨店・総合スーパーの家具の販売額",
+      "href": "/ranking/department-store-furniture-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "ranking:department-store-gms-workers",
       "kind": "ranking",
       "key": "department-store-gms-workers",
       "title": "百貨店・総合スーパーで働く人の数",
       "href": "/ranking/department-store-gms-workers",
       "published": true
+    },
+    {
+      "id": "ranking:department-store-household-goods-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-household-goods-retail-goods-seller-count",
+      "title": "家庭用品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-household-goods-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-household-goods-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-household-goods-retail-item-sales",
+      "title": "百貨店・総合スーパーの家庭用品の販売額",
+      "href": "/ranking/department-store-household-goods-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-mens-clothing-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-mens-clothing-retail-goods-seller-count",
+      "title": "紳士服・洋品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-mens-clothing-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-mens-clothing-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-mens-clothing-retail-item-sales",
+      "title": "百貨店・総合スーパーの紳士服・洋品の販売額",
+      "href": "/ranking/department-store-mens-clothing-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-other-clothing-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-other-clothing-retail-goods-seller-count",
+      "title": "その他の衣料品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-other-clothing-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-other-clothing-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-other-clothing-retail-item-sales",
+      "title": "百貨店・総合スーパーのその他の衣料品の販売額",
+      "href": "/ranking/department-store-other-clothing-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-other-goods-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-other-goods-retail-goods-seller-count",
+      "title": "その他商品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-other-goods-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-other-goods-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-other-goods-retail-item-sales",
+      "title": "百貨店・総合スーパーのその他商品の販売額",
+      "href": "/ranking/department-store-other-goods-retail-item-sales",
+      "published": false
     },
     {
       "id": "ranking:department-store-sales",
@@ -5152,6 +5536,22 @@
       "title": "百貨店で買う割合",
       "href": "/ranking/department-store-share-of-consumption",
       "published": true
+    },
+    {
+      "id": "ranking:department-store-womens-childrens-clothing-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "department-store-womens-childrens-clothing-retail-goods-seller-count",
+      "title": "婦人・子供服・洋品を扱う百貨店・総合スーパーの数",
+      "href": "/ranking/department-store-womens-childrens-clothing-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-womens-childrens-clothing-retail-item-sales",
+      "kind": "ranking",
+      "key": "department-store-womens-childrens-clothing-retail-item-sales",
+      "title": "百貨店・総合スーパーの婦人・子供服・洋品の販売額",
+      "href": "/ranking/department-store-womens-childrens-clothing-retail-item-sales",
+      "published": false
     },
     {
       "id": "ranking:department-stores-10-per",
@@ -5264,6 +5664,14 @@
       "title": "従属人口指数",
       "href": "/ranking/dependent-population-index",
       "published": true
+    },
+    {
+      "id": "ranking:depopulated-area-municipality-count",
+      "kind": "ranking",
+      "key": "depopulated-area-municipality-count",
+      "title": "過疎地域に指定された市区町村の数",
+      "href": "/ranking/depopulated-area-municipality-count",
+      "published": false
     },
     {
       "id": "ranking:depopulated-area-rural-settlement-share",
@@ -5970,6 +6378,22 @@
       "published": true
     },
     {
+      "id": "ranking:diatomite-products-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "diatomite-products-manufacturing-industry-4plus-establishments",
+      "title": "けいそう土・同製品製造業の事業所数",
+      "href": "/ranking/diatomite-products-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:diatomite-products-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "diatomite-products-manufacturing-industry-employee-count",
+      "title": "けいそう土・同製品製造業の従業者数",
+      "href": "/ranking/diatomite-products-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:diesel-engine-facility-count",
       "kind": "ranking",
       "key": "diesel-engine-facility-count",
@@ -6120,6 +6544,70 @@
       "title": "デジタル放送用のチューナーを持つ世帯の割合",
       "href": "/ranking/digital-broadcast-tuner-household-ownership-rate",
       "published": true
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-4plus-establishments",
+      "title": "デジタルカメラ製造業の事業所数",
+      "href": "/ranking/digital-camera-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-capital-investment",
+      "title": "デジタルカメラ製造業の設備投資額",
+      "href": "/ranking/digital-camera-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-employee-count",
+      "title": "デジタルカメラ製造業の従業者数",
+      "href": "/ranking/digital-camera-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-material-cost",
+      "title": "デジタルカメラ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/digital-camera-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-personnel-cost",
+      "title": "デジタルカメラ製造業の人件費",
+      "href": "/ranking/digital-camera-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-production-value",
+      "title": "デジタルカメラ製造業の生産額",
+      "href": "/ranking/digital-camera-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-shipment-value",
+      "title": "デジタルカメラ製造業の出荷額",
+      "href": "/ranking/digital-camera-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:digital-camera-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "digital-camera-manufacturing-industry-value-added",
+      "title": "デジタルカメラ製造業の付加価値額",
+      "href": "/ranking/digital-camera-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:digital-camera-part-producer-establishment-count",
@@ -7194,6 +7682,70 @@
       "published": true
     },
     {
+      "id": "ranking:display-device-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-4plus-establishments",
+      "title": "表示装置製造業の事業所数",
+      "href": "/ranking/display-device-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-capital-investment",
+      "title": "表示装置製造業の設備投資額",
+      "href": "/ranking/display-device-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-employee-count",
+      "title": "表示装置製造業の従業者数",
+      "href": "/ranking/display-device-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-material-cost",
+      "title": "表示装置製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/display-device-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-personnel-cost",
+      "title": "表示装置製造業の人件費",
+      "href": "/ranking/display-device-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-production-value",
+      "title": "表示装置製造業の生産額",
+      "href": "/ranking/display-device-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-shipment-value",
+      "title": "表示装置製造業の出荷額",
+      "href": "/ranking/display-device-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:display-device-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "display-device-manufacturing-industry-value-added",
+      "title": "表示装置製造業の付加価値額",
+      "href": "/ranking/display-device-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:disposable-contact-lens-former-spec-2-price",
       "kind": "ranking",
       "key": "disposable-contact-lens-former-spec-2-price",
@@ -7874,12 +8426,68 @@
       "published": true
     },
     {
+      "id": "ranking:doll-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-4plus-establishments",
+      "title": "人形製造業の事業所数",
+      "href": "/ranking/doll-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:doll-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-capital-investment",
+      "title": "人形製造業の設備投資額",
+      "href": "/ranking/doll-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:doll-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "doll-manufacturing-industry-employee-count",
       "title": "人形製造業の従業者数",
       "href": "/ranking/doll-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:doll-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-material-cost",
+      "title": "人形製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/doll-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:doll-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-personnel-cost",
+      "title": "人形製造業の人件費",
+      "href": "/ranking/doll-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:doll-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-production-value",
+      "title": "人形製造業の生産額",
+      "href": "/ranking/doll-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:doll-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-shipment-value",
+      "title": "人形製造業の出荷額",
+      "href": "/ranking/doll-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:doll-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "doll-manufacturing-industry-value-added",
+      "title": "人形製造業の付加価値額",
+      "href": "/ranking/doll-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:dolphin-capture-count",
@@ -8410,6 +9018,70 @@
       "published": false
     },
     {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-4plus-establishments",
+      "title": "引抜鋼管製造業の事業所数",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-capital-investment",
+      "title": "引抜鋼管製造業の設備投資額",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-employee-count",
+      "title": "引抜鋼管製造業の従業者数",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-material-cost",
+      "title": "引抜鋼管製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-personnel-cost",
+      "title": "引抜鋼管製造業の人件費",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-production-value",
+      "title": "引抜鋼管製造業の生産額",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-shipment-value",
+      "title": "引抜鋼管製造業の出荷額",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:drawn-steel-pipe-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "drawn-steel-pipe-manufacturing-industry-value-added",
+      "title": "引抜鋼管製造業の付加価値額",
+      "href": "/ranking/drawn-steel-pipe-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:dress-fall-winter-price",
       "kind": "ranking",
       "key": "dress-fall-winter-price",
@@ -8624,6 +9296,22 @@
       "title": "乾物の卸売事業所の数",
       "href": "/ranking/dried-food-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:dried-food-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "dried-food-wholesale-goods-sales",
+      "title": "乾物の卸売販売額",
+      "href": "/ranking/dried-food-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:dried-food-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "dried-food-wholesale-goods-seller-count",
+      "title": "乾物を扱う卸売事業所の数",
+      "href": "/ranking/dried-food-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:dried-food-wholesale-sales",
@@ -8938,12 +9626,68 @@
       "published": true
     },
     {
+      "id": "ranking:drinking-milk-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-4plus-establishments",
+      "title": "牛乳・乳飲料製造業の事業所数",
+      "href": "/ranking/drinking-milk-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:drinking-milk-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-capital-investment",
+      "title": "牛乳・乳飲料製造業の設備投資額",
+      "href": "/ranking/drinking-milk-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:drinking-milk-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "drinking-milk-manufacturing-industry-employee-count",
       "title": "牛乳・乳飲料製造業の従業者数",
       "href": "/ranking/drinking-milk-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:drinking-milk-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-material-cost",
+      "title": "牛乳・乳飲料製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/drinking-milk-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:drinking-milk-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-personnel-cost",
+      "title": "牛乳・乳飲料製造業の人件費",
+      "href": "/ranking/drinking-milk-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:drinking-milk-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-production-value",
+      "title": "牛乳・乳飲料製造業の生産額",
+      "href": "/ranking/drinking-milk-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:drinking-milk-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-shipment-value",
+      "title": "牛乳・乳飲料製造業の出荷額",
+      "href": "/ranking/drinking-milk-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:drinking-milk-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "drinking-milk-manufacturing-industry-value-added",
+      "title": "牛乳・乳飲料製造業の付加価値額",
+      "href": "/ranking/drinking-milk-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:drinking-milk-total-production",
@@ -9160,6 +9904,14 @@
       "title": "ドラッグストア・薬店・化粧品店の売場面積",
       "href": "/ranking/drug-cosmetics-store-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:drug-cosmetics-store-inventory",
+      "kind": "ranking",
+      "key": "drug-cosmetics-store-inventory",
+      "title": "ドラッグストア・薬店・化粧品店の商品手持額",
+      "href": "/ranking/drug-cosmetics-store-inventory",
+      "published": false
     },
     {
       "id": "ranking:drug-cosmetics-store-sales",
@@ -10202,12 +10954,68 @@
       "published": true
     },
     {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-4plus-establishments",
+      "title": "合成染料・有機顔料製造業の事業所数",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-capital-investment",
+      "title": "合成染料・有機顔料製造業の設備投資額",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:dye-organic-pigment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "dye-organic-pigment-manufacturing-industry-employee-count",
       "title": "合成染料・有機顔料製造業の従業者数",
       "href": "/ranking/dye-organic-pigment-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-material-cost",
+      "title": "合成染料・有機顔料製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-personnel-cost",
+      "title": "合成染料・有機顔料製造業の人件費",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-production-value",
+      "title": "合成染料・有機顔料製造業の生産額",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-shipment-value",
+      "title": "合成染料・有機顔料製造業の出荷額",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dye-organic-pigment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "dye-organic-pigment-manufacturing-industry-value-added",
+      "title": "合成染料・有機顔料製造業の付加価値額",
+      "href": "/ranking/dye-organic-pigment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:dye-paint-synthetic-resin-seaborne-cargo",
@@ -10256,6 +11064,62 @@
       "title": "染色の工場・工房で働く人の数",
       "href": "/ranking/dyeing-factory-workers",
       "published": true
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-4plus-establishments",
+      "title": "染色整理仕上機械製造業の事業所数",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-employee-count",
+      "title": "染色整理仕上機械製造業の従業者数",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-material-cost",
+      "title": "染色整理仕上機械製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-personnel-cost",
+      "title": "染色整理仕上機械製造業の人件費",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-production-value",
+      "title": "染色整理仕上機械製造業の生産額",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-shipment-value",
+      "title": "染色整理仕上機械製造業の出荷額",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:dyeing-finishing-machinery-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "dyeing-finishing-machinery-manufacturing-industry-value-added",
+      "title": "染色整理仕上機械製造業の付加価値額",
+      "href": "/ranking/dyeing-finishing-machinery-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:dyslipidemia-outpatient-count",

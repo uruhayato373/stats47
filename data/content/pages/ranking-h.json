@@ -90,12 +90,68 @@
       "published": true
     },
     {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-4plus-establishments",
+      "title": "頭髪用化粧品製造業の事業所数",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-capital-investment",
+      "title": "頭髪用化粧品製造業の設備投資額",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:hair-cosmetics-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "hair-cosmetics-manufacturing-industry-employee-count",
       "title": "頭髪用化粧品製造業の従業者数",
       "href": "/ranking/hair-cosmetics-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-material-cost",
+      "title": "頭髪用化粧品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-personnel-cost",
+      "title": "頭髪用化粧品製造業の人件費",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-production-value",
+      "title": "頭髪用化粧品製造業の生産額",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-shipment-value",
+      "title": "頭髪用化粧品製造業の出荷額",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-cosmetics-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hair-cosmetics-manufacturing-industry-value-added",
+      "title": "頭髪用化粧品製造業の付加価値額",
+      "href": "/ranking/hair-cosmetics-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:hair-cut-salon-fee",
@@ -306,6 +362,62 @@
       "published": true
     },
     {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-4plus-establishments",
+      "title": "手引のこぎり・のこ刃製造業の事業所数",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-employee-count",
+      "title": "手引のこぎり・のこ刃製造業の従業者数",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-material-cost",
+      "title": "手引のこぎり・のこ刃製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-personnel-cost",
+      "title": "手引のこぎり・のこ刃製造業の人件費",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-production-value",
+      "title": "手引のこぎり・のこ刃製造業の生産額",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-shipment-value",
+      "title": "手引のこぎり・のこ刃製造業の出荷額",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-saw-blade-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hand-saw-blade-manufacturing-industry-value-added",
+      "title": "手引のこぎり・のこ刃製造業の付加価値額",
+      "href": "/ranking/hand-saw-blade-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:hand-stretched-somen-production-volume",
       "kind": "ranking",
       "key": "hand-stretched-somen-production-volume",
@@ -338,6 +450,62 @@
       "published": true
     },
     {
+      "id": "ranking:handbag-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-4plus-establishments",
+      "title": "ハンドバッグ製造業の事業所数",
+      "href": "/ranking/handbag-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:handbag-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-employee-count",
+      "title": "ハンドバッグ製造業の従業者数",
+      "href": "/ranking/handbag-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:handbag-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-material-cost",
+      "title": "ハンドバッグ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/handbag-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:handbag-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-personnel-cost",
+      "title": "ハンドバッグ製造業の人件費",
+      "href": "/ranking/handbag-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:handbag-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-production-value",
+      "title": "ハンドバッグ製造業の生産額",
+      "href": "/ranking/handbag-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:handbag-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-shipment-value",
+      "title": "ハンドバッグ製造業の出荷額",
+      "href": "/ranking/handbag-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:handbag-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "handbag-manufacturing-industry-value-added",
+      "title": "ハンドバッグ製造業の付加価値額",
+      "href": "/ranking/handbag-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:handball-throw-junior-high2-female",
       "kind": "ranking",
       "key": "handball-throw-junior-high2-female",
@@ -368,6 +536,62 @@
       "title": "携帯型ゲーム機の価格",
       "href": "/ranking/handheld-game-console-price",
       "published": true
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-4plus-establishments",
+      "title": "手すき和紙製造業の事業所数",
+      "href": "/ranking/handmade-washi-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-employee-count",
+      "title": "手すき和紙製造業の従業者数",
+      "href": "/ranking/handmade-washi-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-material-cost",
+      "title": "手すき和紙製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/handmade-washi-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-personnel-cost",
+      "title": "手すき和紙製造業の人件費",
+      "href": "/ranking/handmade-washi-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-production-value",
+      "title": "手すき和紙製造業の生産額",
+      "href": "/ranking/handmade-washi-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-shipment-value",
+      "title": "手すき和紙製造業の出荷額",
+      "href": "/ranking/handmade-washi-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:handmade-washi-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "handmade-washi-manufacturing-industry-value-added",
+      "title": "手すき和紙製造業の付加価値額",
+      "href": "/ranking/handmade-washi-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:handrail-equipped-dwelling-rate",
@@ -480,6 +704,22 @@
       "title": "金物の卸売事業所の数",
       "href": "/ranking/hardware-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:hardware-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "hardware-wholesale-goods-sales",
+      "title": "金物の卸売販売額",
+      "href": "/ranking/hardware-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:hardware-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "hardware-wholesale-goods-seller-count",
+      "title": "金物を扱う卸売事業所の数",
+      "href": "/ranking/hardware-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:hardware-wholesale-sales",
@@ -642,12 +882,60 @@
       "published": true
     },
     {
+      "id": "ranking:hat-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hat-manufacturing-industry-4plus-establishments",
+      "title": "帽子製造業の事業所数",
+      "href": "/ranking/hat-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:hat-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "hat-manufacturing-industry-employee-count",
       "title": "帽子製造業の従業者数",
       "href": "/ranking/hat-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:hat-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hat-manufacturing-industry-material-cost",
+      "title": "帽子製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/hat-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hat-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hat-manufacturing-industry-personnel-cost",
+      "title": "帽子製造業の人件費",
+      "href": "/ranking/hat-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hat-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hat-manufacturing-industry-production-value",
+      "title": "帽子製造業の生産額",
+      "href": "/ranking/hat-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hat-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hat-manufacturing-industry-shipment-value",
+      "title": "帽子製造業の出荷額",
+      "href": "/ranking/hat-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hat-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hat-manufacturing-industry-value-added",
+      "title": "帽子製造業の付加価値額",
+      "href": "/ranking/hat-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:hatakeshimeji-mushroom-producer-count",
@@ -1946,12 +2234,68 @@
       "published": true
     },
     {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-4plus-establishments",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の事業所数",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-capital-investment",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の設備投資額",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "heavy-duty-paper-bag-manufacturing-industry-employee-count",
       "title": "重い物を入れる紙袋（重包装紙袋）製造業の従業者数",
       "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-material-cost",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-personnel-cost",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の人件費",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-production-value",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の生産額",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-shipment-value",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の出荷額",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:heavy-duty-paper-bag-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "heavy-duty-paper-bag-manufacturing-industry-value-added",
+      "title": "重い物を入れる紙袋（重包装紙袋）製造業の付加価値額",
+      "href": "/ranking/heavy-duty-paper-bag-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:heavy-oil-a-sales-volume-refiners",
@@ -2106,12 +2450,60 @@
       "published": true
     },
     {
+      "id": "ranking:herbal-medicine-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "herbal-medicine-manufacturing-industry-4plus-establishments",
+      "title": "生薬・漢方製剤製造業の事業所数",
+      "href": "/ranking/herbal-medicine-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:herbal-medicine-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "herbal-medicine-manufacturing-industry-employee-count",
       "title": "生薬・漢方製剤製造業の従業者数",
       "href": "/ranking/herbal-medicine-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:herbal-medicine-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "herbal-medicine-manufacturing-industry-material-cost",
+      "title": "生薬・漢方製剤製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/herbal-medicine-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:herbal-medicine-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "herbal-medicine-manufacturing-industry-personnel-cost",
+      "title": "生薬・漢方製剤製造業の人件費",
+      "href": "/ranking/herbal-medicine-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:herbal-medicine-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "herbal-medicine-manufacturing-industry-production-value",
+      "title": "生薬・漢方製剤製造業の生産額",
+      "href": "/ranking/herbal-medicine-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:herbal-medicine-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "herbal-medicine-manufacturing-industry-shipment-value",
+      "title": "生薬・漢方製剤製造業の出荷額",
+      "href": "/ranking/herbal-medicine-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:herbal-medicine-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "herbal-medicine-manufacturing-industry-value-added",
+      "title": "生薬・漢方製剤製造業の付加価値額",
+      "href": "/ranking/herbal-medicine-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:high-efficiency-water-heater-household-ownership-rate",
@@ -3538,6 +3930,14 @@
       "published": true
     },
     {
+      "id": "ranking:hilly-agricultural-area-municipality-count",
+      "kind": "ranking",
+      "key": "hilly-agricultural-area-municipality-count",
+      "title": "市区町村の数（指定都市は区ごと）",
+      "href": "/ranking/hilly-agricultural-area-municipality-count",
+      "published": false
+    },
+    {
       "id": "ranking:hilly-area-direct-payment-amount",
       "kind": "ranking",
       "key": "hilly-area-direct-payment-amount",
@@ -4496,6 +4896,22 @@
       "title": "家電の卸売事業所の数",
       "href": "/ranking/home-appliance-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:home-appliance-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "home-appliance-wholesale-goods-sales",
+      "title": "家庭用電気機械器具の卸売販売額",
+      "href": "/ranking/home-appliance-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:home-appliance-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "home-appliance-wholesale-goods-seller-count",
+      "title": "家庭用電気機械器具を扱う卸売事業所の数",
+      "href": "/ranking/home-appliance-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:home-appliance-wholesale-sales",
@@ -9098,12 +9514,132 @@
       "published": false
     },
     {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-4plus-establishments",
+      "title": "溶融めっき業の事業所数",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-capital-investment",
+      "title": "溶融めっき業の設備投資額",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:hot-dip-galvanizing-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "hot-dip-galvanizing-manufacturing-industry-employee-count",
       "title": "溶融めっき業の従業者数",
       "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-material-cost",
+      "title": "溶融めっき業の原材料・燃料・電力の使用額",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-personnel-cost",
+      "title": "溶融めっき業の人件費",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-production-value",
+      "title": "溶融めっき業の生産額",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-shipment-value",
+      "title": "溶融めっき業の出荷額",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-dip-galvanizing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hot-dip-galvanizing-manufacturing-industry-value-added",
+      "title": "溶融めっき業の付加価値額",
+      "href": "/ranking/hot-dip-galvanizing-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-4plus-establishments",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の事業所数",
+      "href": "/ranking/hot-rolling-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-capital-investment",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の設備投資額",
+      "href": "/ranking/hot-rolling-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-employee-count",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の従業者数",
+      "href": "/ranking/hot-rolling-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-material-cost",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/hot-rolling-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-personnel-cost",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の人件費",
+      "href": "/ranking/hot-rolling-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-production-value",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の生産額",
+      "href": "/ranking/hot-rolling-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-shipment-value",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の出荷額",
+      "href": "/ranking/hot-rolling-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hot-rolling-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hot-rolling-manufacturing-industry-value-added",
+      "title": "熱間圧延業（鋼管、伸鉄を除く）の付加価値額",
+      "href": "/ranking/hot-rolling-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:hot-water-biomass-boiler-count",
@@ -10650,12 +11186,68 @@
       "published": true
     },
     {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-4plus-establishments",
+      "title": "空調・住宅関連機器製造業の事業所数",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-capital-investment",
+      "title": "空調・住宅関連機器製造業の設備投資額",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:hvac-home-appliance-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "hvac-home-appliance-manufacturing-industry-employee-count",
       "title": "空調・住宅関連機器製造業の従業者数",
       "href": "/ranking/hvac-home-appliance-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-material-cost",
+      "title": "空調・住宅関連機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-personnel-cost",
+      "title": "空調・住宅関連機器製造業の人件費",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-production-value",
+      "title": "空調・住宅関連機器製造業の生産額",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-shipment-value",
+      "title": "空調・住宅関連機器製造業の出荷額",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hvac-home-appliance-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hvac-home-appliance-manufacturing-industry-value-added",
+      "title": "空調・住宅関連機器製造業の付加価値額",
+      "href": "/ranking/hvac-home-appliance-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:hvac-home-appliance-part-producer-establishment-count",
@@ -10698,12 +11290,68 @@
       "published": true
     },
     {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-4plus-establishments",
+      "title": "油圧・空圧機器製造業の事業所数",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-capital-investment",
+      "title": "油圧・空圧機器製造業の設備投資額",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "hydraulic-pneumatic-equipment-manufacturing-industry-employee-count",
       "title": "油圧・空圧機器製造業の従業者数",
       "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-material-cost",
+      "title": "油圧・空圧機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-personnel-cost",
+      "title": "油圧・空圧機器製造業の人件費",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-production-value",
+      "title": "油圧・空圧機器製造業の生産額",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-shipment-value",
+      "title": "油圧・空圧機器製造業の出荷額",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:hydraulic-pneumatic-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "hydraulic-pneumatic-equipment-manufacturing-industry-value-added",
+      "title": "油圧・空圧機器製造業の付加価値額",
+      "href": "/ranking/hydraulic-pneumatic-equipment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:hydroelectric-power-plant-count",

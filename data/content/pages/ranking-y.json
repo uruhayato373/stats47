@@ -282,6 +282,22 @@
       "published": true
     },
     {
+      "id": "ranking:yarn-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "yarn-wholesale-goods-sales",
+      "title": "糸の卸売販売額",
+      "href": "/ranking/yarn-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:yarn-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "yarn-wholesale-goods-seller-count",
+      "title": "糸を扱う卸売事業所の数",
+      "href": "/ranking/yarn-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:yarn-wholesale-workers",
       "kind": "ranking",
       "key": "yarn-wholesale-workers",

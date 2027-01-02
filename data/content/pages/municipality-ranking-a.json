@@ -778,6 +778,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:agricultural-machinery-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "agricultural-machinery-wholesale-goods-sales",
+      "title": "農業用機械器具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-machinery-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-machinery-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "agricultural-machinery-wholesale-goods-seller-count",
+      "title": "農業用機械器具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-machinery-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:agricultural-management-entity-count",
       "kind": "municipality-ranking",
       "key": "agricultural-management-entity-count",
@@ -1170,6 +1186,46 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:all-goods-item-count",
+      "kind": "municipality-ranking",
+      "key": "all-goods-item-count",
+      "title": "事業所が扱う品目の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/all-goods-item-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:all-retail-goods-item-count",
+      "kind": "municipality-ranking",
+      "key": "all-retail-goods-item-count",
+      "title": "小売事業所が扱う品目の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/all-retail-goods-item-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:all-retail-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "all-retail-goods-sales",
+      "title": "小売で売られた商品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/all-retail-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:all-wholesale-goods-basis-item-count",
+      "kind": "municipality-ranking",
+      "key": "all-wholesale-goods-basis-item-count",
+      "title": "卸売事業所が扱う品目の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/all-wholesale-goods-basis-item-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:all-wholesale-goods-basis-sales",
+      "kind": "municipality-ranking",
+      "key": "all-wholesale-goods-basis-sales",
+      "title": "卸売で売られた商品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/all-wholesale-goods-basis-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:amusement-game-hall-employee-count",
       "kind": "municipality-ranking",
       "key": "amusement-game-hall-employee-count",
@@ -1322,6 +1378,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:apparel-personal-goods-group-2007-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "apparel-personal-goods-group-2007-wholesale-goods-sales",
+      "title": "衣服・身の回り品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-personal-goods-group-2007-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-personal-goods-group-2007-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "apparel-personal-goods-group-2007-wholesale-goods-seller-count",
+      "title": "衣服・身の回り品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-personal-goods-group-2007-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-personal-goods-wholesale-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "apparel-personal-goods-wholesale-2007-establishments",
+      "title": "衣服・身の回り品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-personal-goods-wholesale-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-personal-goods-wholesale-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "apparel-personal-goods-wholesale-2007-inventory",
+      "title": "衣服・身の回り品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-personal-goods-wholesale-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-personal-goods-wholesale-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "apparel-personal-goods-wholesale-2007-sales",
+      "title": "衣服・身の回り品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-personal-goods-wholesale-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-personal-goods-wholesale-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "apparel-personal-goods-wholesale-2007-workers",
+      "title": "衣服・身の回り品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-personal-goods-wholesale-2007-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:apparel-retail-employee-count",
       "kind": "municipality-ranking",
       "key": "apparel-retail-employee-count",
@@ -1338,12 +1442,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:apparel-retail-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "apparel-retail-group-establishments",
+      "title": "衣服・身の回り品の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-retail-group-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-retail-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "apparel-retail-group-inventory",
+      "title": "衣服・身の回り品の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-retail-group-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:apparel-retail-group-sales",
       "kind": "municipality-ranking",
       "key": "apparel-retail-group-sales",
       "title": "衣服・身の回り品の小売店の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/apparel-retail-group-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:apparel-retail-group-workers",
+      "kind": "municipality-ranking",
+      "key": "apparel-retail-group-workers",
+      "title": "衣服・身の回り品の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-retail-group-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:apparel-store-count",
@@ -1456,6 +1584,14 @@
       "title": "電器店などの機械器具の店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/appliance-machinery-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:appliance-machinery-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "appliance-machinery-store-inventory",
+      "title": "電器店などの機械器具の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/appliance-machinery-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:appliance-machinery-store-sales",
@@ -1650,6 +1786,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:auto-bicycle-retail-floor-area",
+      "kind": "municipality-ranking",
+      "key": "auto-bicycle-retail-floor-area",
+      "title": "自動車・自転車小売業売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/auto-bicycle-retail-floor-area",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:auto-parts-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "auto-parts-retail-goods-seller-count",
@@ -1664,6 +1808,22 @@
       "title": "自動車部品・カー用品の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/auto-parts-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:auto-parts-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "auto-parts-wholesale-goods-sales",
+      "title": "自動車部分品・附属品（中古品を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/auto-parts-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:auto-parts-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "auto-parts-wholesale-goods-seller-count",
+      "title": "自動車部分品・附属品（中古品を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/auto-parts-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:auto-repair-shop-establishments",
@@ -1706,6 +1866,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:automobile-bicycle-group-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "automobile-bicycle-group-2007-retail-goods-seller-count",
+      "title": "自動車・自転車の商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-bicycle-group-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:automobile-bicycle-group-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "automobile-bicycle-group-2007-retail-item-sales",
+      "title": "自動車・自転車の商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-bicycle-group-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:automobile-bicycle-retail-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "automobile-bicycle-retail-2007-establishments",
+      "title": "自動車・自転車の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-bicycle-retail-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:automobile-bicycle-retail-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "automobile-bicycle-retail-2007-inventory",
+      "title": "自動車・自転車の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-bicycle-retail-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:automobile-bicycle-retail-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "automobile-bicycle-retail-2007-sales",
+      "title": "自動車・自転車の小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-bicycle-retail-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:automobile-bicycle-retail-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "automobile-bicycle-retail-2007-workers",
+      "title": "自動車・自転車の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-bicycle-retail-2007-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:automobile-environmental-tax-grant-municipal",
       "kind": "municipality-ranking",
       "key": "automobile-environmental-tax-grant-municipal",
@@ -1714,12 +1922,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:automobile-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "automobile-group-wholesale-goods-sales",
+      "title": "自動車の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:automobile-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "automobile-group-wholesale-goods-seller-count",
+      "title": "自動車の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:automobile-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "automobile-wholesale-establishments",
       "title": "自動車・自動車部品の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/automobile-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:automobile-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "automobile-wholesale-inventory",
+      "title": "自動車・自動車部品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/automobile-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:automobile-wholesale-sales",

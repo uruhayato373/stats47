@@ -234,6 +234,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:vegetable-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "vegetable-wholesale-goods-sales",
+      "title": "野菜の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetable-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "vegetable-wholesale-goods-seller-count",
+      "title": "野菜を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:vegetables-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "vegetables-retail-item-sales",

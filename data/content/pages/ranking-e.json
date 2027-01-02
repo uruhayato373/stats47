@@ -242,6 +242,70 @@
       "published": true
     },
     {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-4plus-establishments",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の事業所数",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-capital-investment",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の設備投資額",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-employee-count",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の従業者数",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-material-cost",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-personnel-cost",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の人件費",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-production-value",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の生産額",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-shipment-value",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の出荷額",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:edged-tool-hand-tool-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "edged-tool-hand-tool-manufacturing-industry-value-added",
+      "title": "利器工匠具・手道具製造業（やすり、のこぎり、食卓用刃物を除く）の付加価値額",
+      "href": "/ranking/edged-tool-hand-tool-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:edible-chrysanthemum-harvest-volume",
       "kind": "ranking",
       "key": "edible-chrysanthemum-harvest-volume",
@@ -311,6 +375,70 @@
       "key": "edible-lily-bulb-planted-area-top-municipality-share",
       "title": "食用ゆりの作付面積に占める上位市町村の割合",
       "href": "/ranking/edible-lily-bulb-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-4plus-establishments",
+      "title": "食用油脂加工業の事業所数",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-capital-investment",
+      "title": "食用油脂加工業の設備投資額",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-employee-count",
+      "title": "食用油脂加工業の従業者数",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-material-cost",
+      "title": "食用油脂加工業の原材料・燃料・電力の使用額",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-personnel-cost",
+      "title": "食用油脂加工業の人件費",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-production-value",
+      "title": "食用油脂加工業の生産額",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-shipment-value",
+      "title": "食用油脂加工業の出荷額",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-oil-processing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "edible-oil-processing-manufacturing-industry-value-added",
+      "title": "食用油脂加工業の付加価値額",
+      "href": "/ranking/edible-oil-processing-manufacturing-industry-value-added",
       "published": false
     },
     {
@@ -2290,12 +2418,68 @@
       "published": true
     },
     {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-4plus-establishments",
+      "title": "スピーカーなど音響機器の製造業の事業所数",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-capital-investment",
+      "title": "スピーカーなど音響機器の製造業の設備投資額",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:electric-audio-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "electric-audio-equipment-manufacturing-industry-employee-count",
       "title": "スピーカーなど音響機器の製造業の従業者数",
       "href": "/ranking/electric-audio-equipment-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-material-cost",
+      "title": "スピーカーなど音響機器の製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-personnel-cost",
+      "title": "スピーカーなど音響機器の製造業の人件費",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-production-value",
+      "title": "スピーカーなど音響機器の製造業の生産額",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-shipment-value",
+      "title": "スピーカーなど音響機器の製造業の出荷額",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-audio-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electric-audio-equipment-manufacturing-industry-value-added",
+      "title": "スピーカーなど音響機器の製造業の付加価値額",
+      "href": "/ranking/electric-audio-equipment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:electric-blanket-household-ownership-rate",
@@ -2394,6 +2578,70 @@
       "published": true
     },
     {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-4plus-establishments",
+      "title": "電気照明器具製造業の事業所数",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-capital-investment",
+      "title": "電気照明器具製造業の設備投資額",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-employee-count",
+      "title": "電気照明器具製造業の従業者数",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-material-cost",
+      "title": "電気照明器具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-personnel-cost",
+      "title": "電気照明器具製造業の人件費",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-production-value",
+      "title": "電気照明器具製造業の生産額",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-shipment-value",
+      "title": "電気照明器具製造業の出荷額",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-lighting-fixture-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electric-lighting-fixture-manufacturing-industry-value-added",
+      "title": "電気照明器具製造業の付加価値額",
+      "href": "/ranking/electric-lighting-fixture-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:electric-measuring-instrument-manufacturing-employee-count",
       "kind": "ranking",
       "key": "electric-measuring-instrument-manufacturing-employee-count",
@@ -2408,6 +2656,70 @@
       "title": "電気計測器製造業の事業所数",
       "href": "/ranking/electric-measuring-instrument-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-4plus-establishments",
+      "title": "電気計測器製造業（別掲を除く）の事業所数",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-capital-investment",
+      "title": "電気計測器製造業（別掲を除く）の設備投資額",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-employee-count",
+      "title": "電気計測器製造業（別掲を除く）の従業者数",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-material-cost",
+      "title": "電気計測器製造業（別掲を除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-personnel-cost",
+      "title": "電気計測器製造業（別掲を除く）の人件費",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-production-value",
+      "title": "電気計測器製造業（別掲を除く）の生産額",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-shipment-value",
+      "title": "電気計測器製造業（別掲を除く）の出荷額",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-measuring-instrument-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electric-measuring-instrument-manufacturing-industry-value-added",
+      "title": "電気計測器製造業（別掲を除く）の付加価値額",
+      "href": "/ranking/electric-measuring-instrument-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:electric-office-equipment-store-establishments",
@@ -2522,6 +2834,70 @@
       "published": true
     },
     {
+      "id": "ranking:electric-welder-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-4plus-establishments",
+      "title": "電気溶接機製造業の事業所数",
+      "href": "/ranking/electric-welder-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-capital-investment",
+      "title": "電気溶接機製造業の設備投資額",
+      "href": "/ranking/electric-welder-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-employee-count",
+      "title": "電気溶接機製造業の従業者数",
+      "href": "/ranking/electric-welder-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-material-cost",
+      "title": "電気溶接機製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electric-welder-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-personnel-cost",
+      "title": "電気溶接機製造業の人件費",
+      "href": "/ranking/electric-welder-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-production-value",
+      "title": "電気溶接機製造業の生産額",
+      "href": "/ranking/electric-welder-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-shipment-value",
+      "title": "電気溶接機製造業の出荷額",
+      "href": "/ranking/electric-welder-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-welder-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electric-welder-manufacturing-industry-value-added",
+      "title": "電気溶接機製造業の付加価値額",
+      "href": "/ranking/electric-welder-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:electric-welder-part-producer-establishment-count",
       "kind": "ranking",
       "key": "electric-welder-part-producer-establishment-count",
@@ -2530,12 +2906,148 @@
       "published": true
     },
     {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-4plus-establishments",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の事業所数",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-capital-investment",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の設備投資額",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-employee-count",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の従業者数",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-material-cost",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-personnel-cost",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の人件費",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-production-value",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の生産額",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-shipment-value",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の出荷額",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-wire-cable-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electric-wire-cable-manufacturing-industry-value-added",
+      "title": "電線・ケーブル製造業（光ファイバケーブルを除く）の付加価値額",
+      "href": "/ranking/electric-wire-cable-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-appliance-2007-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "electrical-appliance-2007-retail-goods-seller-count",
+      "title": "電気機械器具を売る店の数",
+      "href": "/ranking/electrical-appliance-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-appliance-2007-retail-item-sales",
+      "kind": "ranking",
+      "key": "electrical-appliance-2007-retail-item-sales",
+      "title": "電気機械器具の小売販売額",
+      "href": "/ranking/electrical-appliance-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-4plus-establishments",
+      "title": "電気用陶磁器製造業の事業所数",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-capital-investment",
+      "title": "電気用陶磁器製造業の設備投資額",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:electrical-ceramics-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "electrical-ceramics-manufacturing-industry-employee-count",
       "title": "電気用陶磁器製造業の従業者数",
       "href": "/ranking/electrical-ceramics-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-material-cost",
+      "title": "電気用陶磁器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-personnel-cost",
+      "title": "電気用陶磁器製造業の人件費",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-production-value",
+      "title": "電気用陶磁器製造業の生産額",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-shipment-value",
+      "title": "電気用陶磁器製造業の出荷額",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-ceramics-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electrical-ceramics-manufacturing-industry-value-added",
+      "title": "電気用陶磁器製造業の付加価値額",
+      "href": "/ranking/electrical-ceramics-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:electrical-construction-worker-count",
@@ -2560,6 +3072,22 @@
       "title": "電気・電子技術者の平均年収",
       "href": "/ranking/electrical-engineer-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:electrical-equipment-group-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "electrical-equipment-group-wholesale-goods-sales",
+      "title": "電気機械器具の商品の卸売販売額",
+      "href": "/ranking/electrical-equipment-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-equipment-group-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "electrical-equipment-group-wholesale-goods-seller-count",
+      "title": "電気機械器具の商品を扱う卸売事業所の延べ数",
+      "href": "/ranking/electrical-equipment-group-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:electrical-equipment-inspector-count",
@@ -2658,6 +3186,14 @@
       "published": true
     },
     {
+      "id": "ranking:electrical-equipment-wholesale-inventory",
+      "kind": "ranking",
+      "key": "electrical-equipment-wholesale-inventory",
+      "title": "電気機械器具の卸売の商品手持額",
+      "href": "/ranking/electrical-equipment-wholesale-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:electrical-equipment-wholesale-sales",
       "kind": "ranking",
       "key": "electrical-equipment-wholesale-sales",
@@ -2738,6 +3274,14 @@
       "published": true
     },
     {
+      "id": "ranking:electrical-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "electrical-machinery-manufacturing-establishments-10-299-employees",
+      "title": "電気機械製造業の事業所数",
+      "href": "/ranking/electrical-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:electrical-machinery-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "electrical-machinery-manufacturing-establishments-30-299-employees",
@@ -2751,6 +3295,14 @@
       "key": "electrical-machinery-manufacturing-establishments-300-plus-employees",
       "title": "電気機械製造業の事業所数",
       "href": "/ranking/electrical-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "electrical-machinery-manufacturing-fixed-assets-10plus",
+      "title": "電気機械製造業の有形固定資産額",
+      "href": "/ranking/electrical-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2850,12 +3402,68 @@
       "published": true
     },
     {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-4plus-establishments",
+      "title": "電気機器用プラスチック製品製造業の事業所数",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-capital-investment",
+      "title": "電気機器用プラスチック製品製造業の設備投資額",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:electrical-plastic-part-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "electrical-plastic-part-manufacturing-industry-employee-count",
       "title": "電気機器用プラスチック製品製造業の従業者数",
       "href": "/ranking/electrical-plastic-part-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-material-cost",
+      "title": "電気機器用プラスチック製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-personnel-cost",
+      "title": "電気機器用プラスチック製品製造業の人件費",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-production-value",
+      "title": "電気機器用プラスチック製品製造業の生産額",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-shipment-value",
+      "title": "電気機器用プラスチック製品製造業の出荷額",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electrical-plastic-part-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electrical-plastic-part-manufacturing-industry-value-added",
+      "title": "電気機器用プラスチック製品製造業の付加価値額",
+      "href": "/ranking/electrical-plastic-part-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:electrical-repair-sales-from-individuals",
@@ -2968,6 +3576,70 @@
       "title": "発電・送配電などの電気業の事業所数",
       "href": "/ranking/electricity-supply-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-4plus-establishments",
+      "title": "電子管製造業の事業所数",
+      "href": "/ranking/electron-tube-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-capital-investment",
+      "title": "電子管製造業の設備投資額",
+      "href": "/ranking/electron-tube-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-employee-count",
+      "title": "電子管製造業の従業者数",
+      "href": "/ranking/electron-tube-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-material-cost",
+      "title": "電子管製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electron-tube-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-personnel-cost",
+      "title": "電子管製造業の人件費",
+      "href": "/ranking/electron-tube-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-production-value",
+      "title": "電子管製造業の生産額",
+      "href": "/ranking/electron-tube-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-shipment-value",
+      "title": "電子管製造業の出荷額",
+      "href": "/ranking/electron-tube-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electron-tube-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electron-tube-manufacturing-industry-value-added",
+      "title": "電子管製造業の付加価値額",
+      "href": "/ranking/electron-tube-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:electronic-applied-equipment-manufacturing-employee-count",
@@ -3098,6 +3770,14 @@
       "published": true
     },
     {
+      "id": "ranking:electronic-parts-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "electronic-parts-manufacturing-establishments-10-299-employees",
+      "title": "電子部品製造業の事業所数",
+      "href": "/ranking/electronic-parts-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:electronic-parts-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "electronic-parts-manufacturing-establishments-30-299-employees",
@@ -3111,6 +3791,14 @@
       "key": "electronic-parts-manufacturing-establishments-300-plus-employees",
       "title": "電子部品製造業の事業所数",
       "href": "/ranking/electronic-parts-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:electronic-parts-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "electronic-parts-manufacturing-fixed-assets-10plus",
+      "title": "電子部品製造業の有形固定資産額",
+      "href": "/ranking/electronic-parts-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -3234,12 +3922,68 @@
       "published": true
     },
     {
+      "id": "ranking:electroplating-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-4plus-establishments",
+      "title": "電気めっき業の事業所数",
+      "href": "/ranking/electroplating-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:electroplating-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-capital-investment",
+      "title": "電気めっき業の設備投資額",
+      "href": "/ranking/electroplating-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:electroplating-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "electroplating-manufacturing-industry-employee-count",
       "title": "電気めっき業の従業者数",
       "href": "/ranking/electroplating-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:electroplating-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-material-cost",
+      "title": "電気めっき業の原材料・燃料・電力の使用額",
+      "href": "/ranking/electroplating-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electroplating-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-personnel-cost",
+      "title": "電気めっき業の人件費",
+      "href": "/ranking/electroplating-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:electroplating-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-production-value",
+      "title": "電気めっき業の生産額",
+      "href": "/ranking/electroplating-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electroplating-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-shipment-value",
+      "title": "電気めっき業の出荷額",
+      "href": "/ranking/electroplating-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:electroplating-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "electroplating-manufacturing-industry-value-added",
+      "title": "電気めっき業の付加価値額",
+      "href": "/ranking/electroplating-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:elementary-central-kitchen-lunch-share",
@@ -4178,12 +4922,68 @@
       "published": true
     },
     {
+      "id": "ranking:elevator-escalator-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-4plus-establishments",
+      "title": "エレベータ・エスカレータ製造業の事業所数",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:elevator-escalator-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-capital-investment",
+      "title": "エレベータ・エスカレータ製造業の設備投資額",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:elevator-escalator-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "elevator-escalator-manufacturing-industry-employee-count",
       "title": "エレベータ・エスカレータ製造業の従業者数",
       "href": "/ranking/elevator-escalator-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:elevator-escalator-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-material-cost",
+      "title": "エレベータ・エスカレータ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:elevator-escalator-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-personnel-cost",
+      "title": "エレベータ・エスカレータ製造業の人件費",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:elevator-escalator-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-production-value",
+      "title": "エレベータ・エスカレータ製造業の生産額",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:elevator-escalator-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-shipment-value",
+      "title": "エレベータ・エスカレータ製造業の出荷額",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:elevator-escalator-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "elevator-escalator-manufacturing-industry-value-added",
+      "title": "エレベータ・エスカレータ製造業の付加価値額",
+      "href": "/ranking/elevator-escalator-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:elevator-escalator-part-producer-establishment-count",
@@ -4234,12 +5034,60 @@
       "published": true
     },
     {
+      "id": "ranking:embroidery-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "embroidery-manufacturing-industry-4plus-establishments",
+      "title": "刺しゅう業の事業所数",
+      "href": "/ranking/embroidery-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:embroidery-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "embroidery-manufacturing-industry-employee-count",
       "title": "刺しゅう業の従業者数",
       "href": "/ranking/embroidery-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:embroidery-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "embroidery-manufacturing-industry-material-cost",
+      "title": "刺しゅう業の原材料・燃料・電力の使用額",
+      "href": "/ranking/embroidery-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:embroidery-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "embroidery-manufacturing-industry-personnel-cost",
+      "title": "刺しゅう業の人件費",
+      "href": "/ranking/embroidery-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:embroidery-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "embroidery-manufacturing-industry-production-value",
+      "title": "刺しゅう業の生産額",
+      "href": "/ranking/embroidery-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:embroidery-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "embroidery-manufacturing-industry-shipment-value",
+      "title": "刺しゅう業の出荷額",
+      "href": "/ranking/embroidery-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:embroidery-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "embroidery-manufacturing-industry-value-added",
+      "title": "刺しゅう業の付加価値額",
+      "href": "/ranking/embroidery-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:emergency-hospital-general-clinic-count-per-100k",
@@ -6818,6 +7666,22 @@
       "published": true
     },
     {
+      "id": "ranking:empty-container-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "empty-container-wholesale-goods-sales",
+      "title": "空瓶・空缶等空容器の卸売販売額",
+      "href": "/ranking/empty-container-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:empty-container-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "empty-container-wholesale-goods-seller-count",
+      "title": "空瓶・空缶等空容器を扱う卸売事業所の数",
+      "href": "/ranking/empty-container-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:encore-citrus-cultivated-area",
       "kind": "ranking",
       "key": "encore-citrus-cultivated-area",
@@ -6898,12 +7762,68 @@
       "published": true
     },
     {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-4plus-establishments",
+      "title": "エンジン電装品製造業の事業所数",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-capital-investment",
+      "title": "エンジン電装品製造業の設備投資額",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:engine-electrical-part-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "engine-electrical-part-manufacturing-industry-employee-count",
       "title": "エンジン電装品製造業の従業者数",
       "href": "/ranking/engine-electrical-part-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-material-cost",
+      "title": "エンジン電装品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-personnel-cost",
+      "title": "エンジン電装品製造業の人件費",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-production-value",
+      "title": "エンジン電装品製造業の生産額",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-shipment-value",
+      "title": "エンジン電装品製造業の出荷額",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:engine-electrical-part-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "engine-electrical-part-manufacturing-industry-value-added",
+      "title": "エンジン電装品製造業の付加価値額",
+      "href": "/ranking/engine-electrical-part-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:engine-electrical-part-producer-establishment-count",
@@ -8362,6 +9282,22 @@
       "published": true
     },
     {
+      "id": "ranking:explosives-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "explosives-manufacturing-industry-4plus-establishments",
+      "title": "火薬類製造業の事業所数",
+      "href": "/ranking/explosives-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:explosives-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "explosives-manufacturing-industry-employee-count",
+      "title": "火薬類製造業の従業者数",
+      "href": "/ranking/explosives-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:export-container-throughput",
       "kind": "ranking",
       "key": "export-container-throughput",
@@ -8416,6 +9352,70 @@
       "title": "事故や自殺など外因による死亡者数",
       "href": "/ranking/external-cause-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-4plus-establishments",
+      "title": "外部記憶装置製造業の事業所数",
+      "href": "/ranking/external-storage-device-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-capital-investment",
+      "title": "外部記憶装置製造業の設備投資額",
+      "href": "/ranking/external-storage-device-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-employee-count",
+      "title": "外部記憶装置製造業の従業者数",
+      "href": "/ranking/external-storage-device-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-material-cost",
+      "title": "外部記憶装置製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/external-storage-device-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-personnel-cost",
+      "title": "外部記憶装置製造業の人件費",
+      "href": "/ranking/external-storage-device-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-production-value",
+      "title": "外部記憶装置製造業の生産額",
+      "href": "/ranking/external-storage-device-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-shipment-value",
+      "title": "外部記憶装置製造業の出荷額",
+      "href": "/ranking/external-storage-device-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:external-storage-device-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "external-storage-device-manufacturing-industry-value-added",
+      "title": "外部記憶装置製造業の付加価値額",
+      "href": "/ranking/external-storage-device-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:extortion-suspect-received-count",
@@ -8496,6 +9496,70 @@
       "title": "眼鏡消費支出額",
       "href": "/ranking/eyeglasses-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-4plus-establishments",
+      "title": "眼鏡製造業（枠を含む）の事業所数",
+      "href": "/ranking/eyeglasses-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-capital-investment",
+      "title": "眼鏡製造業（枠を含む）の設備投資額",
+      "href": "/ranking/eyeglasses-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-employee-count",
+      "title": "眼鏡製造業（枠を含む）の従業者数",
+      "href": "/ranking/eyeglasses-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-material-cost",
+      "title": "眼鏡製造業（枠を含む）の原材料・燃料・電力の使用額",
+      "href": "/ranking/eyeglasses-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-personnel-cost",
+      "title": "眼鏡製造業（枠を含む）の人件費",
+      "href": "/ranking/eyeglasses-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-production-value",
+      "title": "眼鏡製造業（枠を含む）の生産額",
+      "href": "/ranking/eyeglasses-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-shipment-value",
+      "title": "眼鏡製造業（枠を含む）の出荷額",
+      "href": "/ranking/eyeglasses-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:eyeglasses-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "eyeglasses-manufacturing-industry-value-added",
+      "title": "眼鏡製造業（枠を含む）の付加価値額",
+      "href": "/ranking/eyeglasses-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:eyeglasses-price",

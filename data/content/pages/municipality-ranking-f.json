@@ -26,6 +26,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-establishments-10-299-employees",
+      "title": "金属製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:fabricated-metal-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "fabricated-metal-manufacturing-establishments-30-299-employees",
@@ -39,6 +47,14 @@
       "key": "fabricated-metal-manufacturing-establishments-300-plus-employees",
       "title": "金属製品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-fixed-assets-10plus",
+      "title": "金属製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -538,6 +554,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:farm-fishery-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "farm-fishery-group-wholesale-goods-sales",
+      "title": "農畜産物・水産物の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-fishery-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-fishery-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "farm-fishery-group-wholesale-goods-seller-count",
+      "title": "農畜産物・水産物の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-fishery-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:farm-fishery-only-worker-household-share",
       "kind": "municipality-ranking",
       "key": "farm-fishery-only-worker-household-share",
@@ -552,6 +584,14 @@
       "title": "農産物・水産物の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/farm-fishery-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:farm-fishery-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "farm-fishery-wholesale-inventory",
+      "title": "農産物・水産物の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-fishery-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:farm-fishery-wholesale-sales",
@@ -890,6 +930,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:farm-supply-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "farm-supply-store-inventory",
+      "title": "農機具・種苗・肥料の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-supply-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:farm-supply-store-sales",
       "kind": "municipality-ranking",
       "key": "farm-supply-store-sales",
@@ -1218,6 +1266,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:fertilizer-feed-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "fertilizer-feed-wholesale-goods-sales",
+      "title": "肥料・飼料の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/fertilizer-feed-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fertilizer-feed-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "fertilizer-feed-wholesale-goods-seller-count",
+      "title": "肥料・飼料を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fertilizer-feed-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:final-education-population-compulsory-female",
       "kind": "municipality-ranking",
       "key": "final-education-population-compulsory-female",
@@ -1472,6 +1536,14 @@
       "title": "鮮魚店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/fishmonger-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:fishmonger-inventory",
+      "kind": "municipality-ranking",
+      "key": "fishmonger-inventory",
+      "title": "鮮魚店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/fishmonger-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:fishmonger-sales",
@@ -1922,12 +1994,52 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:food-beverage-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "food-beverage-group-wholesale-goods-sales",
+      "title": "食料・飲料の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-beverage-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-beverage-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "food-beverage-group-wholesale-goods-seller-count",
+      "title": "食料・飲料の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-beverage-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-drink-group-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "food-drink-group-retail-goods-seller-count",
+      "title": "飲食料品の商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-drink-group-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-drink-group-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "food-drink-group-retail-item-sales",
+      "title": "飲食料品の商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-drink-group-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:food-drink-wholesale-group-establishments",
       "kind": "municipality-ranking",
       "key": "food-drink-wholesale-group-establishments",
       "title": "飲食料品の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/food-drink-wholesale-group-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:food-drink-wholesale-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "food-drink-wholesale-group-inventory",
+      "title": "飲食料品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-drink-wholesale-group-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:food-drink-wholesale-group-sales",
@@ -2002,6 +2114,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:food-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-establishments-10-299-employees",
+      "title": "食料品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:food-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "food-manufacturing-establishments-30-299-employees",
@@ -2015,6 +2135,14 @@
       "key": "food-manufacturing-establishments-300-plus-employees",
       "title": "食料品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/food-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-fixed-assets-10plus",
+      "title": "食料品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2074,12 +2202,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:food-retail-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "food-retail-group-establishments",
+      "title": "飲食料品の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-retail-group-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-retail-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "food-retail-group-inventory",
+      "title": "飲食料品の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-retail-group-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:food-retail-group-sales",
       "kind": "municipality-ranking",
       "key": "food-retail-group-sales",
       "title": "飲食料品の小売店の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/food-retail-group-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:food-retail-group-workers",
+      "kind": "municipality-ranking",
+      "key": "food-retail-group-workers",
+      "title": "飲食料品の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-retail-group-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:food-store-count",
@@ -2730,6 +2882,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:fresh-seafood-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "fresh-seafood-wholesale-goods-sales",
+      "title": "生鮮魚介の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/fresh-seafood-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fresh-seafood-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "fresh-seafood-wholesale-goods-seller-count",
+      "title": "生鮮魚介を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fresh-seafood-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:frozen-food-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "frozen-food-retail-goods-seller-count",
@@ -2826,12 +2994,44 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:fruit-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "fruit-wholesale-goods-sales",
+      "title": "果実の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/fruit-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fruit-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "fruit-wholesale-goods-seller-count",
+      "title": "果実を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fruit-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:fuel-store-establishments",
       "kind": "municipality-ranking",
       "key": "fuel-store-establishments",
       "title": "ガソリンスタンド・燃料店の数の市区町村ランキング",
       "href": "/municipalities/ranking/fuel-store-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:fuel-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "fuel-store-floor-area",
+      "title": "ガソリンスタンド・燃料店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/fuel-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fuel-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "fuel-store-inventory",
+      "title": "ガソリンスタンド・燃料店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/fuel-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:fuel-store-sales",
@@ -3314,6 +3514,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:furniture-fittings-tatami-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-tatami-store-inventory",
+      "title": "家具・建具・畳の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-tatami-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:furniture-fittings-tatami-store-sales",
       "kind": "municipality-ranking",
       "key": "furniture-fittings-tatami-store-sales",
@@ -3328,6 +3536,22 @@
       "title": "家具・建具・畳の店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-fittings-tatami-store-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:furniture-fittings-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-wholesale-goods-sales",
+      "title": "家具・建具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-fittings-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-wholesale-goods-seller-count",
+      "title": "家具・建具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:furniture-household-expenditure-all-households",
@@ -3370,12 +3594,44 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:furniture-household-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-group-wholesale-goods-sales",
+      "title": "家具・建具・じゅう器の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-household-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-group-wholesale-goods-seller-count",
+      "title": "家具・建具・じゅう器の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-household-retail-floor-area",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-retail-floor-area",
+      "title": "家具・じゅう器・家庭用機械器具小売業売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-retail-floor-area",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:furniture-household-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "furniture-household-wholesale-establishments",
       "title": "家具・建具・食器などの卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-household-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:furniture-household-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-wholesale-inventory",
+      "title": "家具・建具・食器などの卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:furniture-household-wholesale-sales",
@@ -3442,6 +3698,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:furniture-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-establishments-10-299-employees",
+      "title": "家具・装備品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:furniture-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "furniture-manufacturing-establishments-30-299-employees",
@@ -3455,6 +3719,14 @@
       "key": "furniture-manufacturing-establishments-300-plus-employees",
       "title": "家具・装備品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-fixed-assets-10plus",
+      "title": "家具・装備品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -3512,6 +3784,54 @@
       "title": "家具の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:furniture-utensil-machinery-group-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "furniture-utensil-machinery-group-2007-retail-goods-seller-count",
+      "title": "家具・じゅう器・機械器具の商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-utensil-machinery-group-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-utensil-machinery-group-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "furniture-utensil-machinery-group-2007-retail-item-sales",
+      "title": "家具・じゅう器・機械器具の商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-utensil-machinery-group-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-utensil-machinery-retail-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "furniture-utensil-machinery-retail-2007-establishments",
+      "title": "家具・じゅう器・機械器具の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-utensil-machinery-retail-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-utensil-machinery-retail-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "furniture-utensil-machinery-retail-2007-inventory",
+      "title": "家具・じゅう器・機械器具の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-utensil-machinery-retail-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-utensil-machinery-retail-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "furniture-utensil-machinery-retail-2007-sales",
+      "title": "家具・じゅう器・機械器具の小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-utensil-machinery-retail-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-utensil-machinery-retail-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "furniture-utensil-machinery-retail-2007-workers",
+      "title": "家具・じゅう器・機械器具の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-utensil-machinery-retail-2007-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:furusato-donation-amount-city",

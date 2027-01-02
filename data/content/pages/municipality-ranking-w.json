@@ -138,6 +138,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:waste-paper-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "waste-paper-wholesale-goods-sales",
+      "title": "古紙の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-paper-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-paper-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "waste-paper-wholesale-goods-seller-count",
+      "title": "古紙を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-paper-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:waste-per-capita-per-day",
       "kind": "municipality-ranking",
       "key": "waste-per-capita-per-day",
@@ -168,6 +184,46 @@
       "title": "ごみ処理量（総量）の市区町村ランキング",
       "href": "/municipalities/ranking/waste-treated-total",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:watch-glasses-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "watch-glasses-store-establishments",
+      "title": "時計店・眼鏡店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/watch-glasses-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:watch-glasses-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "watch-glasses-store-floor-area",
+      "title": "時計店・眼鏡店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/watch-glasses-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:watch-glasses-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "watch-glasses-store-inventory",
+      "title": "時計店・眼鏡店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/watch-glasses-store-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:watch-glasses-store-sales",
+      "kind": "municipality-ranking",
+      "key": "watch-glasses-store-sales",
+      "title": "時計店・眼鏡店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/watch-glasses-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:watch-glasses-store-workers",
+      "kind": "municipality-ranking",
+      "key": "watch-glasses-store-workers",
+      "title": "時計店・眼鏡店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/watch-glasses-store-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:watches-glasses-retail-item-sales",
@@ -488,6 +544,14 @@
       "title": "卸売業事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-inventory-value",
+      "kind": "municipality-ranking",
+      "key": "wholesale-inventory-value",
+      "title": "卸売業商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-inventory-value",
+      "published": false
     },
     {
       "id": "municipality-ranking:wholesale-private-employees",
@@ -1170,6 +1234,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:womens-childrens-clothing-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-store-inventory",
+      "title": "婦人服・子供服の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:womens-childrens-clothing-store-sales",
       "kind": "municipality-ranking",
       "key": "womens-childrens-clothing-store-sales",
@@ -1184,6 +1256,22 @@
       "title": "婦人服・子供服の店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/womens-childrens-clothing-store-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:womens-childrens-clothing-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-wholesale-goods-sales",
+      "title": "婦人・子供服の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:womens-childrens-clothing-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "womens-childrens-clothing-wholesale-goods-seller-count",
+      "title": "婦人・子供服を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/womens-childrens-clothing-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:womens-clothing-retail-item-sales",
@@ -1696,6 +1784,22 @@
       "title": "卸売業・小売業の1事業所当たりの従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/workers-per-establishment-wholesale-retail",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:woven-fabric-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "woven-fabric-wholesale-goods-sales",
+      "title": "織物（室内装飾繊維品を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/woven-fabric-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:woven-fabric-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "woven-fabric-wholesale-goods-seller-count",
+      "title": "織物（室内装飾繊維品を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/woven-fabric-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:writer-artist-business-employee-count",

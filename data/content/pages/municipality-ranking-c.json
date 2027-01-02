@@ -90,6 +90,46 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:camera-photo-supply-store-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "camera-photo-supply-store-2007-establishments",
+      "title": "カメラ・写真用品の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-photo-supply-store-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-photo-supply-store-2007-floor-area",
+      "kind": "municipality-ranking",
+      "key": "camera-photo-supply-store-2007-floor-area",
+      "title": "カメラ・写真用品の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-photo-supply-store-2007-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-photo-supply-store-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "camera-photo-supply-store-2007-inventory",
+      "title": "カメラ・写真用品の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-photo-supply-store-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-photo-supply-store-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "camera-photo-supply-store-2007-sales",
+      "title": "カメラ・写真用品の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-photo-supply-store-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-photo-supply-store-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "camera-photo-supply-store-2007-workers",
+      "title": "カメラ・写真用品の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-photo-supply-store-2007-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:camera-watch-glasses-store-establishments",
       "kind": "municipality-ranking",
       "key": "camera-watch-glasses-store-establishments",
@@ -120,6 +160,22 @@
       "title": "カメラ・時計・眼鏡の店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/camera-watch-glasses-store-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:camera-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "camera-wholesale-goods-sales",
+      "title": "カメラの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "camera-wholesale-goods-seller-count",
+      "title": "カメラを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:canned-bottled-food-wholesale-goods-sales",
@@ -170,12 +226,28 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:car-dealer-sales-floor-area",
+      "kind": "municipality-ranking",
+      "key": "car-dealer-sales-floor-area",
+      "title": "自動車・バイク・カー用品の小売店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/car-dealer-sales-floor-area",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:car-dealer-store-establishments",
       "kind": "municipality-ranking",
       "key": "car-dealer-store-establishments",
       "title": "自動車・バイク・カー用品の小売店の数の市区町村ランキング",
       "href": "/municipalities/ranking/car-dealer-store-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:car-dealer-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "car-dealer-store-inventory",
+      "title": "自動車・バイク・カー用品の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/car-dealer-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:car-dealer-store-sales",
@@ -746,6 +818,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:cement-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "cement-wholesale-goods-sales",
+      "title": "セメントの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/cement-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:cement-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "cement-wholesale-goods-seller-count",
+      "title": "セメントを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/cement-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:census-household-change-rate-5y",
       "kind": "municipality-ranking",
       "key": "census-household-change-rate-5y",
@@ -776,6 +864,22 @@
       "title": "日本銀行の本店・支店・事務所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/central-bank-employee-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:ceramic-glassware-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "ceramic-glassware-wholesale-goods-sales",
+      "title": "陶磁器・ガラス器の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-glassware-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-glassware-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "ceramic-glassware-wholesale-goods-seller-count",
+      "title": "陶磁器・ガラス器を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-glassware-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:ceramic-raw-material-mining-employee-count",
@@ -810,6 +914,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-establishments-10-299-employees",
+      "title": "窯業・土石製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:ceramic-stone-clay-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "ceramic-stone-clay-manufacturing-establishments-30-299-employees",
@@ -823,6 +935,14 @@
       "key": "ceramic-stone-clay-manufacturing-establishments-300-plus-employees",
       "title": "窯業・土石製品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-fixed-assets-10plus",
+      "title": "窯業・土石製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -922,6 +1042,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:chemical-fiber-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "chemical-fiber-wholesale-goods-sales",
+      "title": "化学繊維の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-fiber-wholesale-goods-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:chemical-fiber-wholesale-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "chemical-fiber-wholesale-goods-seller-count",
@@ -954,6 +1082,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:chemical-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-establishments-10-299-employees",
+      "title": "化学工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:chemical-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "chemical-manufacturing-establishments-30-299-employees",
@@ -967,6 +1103,14 @@
       "key": "chemical-manufacturing-establishments-300-plus-employees",
       "title": "化学工業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/chemical-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-fixed-assets-10plus",
+      "title": "化学工業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -1010,12 +1154,36 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:chemical-product-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "chemical-product-group-wholesale-goods-sales",
+      "title": "化学製品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-product-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-product-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "chemical-product-group-wholesale-goods-seller-count",
+      "title": "化学製品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-product-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:chemical-product-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "chemical-product-wholesale-establishments",
       "title": "化学製品の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/chemical-product-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:chemical-product-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "chemical-product-wholesale-inventory",
+      "title": "化学製品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-product-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:chemical-product-wholesale-sales",
@@ -1394,12 +1562,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:clinic-long-term-care-bed-count",
+      "kind": "municipality-ranking",
+      "key": "clinic-long-term-care-bed-count",
+      "title": "診療所の療養病床の数の市区町村ランキング",
+      "href": "/municipalities/ranking/clinic-long-term-care-bed-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:clinics-with-beds",
       "kind": "municipality-ranking",
       "key": "clinics-with-beds",
       "title": "有床一般診療所数の市区町村ランキング",
       "href": "/municipalities/ranking/clinics-with-beds",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:clinics-with-long-term-care-beds",
+      "kind": "municipality-ranking",
+      "key": "clinics-with-long-term-care-beds",
+      "title": "療養病床がある診療所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/clinics-with-long-term-care-beds",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clinics-without-beds",
+      "kind": "municipality-ranking",
+      "key": "clinics-without-beds",
+      "title": "入院用のベッドがない診療所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/clinics-without-beds",
+      "published": false
     },
     {
       "id": "municipality-ranking:cloakroom-storage-establishments",
@@ -1424,6 +1616,14 @@
       "title": "時計・眼鏡を売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/clock-eyewear-optical-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:clock-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "clock-wholesale-goods-sales",
+      "title": "時計の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/clock-wholesale-goods-sales",
+      "published": false
     },
     {
       "id": "municipality-ranking:clock-wholesale-goods-seller-count",
@@ -1623,6 +1823,22 @@
       "key": "clothing-footwear-worker-households",
       "title": "被服及び履物の市区町村ランキング",
       "href": "/municipalities/ranking/clothing-footwear-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clothing-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "clothing-group-wholesale-goods-sales",
+      "title": "衣服の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/clothing-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clothing-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "clothing-group-wholesale-goods-seller-count",
+      "title": "衣服の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/clothing-group-wholesale-goods-seller-count",
       "published": false
     },
     {
@@ -2882,6 +3098,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:confectionery-bakery-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bakery-store-inventory",
+      "title": "菓子店・パン屋の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bakery-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:confectionery-bakery-store-sales",
       "kind": "municipality-ranking",
       "key": "confectionery-bakery-store-sales",
@@ -2904,6 +3128,22 @@
       "title": "仕入れた菓子の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/confectionery-bought-in-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:confectionery-bread-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bread-wholesale-goods-sales",
+      "title": "菓子・パン類の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bread-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:confectionery-bread-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bread-wholesale-goods-seller-count",
+      "title": "菓子・パン類を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bread-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:confectionery-made-in-store-retail-item-sales",
@@ -2976,6 +3216,22 @@
       "title": "建設機械・鉱山機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/construction-mining-machinery-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:construction-mining-machinery-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "construction-mining-machinery-wholesale-goods-sales",
+      "title": "建設機械・鉱山機械の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/construction-mining-machinery-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:construction-mining-machinery-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "construction-mining-machinery-wholesale-goods-seller-count",
+      "title": "建設機械・鉱山機械を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/construction-mining-machinery-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:construction-mining-worker-average-age",
@@ -3552,6 +3808,38 @@
       "title": "粗死亡率の市区町村ランキング",
       "href": "/municipalities/ranking/crude-death-rate-city",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:crude-oil-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "crude-oil-wholesale-goods-sales",
+      "title": "原油の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/crude-oil-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:crude-oil-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "crude-oil-wholesale-goods-seller-count",
+      "title": "原油を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/crude-oil-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:crude-steel-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "crude-steel-product-wholesale-goods-sales",
+      "title": "鉄鋼粗製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/crude-steel-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:crude-steel-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "crude-steel-product-wholesale-goods-seller-count",
+      "title": "鉄鋼粗製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/crude-steel-product-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:cucumber-growing-farm-entity-count",

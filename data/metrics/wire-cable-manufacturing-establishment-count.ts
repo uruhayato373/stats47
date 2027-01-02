@@ -511,5 +511,6 @@ export const wireCableManufacturingEstablishmentCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

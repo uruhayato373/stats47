@@ -1122,12 +1122,60 @@
       "published": true
     },
     {
+      "id": "ranking:japanese-clothing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-4plus-establishments",
+      "title": "和装品（着物・足袋など）の製造業の事業所数",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-clothing-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "japanese-clothing-manufacturing-industry-employee-count",
       "title": "和装品（着物・足袋など）の製造業の従業者数",
       "href": "/ranking/japanese-clothing-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:japanese-clothing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-material-cost",
+      "title": "和装品（着物・足袋など）の製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-personnel-cost",
+      "title": "和装品（着物・足袋など）の製造業の人件費",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-production-value",
+      "title": "和装品（着物・足袋など）の製造業の生産額",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-shipment-value",
+      "title": "和装品（着物・足袋など）の製造業の出荷額",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-value-added",
+      "title": "和装品（着物・足袋など）の製造業の付加価値額",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:japanese-confectionery-producer-establishment-count",
@@ -1906,12 +1954,124 @@
       "published": true
     },
     {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-4plus-establishments",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の事業所数",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-employee-count",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の従業者数",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-material-cost",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の原材料・燃料・電力の使用額",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-personnel-cost",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の人件費",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-production-value",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の生産額",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-shipment-value",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の出荷額",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-accessory-material-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "jewelry-accessory-material-manufacturing-industry-value-added",
+      "title": "貴金属・宝石製装身具（ジュエリー）附属品・同材料加工業の付加価値額",
+      "href": "/ranking/jewelry-accessory-material-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-4plus-establishments",
+      "title": "ジュエリー製造業の事業所数",
+      "href": "/ranking/jewelry-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-capital-investment",
+      "title": "ジュエリー製造業の設備投資額",
+      "href": "/ranking/jewelry-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:jewelry-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "jewelry-manufacturing-industry-employee-count",
       "title": "ジュエリー製造業の従業者数",
       "href": "/ranking/jewelry-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-material-cost",
+      "title": "ジュエリー製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/jewelry-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-personnel-cost",
+      "title": "ジュエリー製造業の人件費",
+      "href": "/ranking/jewelry-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-production-value",
+      "title": "ジュエリー製造業の生産額",
+      "href": "/ranking/jewelry-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-shipment-value",
+      "title": "ジュエリー製造業の出荷額",
+      "href": "/ranking/jewelry-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-value-added",
+      "title": "ジュエリー製造業の付加価値額",
+      "href": "/ranking/jewelry-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:jewelry-retail-goods-seller-count",
@@ -1968,6 +2128,22 @@
       "title": "ジュエリーの卸売事業所の数",
       "href": "/ranking/jewelry-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:jewelry-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "jewelry-wholesale-goods-sales",
+      "title": "ジュエリー製品の卸売販売額",
+      "href": "/ranking/jewelry-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "jewelry-wholesale-goods-seller-count",
+      "title": "ジュエリー製品を扱う卸売事業所の数",
+      "href": "/ranking/jewelry-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:jewelry-wholesale-sales",
@@ -2642,6 +2818,70 @@
       "published": true
     },
     {
+      "id": "ranking:joinery-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-4plus-establishments",
+      "title": "建具製造業の事業所数",
+      "href": "/ranking/joinery-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-capital-investment",
+      "title": "建具製造業の設備投資額",
+      "href": "/ranking/joinery-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-employee-count",
+      "title": "建具製造業の従業者数",
+      "href": "/ranking/joinery-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-material-cost",
+      "title": "建具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/joinery-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-personnel-cost",
+      "title": "建具製造業の人件費",
+      "href": "/ranking/joinery-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-production-value",
+      "title": "建具製造業の生産額",
+      "href": "/ranking/joinery-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-shipment-value",
+      "title": "建具製造業の出荷額",
+      "href": "/ranking/joinery-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:joinery-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "joinery-manufacturing-industry-value-added",
+      "title": "建具製造業の付加価値額",
+      "href": "/ranking/joinery-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:joint-pain-symptom-person-count",
       "kind": "ranking",
       "key": "joint-pain-symptom-person-count",
@@ -2655,6 +2895,22 @@
       "key": "joint-stock-company-count-establishment-census",
       "title": "株式会社の数",
       "href": "/ranking/joint-stock-company-count-establishment-census",
+      "published": false
+    },
+    {
+      "id": "ranking:jointly-established-education-board-count",
+      "kind": "ranking",
+      "key": "jointly-established-education-board-count",
+      "title": "共同設置の教育委員会の数",
+      "href": "/ranking/jointly-established-education-board-count",
+      "published": false
+    },
+    {
+      "id": "ranking:jointly-established-education-board-count-size-5",
+      "kind": "ranking",
+      "key": "jointly-established-education-board-count-size-5",
+      "title": "共同設置の教育委員会の数",
+      "href": "/ranking/jointly-established-education-board-count-size-5",
       "published": false
     },
     {

@@ -33,13 +33,52 @@ export const cameraPhotoSuppliesRetailItemSales: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "030000000",
+        "cdCat02": "60611",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "entities": [
+        "prefecture",
+        "city"
+      ],
+      "reason": "同じ品目の別の回の表の値を足す (商業統計調査の品目別の集計。値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149508",
+        "cdCat01": "0031000",
+        "cdCat02": "60811",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
     }
   ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
+      2007,
       2014,
       2021
     ]
@@ -48,7 +87,7 @@ export const cameraPhotoSuppliesRetailItemSales: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

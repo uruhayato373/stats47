@@ -186,6 +186,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:general-engine-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "general-engine-wholesale-goods-sales",
+      "title": "汎用エンジンの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-engine-wholesale-goods-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-engine-wholesale-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "general-engine-wholesale-goods-seller-count",
@@ -208,6 +216,14 @@
       "title": "食料品スーパーなど総合的な食料品店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/general-food-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:general-food-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "general-food-store-inventory",
+      "title": "食料品スーパーなど総合的な食料品店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-food-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:general-food-store-sales",
@@ -426,6 +442,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:general-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "general-machinery-manufacturing-establishments-10-299-employees",
+      "title": "はん用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-machinery-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "general-machinery-manufacturing-establishments-30-299-employees",
@@ -439,6 +463,14 @@
       "key": "general-machinery-manufacturing-establishments-300-plus-employees",
       "title": "はん用機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "general-machinery-manufacturing-fixed-assets-10plus",
+      "title": "はん用機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -498,6 +530,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:general-merchandise-retail-annual-sales",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-retail-annual-sales",
+      "title": "百貨店・総合スーパーなど総合小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-retail-annual-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-merchandise-retail-employee-count",
       "kind": "municipality-ranking",
       "key": "general-merchandise-retail-employee-count",
@@ -506,12 +546,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:general-merchandise-retail-establishments",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-retail-establishments",
+      "title": "百貨店・総合スーパーなど総合小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-retail-establishments",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-merchandise-retail-floor-area",
       "kind": "municipality-ranking",
       "key": "general-merchandise-retail-floor-area",
       "title": "各種商品小売業売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/general-merchandise-retail-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:general-merchandise-retail-inventory",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-retail-inventory",
+      "title": "百貨店・総合スーパーなど総合小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-retail-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-merchandise-retail-workers",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-retail-workers",
+      "title": "百貨店・総合スーパーなど総合小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-retail-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:general-merchandise-store-count",
@@ -528,6 +592,14 @@
       "title": "総合商社などさまざまな商品の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/general-merchandise-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:general-merchandise-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-wholesale-inventory",
+      "title": "総合商社などさまざまな商品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:general-merchandise-wholesale-sales",
@@ -602,6 +674,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:general-ward-bed-count",
+      "kind": "municipality-ranking",
+      "key": "general-ward-bed-count",
+      "title": "一般病床数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-ward-bed-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:geriatric-health-facility-capacity",
       "kind": "municipality-ranking",
       "key": "geriatric-health-facility-capacity",
@@ -656,6 +736,14 @@
       "title": "ゴルフ練習場で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/golf-range-business-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:goods-inventory-wholesale-retail",
+      "kind": "municipality-ranking",
+      "key": "goods-inventory-wholesale-retail",
+      "title": "商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/goods-inventory-wholesale-retail",
+      "published": false
     },
     {
       "id": "municipality-ranking:goods-rental-leasing-employee-count",
@@ -1578,6 +1666,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:grain-bean-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "grain-bean-wholesale-goods-sales",
+      "title": "雑穀・豆類の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/grain-bean-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:grain-bean-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "grain-bean-wholesale-goods-seller-count",
+      "title": "雑穀・豆類を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/grain-bean-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:grain-milling-employee-count",
       "kind": "municipality-ranking",
       "key": "grain-milling-employee-count",
@@ -1640,6 +1744,14 @@
       "title": "八百屋・果物店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/greengrocer-fruit-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:greengrocer-fruit-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "greengrocer-fruit-store-inventory",
+      "title": "八百屋・果物店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/greengrocer-fruit-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:greengrocer-fruit-store-sales",

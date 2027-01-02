@@ -34,14 +34,42 @@ export const upstreamDownstreamCooperationForestArea: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateGreens",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
     "decimalPlaces": 0
   },
   "calculation": {
-    "isCalculated": false
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "type": "series",
+        "metric": "upstream-downstream-cooperation-forest-area-water-source",
+        "label": "水源の維持"
+      },
+      {
+        "type": "series",
+        "metric": "upstream-downstream-cooperation-forest-area-fishermen-forest",
+        "label": "漁業者による森つくり"
+      },
+      {
+        "type": "series",
+        "metric": "upstream-downstream-cooperation-forest-area-forestry-experience",
+        "label": "林業作業体験"
+      },
+      {
+        "type": "series",
+        "metric": "upstream-downstream-cooperation-forest-area-education",
+        "label": "教育活動"
+      },
+      {
+        "type": "series",
+        "metric": "upstream-downstream-cooperation-forest-area-other-purpose",
+        "label": "その他の目的"
+      }
+    ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

@@ -15,7 +15,8 @@ export const wholesaleInventoryValue: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "fiscal",
@@ -40,5 +41,12 @@ export const wholesaleInventoryValue: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014408",
+    "cdCat01": "050000000",
+    "cdCat02": "1",
+    "displayName": "商業統計調査"
   }
 };

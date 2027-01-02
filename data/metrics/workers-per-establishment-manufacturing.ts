@@ -84,7 +84,10 @@ export const workersPerEstablishmentManufacturing: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
       2012,
@@ -96,7 +99,7 @@ export const workersPerEstablishmentManufacturing: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -105,5 +108,6 @@ export const workersPerEstablishmentManufacturing: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

@@ -74,6 +74,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:hardware-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "hardware-wholesale-goods-sales",
+      "title": "金物の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/hardware-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hardware-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "hardware-wholesale-goods-seller-count",
+      "title": "金物を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/hardware-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:head-employment-income-worker-households",
       "kind": "municipality-ranking",
       "key": "head-employment-income-worker-households",
@@ -714,6 +730,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:home-appliance-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "home-appliance-wholesale-goods-sales",
+      "title": "家庭用電気機械器具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/home-appliance-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:home-appliance-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "home-appliance-wholesale-goods-seller-count",
+      "title": "家庭用電気機械器具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/home-appliance-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:home-bakery-household-ownership-rate",
       "kind": "municipality-ranking",
       "key": "home-bakery-household-ownership-rate",
@@ -872,6 +904,14 @@
       "title": "病院数の市区町村ランキング",
       "href": "/municipalities/ranking/hospital-count-city",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:hospital-long-term-care-bed-count",
+      "kind": "municipality-ranking",
+      "key": "hospital-long-term-care-bed-count",
+      "title": "病院の療養病床の数の市区町村ランキング",
+      "href": "/municipalities/ranking/hospital-long-term-care-bed-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:hospital-long-term-inpatient-residents",

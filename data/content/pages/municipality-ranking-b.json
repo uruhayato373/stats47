@@ -34,6 +34,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:bag-pouch-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "bag-pouch-wholesale-goods-sales",
+      "title": "かばん・袋物の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/bag-pouch-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bag-pouch-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "bag-pouch-wholesale-goods-seller-count",
+      "title": "かばん・袋物を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/bag-pouch-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:bags-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "bags-retail-item-sales",
@@ -226,6 +242,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:bedding-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "bedding-wholesale-goods-sales",
+      "title": "寝具類の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/bedding-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bedding-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "bedding-wholesale-goods-seller-count",
+      "title": "寝具類を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/bedding-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:beef-cattle-agricultural-output-value",
       "kind": "municipality-ranking",
       "key": "beef-cattle-agricultural-output-value",
@@ -362,6 +394,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishments-10-299-employees",
+      "title": "飲料・たばこ・飼料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
@@ -375,6 +415,14 @@
       "key": "beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
       "title": "飲料・たばこ・飼料製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-fixed-assets-10plus",
+      "title": "飲料・たばこ・飼料製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -418,6 +466,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:beverage-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "beverage-wholesale-goods-sales",
+      "title": "飲料（茶類飲料を含む）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "beverage-wholesale-goods-seller-count",
+      "title": "飲料（茶類飲料を含む）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:beverages-excluding-milk-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "beverages-excluding-milk-retail-item-sales",
@@ -458,6 +522,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:bicycle-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "bicycle-store-inventory",
+      "title": "自転車店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/bicycle-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:bicycle-store-sales",
       "kind": "municipality-ranking",
       "key": "bicycle-store-sales",
@@ -472,6 +544,14 @@
       "title": "自転車店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/bicycle-store-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:bicycle-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "bicycle-wholesale-goods-sales",
+      "title": "自転車の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/bicycle-wholesale-goods-sales",
+      "published": false
     },
     {
       "id": "municipality-ranking:bicycle-wholesale-goods-seller-count",
@@ -1146,6 +1226,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:book-magazine-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "book-magazine-2007-retail-item-sales",
+      "title": "書籍・雑誌の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/book-magazine-2007-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:book-magazine-publishing-employee-count",
       "kind": "municipality-ranking",
       "key": "book-magazine-publishing-employee-count",
@@ -1170,12 +1258,44 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:book-magazine-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "book-magazine-wholesale-goods-sales",
+      "title": "書籍・雑誌の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/book-magazine-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:book-magazine-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "book-magazine-wholesale-goods-seller-count",
+      "title": "書籍・雑誌を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/book-magazine-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:book-stationery-store-floor-area",
       "kind": "municipality-ranking",
       "key": "book-stationery-store-floor-area",
       "title": "書店・文房具店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/book-stationery-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:book-stationery-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "book-stationery-store-inventory",
+      "title": "書店・文房具店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/book-stationery-store-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:book-stationery-store-sales",
+      "kind": "municipality-ranking",
+      "key": "book-stationery-store-sales",
+      "title": "書店・文房具店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/book-stationery-store-sales",
+      "published": false
     },
     {
       "id": "municipality-ranking:book-stationery-store-workers",
@@ -1223,6 +1343,14 @@
       "key": "books-printed-matter-multi-person-households-kakei",
       "title": "書籍・他の印刷物の市区町村ランキング",
       "href": "/municipalities/ranking/books-printed-matter-multi-person-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bookstore-stationery-retail-establishments",
+      "kind": "municipality-ranking",
+      "key": "bookstore-stationery-retail-establishments",
+      "title": "書籍・文房具小売業事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/bookstore-stationery-retail-establishments",
       "published": false
     },
     {
@@ -1466,12 +1594,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:building-material-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "building-material-group-wholesale-goods-sales",
+      "title": "建築材料の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/building-material-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:building-material-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "building-material-group-wholesale-goods-seller-count",
+      "title": "建築材料の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/building-material-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:building-material-mineral-metal-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "building-material-mineral-metal-wholesale-establishments",
       "title": "建築材料・鉱物・金属の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-mineral-metal-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:building-material-mineral-metal-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "building-material-mineral-metal-wholesale-inventory",
+      "title": "建築材料・鉱物・金属の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/building-material-mineral-metal-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:building-material-mineral-metal-wholesale-sales",
@@ -1506,6 +1658,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:building-material-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "building-material-wholesale-inventory",
+      "title": "建築材料の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/building-material-wholesale-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:building-material-wholesale-sales",
       "kind": "municipality-ranking",
       "key": "building-material-wholesale-sales",
@@ -1528,6 +1688,22 @@
       "title": "建築材料の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/building-materials-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:building-metal-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "building-metal-product-wholesale-goods-sales",
+      "title": "建築用金属製品（建築用金物を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/building-metal-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:building-metal-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "building-metal-product-wholesale-goods-seller-count",
+      "title": "建築用金属製品（建築用金物を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/building-metal-product-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:building-renovation-employee-count",
@@ -1576,6 +1752,70 @@
       "title": "築年数の浅い住宅の割合の市区町村ランキング",
       "href": "/municipalities/ranking/built-since-2011-dwelling-rate",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:bullying-council-government-ordinance",
+      "kind": "municipality-ranking",
+      "key": "bullying-council-government-ordinance",
+      "title": "都道府県と指定都市のいじめ問題対策連絡協議会の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-council-government-ordinance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-council-government-other-body",
+      "kind": "municipality-ranking",
+      "key": "bullying-council-government-other-body",
+      "title": "都道府県と指定都市のいじめ問題対策連絡協議会の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-council-government-other-body",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-inquiry-body-government-board-established",
+      "kind": "municipality-ranking",
+      "key": "bullying-inquiry-body-government-board-established",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-inquiry-body-government-board-established",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-inquiry-body-government-board-none",
+      "kind": "municipality-ranking",
+      "key": "bullying-inquiry-body-government-board-none",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-inquiry-body-government-board-none",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-inquiry-body-government-board-preparing-designated-city",
+      "kind": "municipality-ranking",
+      "key": "bullying-inquiry-body-government-board-preparing-designated-city",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-inquiry-body-government-board-preparing-designated-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-inquiry-body-government-head-public-established",
+      "kind": "municipality-ranking",
+      "key": "bullying-inquiry-body-government-head-public-established",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-inquiry-body-government-head-public-established",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-inquiry-body-government-head-public-none",
+      "kind": "municipality-ranking",
+      "key": "bullying-inquiry-body-government-head-public-none",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-inquiry-body-government-head-public-none",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bullying-inquiry-body-government-head-public-preparing",
+      "kind": "municipality-ranking",
+      "key": "bullying-inquiry-body-government-head-public-preparing",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況の市区町村ランキング",
+      "href": "/municipalities/ranking/bullying-inquiry-body-government-head-public-preparing",
+      "published": false
     },
     {
       "id": "municipality-ranking:business-conversion-establishment-employees-2years-to-2001",
@@ -1714,6 +1954,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:business-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-establishments-10-299-employees",
+      "title": "業務用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:business-machinery-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "business-machinery-manufacturing-establishments-30-299-employees",
@@ -1727,6 +1975,14 @@
       "key": "business-machinery-manufacturing-establishments-300-plus-employees",
       "title": "業務用機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/business-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-fixed-assets-10plus",
+      "title": "業務用機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {

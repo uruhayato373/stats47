@@ -18,6 +18,46 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:unclassified-retail-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "unclassified-retail-store-establishments",
+      "title": "ほかに分類されない商品の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-retail-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-retail-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "unclassified-retail-store-floor-area",
+      "title": "ほかに分類されない商品の小売店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-retail-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-retail-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "unclassified-retail-store-inventory",
+      "title": "ほかに分類されない商品の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-retail-store-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-retail-store-sales",
+      "kind": "municipality-ranking",
+      "key": "unclassified-retail-store-sales",
+      "title": "ほかに分類されない商品の小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-retail-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-retail-store-workers",
+      "kind": "municipality-ranking",
+      "key": "unclassified-retail-store-workers",
+      "title": "ほかに分類されない商品の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-retail-store-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:unclassified-use-building-count-calendar-city",
       "kind": "municipality-ranking",
       "key": "unclassified-use-building-count-calendar-city",
@@ -66,6 +106,62 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:unclassified-wholesale-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2007-establishments",
+      "title": "ほかに分類されない商品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-wholesale-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2007-inventory",
+      "title": "ほかに分類されない商品の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-wholesale-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2007-sales",
+      "title": "ほかに分類されない商品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-wholesale-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2007-workers",
+      "title": "ほかに分類されない商品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2007-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-wholesale-2014-establishments",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2014-establishments",
+      "title": "ほかに分類されない商品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2014-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-wholesale-2014-sales",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2014-sales",
+      "title": "ほかに分類されない商品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2014-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unclassified-wholesale-2014-workers",
+      "kind": "municipality-ranking",
+      "key": "unclassified-wholesale-2014-workers",
+      "title": "ほかに分類されない商品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/unclassified-wholesale-2014-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:underwear-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "underwear-manufacturing-employee-count",
@@ -96,6 +192,22 @@
       "title": "下着の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/underwear-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:underwear-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "underwear-wholesale-goods-sales",
+      "title": "下着類の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/underwear-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:underwear-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "underwear-wholesale-goods-seller-count",
+      "title": "下着類を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/underwear-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:unemployed-persons",
@@ -696,6 +808,22 @@
       "title": "用途地域面積の市区町村ランキング",
       "href": "/municipalities/ranking/use-district-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:used-auto-parts-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "used-auto-parts-wholesale-goods-sales",
+      "title": "自動車中古部品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/used-auto-parts-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-auto-parts-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "used-auto-parts-wholesale-goods-seller-count",
+      "title": "自動車中古部品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/used-auto-parts-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:used-book-retail-goods-seller-count",

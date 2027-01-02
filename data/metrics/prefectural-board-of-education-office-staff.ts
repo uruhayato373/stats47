@@ -51,7 +51,7 @@ export const prefecturalBoardOfEducationOfficeStaff: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -70,5 +70,6 @@ export const prefecturalBoardOfEducationOfficeStaff: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

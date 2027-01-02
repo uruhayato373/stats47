@@ -170,12 +170,68 @@
       "published": true
     },
     {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-4plus-establishments",
+      "title": "真空装置・真空機器製造業の事業所数",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-capital-investment",
+      "title": "真空装置・真空機器製造業の設備投資額",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:vacuum-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "vacuum-equipment-manufacturing-industry-employee-count",
       "title": "真空装置・真空機器製造業の従業者数",
       "href": "/ranking/vacuum-equipment-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-material-cost",
+      "title": "真空装置・真空機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-personnel-cost",
+      "title": "真空装置・真空機器製造業の人件費",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-production-value",
+      "title": "真空装置・真空機器製造業の生産額",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-shipment-value",
+      "title": "真空装置・真空機器製造業の出荷額",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-value-added",
+      "title": "真空装置・真空機器製造業の付加価値額",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:vacuum-equipment-part-producer-establishment-count",
@@ -306,12 +362,68 @@
       "published": true
     },
     {
+      "id": "ranking:valve-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-4plus-establishments",
+      "title": "弁（バルブ・コック）製造業の事業所数",
+      "href": "/ranking/valve-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-capital-investment",
+      "title": "弁（バルブ・コック）製造業の設備投資額",
+      "href": "/ranking/valve-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:valve-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "valve-manufacturing-industry-employee-count",
       "title": "弁（バルブ・コック）製造業の従業者数",
       "href": "/ranking/valve-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-material-cost",
+      "title": "弁（バルブ・コック）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/valve-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-personnel-cost",
+      "title": "弁（バルブ・コック）製造業の人件費",
+      "href": "/ranking/valve-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-production-value",
+      "title": "弁（バルブ・コック）製造業の生産額",
+      "href": "/ranking/valve-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-shipment-value",
+      "title": "弁（バルブ・コック）製造業の出荷額",
+      "href": "/ranking/valve-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-value-added",
+      "title": "弁（バルブ・コック）製造業の付加価値額",
+      "href": "/ranking/valve-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:valvular-heart-disease-death-count",
@@ -352,6 +464,70 @@
       "title": "ビデオデッキの価格",
       "href": "/ranking/vcr-price",
       "published": true
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-4plus-establishments",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の事業所数",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-capital-investment",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の設備投資額",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-employee-count",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の従業者数",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-material-cost",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-personnel-cost",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の人件費",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-production-value",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の生産額",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-shipment-value",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の出荷額",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-animal-oil-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "vegetable-animal-oil-manufacturing-industry-value-added",
+      "title": "動植物油脂製造業（食用油脂加工業を除く）の付加価値額",
+      "href": "/ranking/vegetable-animal-oil-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:vegetable-cold-storage-organization-count",
@@ -570,6 +746,22 @@
       "published": true
     },
     {
+      "id": "ranking:vegetable-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "vegetable-wholesale-goods-sales",
+      "title": "野菜の卸売販売額",
+      "href": "/ranking/vegetable-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "vegetable-wholesale-goods-seller-count",
+      "title": "野菜を扱う卸売事業所の数",
+      "href": "/ranking/vegetable-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:vegetable-wholesale-sales",
       "kind": "ranking",
       "key": "vegetable-wholesale-sales",
@@ -690,12 +882,68 @@
       "published": true
     },
     {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-4plus-establishments",
+      "title": "自動車の車体・トレーラー製造業の事業所数",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-capital-investment",
+      "title": "自動車の車体・トレーラー製造業の設備投資額",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:vehicle-body-trailer-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "vehicle-body-trailer-manufacturing-industry-employee-count",
       "title": "自動車の車体・トレーラー製造業の従業者数",
       "href": "/ranking/vehicle-body-trailer-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-material-cost",
+      "title": "自動車の車体・トレーラー製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-personnel-cost",
+      "title": "自動車の車体・トレーラー製造業の人件費",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-production-value",
+      "title": "自動車の車体・トレーラー製造業の生産額",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-shipment-value",
+      "title": "自動車の車体・トレーラー製造業の出荷額",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-value-added",
+      "title": "自動車の車体・トレーラー製造業の付加価値額",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:vehicle-diesel-consumption",
@@ -786,6 +1034,70 @@
       "published": true
     },
     {
+      "id": "ranking:vending-machine-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-4plus-establishments",
+      "title": "自動販売機製造業の事業所数",
+      "href": "/ranking/vending-machine-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-capital-investment",
+      "title": "自動販売機製造業の設備投資額",
+      "href": "/ranking/vending-machine-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-employee-count",
+      "title": "自動販売機製造業の従業者数",
+      "href": "/ranking/vending-machine-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-material-cost",
+      "title": "自動販売機製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/vending-machine-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-personnel-cost",
+      "title": "自動販売機製造業の人件費",
+      "href": "/ranking/vending-machine-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-production-value",
+      "title": "自動販売機製造業の生産額",
+      "href": "/ranking/vending-machine-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-shipment-value",
+      "title": "自動販売機製造業の出荷額",
+      "href": "/ranking/vending-machine-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "vending-machine-manufacturing-industry-value-added",
+      "title": "自動販売機製造業の付加価値額",
+      "href": "/ranking/vending-machine-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:vending-machine-retail-establishments",
       "kind": "ranking",
       "key": "vending-machine-retail-establishments",
@@ -808,6 +1120,62 @@
       "title": "自動販売機で売る事業所で働く人の数",
       "href": "/ranking/vending-machine-retail-workers",
       "published": true
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-4plus-establishments",
+      "title": "単板（ベニヤ）製造業の事業所数",
+      "href": "/ranking/veneer-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-employee-count",
+      "title": "単板（ベニヤ）製造業の従業者数",
+      "href": "/ranking/veneer-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-material-cost",
+      "title": "単板（ベニヤ）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/veneer-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-personnel-cost",
+      "title": "単板（ベニヤ）製造業の人件費",
+      "href": "/ranking/veneer-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-production-value",
+      "title": "単板（ベニヤ）製造業の生産額",
+      "href": "/ranking/veneer-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-shipment-value",
+      "title": "単板（ベニヤ）製造業の出荷額",
+      "href": "/ranking/veneer-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:veneer-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "veneer-manufacturing-industry-value-added",
+      "title": "単板（ベニヤ）製造業の付加価値額",
+      "href": "/ranking/veneer-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:venison-loin-sales-volume",
@@ -904,6 +1272,62 @@
       "title": "動物病院などの獣医業の年間売上高",
       "href": "/ranking/veterinary-clinic-sales",
       "published": true
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-4plus-establishments",
+      "title": "動物用医薬品製造業の事業所数",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-employee-count",
+      "title": "動物用医薬品製造業の従業者数",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-material-cost",
+      "title": "動物用医薬品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-personnel-cost",
+      "title": "動物用医薬品製造業の人件費",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-production-value",
+      "title": "動物用医薬品製造業の生産額",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-shipment-value",
+      "title": "動物用医薬品製造業の出荷額",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-drug-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "veterinary-drug-manufacturing-industry-value-added",
+      "title": "動物用医薬品製造業の付加価値額",
+      "href": "/ranking/veterinary-drug-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:veterinary-fee",
@@ -1040,6 +1464,70 @@
       "title": "動画や音声をタブレット型端末で楽しむ人の割合",
       "href": "/ranking/video-content-via-tablet-user-rate",
       "published": true
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-4plus-establishments",
+      "title": "ビデオ機器製造業の事業所数",
+      "href": "/ranking/video-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-capital-investment",
+      "title": "ビデオ機器製造業の設備投資額",
+      "href": "/ranking/video-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-employee-count",
+      "title": "ビデオ機器製造業の従業者数",
+      "href": "/ranking/video-equipment-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-material-cost",
+      "title": "ビデオ機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/video-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-personnel-cost",
+      "title": "ビデオ機器製造業の人件費",
+      "href": "/ranking/video-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-production-value",
+      "title": "ビデオ機器製造業の生産額",
+      "href": "/ranking/video-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-shipment-value",
+      "title": "ビデオ機器製造業の出荷額",
+      "href": "/ranking/video-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:video-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "video-equipment-manufacturing-industry-value-added",
+      "title": "ビデオ機器製造業の付加価値額",
+      "href": "/ranking/video-equipment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:video-game-console-household-ownership-rate",
@@ -1234,6 +1722,46 @@
       "published": true
     },
     {
+      "id": "ranking:village-education-board-count",
+      "kind": "ranking",
+      "key": "village-education-board-count",
+      "title": "村の教育委員会の数",
+      "href": "/ranking/village-education-board-count",
+      "published": false
+    },
+    {
+      "id": "ranking:village-education-board-count-size-3",
+      "kind": "ranking",
+      "key": "village-education-board-count-size-3",
+      "title": "村の教育委員会の数",
+      "href": "/ranking/village-education-board-count-size-3",
+      "published": false
+    },
+    {
+      "id": "ranking:village-education-board-count-size-4",
+      "kind": "ranking",
+      "key": "village-education-board-count-size-4",
+      "title": "村の教育委員会の数",
+      "href": "/ranking/village-education-board-count-size-4",
+      "published": false
+    },
+    {
+      "id": "ranking:village-education-board-count-size-5",
+      "kind": "ranking",
+      "key": "village-education-board-count-size-5",
+      "title": "村の教育委員会の数",
+      "href": "/ranking/village-education-board-count-size-5",
+      "published": false
+    },
+    {
+      "id": "ranking:village-education-board-count-size-6",
+      "kind": "ranking",
+      "key": "village-education-board-count-size-6",
+      "title": "村の教育委員会の数",
+      "href": "/ranking/village-education-board-count-size-6",
+      "published": false
+    },
+    {
       "id": "ranking:vinegar-consumption-expenditure",
       "kind": "ranking",
       "key": "vinegar-consumption-expenditure",
@@ -1250,12 +1778,60 @@
       "published": true
     },
     {
+      "id": "ranking:vinegar-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-4plus-establishments",
+      "title": "食酢製造業の事業所数",
+      "href": "/ranking/vinegar-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:vinegar-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "vinegar-manufacturing-industry-employee-count",
       "title": "食酢製造業の従業者数",
       "href": "/ranking/vinegar-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:vinegar-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-material-cost",
+      "title": "食酢製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/vinegar-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vinegar-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-personnel-cost",
+      "title": "食酢製造業の人件費",
+      "href": "/ranking/vinegar-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:vinegar-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-production-value",
+      "title": "食酢製造業の生産額",
+      "href": "/ranking/vinegar-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vinegar-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-shipment-value",
+      "title": "食酢製造業の出荷額",
+      "href": "/ranking/vinegar-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:vinegar-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-value-added",
+      "title": "食酢製造業の付加価値額",
+      "href": "/ranking/vinegar-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:vinegar-price",
@@ -1680,6 +2256,70 @@
       "title": "職業訓練費",
       "href": "/ranking/vocational-training-expenses-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-4plus-establishments",
+      "title": "体積計製造業の事業所数",
+      "href": "/ranking/volume-meter-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-capital-investment",
+      "title": "体積計製造業の設備投資額",
+      "href": "/ranking/volume-meter-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-employee-count",
+      "title": "体積計製造業の従業者数",
+      "href": "/ranking/volume-meter-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-material-cost",
+      "title": "体積計製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/volume-meter-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-personnel-cost",
+      "title": "体積計製造業の人件費",
+      "href": "/ranking/volume-meter-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-production-value",
+      "title": "体積計製造業の生産額",
+      "href": "/ranking/volume-meter-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-shipment-value",
+      "title": "体積計製造業の出荷額",
+      "href": "/ranking/volume-meter-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:volume-meter-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "volume-meter-manufacturing-industry-value-added",
+      "title": "体積計製造業の付加価値額",
+      "href": "/ranking/volume-meter-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:voluntary-auto-insurance-claims-paid-amount",

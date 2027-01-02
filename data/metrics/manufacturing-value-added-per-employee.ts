@@ -136,5 +136,6 @@ export const manufacturingValueAddedPerEmployee: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

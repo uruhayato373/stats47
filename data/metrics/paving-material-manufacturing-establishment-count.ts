@@ -475,5 +475,6 @@ export const pavingMaterialManufacturingEstablishmentCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

@@ -112,6 +112,58 @@ export const applianceMachineryStoreSales: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014349",
+        "cdCat01": "020010000",
+        "cdCat02": "030000000",
+        "cdCat03": "592",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014349"
+      },
+      "entities": [
+        "prefecture"
+      ],
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014408",
+        "cdCat01": "030000000",
+        "cdCat02": "592",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014408"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149505",
+        "cdCat01": "0031000",
+        "cdCat02": "593",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149505"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
     }
   ],
   "entities": [
@@ -120,6 +172,7 @@ export const applianceMachineryStoreSales: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2012,
       2014,
       2016,
@@ -130,7 +183,7 @@ export const applianceMachineryStoreSales: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

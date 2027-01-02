@@ -50,6 +50,40 @@ export const antiquesRetailItemSales: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "030000000",
+        "cdCat02": "60961",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149508",
+        "cdCat01": "0031000",
+        "cdCat02": "60971",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
     }
   ],
   "denominator": "none",
@@ -69,7 +103,7 @@ export const antiquesRetailItemSales: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

@@ -66,6 +66,62 @@
       "published": true
     },
     {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-4plus-establishments",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の事業所数",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-employee-count",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の従業者数",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-material-cost",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-personnel-cost",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の人件費",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-production-value",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の生産額",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-shipment-value",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の出荷額",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:radio-tv-receiver-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "radio-tv-receiver-manufacturing-industry-value-added",
+      "title": "ラジオ受信機・テレビジョン受信機製造業の付加価値額",
+      "href": "/ranking/radio-tv-receiver-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:radiological-technologist-annual-income",
       "kind": "ranking",
       "key": "radiological-technologist-annual-income",
@@ -282,12 +338,132 @@
       "published": true
     },
     {
+      "id": "ranking:railway-vehicle-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-4plus-establishments",
+      "title": "鉄道車両製造業の事業所数",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-capital-investment",
+      "title": "鉄道車両製造業の設備投資額",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-employee-count",
+      "title": "鉄道車両製造業の従業者数",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-material-cost",
+      "title": "鉄道車両製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-personnel-cost",
+      "title": "鉄道車両製造業の人件費",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-production-value",
+      "title": "鉄道車両製造業の生産額",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-shipment-value",
+      "title": "鉄道車両製造業の出荷額",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "railway-vehicle-manufacturing-industry-value-added",
+      "title": "鉄道車両製造業の付加価値額",
+      "href": "/ranking/railway-vehicle-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-4plus-establishments",
+      "title": "鉄道車両用部分品製造業の事業所数",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-capital-investment",
+      "title": "鉄道車両用部分品製造業の設備投資額",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:railway-vehicle-part-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "railway-vehicle-part-manufacturing-industry-employee-count",
       "title": "鉄道車両用部分品製造業の従業者数",
       "href": "/ranking/railway-vehicle-part-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-material-cost",
+      "title": "鉄道車両用部分品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-personnel-cost",
+      "title": "鉄道車両用部分品製造業の人件費",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-production-value",
+      "title": "鉄道車両用部分品製造業の生産額",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-shipment-value",
+      "title": "鉄道車両用部分品製造業の出荷額",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-vehicle-part-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "railway-vehicle-part-manufacturing-industry-value-added",
+      "title": "鉄道車両用部分品製造業の付加価値額",
+      "href": "/ranking/railway-vehicle-part-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:rain-shelter-facility-area",
@@ -682,11 +858,99 @@
       "published": true
     },
     {
+      "id": "ranking:raw-silk-cocoon-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "raw-silk-cocoon-wholesale-goods-sales",
+      "title": "生糸・繭の卸売販売額",
+      "href": "/ranking/raw-silk-cocoon-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-silk-cocoon-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "raw-silk-cocoon-wholesale-goods-seller-count",
+      "title": "生糸・繭を扱う卸売事業所の数",
+      "href": "/ranking/raw-silk-cocoon-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-silk-reeling-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "raw-silk-reeling-manufacturing-industry-4plus-establishments",
+      "title": "製糸業の事業所数",
+      "href": "/ranking/raw-silk-reeling-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-silk-reeling-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "raw-silk-reeling-manufacturing-industry-employee-count",
+      "title": "製糸業の従業者数",
+      "href": "/ranking/raw-silk-reeling-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:raw-soba-production-volume",
       "kind": "ranking",
       "key": "raw-soba-production-volume",
       "title": "生そばの生産量",
       "href": "/ranking/raw-soba-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-4plus-establishments",
+      "title": "砂糖製造業（砂糖精製業を除く）の事業所数",
+      "href": "/ranking/raw-sugar-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-employee-count",
+      "title": "砂糖製造業（砂糖精製業を除く）の従業者数",
+      "href": "/ranking/raw-sugar-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-material-cost",
+      "title": "砂糖製造業（砂糖精製業を除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/raw-sugar-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-personnel-cost",
+      "title": "砂糖製造業（砂糖精製業を除く）の人件費",
+      "href": "/ranking/raw-sugar-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-production-value",
+      "title": "砂糖製造業（砂糖精製業を除く）の生産額",
+      "href": "/ranking/raw-sugar-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-shipment-value",
+      "title": "砂糖製造業（砂糖精製業を除く）の出荷額",
+      "href": "/ranking/raw-sugar-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-sugar-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "raw-sugar-manufacturing-industry-value-added",
+      "title": "砂糖製造業（砂糖精製業を除く）の付加価値額",
+      "href": "/ranking/raw-sugar-manufacturing-industry-value-added",
       "published": false
     },
     {
@@ -770,12 +1034,68 @@
       "published": false
     },
     {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-4plus-establishments",
+      "title": "生コンクリート製造業の事業所数",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-capital-investment",
+      "title": "生コンクリート製造業の設備投資額",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:ready-mixed-concrete-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "ready-mixed-concrete-manufacturing-industry-employee-count",
       "title": "生コンクリート製造業の従業者数",
       "href": "/ranking/ready-mixed-concrete-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-material-cost",
+      "title": "生コンクリート製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-personnel-cost",
+      "title": "生コンクリート製造業の人件費",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-production-value",
+      "title": "生コンクリート製造業の生産額",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-shipment-value",
+      "title": "生コンクリート製造業の出荷額",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-manufacturing-industry-value-added",
+      "title": "生コンクリート製造業の付加価値額",
+      "href": "/ranking/ready-mixed-concrete-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:ready-mixed-concrete-mixer-count",
@@ -855,6 +1175,70 @@
       "key": "ready-mixed-concrete-shipment-volume",
       "title": "生コンクリートの出荷量",
       "href": "/ranking/ready-mixed-concrete-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-4plus-establishments",
+      "title": "試薬製造業の事業所数",
+      "href": "/ranking/reagent-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-capital-investment",
+      "title": "試薬製造業の設備投資額",
+      "href": "/ranking/reagent-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-employee-count",
+      "title": "試薬製造業の従業者数",
+      "href": "/ranking/reagent-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-material-cost",
+      "title": "試薬製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/reagent-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-personnel-cost",
+      "title": "試薬製造業の人件費",
+      "href": "/ranking/reagent-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-production-value",
+      "title": "試薬製造業の生産額",
+      "href": "/ranking/reagent-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-shipment-value",
+      "title": "試薬製造業の出荷額",
+      "href": "/ranking/reagent-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:reagent-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "reagent-manufacturing-industry-value-added",
+      "title": "試薬製造業の付加価値額",
+      "href": "/ranking/reagent-manufacturing-industry-value-added",
       "published": false
     },
     {
@@ -1322,6 +1706,22 @@
       "published": true
     },
     {
+      "id": "ranking:reclaimed-rubber-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "reclaimed-rubber-manufacturing-industry-4plus-establishments",
+      "title": "再生ゴム製造業の事業所数",
+      "href": "/ranking/reclaimed-rubber-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:reclaimed-rubber-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "reclaimed-rubber-manufacturing-industry-employee-count",
+      "title": "再生ゴム製造業の従業者数",
+      "href": "/ranking/reclaimed-rubber-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:recordable-disc-price",
       "kind": "ranking",
       "key": "recordable-disc-price",
@@ -1458,6 +1858,22 @@
       "published": true
     },
     {
+      "id": "ranking:recreation-toy-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "recreation-toy-wholesale-goods-sales",
+      "title": "娯楽用品・がん具の卸売販売額",
+      "href": "/ranking/recreation-toy-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:recreation-toy-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "recreation-toy-wholesale-goods-seller-count",
+      "title": "娯楽用品・がん具を扱う卸売事業所の数",
+      "href": "/ranking/recreation-toy-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:recreational-charter-boat-customers",
       "kind": "ranking",
       "key": "recreational-charter-boat-customers",
@@ -1506,12 +1922,60 @@
       "published": true
     },
     {
+      "id": "ranking:recycled-aggregate-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "recycled-aggregate-manufacturing-industry-4plus-establishments",
+      "title": "再生骨材製造業の事業所数",
+      "href": "/ranking/recycled-aggregate-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:recycled-aggregate-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "recycled-aggregate-manufacturing-industry-employee-count",
       "title": "再生骨材製造業の従業者数",
       "href": "/ranking/recycled-aggregate-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:recycled-aggregate-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "recycled-aggregate-manufacturing-industry-material-cost",
+      "title": "再生骨材製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/recycled-aggregate-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-aggregate-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "recycled-aggregate-manufacturing-industry-personnel-cost",
+      "title": "再生骨材製造業の人件費",
+      "href": "/ranking/recycled-aggregate-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-aggregate-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "recycled-aggregate-manufacturing-industry-production-value",
+      "title": "再生骨材製造業の生産額",
+      "href": "/ranking/recycled-aggregate-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-aggregate-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "recycled-aggregate-manufacturing-industry-shipment-value",
+      "title": "再生骨材製造業の出荷額",
+      "href": "/ranking/recycled-aggregate-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-aggregate-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "recycled-aggregate-manufacturing-industry-value-added",
+      "title": "再生骨材製造業の付加価値額",
+      "href": "/ranking/recycled-aggregate-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:recycled-aggregate-producer-establishment-count",
@@ -1562,6 +2026,14 @@
       "published": true
     },
     {
+      "id": "ranking:recycled-plastic-product-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "recycled-plastic-product-manufacturing-industry-4plus-establishments",
+      "title": "廃プラスチック製品製造業の事業所数",
+      "href": "/ranking/recycled-plastic-product-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:recycled-plastic-product-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "recycled-plastic-product-manufacturing-industry-employee-count",
@@ -1570,12 +2042,76 @@
       "published": true
     },
     {
+      "id": "ranking:recycled-plastic-product-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "recycled-plastic-product-manufacturing-industry-material-cost",
+      "title": "廃プラスチック製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/recycled-plastic-product-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-plastic-product-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "recycled-plastic-product-manufacturing-industry-personnel-cost",
+      "title": "廃プラスチック製品製造業の人件費",
+      "href": "/ranking/recycled-plastic-product-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-plastic-product-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "recycled-plastic-product-manufacturing-industry-production-value",
+      "title": "廃プラスチック製品製造業の生産額",
+      "href": "/ranking/recycled-plastic-product-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-plastic-product-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "recycled-plastic-product-manufacturing-industry-shipment-value",
+      "title": "廃プラスチック製品製造業の出荷額",
+      "href": "/ranking/recycled-plastic-product-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-plastic-product-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "recycled-plastic-product-manufacturing-industry-value-added",
+      "title": "廃プラスチック製品製造業の付加価値額",
+      "href": "/ranking/recycled-plastic-product-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-resource-group-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "recycled-resource-group-wholesale-goods-sales",
+      "title": "再生資源の商品の卸売販売額",
+      "href": "/ranking/recycled-resource-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:recycled-resource-group-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "recycled-resource-group-wholesale-goods-seller-count",
+      "title": "再生資源の商品を扱う卸売事業所の延べ数",
+      "href": "/ranking/recycled-resource-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:recycled-resource-wholesale-establishments",
       "kind": "ranking",
       "key": "recycled-resource-wholesale-establishments",
       "title": "再生資源（スクラップ・古紙など）の卸売事業所の数",
       "href": "/ranking/recycled-resource-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:recycled-resource-wholesale-inventory",
+      "kind": "ranking",
+      "key": "recycled-resource-wholesale-inventory",
+      "title": "再生資源（スクラップ・古紙など）の卸売の商品手持額",
+      "href": "/ranking/recycled-resource-wholesale-inventory",
+      "published": false
     },
     {
       "id": "ranking:recycled-resource-wholesale-sales",
@@ -1650,6 +2186,70 @@
       "published": true
     },
     {
+      "id": "ranking:refractory-brick-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-4plus-establishments",
+      "title": "耐火れんが製造業の事業所数",
+      "href": "/ranking/refractory-brick-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-capital-investment",
+      "title": "耐火れんが製造業の設備投資額",
+      "href": "/ranking/refractory-brick-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-employee-count",
+      "title": "耐火れんが製造業の従業者数",
+      "href": "/ranking/refractory-brick-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-material-cost",
+      "title": "耐火れんが製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/refractory-brick-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-personnel-cost",
+      "title": "耐火れんが製造業の人件費",
+      "href": "/ranking/refractory-brick-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-production-value",
+      "title": "耐火れんが製造業の生産額",
+      "href": "/ranking/refractory-brick-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-shipment-value",
+      "title": "耐火れんが製造業の出荷額",
+      "href": "/ranking/refractory-brick-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:refractory-brick-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "refractory-brick-manufacturing-industry-value-added",
+      "title": "耐火れんが製造業の付加価値額",
+      "href": "/ranking/refractory-brick-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:refractory-manufacturing-employee-count",
       "kind": "ranking",
       "key": "refractory-manufacturing-employee-count",
@@ -1674,12 +2274,68 @@
       "published": true
     },
     {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-4plus-establishments",
+      "title": "冷凍機・温湿調整装置製造業の事業所数",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-capital-investment",
+      "title": "冷凍機・温湿調整装置製造業の設備投資額",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "refrigeration-hvac-equipment-manufacturing-industry-employee-count",
       "title": "冷凍機・温湿調整装置製造業の従業者数",
       "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-material-cost",
+      "title": "冷凍機・温湿調整装置製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-personnel-cost",
+      "title": "冷凍機・温湿調整装置製造業の人件費",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-production-value",
+      "title": "冷凍機・温湿調整装置製造業の生産額",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-shipment-value",
+      "title": "冷凍機・温湿調整装置製造業の出荷額",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:refrigeration-hvac-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "refrigeration-hvac-equipment-manufacturing-industry-value-added",
+      "title": "冷凍機・温湿調整装置製造業の付加価値額",
+      "href": "/ranking/refrigeration-hvac-equipment-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:refrigeration-hvac-part-producer-establishment-count",
@@ -2040,6 +2696,14 @@
       "title": "外国人登録人口",
       "href": "/ranking/registered-foreign-population-north-america",
       "published": true
+    },
+    {
+      "id": "ranking:registered-foreign-population-other-nationality",
+      "kind": "ranking",
+      "key": "registered-foreign-population-other-nationality",
+      "title": "外国人登録人口",
+      "href": "/ranking/registered-foreign-population-other-nationality",
+      "published": false
     },
     {
       "id": "ranking:registered-foreign-population-peru",
@@ -2690,12 +3354,124 @@
       "published": true
     },
     {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-4plus-establishments",
+      "title": "強化プラスチック製板・棒・管・継手製造業の事業所数",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-capital-investment",
+      "title": "強化プラスチック製板・棒・管・継手製造業の設備投資額",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-material-cost",
+      "title": "強化プラスチック製板・棒・管・継手製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-personnel-cost",
+      "title": "強化プラスチック製板・棒・管・継手製造業の人件費",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-production-value",
+      "title": "強化プラスチック製板・棒・管・継手製造業の生産額",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-shipment-value",
+      "title": "強化プラスチック製板・棒・管・継手製造業の出荷額",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-shape-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "reinforced-plastic-shape-manufacturing-industry-value-added",
+      "title": "強化プラスチック製板・棒・管・継手製造業の付加価値額",
+      "href": "/ranking/reinforced-plastic-shape-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-4plus-establishments",
+      "title": "強化プラスチック製の容器・浴槽製造業の事業所数",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-capital-investment",
+      "title": "強化プラスチック製の容器・浴槽製造業の設備投資額",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:reinforced-plastic-tank-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "reinforced-plastic-tank-manufacturing-industry-employee-count",
       "title": "強化プラスチック製の容器・浴槽製造業の従業者数",
       "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-material-cost",
+      "title": "強化プラスチック製の容器・浴槽製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-personnel-cost",
+      "title": "強化プラスチック製の容器・浴槽製造業の人件費",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-production-value",
+      "title": "強化プラスチック製の容器・浴槽製造業の生産額",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-shipment-value",
+      "title": "強化プラスチック製の容器・浴槽製造業の出荷額",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-plastic-tank-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "reinforced-plastic-tank-manufacturing-industry-value-added",
+      "title": "強化プラスチック製の容器・浴槽製造業の付加価値額",
+      "href": "/ranking/reinforced-plastic-tank-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:reinforcing-bar-works-contractor-completed-construction",
@@ -2848,6 +3624,70 @@
       "title": "仏壇・神具などの製造所で働く人の数",
       "href": "/ranking/religious-article-maker-workers",
       "published": true
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-4plus-establishments",
+      "title": "宗教用具製造業の事業所数",
+      "href": "/ranking/religious-article-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-capital-investment",
+      "title": "宗教用具製造業の設備投資額",
+      "href": "/ranking/religious-article-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-employee-count",
+      "title": "宗教用具製造業の従業者数",
+      "href": "/ranking/religious-article-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-material-cost",
+      "title": "宗教用具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/religious-article-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-personnel-cost",
+      "title": "宗教用具製造業の人件費",
+      "href": "/ranking/religious-article-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-production-value",
+      "title": "宗教用具製造業の生産額",
+      "href": "/ranking/religious-article-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-shipment-value",
+      "title": "宗教用具製造業の出荷額",
+      "href": "/ranking/religious-article-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:religious-article-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "religious-article-manufacturing-industry-value-added",
+      "title": "宗教用具製造業の付加価値額",
+      "href": "/ranking/religious-article-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:religious-article-store-establishments",
@@ -3378,6 +4218,14 @@
       "published": true
     },
     {
+      "id": "ranking:rerolled-steel-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "rerolled-steel-manufacturing-industry-employee-count",
+      "title": "伸鉄業の従業者数",
+      "href": "/ranking/rerolled-steel-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:research-professional-services-employed-ratio",
       "kind": "ranking",
       "key": "research-professional-services-employed-ratio",
@@ -3490,6 +4338,14 @@
       "published": true
     },
     {
+      "id": "ranking:resident-foreigner-brazil",
+      "kind": "ranking",
+      "key": "resident-foreigner-brazil",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-brazil",
+      "published": false
+    },
+    {
       "id": "ranking:resident-foreigner-china",
       "kind": "ranking",
       "key": "resident-foreigner-china",
@@ -3504,6 +4360,86 @@
       "title": "在留外国人数（ヨーロッパ）",
       "href": "/ranking/resident-foreigner-europe",
       "published": true
+    },
+    {
+      "id": "ranking:resident-foreigner-june-brazil",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-brazil",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-brazil",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-china",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-china",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-china",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-korea",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-korea",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-korea",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-nepal",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-nepal",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-nepal",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-other-nationality",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-other-nationality",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-other-nationality",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-philippines",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-philippines",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-philippines",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-taiwan",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-taiwan",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-taiwan",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-total",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-total",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-total",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-usa",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-usa",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-usa",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-june-vietnam",
+      "kind": "ranking",
+      "key": "resident-foreigner-june-vietnam",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-june-vietnam",
+      "published": false
     },
     {
       "id": "ranking:resident-foreigner-korea",
@@ -3522,6 +4458,30 @@
       "published": true
     },
     {
+      "id": "ranking:resident-foreigner-other-nationality",
+      "kind": "ranking",
+      "key": "resident-foreigner-other-nationality",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-other-nationality",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-peru",
+      "kind": "ranking",
+      "key": "resident-foreigner-peru",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-peru",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-philippines",
+      "kind": "ranking",
+      "key": "resident-foreigner-philippines",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-philippines",
+      "published": false
+    },
+    {
       "id": "ranking:resident-foreigner-population",
       "kind": "ranking",
       "key": "resident-foreigner-population",
@@ -3536,6 +4496,30 @@
       "title": "在留外国人数（南アメリカ）",
       "href": "/ranking/resident-foreigner-south-america",
       "published": true
+    },
+    {
+      "id": "ranking:resident-foreigner-taiwan",
+      "kind": "ranking",
+      "key": "resident-foreigner-taiwan",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-taiwan",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-usa",
+      "kind": "ranking",
+      "key": "resident-foreigner-usa",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-usa",
+      "published": false
+    },
+    {
+      "id": "ranking:resident-foreigner-vietnam",
+      "kind": "ranking",
+      "key": "resident-foreigner-vietnam",
+      "title": "在留外国人数",
+      "href": "/ranking/resident-foreigner-vietnam",
+      "published": false
     },
     {
       "id": "ranking:resident-foreigners-korea",
@@ -3946,12 +4930,68 @@
       "published": true
     },
     {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-4plus-establishments",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の事業所数",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-capital-investment",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の設備投資額",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:resistor-capacitor-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "resistor-capacitor-manufacturing-industry-employee-count",
       "title": "抵抗器・コンデンサ・変成器・複合部品製造業の従業者数",
       "href": "/ranking/resistor-capacitor-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-material-cost",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-personnel-cost",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の人件費",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-production-value",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の生産額",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-shipment-value",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の出荷額",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:resistor-capacitor-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "resistor-capacitor-manufacturing-industry-value-added",
+      "title": "抵抗器・コンデンサ・変成器・複合部品製造業の付加価値額",
+      "href": "/ranking/resistor-capacitor-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:resort-club-workers",
@@ -4578,12 +5618,68 @@
       "published": true
     },
     {
+      "id": "ranking:retort-food-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-4plus-establishments",
+      "title": "レトルト食品製造業の事業所数",
+      "href": "/ranking/retort-food-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:retort-food-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-capital-investment",
+      "title": "レトルト食品製造業の設備投資額",
+      "href": "/ranking/retort-food-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:retort-food-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "retort-food-manufacturing-industry-employee-count",
       "title": "レトルト食品製造業の従業者数",
       "href": "/ranking/retort-food-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:retort-food-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-material-cost",
+      "title": "レトルト食品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/retort-food-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:retort-food-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-personnel-cost",
+      "title": "レトルト食品製造業の人件費",
+      "href": "/ranking/retort-food-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:retort-food-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-production-value",
+      "title": "レトルト食品製造業の生産額",
+      "href": "/ranking/retort-food-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:retort-food-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-shipment-value",
+      "title": "レトルト食品製造業の出荷額",
+      "href": "/ranking/retort-food-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:retort-food-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "retort-food-manufacturing-industry-value-added",
+      "title": "レトルト食品製造業の付加価値額",
+      "href": "/ranking/retort-food-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:retort-food-producer-establishment-count",
@@ -4600,6 +5696,62 @@
       "title": "レトルト食品の出荷額",
       "href": "/ranking/retort-food-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-4plus-establishments",
+      "title": "更生タイヤ製造業の事業所数",
+      "href": "/ranking/retread-tire-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-employee-count",
+      "title": "更生タイヤ製造業の従業者数",
+      "href": "/ranking/retread-tire-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-material-cost",
+      "title": "更生タイヤ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/retread-tire-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-personnel-cost",
+      "title": "更生タイヤ製造業の人件費",
+      "href": "/ranking/retread-tire-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-production-value",
+      "title": "更生タイヤ製造業の生産額",
+      "href": "/ranking/retread-tire-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-shipment-value",
+      "title": "更生タイヤ製造業の出荷額",
+      "href": "/ranking/retread-tire-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:retread-tire-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "retread-tire-manufacturing-industry-value-added",
+      "title": "更生タイヤ製造業の付加価値額",
+      "href": "/ranking/retread-tire-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:reused-soil-use-rate",
@@ -4706,12 +5858,68 @@
       "published": true
     },
     {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-4plus-establishments",
+      "title": "精米・精麦業の事業所数",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-capital-investment",
+      "title": "精米・精麦業の設備投資額",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:rice-barley-milling-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "rice-barley-milling-manufacturing-industry-employee-count",
       "title": "精米・精麦業の従業者数",
       "href": "/ranking/rice-barley-milling-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-material-cost",
+      "title": "精米・精麦業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-personnel-cost",
+      "title": "精米・精麦業の人件費",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-production-value",
+      "title": "精米・精麦業の生産額",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-shipment-value",
+      "title": "精米・精麦業の出荷額",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-barley-milling-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rice-barley-milling-manufacturing-industry-value-added",
+      "title": "精米・精麦業の付加価値額",
+      "href": "/ranking/rice-barley-milling-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:rice-binder-harvest-area-ratio",
@@ -4810,12 +6018,68 @@
       "published": false
     },
     {
+      "id": "ranking:rice-cracker-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-4plus-establishments",
+      "title": "せんべい・あられなど米菓の製造業の事業所数",
+      "href": "/ranking/rice-cracker-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-cracker-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-capital-investment",
+      "title": "せんべい・あられなど米菓の製造業の設備投資額",
+      "href": "/ranking/rice-cracker-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:rice-cracker-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "rice-cracker-manufacturing-industry-employee-count",
       "title": "せんべい・あられなど米菓の製造業の従業者数",
       "href": "/ranking/rice-cracker-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rice-cracker-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-material-cost",
+      "title": "せんべい・あられなど米菓の製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rice-cracker-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-cracker-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-personnel-cost",
+      "title": "せんべい・あられなど米菓の製造業の人件費",
+      "href": "/ranking/rice-cracker-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-cracker-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-production-value",
+      "title": "せんべい・あられなど米菓の製造業の生産額",
+      "href": "/ranking/rice-cracker-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-cracker-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-shipment-value",
+      "title": "せんべい・あられなど米菓の製造業の出荷額",
+      "href": "/ranking/rice-cracker-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-cracker-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rice-cracker-manufacturing-industry-value-added",
+      "title": "せんべい・あられなど米菓の製造業の付加価値額",
+      "href": "/ranking/rice-cracker-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:rice-cracker-producer-establishment-count",
@@ -5482,6 +6746,14 @@
       "published": true
     },
     {
+      "id": "ranking:rice-store-inventory",
+      "kind": "ranking",
+      "key": "rice-store-inventory",
+      "title": "米屋の商品手持額",
+      "href": "/ranking/rice-store-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:rice-store-sales",
       "kind": "ranking",
       "key": "rice-store-sales",
@@ -5538,6 +6810,22 @@
       "published": true
     },
     {
+      "id": "ranking:rice-wheat-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "rice-wheat-wholesale-goods-sales",
+      "title": "米麦の卸売販売額",
+      "href": "/ranking/rice-wheat-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-wheat-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "rice-wheat-wholesale-goods-seller-count",
+      "title": "米麦を扱う卸売事業所の数",
+      "href": "/ranking/rice-wheat-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:rice-wheat-wholesale-sales",
       "kind": "ranking",
       "key": "rice-wheat-wholesale-sales",
@@ -5586,12 +6874,68 @@
       "published": true
     },
     {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-4plus-establishments",
+      "title": "硬質プラスチック発泡製品製造業の事業所数",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-capital-investment",
+      "title": "硬質プラスチック発泡製品製造業の設備投資額",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:rigid-plastic-foam-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "rigid-plastic-foam-manufacturing-industry-employee-count",
       "title": "硬質プラスチック発泡製品製造業の従業者数",
       "href": "/ranking/rigid-plastic-foam-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-material-cost",
+      "title": "硬質プラスチック発泡製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-personnel-cost",
+      "title": "硬質プラスチック発泡製品製造業の人件費",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-production-value",
+      "title": "硬質プラスチック発泡製品製造業の生産額",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-shipment-value",
+      "title": "硬質プラスチック発泡製品製造業の出荷額",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rigid-plastic-foam-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rigid-plastic-foam-manufacturing-industry-value-added",
+      "title": "硬質プラスチック発泡製品製造業の付加価値額",
+      "href": "/ranking/rigid-plastic-foam-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:rigid-printed-circuit-board-producer-establishment-count",
@@ -6738,12 +8082,68 @@
       "published": true
     },
     {
+      "id": "ranking:robot-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-4plus-establishments",
+      "title": "ロボット製造業の事業所数",
+      "href": "/ranking/robot-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:robot-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-capital-investment",
+      "title": "ロボット製造業の設備投資額",
+      "href": "/ranking/robot-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:robot-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "robot-manufacturing-industry-employee-count",
       "title": "ロボット製造業の従業者数",
       "href": "/ranking/robot-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:robot-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-material-cost",
+      "title": "ロボット製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/robot-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:robot-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-personnel-cost",
+      "title": "ロボット製造業の人件費",
+      "href": "/ranking/robot-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:robot-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-production-value",
+      "title": "ロボット製造業の生産額",
+      "href": "/ranking/robot-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:robot-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-shipment-value",
+      "title": "ロボット製造業の出荷額",
+      "href": "/ranking/robot-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:robot-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "robot-manufacturing-industry-value-added",
+      "title": "ロボット製造業の付加価値額",
+      "href": "/ranking/robot-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:robot-part-producer-establishment-count",
@@ -6760,6 +8160,62 @@
       "title": "ロボットの部分品の出荷額",
       "href": "/ranking/robot-part-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-4plus-establishments",
+      "title": "ロックウール・同製品製造業の事業所数",
+      "href": "/ranking/rock-wool-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-employee-count",
+      "title": "ロックウール・同製品製造業の従業者数",
+      "href": "/ranking/rock-wool-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-material-cost",
+      "title": "ロックウール・同製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rock-wool-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-personnel-cost",
+      "title": "ロックウール・同製品製造業の人件費",
+      "href": "/ranking/rock-wool-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-production-value",
+      "title": "ロックウール・同製品製造業の生産額",
+      "href": "/ranking/rock-wool-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-shipment-value",
+      "title": "ロックウール・同製品製造業の出荷額",
+      "href": "/ranking/rock-wool-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rock-wool-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rock-wool-manufacturing-industry-value-added",
+      "title": "ロックウール・同製品製造業の付加価値額",
+      "href": "/ranking/rock-wool-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:roll-cake-price",
@@ -6978,12 +8434,60 @@
       "published": true
     },
     {
+      "id": "ranking:rope-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rope-manufacturing-industry-4plus-establishments",
+      "title": "ロープ・綱製造業の事業所数",
+      "href": "/ranking/rope-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:rope-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "rope-manufacturing-industry-employee-count",
       "title": "ロープ・綱製造業の従業者数",
       "href": "/ranking/rope-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rope-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rope-manufacturing-industry-material-cost",
+      "title": "ロープ・綱製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rope-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rope-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rope-manufacturing-industry-personnel-cost",
+      "title": "ロープ・綱製造業の人件費",
+      "href": "/ranking/rope-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rope-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rope-manufacturing-industry-production-value",
+      "title": "ロープ・綱製造業の生産額",
+      "href": "/ranking/rope-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rope-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rope-manufacturing-industry-shipment-value",
+      "title": "ロープ・綱製造業の出荷額",
+      "href": "/ranking/rope-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rope-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rope-manufacturing-industry-value-added",
+      "title": "ロープ・綱製造業の付加価値額",
+      "href": "/ranking/rope-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:rope-net-lace-manufacturing-employee-count",
@@ -7322,6 +8826,118 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-belt-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-4plus-establishments",
+      "title": "ゴムベルト製造業の事業所数",
+      "href": "/ranking/rubber-belt-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-belt-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-employee-count",
+      "title": "ゴムベルト製造業の従業者数",
+      "href": "/ranking/rubber-belt-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-belt-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-material-cost",
+      "title": "ゴムベルト製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rubber-belt-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-belt-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-personnel-cost",
+      "title": "ゴムベルト製造業の人件費",
+      "href": "/ranking/rubber-belt-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-belt-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-production-value",
+      "title": "ゴムベルト製造業の生産額",
+      "href": "/ranking/rubber-belt-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-belt-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-shipment-value",
+      "title": "ゴムベルト製造業の出荷額",
+      "href": "/ranking/rubber-belt-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-belt-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rubber-belt-manufacturing-industry-value-added",
+      "title": "ゴムベルト製造業の付加価値額",
+      "href": "/ranking/rubber-belt-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-4plus-establishments",
+      "title": "ゴム製履物・同附属品製造業の事業所数",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-employee-count",
+      "title": "ゴム製履物・同附属品製造業の従業者数",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-material-cost",
+      "title": "ゴム製履物・同附属品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-personnel-cost",
+      "title": "ゴム製履物・同附属品製造業の人件費",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-production-value",
+      "title": "ゴム製履物・同附属品製造業の生産額",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-shipment-value",
+      "title": "ゴム製履物・同附属品製造業の出荷額",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-footwear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rubber-footwear-manufacturing-industry-value-added",
+      "title": "ゴム製履物・同附属品製造業の付加価値額",
+      "href": "/ranking/rubber-footwear-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:rubber-glass-mold-producer-establishment-count",
       "kind": "ranking",
       "key": "rubber-glass-mold-producer-establishment-count",
@@ -7330,12 +8946,68 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-hose-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-4plus-establishments",
+      "title": "ゴムホース製造業の事業所数",
+      "href": "/ranking/rubber-hose-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-hose-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-capital-investment",
+      "title": "ゴムホース製造業の設備投資額",
+      "href": "/ranking/rubber-hose-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:rubber-hose-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "rubber-hose-manufacturing-industry-employee-count",
       "title": "ゴムホース製造業の従業者数",
       "href": "/ranking/rubber-hose-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rubber-hose-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-material-cost",
+      "title": "ゴムホース製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/rubber-hose-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-hose-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-personnel-cost",
+      "title": "ゴムホース製造業の人件費",
+      "href": "/ranking/rubber-hose-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-hose-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-production-value",
+      "title": "ゴムホース製造業の生産額",
+      "href": "/ranking/rubber-hose-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-hose-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-shipment-value",
+      "title": "ゴムホース製造業の出荷額",
+      "href": "/ranking/rubber-hose-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-hose-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "rubber-hose-manufacturing-industry-value-added",
+      "title": "ゴムホース製造業の付加価値額",
+      "href": "/ranking/rubber-hose-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:rubber-leather-nitrogen-oxide-emissions",
@@ -7458,6 +9130,14 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-products-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-establishments-10-299-employees",
+      "title": "ゴム製品製造業の事業所数",
+      "href": "/ranking/rubber-products-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:rubber-products-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "rubber-products-manufacturing-establishments-30-299-employees",
@@ -7471,6 +9151,14 @@
       "key": "rubber-products-manufacturing-establishments-300-plus-employees",
       "title": "ゴム製品製造業の事業所数",
       "href": "/ranking/rubber-products-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-fixed-assets-10plus",
+      "title": "ゴム製品製造業の有形固定資産額",
+      "href": "/ranking/rubber-products-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -7551,6 +9239,22 @@
       "key": "rubber-products-manufacturing-value-added-per-employee",
       "title": "ゴム製品製造業の従業者1人当たり付加価値額",
       "href": "/ranking/rubber-products-manufacturing-value-added-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:rubberized-cloth-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "rubberized-cloth-manufacturing-industry-4plus-establishments",
+      "title": "ゴム引布・同製品製造業の事業所数",
+      "href": "/ranking/rubberized-cloth-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:rubberized-cloth-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "rubberized-cloth-manufacturing-industry-employee-count",
+      "title": "ゴム引布・同製品製造業の従業者数",
+      "href": "/ranking/rubberized-cloth-manufacturing-industry-employee-count",
       "published": false
     },
     {

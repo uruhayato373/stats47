@@ -20,15 +20,19 @@ export const watchGlassesStoreEstablishments: MetricConfig = {
   "surveyId": "economic-census-activity",
   "supplementalSources": [
     {
-      "years": [2004],
+      "years": [
+        2004
+      ],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
         "displayName": "経済産業省「商業統計調査」",
-        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
       },
-      "entities": ["prefecture"],
-      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+      "entities": [
+        "prefecture"
+      ],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る"
     },
     {
       "years": [
@@ -57,7 +61,10 @@ export const watchGlassesStoreEstablishments: MetricConfig = {
         "displayName": "商業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003014349"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -79,16 +86,23 @@ export const watchGlassesStoreEstablishments: MetricConfig = {
     "reason": "経済センサス‐活動調査の2021年の卸売・小売の表は細分類の値が一部の事業所にとどまり（全国計が小分類と大きく食い違う）、県どうしを比べられない"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "years": [2004, 2007, 2012, 2014, 2016]
+    "years": [
+      2004,
+      2007,
+      2012,
+      2014,
+      2016
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -107,5 +121,12 @@ export const watchGlassesStoreEstablishments: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014408",
+    "cdCat01": "010000000",
+    "cdCat02": "607",
+    "displayName": "商業統計調査"
+  }
 };

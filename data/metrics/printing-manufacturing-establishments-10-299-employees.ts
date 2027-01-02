@@ -1,0 +1,122 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const printingManufacturingEstablishments10299Employees: MetricConfig = {
+  "key": "printing-manufacturing-establishments-10-299-employees",
+  "title": "印刷業の事業所数",
+  "subtitle": "従業者10〜299人",
+  "description": "経済センサス‐活動調査で、産業中分類「印刷業」の事業所のうち、従業者が10〜299人の事業所の数。",
+  "note": "従業者4人以上の事業所の集計のうちの区分。2011年の値は2012年2月1日現在、2016年の値は2016年6月1日現在。市区町村の値は2016年だけ。値が伏せられた地域は順位に含まれない。",
+  "unit": "事業所",
+  "category": "miningindustry",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003389420",
+    "cdCat01": "110",
+    "cdCat02": "03730",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003389420"
+  },
+  "surveyId": "economic-census-activity",
+  "entities": [
+    "prefecture",
+    "city"
+  ],
+  "years": {
+    "years": [
+      2011,
+      2016
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "事業所/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389789",
+        "cdCat01": "110",
+        "cdCat02": "4370",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389789"
+      },
+      "reason": "2016年の表に無い2011年を、平成24年経済センサス‐活動調査の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389421",
+        "cdCat01": "110",
+        "cdCat02": "03730",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389421"
+      },
+      "reason": "政令指定都市以外の市区町村の値を市区町村の表から足す",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389420",
+        "cdCat01": "110",
+        "cdCat02": "03730",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389420"
+      },
+      "reason": "中分類の政令指定都市の値は市区町村の表に無いので、政令指定都市の表から足す",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003389421",
+    "cdCat01": "110",
+    "cdCat02": "03730",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003389421"
+  },
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "isActive": true
+};

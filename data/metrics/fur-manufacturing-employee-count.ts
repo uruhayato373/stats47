@@ -232,19 +232,36 @@ export const furManufacturingEmployeeCount: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": ["prefecture"],
+  "entities": [
+    "prefecture"
+  ],
   "seriesEnd": {
     "lastYear": 2021,
     "reason": "次の回からは、値のある県が5県に満たないか、この業種の県別の値が無い"
   },
   "years": {
-    "years": [1981, 1986, 1991, 1994, 1996, 1999, 2001, 2004, 2006, 2009, 2012, 2014, 2016, 2021]
+    "years": [
+      1981,
+      1986,
+      1991,
+      1994,
+      1996,
+      1999,
+      2001,
+      2004,
+      2006,
+      2009,
+      2012,
+      2014,
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -263,5 +280,6 @@ export const furManufacturingEmployeeCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

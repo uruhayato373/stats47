@@ -269,5 +269,6 @@ export const constructionMiningMachineryManufacturingEstablishmentCount: MetricC
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

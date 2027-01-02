@@ -6,7 +6,7 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
   "title": "製造業の粗付加価値額",
   "subtitle": "従業者4人以上の事業所",
   "description": "製造業の事業所の1年間の製造品出荷額等から、内国消費税などの額と原材料使用額等を差し引いた粗付加価値額。",
-  "note": "従業者4人以上の事業所の値。市区町村の値は調査当時の区域で、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。2016〜2018年の値は都道府県だけで、2017〜2019年の調査による前の年の実績。29人以下の事業所を含め全ての事業所を粗付加価値額で数えるので、従業者30人以上を付加価値額で数える指標とは値が違う。",
+  "note": "従業者4人以上の事業所の値。市区町村の値は調査当時の区域で、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。2016〜2018年の値は都道府県だけで、2017〜2019年の調査による前の年の実績。29人以下の事業所を含め全ての事業所を粗付加価値額で数えるので、従業者30人以上を付加価値額で数える指標とは値が違う。2011年の値は平成24年経済センサス‐活動調査による。2015年の値は平成28年経済センサス‐活動調査による。市区町村の2011年の値は無い。市区町村の2015年の値は無い。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -30,9 +30,6 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
   "surveyId": "industrial-statistics",
   "supplementalSources": [
     {
-      "years": [
-        2007
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003014158",
@@ -44,12 +41,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2007
       ]
     },
     {
-      "years": [
-        2007
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003014159",
@@ -61,12 +58,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
       "entities": [
         "city"
+      ],
+      "years": [
+        2007
       ]
     },
     {
-      "years": [
-        2008
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003031586",
@@ -78,12 +75,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2008
       ]
     },
     {
-      "years": [
-        2008
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003031587",
@@ -95,12 +92,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
       "entities": [
         "city"
+      ],
+      "years": [
+        2008
       ]
     },
     {
-      "years": [
-        2009
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003086631",
@@ -112,12 +109,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2009
       ]
     },
     {
-      "years": [
-        2009
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003086651",
@@ -129,12 +126,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
       "entities": [
         "city"
+      ],
+      "years": [
+        2009
       ]
     },
     {
-      "years": [
-        2010
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003094919",
@@ -146,12 +143,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2010
       ]
     },
     {
-      "years": [
-        2010
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003094938",
@@ -163,12 +160,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
       "entities": [
         "city"
+      ],
+      "years": [
+        2010
       ]
     },
     {
-      "years": [
-        2013
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003130747",
@@ -177,12 +174,15 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
       },
-      "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う"
+      "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
+      "entities": [
+        "prefecture"
+      ],
+      "years": [
+        2013
+      ]
     },
     {
-      "years": [
-        2014
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003144102",
@@ -191,12 +191,15 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
       },
-      "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う"
+      "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
+      "entities": [
+        "prefecture"
+      ],
+      "years": [
+        2014
+      ]
     },
     {
-      "years": [
-        2016
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003325927",
@@ -213,12 +216,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "2017年からの都道府県の値を、市区町村の表の都道府県の行から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2016
       ]
     },
     {
-      "years": [
-        2017
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003395318",
@@ -235,12 +238,12 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "2017年からの都道府県の値を、市区町村の表の都道府県の行から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2017
       ]
     },
     {
-      "years": [
-        2018
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003433001",
@@ -257,6 +260,123 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       "reason": "2017年からの都道府県の値を、市区町村の表の都道府県の行から補う",
       "entities": [
         "prefecture"
+      ],
+      "years": [
+        2018
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130818",
+        "cdCat01": "060000000",
+        "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130818"
+      },
+      "reason": "2013・2014年の市区町村の値を、地域を分類軸に持つ市区町村の表から補う",
+      "entities": [
+        "city"
+      ],
+      "years": [
+        2013
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003152821",
+        "cdCat01": "060000000",
+        "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003152821"
+      },
+      "reason": "2013・2014年の市区町村の値を、地域を分類軸に持つ市区町村の表から補う",
+      "entities": [
+        "city"
+      ],
+      "years": [
+        2014
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130747",
+        "cdCat01": "060000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+      },
+      "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
+      "years": [
+        2013
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144102",
+        "cdCat01": "060000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+      },
+      "reason": "主出典の表に無い年の都道府県と政令指定都市の値を、同じ項目を同じ定義で載せた別の回の表から補う",
+      "years": [
+        2014
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389789",
+        "cdCat01": "180",
+        "cdCat02": "1750",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389789"
+      },
+      "reason": "工業統計調査が無い2011年を、経済センサス‐活動調査の表から補う",
+      "entities": [
+        "prefecture"
+      ],
+      "years": [
+        2011
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389420",
+        "cdCat01": "180",
+        "cdCat02": "01490",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389420"
+      },
+      "reason": "2015年の値を、平成28年経済センサス‐活動調査の表から補う",
+      "entities": [
+        "prefecture"
+      ],
+      "years": [
+        2015
       ]
     }
   ],
@@ -270,9 +390,11 @@ export const manufacturingGrossValueAddedIndustrialStatistics: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
       2012,
       2013,
       2014,
+      2015,
       2016,
       2017,
       2018

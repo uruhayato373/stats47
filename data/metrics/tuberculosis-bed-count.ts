@@ -5,7 +5,7 @@ export const tuberculosisBedCount: MetricConfig = {
   "key": "tuberculosis-bed-count",
   "title": "結核の患者のための病床数",
   "description": "病院にある結核病床の数。",
-  "note": "実際に使われている数ではなく、許可された病床の数。",
+  "note": "実際に使われている数ではなく、許可された病床の数。市区町村の値は2008〜2019年。政令指定都市は区ごとの値で、市全体の値は無い。今の市区町村に無いコードの地域（再編前の浜松市の区、政令指定都市になる前の熊本市・相模原市・岡山市など）の値は載らない。",
   "unit": "床",
   "category": "socialsecurity",
   "source": {
@@ -39,7 +39,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0002013832"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -57,7 +60,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003421822"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -75,7 +81,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003404367"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -93,7 +102,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003295947"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -111,7 +123,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004011988"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -130,7 +145,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003154274"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -149,7 +167,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003074490"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -168,7 +189,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079232"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -187,7 +211,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003027878"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -206,7 +233,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003092877"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -225,7 +255,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003027866"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -244,7 +277,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004048415"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -263,7 +299,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003124689"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -282,7 +321,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003106047"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -301,7 +343,10 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0001455723"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -319,11 +364,246 @@ export const tuberculosisBedCount: MetricConfig = {
         "displayName": "医療施設調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004024811"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027866",
+        "cdTab": "58",
+        "cdCat01": "11",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027866",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2008年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027878",
+        "cdTab": "58",
+        "cdCat01": "11",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027878",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2009年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079232",
+        "cdTab": "01",
+        "cdCat01": "11",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079232",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2010年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003074490",
+        "cdTab": "58",
+        "cdCat01": "11",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003074490",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2011年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003092877",
+        "cdTab": "58",
+        "cdCat01": "11",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003092877",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2012年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003106047",
+        "cdTab": "58",
+        "cdCat01": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003106047",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2013年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124689",
+        "cdTab": "58",
+        "cdCat02": "10",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124689",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2014年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003154274",
+        "cdTab": "58",
+        "cdCat01": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003154274",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2015年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001455723",
+        "cdTab": "58",
+        "cdCat01": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001455723",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2016年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003300509",
+        "cdTab": "58",
+        "cdCat01": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003300509",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2017年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404862",
+        "cdTab": "58",
+        "cdCat01": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404862",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2018年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2008,
@@ -333,7 +613,7 @@ export const tuberculosisBedCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -352,5 +632,17 @@ export const tuberculosisBedCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003421874",
+    "cdTab": "58",
+    "cdCat01": "10",
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "code-name"
+    },
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003421874",
+    "displayName": "医療施設調査"
+  }
 };

@@ -16,7 +16,8 @@ export const residentForeignersKorea: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",
@@ -49,5 +50,26 @@ export const residentForeignersKorea: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
-  }
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003147283",
+    "cdTab": "101",
+    "cdCat01": "901",
+    "displayName": "在留外国人統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003147283"
+  },
+  "cityYearExclusions": [
+    {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "kind": "cadence-alignment",
+      "reason": "市区町村の表は6月末と12月末の値を同じ表に持つ。2013〜2016年は取り込みが12月末を選べず、2017年は6月末の値しか無いため、年末の値だけがある2012年を載せる"
+    }
+  ]
 };

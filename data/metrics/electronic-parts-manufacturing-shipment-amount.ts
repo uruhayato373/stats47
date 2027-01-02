@@ -5,7 +5,7 @@ export const electronicPartsManufacturingShipmentAmount: MetricConfig = {
   "key": "electronic-parts-manufacturing-shipment-amount",
   "title": "電子部品製造業の出荷額",
   "description": "経済構造実態調査の製造業事業所調査で、産業中分類「電子部品・デバイス・電子回路製造業」に当たる事業所 (電子デバイス、電子部品、記録メディア、電子回路など) の1年間の製造品出荷額等 (製品の出荷額に加工賃収入などを加えた金額) を地域ごとに合計した値。",
-  "note": "各年の1年間の実績。2020年までは従業者4人以上の事業所、2021年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2020年から含まない。2019年までは主に工業統計調査、2011年・2015年・2020年は経済センサス‐活動調査の値。2024年は、和歌山県・沖縄県は秘匿のため値を載せていない。市区町村の値は従業者4人以上の事業所の値で、調査当時の区域のため、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
+  "note": "各年の1年間の実績。2020年までは従業者4人以上の事業所、2021年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2020年から含まない。2019年までは主に工業統計調査、2011年・2015年・2020年は経済センサス‐活動調査の値。2024年は、和歌山県・沖縄県は秘匿のため値を載せていない。市区町村の値は従業者4人以上の事業所の値で、調査当時の区域のため、その後の合併は反映していない。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -500,6 +500,150 @@ export const electronicPartsManufacturingShipmentAmount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
       },
       "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130818",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130818"
+      },
+      "reason": "2013・2014年の市区町村の値を、地域を分類軸に持つ市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003152821",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003152821"
+      },
+      "reason": "2013・2014年の市区町村の値を、地域を分類軸に持つ市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014158",
+        "cdCat01": "050000000",
+        "cdCat02": "29",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014158"
+      },
+      "reason": "市区町村の表に産業別の行が無い政令指定都市と東京特別区部の値を、都道府県と政令指定都市の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031586",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031586"
+      },
+      "reason": "市区町村の表に産業別の行が無い政令指定都市と東京特別区部の値を、都道府県と政令指定都市の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086631",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086631"
+      },
+      "reason": "市区町村の表に産業別の行が無い政令指定都市と東京特別区部の値を、都道府県と政令指定都市の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094919",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094919"
+      },
+      "reason": "市区町村の表に産業別の行が無い政令指定都市と東京特別区部の値を、都道府県と政令指定都市の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097908",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097908"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097907",
+        "cdCat01": "050000000",
+        "cdCat02": "28",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097907"
+      },
+      "reason": "市区町村の表に産業別の行が無い政令指定都市と東京特別区部の値を、都道府県と政令指定都市の表から補う",
       "entities": [
         "city"
       ]

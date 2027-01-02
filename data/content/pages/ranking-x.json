@@ -2,6 +2,62 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-4plus-establishments",
+      "title": "Ｘ線装置製造業の事業所数",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-employee-count",
+      "title": "Ｘ線装置製造業の従業者数",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-material-cost",
+      "title": "Ｘ線装置製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-personnel-cost",
+      "title": "Ｘ線装置製造業の人件費",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-production-value",
+      "title": "Ｘ線装置製造業の生産額",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-shipment-value",
+      "title": "Ｘ線装置製造業の出荷額",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:x-ray-equipment-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "x-ray-equipment-manufacturing-industry-value-added",
+      "title": "Ｘ線装置製造業の付加価値額",
+      "href": "/ranking/x-ray-equipment-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:x-ray-simulator-hospital-count",
       "kind": "ranking",
       "key": "x-ray-simulator-hospital-count",

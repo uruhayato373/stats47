@@ -866,6 +866,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:sheet-glass-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "sheet-glass-wholesale-goods-sales",
+      "title": "板ガラスの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/sheet-glass-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sheet-glass-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "sheet-glass-wholesale-goods-seller-count",
+      "title": "板ガラスを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sheet-glass-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:sheet-metal-contractor-establishments",
       "kind": "municipality-ranking",
       "key": "sheet-metal-contractor-establishments",
@@ -960,6 +976,14 @@
       "title": "靴・履物店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/shoe-footwear-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:shoe-footwear-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "shoe-footwear-store-inventory",
+      "title": "靴・履物店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/shoe-footwear-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:shoe-footwear-store-sales",
@@ -2050,6 +2074,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:sporting-goods-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "sporting-goods-wholesale-goods-sales",
+      "title": "スポーツ用品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/sporting-goods-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sporting-goods-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "sporting-goods-wholesale-goods-seller-count",
+      "title": "スポーツ用品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sporting-goods-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:sports-facility-all-count",
       "kind": "municipality-ranking",
       "key": "sports-facility-all-count",
@@ -2160,6 +2200,14 @@
       "title": "スポーツ用品・おもちゃ・楽器の店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/sports-toy-instrument-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:sports-toy-instrument-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "sports-toy-instrument-store-inventory",
+      "title": "スポーツ用品・おもちゃ・楽器の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-toy-instrument-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:sports-toy-instrument-store-sales",
@@ -3098,6 +3146,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:steel-product-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "steel-product-group-wholesale-goods-sales",
+      "title": "鉄鋼製品の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-product-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-product-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "steel-product-group-wholesale-goods-seller-count",
+      "title": "鉄鋼製品の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-product-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:steel-product-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "steel-product-wholesale-establishments",
@@ -3768,6 +3832,22 @@
       "title": "さつまいもを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/sweet-potato-farm-entity-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:synthetic-detergent-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "synthetic-detergent-wholesale-goods-sales",
+      "title": "合成洗剤の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/synthetic-detergent-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:synthetic-detergent-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "synthetic-detergent-wholesale-goods-seller-count",
+      "title": "合成洗剤を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/synthetic-detergent-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:system-kitchen-household-ownership-rate",

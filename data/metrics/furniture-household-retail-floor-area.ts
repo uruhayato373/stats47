@@ -15,7 +15,8 @@ export const furnitureHouseholdRetailFloorArea: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",
@@ -48,5 +49,48 @@ export const furnitureHouseholdRetailFloorArea: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014408",
+        "cdCat01": "060000000",
+        "cdCat02": "59",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014408"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014409",
+        "cdCat01": "060000000",
+        "cdCat02": "59",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014409"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
+    }
+  ],
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014408",
+    "cdCat01": "060000000",
+    "cdCat02": "59",
+    "displayName": "商業統計調査"
   }
 };

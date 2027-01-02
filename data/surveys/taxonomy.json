@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-30T08:30:00.662Z",
   "masterSurveyCount": 314,
   "ranking": {
-    "metrics": 24189,
-    "activeMetrics": 22573,
-    "applicableMetrics": 23910,
-    "activeApplicableMetrics": 22310,
+    "metrics": 28628,
+    "activeMetrics": 27012,
+    "applicableMetrics": 28349,
+    "activeApplicableMetrics": 26749,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 23910,
+    "resolved": 28349,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 22310,
+    "activeResolved": 26749,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -293,7 +293,7 @@
       "agricultural-price-statistics": 15,
       "agricultural-research-institute-survey": 78,
       "agricultural-structure-survey": 6,
-      "agriculture-forestry-census": 515,
+      "agriculture-forestry-census": 555,
       "agriculture-management-survey": 23,
       "air-pollutant-emission-survey": 108,
       "air-pollution-control-law-status": 57,
@@ -310,7 +310,7 @@
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
       "commercial-dynamics-survey": 34,
-      "commercial-statistics": 267,
+      "commercial-statistics": 366,
       "communications-usage-trend-survey": 286,
       "community-farming-survey": 67,
       "comprehensive-construction-statistics": 6,
@@ -324,7 +324,7 @@
       "deposit-statistics": 1,
       "doctorless-district-survey": 1,
       "dv-consultation-report": 1,
-      "economic-census-activity": 1434,
+      "economic-census-activity": 5560,
       "economic-census-basic": 687,
       "economic-structure-survey": 117,
       "electricity-business-statistics": 3,
@@ -379,7 +379,7 @@
       "immigration-control-statistics": 19,
       "inbound-consumption-survey": 27,
       "industrial-production-statistics": 10,
-      "industrial-statistics": 1125,
+      "industrial-statistics": 1126,
       "industrial-waste-survey": 27,
       "information-communications-industry-survey": 15,
       "insurance-rate-org-statistics": 39,
@@ -400,7 +400,7 @@
       "livestock-statistics": 82,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
-      "local-education-expense-survey": 77,
+      "local-education-expense-survey": 167,
       "local-election-results": 4,
       "local-election-statistics": 2,
       "local-finance": 520,
@@ -491,7 +491,7 @@
       "service-industry-dynamics-survey": 9,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 114,
-      "social-education-survey": 553,
+      "social-education-survey": 587,
       "social-life-basic-survey": 615,
       "social-welfare-facility-survey": 151,
       "sole-proprietor-survey": 17,
@@ -500,7 +500,7 @@
       "specified-industry-petroleum-consumption": 3,
       "specified-service-industries-survey": 239,
       "sports-facilities-survey": 3,
-      "student-guidance-issues-survey": 53,
+      "student-guidance-issues-survey": 102,
       "telecommunications-contract-share-quarterly": 2,
       "telecommunications-service-contract-report": 6,
       "traffic-accident-statistics": 23,
@@ -8515,7 +8515,7 @@
     },
     {
       "surveyId": "agriculture-forestry-census",
-      "rankingCount": 515,
+      "rankingCount": 555,
       "themeKeys": [
         "agriculture-production",
         "forestry-timber",
@@ -9603,7 +9603,7 @@
     },
     {
       "surveyId": "commercial-statistics",
-      "rankingCount": 267,
+      "rankingCount": 366,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -9830,7 +9830,7 @@
     },
     {
       "surveyId": "economic-census-activity",
-      "rankingCount": 1434,
+      "rankingCount": 5560,
       "themeKeys": [
         "business-demography",
         "construction-industry",
@@ -11389,7 +11389,7 @@
     },
     {
       "surveyId": "industrial-statistics",
-      "rankingCount": 1125,
+      "rankingCount": 1126,
       "themeKeys": [
         "manufacturing"
       ],
@@ -12848,7 +12848,7 @@
     },
     {
       "surveyId": "local-education-expense-survey",
-      "rankingCount": 77,
+      "rankingCount": 167,
       "themeKeys": [
         "education-culture"
       ],
@@ -16556,7 +16556,7 @@
     },
     {
       "surveyId": "social-education-survey",
-      "rankingCount": 553,
+      "rankingCount": 587,
       "themeKeys": [
         "community-participation",
         "cultural-participation",
@@ -16945,7 +16945,7 @@
     },
     {
       "surveyId": "student-guidance-issues-survey",
-      "rankingCount": 53,
+      "rankingCount": 102,
       "themeKeys": [
         "education-culture"
       ],

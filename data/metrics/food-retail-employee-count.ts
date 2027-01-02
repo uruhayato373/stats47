@@ -17,7 +17,10 @@ export const foodRetailEmployeeCount: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "from": 2024,
     "to": 2024
@@ -26,7 +29,7 @@ export const foodRetailEmployeeCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -45,5 +48,6 @@ export const foodRetailEmployeeCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "経済センサスなど"
 };

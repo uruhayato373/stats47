@@ -11,10 +11,11 @@ export const goodsInventoryWholesaleRetail: MetricConfig = {
     "statsDataId": "0000010103",
     "cdCat01": "C3505",
     "displayName": "社会・人口統計体系",
-    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -28,22 +29,29 @@ export const goodsInventoryWholesaleRetail: MetricConfig = {
       1997,
       2002,
       2007,
-      2011,
-    ],
+      2011
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
-    "decimalPlaces": 0,
+    "decimalPlaces": 0
   },
   "calculation": {
-    "isCalculated": false,
+    "isCalculated": false
   },
   "seoTitle": "商品手持額（卸売業＋小売業）",
   "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014408",
+    "cdCat01": "050000000",
+    "cdCat02": "0",
+    "displayName": "商業統計調査"
+  }
 };

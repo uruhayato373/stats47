@@ -112,6 +112,23 @@ export const householdUtensilStoreSales: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149505",
+        "cdCat01": "0031000",
+        "cdCat02": "602",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149505"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
     }
   ],
   "entities": [
@@ -130,7 +147,7 @@ export const householdUtensilStoreSales: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

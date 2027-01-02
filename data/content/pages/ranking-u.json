@@ -274,6 +274,46 @@
       "published": true
     },
     {
+      "id": "ranking:unclassified-retail-store-establishments",
+      "kind": "ranking",
+      "key": "unclassified-retail-store-establishments",
+      "title": "ほかに分類されない商品の小売店の数",
+      "href": "/ranking/unclassified-retail-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-retail-store-floor-area",
+      "kind": "ranking",
+      "key": "unclassified-retail-store-floor-area",
+      "title": "ほかに分類されない商品の小売店の売場面積",
+      "href": "/ranking/unclassified-retail-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-retail-store-inventory",
+      "kind": "ranking",
+      "key": "unclassified-retail-store-inventory",
+      "title": "ほかに分類されない商品の小売店の商品手持額",
+      "href": "/ranking/unclassified-retail-store-inventory",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-retail-store-sales",
+      "kind": "ranking",
+      "key": "unclassified-retail-store-sales",
+      "title": "ほかに分類されない商品の小売店の年間販売額",
+      "href": "/ranking/unclassified-retail-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-retail-store-workers",
+      "kind": "ranking",
+      "key": "unclassified-retail-store-workers",
+      "title": "ほかに分類されない商品の小売店で働く人の数",
+      "href": "/ranking/unclassified-retail-store-workers",
+      "published": false
+    },
+    {
       "id": "ranking:unclassified-symptoms-average-length-of-stay",
       "kind": "ranking",
       "key": "unclassified-symptoms-average-length-of-stay",
@@ -327,6 +367,62 @@
       "key": "unclassified-use-building-planned-construction-cost-calendar-city",
       "title": "1〜12月に着工した用途が分類されない建築物の工事費予定額",
       "href": "/ranking/unclassified-use-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2007-establishments",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2007-establishments",
+      "title": "ほかに分類されない商品の卸売事業所の数",
+      "href": "/ranking/unclassified-wholesale-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2007-inventory",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2007-inventory",
+      "title": "ほかに分類されない商品の卸売の商品手持額",
+      "href": "/ranking/unclassified-wholesale-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2007-sales",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2007-sales",
+      "title": "ほかに分類されない商品の卸売の年間販売額",
+      "href": "/ranking/unclassified-wholesale-2007-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2007-workers",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2007-workers",
+      "title": "ほかに分類されない商品の卸売事業所で働く人の数",
+      "href": "/ranking/unclassified-wholesale-2007-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2014-establishments",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2014-establishments",
+      "title": "ほかに分類されない商品の卸売事業所の数",
+      "href": "/ranking/unclassified-wholesale-2014-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2014-sales",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2014-sales",
+      "title": "ほかに分類されない商品の卸売の年間販売額",
+      "href": "/ranking/unclassified-wholesale-2014-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-wholesale-2014-workers",
+      "kind": "ranking",
+      "key": "unclassified-wholesale-2014-workers",
+      "title": "ほかに分類されない商品の卸売事業所で働く人の数",
+      "href": "/ranking/unclassified-wholesale-2014-workers",
       "published": false
     },
     {
@@ -416,6 +512,22 @@
       "title": "下着の卸売事業所の数",
       "href": "/ranking/underwear-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:underwear-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "underwear-wholesale-goods-sales",
+      "title": "下着類の卸売販売額",
+      "href": "/ranking/underwear-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "underwear-wholesale-goods-seller-count",
+      "title": "下着類を扱う卸売事業所の数",
+      "href": "/ranking/underwear-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:underwear-wholesale-sales",
@@ -562,12 +674,68 @@
       "published": false
     },
     {
+      "id": "ranking:uniform-workwear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-4plus-establishments",
+      "title": "制服・作業服・スポーツ服の製造業の事業所数",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-capital-investment",
+      "title": "制服・作業服・スポーツ服の製造業の設備投資額",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:uniform-workwear-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "uniform-workwear-manufacturing-industry-employee-count",
       "title": "制服・作業服・スポーツ服の製造業の従業者数",
       "href": "/ranking/uniform-workwear-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-material-cost",
+      "title": "制服・作業服・スポーツ服の製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-personnel-cost",
+      "title": "制服・作業服・スポーツ服の製造業の人件費",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-production-value",
+      "title": "制服・作業服・スポーツ服の製造業の生産額",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-shipment-value",
+      "title": "制服・作業服・スポーツ服の製造業の出荷額",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-value-added",
+      "title": "制服・作業服・スポーツ服の製造業の付加価値額",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:uninhabited-land-share",
@@ -1874,6 +2042,94 @@
       "published": true
     },
     {
+      "id": "ranking:upstream-downstream-cooperation-forest-area-education",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-forest-area-education",
+      "title": "川の上流と下流が協力して整えた森林の面積",
+      "href": "/ranking/upstream-downstream-cooperation-forest-area-education",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-forest-area-fishermen-forest",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-forest-area-fishermen-forest",
+      "title": "川の上流と下流が協力して整えた森林の面積",
+      "href": "/ranking/upstream-downstream-cooperation-forest-area-fishermen-forest",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-forest-area-forestry-experience",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-forest-area-forestry-experience",
+      "title": "川の上流と下流が協力して整えた森林の面積",
+      "href": "/ranking/upstream-downstream-cooperation-forest-area-forestry-experience",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-forest-area-other-purpose",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-forest-area-other-purpose",
+      "title": "川の上流と下流が協力して整えた森林の面積",
+      "href": "/ranking/upstream-downstream-cooperation-forest-area-other-purpose",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-forest-area-water-source",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-forest-area-water-source",
+      "title": "川の上流と下流が協力して整えた森林の面積",
+      "href": "/ranking/upstream-downstream-cooperation-forest-area-water-source",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-municipality-count",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-municipality-count",
+      "title": "川の上流と下流が協力して森林を整えた市区町村の数",
+      "href": "/ranking/upstream-downstream-cooperation-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-municipality-count-education",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-municipality-count-education",
+      "title": "川の上流と下流が協力して森林を整えた市区町村の数",
+      "href": "/ranking/upstream-downstream-cooperation-municipality-count-education",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-municipality-count-fishermen-forest",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-municipality-count-fishermen-forest",
+      "title": "川の上流と下流が協力して森林を整えた市区町村の数",
+      "href": "/ranking/upstream-downstream-cooperation-municipality-count-fishermen-forest",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-municipality-count-forestry-experience",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-municipality-count-forestry-experience",
+      "title": "川の上流と下流が協力して森林を整えた市区町村の数",
+      "href": "/ranking/upstream-downstream-cooperation-municipality-count-forestry-experience",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-municipality-count-other-purpose",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-municipality-count-other-purpose",
+      "title": "川の上流と下流が協力して森林を整えた市区町村の数",
+      "href": "/ranking/upstream-downstream-cooperation-municipality-count-other-purpose",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-municipality-count-water-source",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-municipality-count-water-source",
+      "title": "川の上流と下流が協力して森林を整えた市区町村の数",
+      "href": "/ranking/upstream-downstream-cooperation-municipality-count-water-source",
+      "published": false
+    },
+    {
       "id": "ranking:ur-corporation-rented-dwellings",
       "kind": "ranking",
       "key": "ur-corporation-rented-dwellings",
@@ -1904,6 +2160,14 @@
       "title": "UR・公社の賃貸住宅の1か月の家賃",
       "href": "/ranking/ur-rented-home-monthly-rent",
       "published": true
+    },
+    {
+      "id": "ranking:urban-agricultural-area-municipality-count",
+      "kind": "ranking",
+      "key": "urban-agricultural-area-municipality-count",
+      "title": "市区町村の数（指定都市は区ごと）",
+      "href": "/ranking/urban-agricultural-area-municipality-count",
+      "published": false
     },
     {
       "id": "ranking:urban-green-space-area",
@@ -2160,6 +2424,22 @@
       "title": "中古の自動車部品の卸売事業所の数",
       "href": "/ranking/used-auto-parts-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:used-auto-parts-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "used-auto-parts-wholesale-goods-sales",
+      "title": "自動車中古部品の卸売販売額",
+      "href": "/ranking/used-auto-parts-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-auto-parts-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "used-auto-parts-wholesale-goods-seller-count",
+      "title": "自動車中古部品を扱う卸売事業所の数",
+      "href": "/ranking/used-auto-parts-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:used-auto-parts-wholesale-sales",

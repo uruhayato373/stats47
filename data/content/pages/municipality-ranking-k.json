@@ -98,6 +98,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:kimono-bedding-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "kimono-bedding-store-inventory",
+      "title": "呉服店・布団店などの和服・寝具の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/kimono-bedding-store-inventory",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:kimono-bedding-store-sales",
       "kind": "municipality-ranking",
       "key": "kimono-bedding-store-sales",
@@ -160,6 +168,22 @@
       "title": "幼稚園費の市区町村ランキング",
       "href": "/municipalities/ranking/kindergarten-expense-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:kitchen-sundries-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "kitchen-sundries-wholesale-goods-sales",
+      "title": "荒物の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/kitchen-sundries-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:kitchen-sundries-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "kitchen-sundries-wholesale-goods-seller-count",
+      "title": "荒物を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/kitchen-sundries-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:kiwifruit-farm-entity-count",

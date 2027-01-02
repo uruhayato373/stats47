@@ -49,5 +49,41 @@ export const textileExcludingApparelManufacturingEstablishmentCount: MetricConfi
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014159",
+        "cdCat01": "010000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014159"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014158",
+        "cdCat01": "010000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014158"
+      },
+      "reason": "市区町村の表に産業別の行が無い政令指定都市と東京特別区部の値を、都道府県と政令指定都市の表から補う",
+      "entities": [
+        "city"
+      ]
+    }
+  ]
 };

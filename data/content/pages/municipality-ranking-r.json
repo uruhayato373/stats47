@@ -138,6 +138,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:raw-silk-cocoon-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "raw-silk-cocoon-wholesale-goods-sales",
+      "title": "生糸・繭の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/raw-silk-cocoon-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:raw-silk-cocoon-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "raw-silk-cocoon-wholesale-goods-seller-count",
+      "title": "生糸・繭を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/raw-silk-cocoon-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:ready-meal-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "ready-meal-retail-goods-seller-count",
@@ -458,12 +474,52 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:recreation-toy-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "recreation-toy-wholesale-goods-sales",
+      "title": "娯楽用品・がん具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/recreation-toy-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:recreation-toy-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "recreation-toy-wholesale-goods-seller-count",
+      "title": "娯楽用品・がん具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/recreation-toy-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:recycled-resource-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "recycled-resource-group-wholesale-goods-sales",
+      "title": "再生資源の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/recycled-resource-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:recycled-resource-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "recycled-resource-group-wholesale-goods-seller-count",
+      "title": "再生資源の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/recycled-resource-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:recycled-resource-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "recycled-resource-wholesale-establishments",
       "title": "再生資源（スクラップ・古紙など）の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/recycled-resource-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:recycled-resource-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "recycled-resource-wholesale-inventory",
+      "title": "再生資源（スクラップ・古紙など）の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/recycled-resource-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:recycled-resource-wholesale-sales",
@@ -538,11 +594,91 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:regional-medical-support-hospital-bed-count",
+      "kind": "municipality-ranking",
+      "key": "regional-medical-support-hospital-bed-count",
+      "title": "地域医療支援病院の病床数の市区町村ランキング",
+      "href": "/municipalities/ranking/regional-medical-support-hospital-bed-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:regional-medical-support-hospital-count",
+      "kind": "municipality-ranking",
+      "key": "regional-medical-support-hospital-count",
+      "title": "地域医療支援病院の数の市区町村ランキング",
+      "href": "/municipalities/ranking/regional-medical-support-hospital-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:registered-designated-museum-visitors",
       "kind": "municipality-ranking",
       "key": "registered-designated-museum-visitors",
       "title": "博物館の入館者数（博物館類似施設を除く）の市区町村ランキング",
       "href": "/municipalities/ranking/registered-designated-museum-visitors",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-brazil",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-brazil",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-brazil",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-china",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-china",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-china",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-korea",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-korea",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-korea",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-other-nationality",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-other-nationality",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-other-nationality",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-peru",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-peru",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-peru",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-philippines",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-philippines",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-philippines",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreign-population-usa",
+      "kind": "municipality-ranking",
+      "key": "registered-foreign-population-usa",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreign-population-usa",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:registered-foreigner-population",
+      "kind": "municipality-ranking",
+      "key": "registered-foreigner-population",
+      "title": "外国人登録人口の市区町村ランキング",
+      "href": "/municipalities/ranking/registered-foreigner-population",
       "published": false
     },
     {
@@ -946,6 +1082,166 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:resident-foreigner-brazil",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-brazil",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-brazil",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-china",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-china",
+      "title": "在留外国人数（中国）の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-china",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-brazil",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-brazil",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-brazil",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-china",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-china",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-china",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-korea",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-korea",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-korea",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-nepal",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-nepal",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-nepal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-other-nationality",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-other-nationality",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-other-nationality",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-philippines",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-philippines",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-philippines",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-taiwan",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-taiwan",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-taiwan",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-total",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-total",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-total",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-usa",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-usa",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-usa",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-june-vietnam",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-june-vietnam",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-june-vietnam",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-other-nationality",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-other-nationality",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-other-nationality",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-peru",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-peru",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-peru",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-philippines",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-philippines",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-philippines",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-population",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-population",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-population",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-taiwan",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-taiwan",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-taiwan",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-usa",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-usa",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-usa",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigner-vietnam",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigner-vietnam",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigner-vietnam",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:resident-foreigners-korea",
+      "kind": "municipality-ranking",
+      "key": "resident-foreigners-korea",
+      "title": "在留外国人数の市区町村ランキング",
+      "href": "/municipalities/ranking/resident-foreigners-korea",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:resident-registry-households-japanese",
       "kind": "municipality-ranking",
       "key": "resident-registry-households-japanese",
@@ -1072,6 +1368,14 @@
       "title": "売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/retail-floor-space",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:retail-goods-inventory-amount",
+      "kind": "municipality-ranking",
+      "key": "retail-goods-inventory-amount",
+      "title": "小売業商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/retail-goods-inventory-amount",
+      "published": false
     },
     {
       "id": "municipality-ranking:retail-private-employees",
@@ -1354,12 +1658,68 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:rice-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "rice-store-establishments",
+      "title": "米屋の数の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "rice-store-floor-area",
+      "title": "米屋の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "rice-store-inventory",
+      "title": "米屋の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-store-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-store-sales",
+      "kind": "municipality-ranking",
+      "key": "rice-store-sales",
+      "title": "米屋の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-store-workers",
+      "kind": "municipality-ranking",
+      "key": "rice-store-workers",
+      "title": "米屋で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-store-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:rice-tillage-contract-area",
       "kind": "municipality-ranking",
       "key": "rice-tillage-contract-area",
       "title": "田おこしと代かきを請け負った面積の市区町村ランキング",
       "href": "/municipalities/ranking/rice-tillage-contract-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:rice-wheat-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "rice-wheat-wholesale-goods-sales",
+      "title": "米麦の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-wheat-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-wheat-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "rice-wheat-wholesale-goods-seller-count",
+      "title": "米麦を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-wheat-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:rice-yield-per-10a",
@@ -2370,6 +2730,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:rubber-products-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "rubber-products-manufacturing-establishments-10-299-employees",
+      "title": "ゴム製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/rubber-products-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:rubber-products-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "rubber-products-manufacturing-establishments-30-299-employees",
@@ -2383,6 +2751,14 @@
       "key": "rubber-products-manufacturing-establishments-300-plus-employees",
       "title": "ゴム製品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/rubber-products-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rubber-products-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "rubber-products-manufacturing-fixed-assets-10plus",
+      "title": "ゴム製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/rubber-products-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {

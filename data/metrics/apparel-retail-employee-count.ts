@@ -329,5 +329,6 @@ export const apparelRetailEmployeeCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "経済センサスなど"
 };

@@ -202,12 +202,44 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:office-machinery-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "office-machinery-wholesale-goods-sales",
+      "title": "事務用機械器具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/office-machinery-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:office-machinery-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "office-machinery-wholesale-goods-seller-count",
+      "title": "事務用機械器具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/office-machinery-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:office-paper-price",
       "kind": "municipality-ranking",
       "key": "office-paper-price",
       "title": "コピー用紙の価格の市区町村ランキング",
       "href": "/municipalities/ranking/office-paper-price",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:oil-wax-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "oil-wax-wholesale-goods-sales",
+      "title": "油脂・ろうの卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/oil-wax-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:oil-wax-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "oil-wax-wholesale-goods-seller-count",
+      "title": "油脂・ろうを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/oil-wax-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:okonomiyaki-takoyaki-shop-establishments",
@@ -1010,6 +1042,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:other-2007-class-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-establishments-300-plus-employees",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-2007-class-manufacturing-gross-value-added",
       "kind": "municipality-ranking",
       "key": "other-2007-class-manufacturing-gross-value-added",
@@ -1050,12 +1090,196 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:other-apparel-accessory-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-accessory-store-establishments",
+      "title": "その他の衣服・身の回り品の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-accessory-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-accessory-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-accessory-store-floor-area",
+      "title": "その他の衣服・身の回り品の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-accessory-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-accessory-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-accessory-store-inventory",
+      "title": "その他の衣服・身の回り品の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-accessory-store-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-accessory-store-sales",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-accessory-store-sales",
+      "title": "その他の衣服・身の回り品の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-accessory-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-accessory-store-workers",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-accessory-store-workers",
+      "title": "その他の衣服・身の回り品の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-accessory-store-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-goods-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-goods-2007-retail-goods-seller-count",
+      "title": "その他の衣服・身の回り品を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-goods-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-goods-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-goods-2007-retail-item-sales",
+      "title": "その他の衣服・身の回り品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-goods-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-goods-2014-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-goods-2014-retail-goods-seller-count",
+      "title": "その他の衣服・身の回り品を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-goods-2014-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-goods-2014-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-goods-2014-retail-item-sales",
+      "title": "その他の衣服・身の回り品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-goods-2014-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-personal-goods-2007-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-personal-goods-2007-wholesale-goods-sales",
+      "title": "その他の衣服・身の回り品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-personal-goods-2007-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-personal-goods-2007-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-personal-goods-2007-wholesale-goods-seller-count",
+      "title": "その他の衣服・身の回り品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-personal-goods-2007-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-wholesale-goods-sales",
+      "title": "その他の衣服の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-apparel-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-apparel-wholesale-goods-seller-count",
+      "title": "その他の衣服を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-apparel-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-automobile-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-automobile-wholesale-goods-sales",
+      "title": "その他の自動車の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-automobile-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-automobile-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-automobile-wholesale-goods-seller-count",
+      "title": "その他の自動車を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-automobile-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-building-material-2007-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-building-material-2007-wholesale-goods-sales",
+      "title": "その他の建築材料の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-building-material-2007-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-building-material-2007-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-building-material-2007-wholesale-goods-seller-count",
+      "title": "その他の建築材料を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-building-material-2007-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-building-material-2014-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-building-material-2014-wholesale-goods-sales",
+      "title": "その他の建築材料の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-building-material-2014-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-building-material-2014-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-building-material-2014-wholesale-goods-seller-count",
+      "title": "その他の建築材料を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-building-material-2014-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-building-type-dwellings",
       "kind": "municipality-ranking",
       "key": "other-building-type-dwellings",
       "title": "その他の建て方住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/other-building-type-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:other-chemical-product-2007-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-chemical-product-2007-wholesale-goods-sales",
+      "title": "その他の化学製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-chemical-product-2007-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-chemical-product-2007-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-chemical-product-2007-wholesale-goods-seller-count",
+      "title": "その他の化学製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-chemical-product-2007-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-chemical-product-2014-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-chemical-product-2014-wholesale-goods-sales",
+      "title": "その他の化学製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-chemical-product-2014-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-chemical-product-2014-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-chemical-product-2014-wholesale-goods-seller-count",
+      "title": "その他の化学製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-chemical-product-2014-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:other-citrus-cultivated-area-census",
@@ -1130,6 +1354,278 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:other-electrical-appliance-2014-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-electrical-appliance-2014-retail-goods-seller-count",
+      "title": "その他の電気機械器具（中古品を除く）を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-electrical-appliance-2014-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-electrical-appliance-2014-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-electrical-appliance-2014-retail-item-sales",
+      "title": "その他の電気機械器具（中古品を除く）の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-electrical-appliance-2014-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-farm-fishery-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-farm-fishery-product-wholesale-goods-sales",
+      "title": "その他の農畜産物・水産物の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-farm-fishery-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-farm-fishery-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-farm-fishery-product-wholesale-goods-seller-count",
+      "title": "その他の農畜産物・水産物を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-farm-fishery-product-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2007-establishments",
+      "title": "その他の飲食料品店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2007-floor-area",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2007-floor-area",
+      "title": "その他の飲食料品店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2007-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2007-inventory",
+      "title": "その他の飲食料品店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2007-sales",
+      "title": "その他の飲食料品店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2007-workers",
+      "title": "その他の飲食料品店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2007-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2014-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2014-establishments",
+      "title": "その他の飲食料品店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2014-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2014-floor-area",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2014-floor-area",
+      "title": "その他の飲食料品店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2014-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2014-sales",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2014-sales",
+      "title": "その他の飲食料品店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2014-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-store-2014-workers",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-store-2014-workers",
+      "title": "その他の飲食料品店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-store-2014-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-wholesale-goods-sales",
+      "title": "その他の食料・飲料の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-beverage-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-food-beverage-wholesale-goods-seller-count",
+      "title": "その他の食料・飲料を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-beverage-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-goods-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-food-goods-2007-retail-goods-seller-count",
+      "title": "その他の飲食料品を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-goods-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-goods-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-food-goods-2007-retail-item-sales",
+      "title": "その他の飲食料品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-goods-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-goods-2014-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-food-goods-2014-retail-goods-seller-count",
+      "title": "その他の飲食料品を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-goods-2014-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-food-goods-2014-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-food-goods-2014-retail-item-sales",
+      "title": "その他の飲食料品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-food-goods-2014-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-fuel-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-fuel-retail-goods-seller-count",
+      "title": "その他の非石油系燃料を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-fuel-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-fuel-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-fuel-retail-item-sales",
+      "title": "その他の非石油系燃料の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-fuel-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-general-merchandise-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-general-merchandise-store-establishments",
+      "title": "従業者50人未満の総合小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-general-merchandise-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-general-merchandise-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "other-general-merchandise-store-floor-area",
+      "title": "従業者50人未満の総合小売店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-general-merchandise-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-general-merchandise-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-general-merchandise-store-inventory",
+      "title": "従業者50人未満の総合小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-general-merchandise-store-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-general-merchandise-store-sales",
+      "kind": "municipality-ranking",
+      "key": "other-general-merchandise-store-sales",
+      "title": "従業者50人未満の総合小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-general-merchandise-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-general-merchandise-store-workers",
+      "kind": "municipality-ranking",
+      "key": "other-general-merchandise-store-workers",
+      "title": "従業者50人未満の総合小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-general-merchandise-store-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-goods-group-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-goods-group-2007-retail-goods-seller-count",
+      "title": "医薬品・燃料・書籍などの商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-goods-group-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-goods-group-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-goods-group-2007-retail-item-sales",
+      "title": "医薬品・燃料・書籍などの商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-goods-group-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-goods-group-2014-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-goods-group-2014-retail-goods-seller-count",
+      "title": "家具・医薬品・燃料などの商品を扱う小売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-goods-group-2014-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-goods-group-2014-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-goods-group-2014-retail-item-sales",
+      "title": "家具・医薬品・燃料などの商品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-goods-group-2014-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-household-utensil-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-household-utensil-wholesale-goods-sales",
+      "title": "その他のじゅう器の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-household-utensil-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-household-utensil-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-household-utensil-wholesale-goods-seller-count",
+      "title": "その他のじゅう器を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-household-utensil-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-industrial-machinery-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-industrial-machinery-wholesale-goods-sales",
+      "title": "その他の産業機械器具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-industrial-machinery-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-industrial-machinery-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-industrial-machinery-wholesale-goods-seller-count",
+      "title": "その他の産業機械器具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-industrial-machinery-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-livestock-main-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "other-livestock-main-farm-entity-count",
@@ -1138,12 +1634,68 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:other-machinery-goods-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-goods-2007-retail-goods-seller-count",
+      "title": "その他の機械器具を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-goods-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-goods-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-goods-2007-retail-item-sales",
+      "title": "その他の機械器具の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-goods-2007-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-goods-2014-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-goods-2014-retail-goods-seller-count",
+      "title": "その他の機械器具を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-goods-2014-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-goods-2014-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-goods-2014-retail-item-sales",
+      "title": "その他の機械器具の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-goods-2014-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-group-wholesale-goods-sales",
+      "title": "その他の機械器具の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-group-wholesale-goods-seller-count",
+      "title": "その他の機械器具の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-machinery-wholesale-group-establishments",
       "kind": "municipality-ranking",
       "key": "other-machinery-wholesale-group-establishments",
       "title": "輸送用機器・計測器・医療機器などの卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/other-machinery-wholesale-group-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:other-machinery-wholesale-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-wholesale-group-inventory",
+      "title": "輸送用機器・計測器・医療機器などの卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-wholesale-group-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:other-machinery-wholesale-group-sales",
@@ -1186,6 +1738,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:other-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-establishments-10-299-employees",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "other-manufacturing-establishments-30-299-employees",
@@ -1199,6 +1759,14 @@
       "key": "other-manufacturing-establishments-300-plus-employees",
       "title": "その他の製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/other-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-fixed-assets-10plus",
+      "title": "その他の製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -1258,6 +1826,94 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:other-non-store-retail-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-non-store-retail-establishments",
+      "title": "その他の店舗を持たない小売の事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-non-store-retail-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-non-store-retail-sales",
+      "kind": "municipality-ranking",
+      "key": "other-non-store-retail-sales",
+      "title": "その他の店舗を持たない小売の事業所の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-non-store-retail-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-non-store-retail-workers",
+      "kind": "municipality-ranking",
+      "key": "other-non-store-retail-workers",
+      "title": "その他の店舗を持たない小売の事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-non-store-retail-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-personal-goods-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-personal-goods-wholesale-goods-sales",
+      "title": "その他の身の回り品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-personal-goods-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-personal-goods-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-personal-goods-wholesale-goods-seller-count",
+      "title": "その他の身の回り品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-personal-goods-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-petroleum-product-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-petroleum-product-retail-goods-seller-count",
+      "title": "その他の石油を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-petroleum-product-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-petroleum-product-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-petroleum-product-retail-item-sales",
+      "title": "その他の石油の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-petroleum-product-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-petroleum-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-petroleum-product-wholesale-goods-sales",
+      "title": "その他の石油の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-petroleum-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-petroleum-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-petroleum-product-wholesale-goods-seller-count",
+      "title": "その他の石油を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-petroleum-product-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-precision-instrument-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-precision-instrument-wholesale-goods-sales",
+      "title": "その他の計量器・理化学機械器具・光学機械器具の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-precision-instrument-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-precision-instrument-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-precision-instrument-wholesale-goods-seller-count",
+      "title": "その他の計量器・理化学機械器具・光学機械器具を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-precision-instrument-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-pulse-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "other-pulse-farm-entity-count",
@@ -1272,6 +1928,22 @@
       "title": "いんげん豆などの豆類の作付面積の市区町村ランキング",
       "href": "/municipalities/ranking/other-pulse-planted-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:other-recycled-resource-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-recycled-resource-wholesale-goods-sales",
+      "title": "その他の再生資源の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-recycled-resource-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-recycled-resource-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-recycled-resource-wholesale-goods-seller-count",
+      "title": "その他の再生資源を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-recycled-resource-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:other-regular-income-worker-households",
@@ -1295,6 +1967,46 @@
       "key": "other-regular-income-worker-households-national-survey",
       "title": "他の経常収入の市区町村ランキング",
       "href": "/municipalities/ranking/other-regular-income-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-2007-establishments",
+      "title": "医薬品・燃料・書籍などその他の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-2007-inventory",
+      "title": "医薬品・燃料・書籍などその他の小売店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-2007-workers",
+      "title": "医薬品・燃料・書籍などその他の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-2007-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-2014-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-2014-establishments",
+      "title": "家具・医薬品・燃料・書籍などその他の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-2014-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-2014-workers",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-2014-workers",
+      "title": "家具・医薬品・燃料・書籍などその他の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-2014-workers",
       "published": false
     },
     {
@@ -1418,6 +2130,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:other-steel-product-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-steel-product-wholesale-goods-sales",
+      "title": "その他の鉄鋼製品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-steel-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-steel-product-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-steel-product-wholesale-goods-seller-count",
+      "title": "その他の鉄鋼製品を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-steel-product-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-structure-building-count-calendar-city",
       "kind": "municipality-ranking",
       "key": "other-structure-building-count-calendar-city",
@@ -1472,6 +2200,158 @@
       "title": "その他の構造住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/other-structure-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:other-textile-raw-material-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-textile-raw-material-wholesale-goods-sales",
+      "title": "その他の繊維原料（生糸・繭を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-textile-raw-material-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-textile-raw-material-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-textile-raw-material-wholesale-goods-seller-count",
+      "title": "その他の繊維原料（生糸・繭を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-textile-raw-material-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-transport-equipment-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-transport-equipment-wholesale-goods-sales",
+      "title": "その他の輸送用機械器具（自動車を除く）の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-transport-equipment-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-transport-equipment-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-transport-equipment-wholesale-goods-seller-count",
+      "title": "その他の輸送用機械器具（自動車を除く）を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-transport-equipment-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-retail-goods-seller-count",
+      "title": "その他のじゅう器を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-retail-item-sales",
+      "title": "その他のじゅう器の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-store-2007-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-store-2007-establishments",
+      "title": "その他の生活用品（じゅう器）の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-store-2007-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-store-2007-floor-area",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-store-2007-floor-area",
+      "title": "その他の生活用品（じゅう器）の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-store-2007-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-store-2007-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-store-2007-inventory",
+      "title": "その他の生活用品（じゅう器）の店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-store-2007-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-store-2007-sales",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-store-2007-sales",
+      "title": "その他の生活用品（じゅう器）の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-store-2007-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-utensil-store-2007-workers",
+      "kind": "municipality-ranking",
+      "key": "other-utensil-store-2007-workers",
+      "title": "その他の生活用品（じゅう器）の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-utensil-store-2007-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-2007-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-2007-wholesale-goods-sales",
+      "title": "ほかに分類されない品目の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-2007-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-2007-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-2007-wholesale-goods-seller-count",
+      "title": "ほかに分類されない品目を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-2007-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-2014-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-2014-wholesale-goods-sales",
+      "title": "ほかに分類されない品目の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-2014-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-2014-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-2014-wholesale-goods-seller-count",
+      "title": "ほかに分類されない品目を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-2014-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-establishments",
+      "title": "家具・医薬品・紙などその他の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-inventory",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-inventory",
+      "title": "家具・医薬品・紙などその他の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-sales",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-sales",
+      "title": "家具・医薬品・紙などその他の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-wholesale-group-workers",
+      "kind": "municipality-ranking",
+      "key": "other-wholesale-group-workers",
+      "title": "家具・医薬品・紙などその他の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-wholesale-group-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:out-of-prefecture-schooling-share",

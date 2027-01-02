@@ -1082,12 +1082,44 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:electrical-appliance-2007-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "electrical-appliance-2007-retail-goods-seller-count",
+      "title": "電気機械器具を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-appliance-2007-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-appliance-2007-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "electrical-appliance-2007-retail-item-sales",
+      "title": "電気機械器具の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-appliance-2007-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:electrical-construction-worker-count",
       "kind": "municipality-ranking",
       "key": "electrical-construction-worker-count",
       "title": "電気工事の仕事をする人の人数の市区町村ランキング",
       "href": "/municipalities/ranking/electrical-construction-worker-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:electrical-equipment-group-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "electrical-equipment-group-wholesale-goods-sales",
+      "title": "電気機械器具の商品の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-equipment-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-equipment-group-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "electrical-equipment-group-wholesale-goods-seller-count",
+      "title": "電気機械器具の商品を扱う卸売事業所の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-equipment-group-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:electrical-equipment-repair-employee-count",
@@ -1112,6 +1144,14 @@
       "title": "電気機械器具の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/electrical-equipment-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:electrical-equipment-wholesale-inventory",
+      "kind": "municipality-ranking",
+      "key": "electrical-equipment-wholesale-inventory",
+      "title": "電気機械器具の卸売の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-equipment-wholesale-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:electrical-equipment-wholesale-sales",
@@ -1154,6 +1194,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-establishments-10-299-employees",
+      "title": "電気機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:electrical-machinery-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "electrical-machinery-manufacturing-establishments-30-299-employees",
@@ -1167,6 +1215,14 @@
       "key": "electrical-machinery-manufacturing-establishments-300-plus-employees",
       "title": "電気機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/electrical-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-fixed-assets-10plus",
+      "title": "電気機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -1330,6 +1386,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:electronic-parts-manufacturing-establishments-10-299-employees",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-establishments-10-299-employees",
+      "title": "電子部品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:electronic-parts-manufacturing-establishments-30-299-employees",
       "kind": "municipality-ranking",
       "key": "electronic-parts-manufacturing-establishments-30-299-employees",
@@ -1343,6 +1407,14 @@
       "key": "electronic-parts-manufacturing-establishments-300-plus-employees",
       "title": "電子部品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/electronic-parts-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-fixed-assets-10plus",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-fixed-assets-10plus",
+      "title": "電子部品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2528,6 +2600,22 @@
       "title": "職業紹介・労働者派遣業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/employment-worker-dispatch-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:empty-container-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "empty-container-wholesale-goods-sales",
+      "title": "空瓶・空缶等空容器の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/empty-container-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:empty-container-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "empty-container-wholesale-goods-seller-count",
+      "title": "空瓶・空缶等空容器を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/empty-container-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:engineer-worker-count",

@@ -30,7 +30,27 @@ export const departmentGmsIndustrySalesFloorArea: MetricConfig = {
         "displayName": "商業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003014349"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014408",
+        "cdCat01": "060000000",
+        "cdCat02": "551",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014408"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
     }
   ],
   "denominator": "none",
@@ -40,7 +60,8 @@ export const departmentGmsIndustrySalesFloorArea: MetricConfig = {
     "reason": "e-Stat のデータベースに、2014年より後の商業統計調査の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -52,7 +73,7 @@ export const departmentGmsIndustrySalesFloorArea: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -71,5 +92,12 @@ export const departmentGmsIndustrySalesFloorArea: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003149505",
+    "cdCat01": "0061000",
+    "cdCat02": "561",
+    "displayName": "商業統計調査"
+  }
 };

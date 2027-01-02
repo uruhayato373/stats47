@@ -5,7 +5,7 @@ export const manufacturingRawMaterialCost: MetricConfig = {
   "key": "manufacturing-raw-material-cost",
   "title": "製造業の原材料使用額",
   "description": "製造業の事業所が1年間に使った原材料、燃料、電力の費用と、外に出した加工の委託費などの合計額。",
-  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。市区町村の値は、2016年は経済センサス‐活動調査、ほかの年は工業統計調査の値。工業統計調査の年の市区町村は調査当時の区域で、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
+  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。市区町村の値は、2016年は経済センサス‐活動調査、ほかの年は工業統計調査の値。工業統計調査の年の市区町村は調査当時の区域で、その後の合併は反映していない。2013・2014年と2017〜2019年の市区町村の値に、東京特別区部の合計は含まれない (区ごとの値はある)。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -488,13 +488,17 @@ export const manufacturingRawMaterialCost: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003130747",
+        "statsDataId": "0003130818",
         "cdCat01": "040000000",
         "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
         "displayName": "工業統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130818"
       },
-      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "reason": "2013・2014年の市区町村の値を、地域を分類軸に持つ市区町村の表から補う",
       "entities": [
         "city"
       ]
@@ -505,13 +509,80 @@ export const manufacturingRawMaterialCost: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003144102",
+        "statsDataId": "0003152821",
         "cdCat01": "040000000",
         "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
         "displayName": "工業統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003152821"
       },
-      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "reason": "2013・2014年の市区町村の値を、地域を分類軸に持つ市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003325927",
+        "cdCat01": "32000110",
+        "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003325927"
+      },
+      "reason": "2017〜2019年の市区町村の値を、地域を分類軸に持つ市区町村別の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003395318",
+        "cdCat01": "32000110",
+        "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003395318"
+      },
+      "reason": "2017〜2019年の市区町村の値を、地域を分類軸に持つ市区町村別の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003433001",
+        "cdCat01": "32000110",
+        "cdCat02": "00",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "code-name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003433001"
+      },
+      "reason": "2017〜2019年の市区町村の値を、地域を分類軸に持つ市区町村別の表から補う",
       "entities": [
         "city"
       ]
@@ -566,5 +637,6 @@ export const manufacturingRawMaterialCost: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

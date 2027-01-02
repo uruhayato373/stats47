@@ -68,6 +68,23 @@ export const musicalInstrumentRetailGoodsSellerCount: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "010000000",
+        "cdCat02": "60531",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
     }
   ],
   "denominator": "none",
@@ -76,7 +93,10 @@ export const musicalInstrumentRetailGoodsSellerCount: MetricConfig = {
     "lastYear": 2021,
     "reason": "e-Stat のデータベースに、2021年より後の商業統計調査の県別の表が無い"
   },
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
       2007,
@@ -88,7 +108,7 @@ export const musicalInstrumentRetailGoodsSellerCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

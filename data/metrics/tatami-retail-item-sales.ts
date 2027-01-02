@@ -18,16 +18,22 @@ export const tatamiRetailItemSales: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "economic-census-activity",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      2007,
+      2014,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -46,5 +52,43 @@ export const tatamiRetailItemSales: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "030000000",
+        "cdCat02": "59131",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "entities": [
+        "prefecture",
+        "city"
+      ],
+      "reason": "同じ品目の別の回の表の値を足す (商業統計調査の品目別の集計。値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149508",
+        "cdCat01": "0031000",
+        "cdCat02": "60131",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
+      },
+      "entities": [
+        "prefecture",
+        "city"
+      ],
+      "reason": "同じ品目の別の回の表の値を足す (商業統計調査の品目別の集計。値のつながりを確認)"
+    }
+  ]
 };

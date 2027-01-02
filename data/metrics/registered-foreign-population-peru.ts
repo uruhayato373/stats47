@@ -16,7 +16,8 @@ export const registeredForeignPopulationPeru: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",
@@ -49,5 +50,14 @@ export const registeredForeignPopulationPeru: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
-  }
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003147223",
+    "cdTab": "101",
+    "cdCat01": "407",
+    "displayName": "在留外国人統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003147223"
+  },
+  "note": "市区町村の値は市と区だけで、町と村の値は無い。市区町村の値がある年は2006〜2011年。"
 };

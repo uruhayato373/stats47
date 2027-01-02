@@ -1,0 +1,559 @@
+{
+  "statsDataId": "0003389420",
+  "title": "市区町村編 都道府県別、東京特別区・政令指定都市別の産業中分類別統計表（従業者４人以上の事業所）",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "市区町表頭一括",
+      "valueCount": 10,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "事業所数 計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "事業所数 内従業者 10人～299人",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "事業所数 内従業者 300人以上",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "従業者数",
+          "unit": "人"
+        },
+        {
+          "code": "140",
+          "name": "事業に従事する者の人件費及び派遣受入者に係る人材派遣会社への支払額",
+          "unit": "万円"
+        },
+        {
+          "code": "150",
+          "name": "原材料、燃料、電力の使用額等",
+          "unit": "万円"
+        },
+        {
+          "code": "160",
+          "name": "製造品出荷額等",
+          "unit": "万円"
+        },
+        {
+          "code": "170",
+          "name": "製造品出荷額等 内その他 収入額",
+          "unit": "万円"
+        },
+        {
+          "code": "180",
+          "name": "粗付加価値額",
+          "unit": "万円"
+        },
+        {
+          "code": "190",
+          "name": "有形固定資産 年末現在高 (従業者10人以上)",
+          "unit": "万円"
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "H28_産業分類",
+      "valueCount": 25,
+      "sampleValues": [
+        {
+          "code": "01490",
+          "name": "E製造業",
+          "unit": null
+        },
+        {
+          "code": "01500",
+          "name": "09食料品製造業",
+          "unit": null
+        },
+        {
+          "code": "02040",
+          "name": "10飲料・たばこ・飼料製造業",
+          "unit": null
+        },
+        {
+          "code": "02280",
+          "name": "11繊維工業",
+          "unit": null
+        },
+        {
+          "code": "03050",
+          "name": "12木材・木製品製造業（家具を除く）",
+          "unit": null
+        },
+        {
+          "code": "03310",
+          "name": "13家具・装備品製造業",
+          "unit": null
+        },
+        {
+          "code": "03480",
+          "name": "14パルプ・紙・紙加工品製造業",
+          "unit": null
+        },
+        {
+          "code": "03730",
+          "name": "15印刷・同関連業",
+          "unit": null
+        },
+        {
+          "code": "03880",
+          "name": "16化学工業",
+          "unit": null
+        },
+        {
+          "code": "04370",
+          "name": "17石油製品・石炭製品製造業",
+          "unit": null
+        },
+        {
+          "code": "04510",
+          "name": "18プラスチック製品製造業（別掲を除く）",
+          "unit": null
+        },
+        {
+          "code": "04860",
+          "name": "19ゴム製品製造業",
+          "unit": null
+        },
+        {
+          "code": "05070",
+          "name": "20なめし革・同製品・毛皮製造業",
+          "unit": null
+        },
+        {
+          "code": "05300",
+          "name": "21窯業・土石製品製造業",
+          "unit": null
+        },
+        {
+          "code": "05870",
+          "name": "22鉄鋼業",
+          "unit": null
+        },
+        {
+          "code": "06210",
+          "name": "23非鉄金属製造業",
+          "unit": null
+        },
+        {
+          "code": "06490",
+          "name": "24金属製品製造業",
+          "unit": null
+        },
+        {
+          "code": "06950",
+          "name": "25はん用機械器具製造業",
+          "unit": null
+        },
+        {
+          "code": "07220",
+          "name": "26生産用機械器具製造業",
+          "unit": null
+        },
+        {
+          "code": "07600",
+          "name": "27業務用機械器具製造業",
+          "unit": null
+        },
+        {
+          "code": "07930",
+          "name": "28電子部品・デバイス・電子回路製造業",
+          "unit": null
+        },
+        {
+          "code": "08180",
+          "name": "29電気機械器具製造業",
+          "unit": null
+        },
+        {
+          "code": "08530",
+          "name": "30情報通信機械器具製造業",
+          "unit": null
+        },
+        {
+          "code": "08750",
+          "name": "31輸送用機械器具製造業",
+          "unit": null
+        },
+        {
+          "code": "09010",
+          "name": "32その他の製造業",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "H28_地域",
+      "valueCount": 69,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "01100",
+          "name": "札幌市",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "04100",
+          "name": "仙台市",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "11100",
+          "name": "さいたま市",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "12100",
+          "name": "千葉市",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "13100",
+          "name": "特別区部",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "14100",
+          "name": "横浜市",
+          "unit": null
+        },
+        {
+          "code": "14130",
+          "name": "川崎市",
+          "unit": null
+        },
+        {
+          "code": "14150",
+          "name": "相模原市",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "15100",
+          "name": "新潟市",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "22100",
+          "name": "静岡市",
+          "unit": null
+        },
+        {
+          "code": "22130",
+          "name": "浜松市",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "23100",
+          "name": "名古屋市",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "26100",
+          "name": "京都市",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "27100",
+          "name": "大阪市",
+          "unit": null
+        },
+        {
+          "code": "27140",
+          "name": "堺市",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "28100",
+          "name": "神戸市",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "33100",
+          "name": "岡山市",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "34100",
+          "name": "広島市",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "40100",
+          "name": "北九州市",
+          "unit": null
+        },
+        {
+          "code": "40130",
+          "name": "福岡市",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "43100",
+          "name": "熊本市",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2016000000",
+          "name": "2016年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

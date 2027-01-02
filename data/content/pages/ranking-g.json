@@ -2,6 +2,22 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:galvanized-sheet-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "galvanized-sheet-manufacturing-industry-4plus-establishments",
+      "title": "亜鉛鉄板製造業の事業所数",
+      "href": "/ranking/galvanized-sheet-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:galvanized-sheet-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "galvanized-sheet-manufacturing-industry-employee-count",
+      "title": "亜鉛鉄板製造業の従業者数",
+      "href": "/ranking/galvanized-sheet-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:game-arcade-establishments",
       "kind": "ranking",
       "key": "game-arcade-establishments",
@@ -682,12 +698,68 @@
       "published": true
     },
     {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-4plus-establishments",
+      "title": "ガス機器・石油機器製造業の事業所数",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-capital-investment",
+      "title": "ガス機器・石油機器製造業の設備投資額",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:gas-oil-appliance-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "gas-oil-appliance-manufacturing-industry-employee-count",
       "title": "ガス機器・石油機器製造業の従業者数",
       "href": "/ranking/gas-oil-appliance-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-material-cost",
+      "title": "ガス機器・石油機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-personnel-cost",
+      "title": "ガス機器・石油機器製造業の人件費",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-production-value",
+      "title": "ガス機器・石油機器製造業の生産額",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-shipment-value",
+      "title": "ガス機器・石油機器製造業の出荷額",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gas-oil-appliance-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "gas-oil-appliance-manufacturing-industry-value-added",
+      "title": "ガス機器・石油機器製造業の付加価値額",
+      "href": "/ranking/gas-oil-appliance-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:gas-oil-appliance-part-producer-establishment-count",
@@ -970,12 +1042,68 @@
       "published": true
     },
     {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-4plus-establishments",
+      "title": "ゼラチン・接着剤製造業の事業所数",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-capital-investment",
+      "title": "ゼラチン・接着剤製造業の設備投資額",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:gelatin-adhesive-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "gelatin-adhesive-manufacturing-industry-employee-count",
       "title": "ゼラチン・接着剤製造業の従業者数",
       "href": "/ranking/gelatin-adhesive-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-material-cost",
+      "title": "ゼラチン・接着剤製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-personnel-cost",
+      "title": "ゼラチン・接着剤製造業の人件費",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-production-value",
+      "title": "ゼラチン・接着剤製造業の生産額",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-shipment-value",
+      "title": "ゼラチン・接着剤製造業の出荷額",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gelatin-adhesive-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "gelatin-adhesive-manufacturing-industry-value-added",
+      "title": "ゼラチン・接着剤製造業の付加価値額",
+      "href": "/ranking/gelatin-adhesive-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:gender-wage-gap",
@@ -1640,6 +1768,14 @@
       "title": "食料品スーパーなど総合的な食料品店の売場面積",
       "href": "/ranking/general-food-store-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:general-food-store-inventory",
+      "kind": "ranking",
+      "key": "general-food-store-inventory",
+      "title": "食料品スーパーなど総合的な食料品店の商品手持額",
+      "href": "/ranking/general-food-store-inventory",
+      "published": false
     },
     {
       "id": "ranking:general-food-store-sales",
@@ -2418,6 +2554,62 @@
       "published": true
     },
     {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-4plus-establishments",
+      "title": "はん用内燃機関製造業の事業所数",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-employee-count",
+      "title": "はん用内燃機関製造業の従業者数",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-material-cost",
+      "title": "はん用内燃機関製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-personnel-cost",
+      "title": "はん用内燃機関製造業の人件費",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-production-value",
+      "title": "はん用内燃機関製造業の生産額",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-shipment-value",
+      "title": "はん用内燃機関製造業の出荷額",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:general-internal-combustion-engine-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "general-internal-combustion-engine-manufacturing-industry-value-added",
+      "title": "はん用内燃機関製造業の付加価値額",
+      "href": "/ranking/general-internal-combustion-engine-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:general-leasing-establishments",
       "kind": "ranking",
       "key": "general-leasing-establishments",
@@ -2722,6 +2914,14 @@
       "published": true
     },
     {
+      "id": "ranking:general-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-establishments-10-299-employees",
+      "title": "はん用機械製造業の事業所数",
+      "href": "/ranking/general-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:general-machinery-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "general-machinery-manufacturing-establishments-30-299-employees",
@@ -2735,6 +2935,14 @@
       "key": "general-machinery-manufacturing-establishments-300-plus-employees",
       "title": "はん用機械製造業の事業所数",
       "href": "/ranking/general-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-fixed-assets-10plus",
+      "title": "はん用機械製造業の有形固定資産額",
+      "href": "/ranking/general-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2866,12 +3074,36 @@
       "published": true
     },
     {
+      "id": "ranking:general-merchandise-retail-establishments",
+      "kind": "ranking",
+      "key": "general-merchandise-retail-establishments",
+      "title": "百貨店・総合スーパーなど総合小売店の数",
+      "href": "/ranking/general-merchandise-retail-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:general-merchandise-retail-floor-area",
       "kind": "ranking",
       "key": "general-merchandise-retail-floor-area",
       "title": "各種商品小売業売場面積",
       "href": "/ranking/general-merchandise-retail-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:general-merchandise-retail-inventory",
+      "kind": "ranking",
+      "key": "general-merchandise-retail-inventory",
+      "title": "百貨店・総合スーパーなど総合小売店の商品手持額",
+      "href": "/ranking/general-merchandise-retail-inventory",
+      "published": false
+    },
+    {
+      "id": "ranking:general-merchandise-retail-workers",
+      "kind": "ranking",
+      "key": "general-merchandise-retail-workers",
+      "title": "百貨店・総合スーパーなど総合小売店で働く人の数",
+      "href": "/ranking/general-merchandise-retail-workers",
+      "published": false
     },
     {
       "id": "ranking:general-merchandise-store-count",
@@ -2912,6 +3144,14 @@
       "title": "総合商社などさまざまな商品の卸売事業所の数",
       "href": "/ranking/general-merchandise-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:general-merchandise-wholesale-inventory",
+      "kind": "ranking",
+      "key": "general-merchandise-wholesale-inventory",
+      "title": "総合商社などさまざまな商品の卸売の商品手持額",
+      "href": "/ranking/general-merchandise-wholesale-inventory",
+      "published": false
     },
     {
       "id": "ranking:general-merchandise-wholesale-sales",
@@ -3378,12 +3618,68 @@
       "published": true
     },
     {
+      "id": "ranking:generator-motor-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-4plus-establishments",
+      "title": "発電機・電動機製造業の事業所数",
+      "href": "/ranking/generator-motor-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:generator-motor-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-capital-investment",
+      "title": "発電機・電動機製造業の設備投資額",
+      "href": "/ranking/generator-motor-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:generator-motor-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "generator-motor-manufacturing-industry-employee-count",
       "title": "発電機・電動機製造業の従業者数",
       "href": "/ranking/generator-motor-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:generator-motor-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-material-cost",
+      "title": "発電機・電動機製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/generator-motor-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:generator-motor-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-personnel-cost",
+      "title": "発電機・電動機製造業の人件費",
+      "href": "/ranking/generator-motor-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:generator-motor-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-production-value",
+      "title": "発電機・電動機製造業の生産額",
+      "href": "/ranking/generator-motor-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:generator-motor-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-shipment-value",
+      "title": "発電機・電動機製造業の出荷額",
+      "href": "/ranking/generator-motor-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:generator-motor-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "generator-motor-manufacturing-industry-value-added",
+      "title": "発電機・電動機製造業の付加価値額",
+      "href": "/ranking/generator-motor-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:generic-drug-dispensing-share",
@@ -4034,12 +4330,132 @@
       "published": true
     },
     {
+      "id": "ranking:glass-container-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-4plus-establishments",
+      "title": "ガラス容器製造業の事業所数",
+      "href": "/ranking/glass-container-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-capital-investment",
+      "title": "ガラス容器製造業の設備投資額",
+      "href": "/ranking/glass-container-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-employee-count",
+      "title": "ガラス容器製造業の従業者数",
+      "href": "/ranking/glass-container-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-material-cost",
+      "title": "ガラス容器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/glass-container-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-personnel-cost",
+      "title": "ガラス容器製造業の人件費",
+      "href": "/ranking/glass-container-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-production-value",
+      "title": "ガラス容器製造業の生産額",
+      "href": "/ranking/glass-container-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-shipment-value",
+      "title": "ガラス容器製造業の出荷額",
+      "href": "/ranking/glass-container-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-container-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "glass-container-manufacturing-industry-value-added",
+      "title": "ガラス容器製造業の付加価値額",
+      "href": "/ranking/glass-container-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-4plus-establishments",
+      "title": "ガラス繊維と製品の製造業の事業所数",
+      "href": "/ranking/glass-fiber-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-capital-investment",
+      "title": "ガラス繊維と製品の製造業の設備投資額",
+      "href": "/ranking/glass-fiber-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:glass-fiber-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "glass-fiber-manufacturing-industry-employee-count",
       "title": "ガラス繊維と製品の製造業の従業者数",
       "href": "/ranking/glass-fiber-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-material-cost",
+      "title": "ガラス繊維と製品の製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/glass-fiber-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-personnel-cost",
+      "title": "ガラス繊維と製品の製造業の人件費",
+      "href": "/ranking/glass-fiber-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-production-value",
+      "title": "ガラス繊維と製品の製造業の生産額",
+      "href": "/ranking/glass-fiber-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-shipment-value",
+      "title": "ガラス繊維と製品の製造業の出荷額",
+      "href": "/ranking/glass-fiber-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-fiber-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "glass-fiber-manufacturing-industry-value-added",
+      "title": "ガラス繊維と製品の製造業の付加価値額",
+      "href": "/ranking/glass-fiber-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:glass-greenhouse-facility-area",
@@ -4064,6 +4480,70 @@
       "title": "ガラス・ガラス製品製造業の事業所数",
       "href": "/ranking/glass-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-4plus-establishments",
+      "title": "ガラス製加工素材製造業の事業所数",
+      "href": "/ranking/glass-material-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-capital-investment",
+      "title": "ガラス製加工素材製造業の設備投資額",
+      "href": "/ranking/glass-material-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-employee-count",
+      "title": "ガラス製加工素材製造業の従業者数",
+      "href": "/ranking/glass-material-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-material-cost",
+      "title": "ガラス製加工素材製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/glass-material-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-personnel-cost",
+      "title": "ガラス製加工素材製造業の人件費",
+      "href": "/ranking/glass-material-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-production-value",
+      "title": "ガラス製加工素材製造業の生産額",
+      "href": "/ranking/glass-material-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-shipment-value",
+      "title": "ガラス製加工素材製造業の出荷額",
+      "href": "/ranking/glass-material-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glass-material-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "glass-material-manufacturing-industry-value-added",
+      "title": "ガラス製加工素材製造業の付加価値額",
+      "href": "/ranking/glass-material-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:glass-seaborne-cargo",
@@ -4098,6 +4578,62 @@
       "published": true
     },
     {
+      "id": "ranking:glove-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-4plus-establishments",
+      "title": "手袋製造業の事業所数",
+      "href": "/ranking/glove-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:glove-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-employee-count",
+      "title": "手袋製造業の従業者数",
+      "href": "/ranking/glove-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:glove-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-material-cost",
+      "title": "手袋製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/glove-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glove-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-personnel-cost",
+      "title": "手袋製造業の人件費",
+      "href": "/ranking/glove-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:glove-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-production-value",
+      "title": "手袋製造業の生産額",
+      "href": "/ranking/glove-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glove-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-shipment-value",
+      "title": "手袋製造業の出荷額",
+      "href": "/ranking/glove-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:glove-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "glove-manufacturing-industry-value-added",
+      "title": "手袋製造業の付加価値額",
+      "href": "/ranking/glove-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:gloves-consumption-expenditure",
       "kind": "ranking",
       "key": "gloves-consumption-expenditure",
@@ -4112,6 +4648,22 @@
       "title": "手袋購入数量",
       "href": "/ranking/gloves-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:glucose-syrup-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "glucose-syrup-manufacturing-industry-4plus-establishments",
+      "title": "ぶどう糖・水あめ・異性化糖製造業の事業所数",
+      "href": "/ranking/glucose-syrup-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:glucose-syrup-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "glucose-syrup-manufacturing-industry-employee-count",
+      "title": "ぶどう糖・水あめ・異性化糖製造業の従業者数",
+      "href": "/ranking/glucose-syrup-manufacturing-industry-employee-count",
+      "published": false
     },
     {
       "id": "ranking:glutinous-rice-price",
@@ -5610,6 +6162,78 @@
       "published": true
     },
     {
+      "id": "ranking:governor-office-info-by-briefing-or-visit",
+      "kind": "ranking",
+      "key": "governor-office-info-by-briefing-or-visit",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-briefing-or-visit",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-bulletin-pamphlet",
+      "kind": "ranking",
+      "key": "governor-office-info-by-bulletin-pamphlet",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-bulletin-pamphlet",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-bulletin-poster-pamphlet",
+      "kind": "ranking",
+      "key": "governor-office-info-by-bulletin-poster-pamphlet",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-bulletin-poster-pamphlet",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-mass-media",
+      "kind": "ranking",
+      "key": "governor-office-info-by-mass-media",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-mass-media",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-other-method",
+      "kind": "ranking",
+      "key": "governor-office-info-by-other-method",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-other-method",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-public-relations-paper",
+      "kind": "ranking",
+      "key": "governor-office-info-by-public-relations-paper",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-public-relations-paper",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-system-network",
+      "kind": "ranking",
+      "key": "governor-office-info-by-system-network",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-system-network",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-by-web-and-social-media",
+      "kind": "ranking",
+      "key": "governor-office-info-by-web-and-social-media",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-by-web-and-social-media",
+      "published": false
+    },
+    {
+      "id": "ranking:governor-office-info-provision-status",
+      "kind": "ranking",
+      "key": "governor-office-info-provision-status",
+      "title": "知事の部局の情報提供の実施状況",
+      "href": "/ranking/governor-office-info-provision-status",
+      "published": false
+    },
+    {
       "id": "ranking:governor-office-lifelong-learning-cultural-hall-expenditure",
       "kind": "ranking",
       "key": "governor-office-lifelong-learning-cultural-hall-expenditure",
@@ -5768,6 +6392,22 @@
       "title": "雑穀・豆の卸売事業所の数",
       "href": "/ranking/grain-bean-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:grain-bean-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "grain-bean-wholesale-goods-sales",
+      "title": "雑穀・豆類の卸売販売額",
+      "href": "/ranking/grain-bean-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:grain-bean-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "grain-bean-wholesale-goods-seller-count",
+      "title": "雑穀・豆類を扱う卸売事業所の数",
+      "href": "/ranking/grain-bean-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:grain-bean-wholesale-sales",
@@ -6504,6 +7144,14 @@
       "title": "八百屋・果物店の売場面積",
       "href": "/ranking/greengrocer-fruit-store-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:greengrocer-fruit-store-inventory",
+      "kind": "ranking",
+      "key": "greengrocer-fruit-store-inventory",
+      "title": "八百屋・果物店の商品手持額",
+      "href": "/ranking/greengrocer-fruit-store-inventory",
+      "published": false
     },
     {
       "id": "ranking:greengrocer-fruit-store-sales",
@@ -7266,12 +7914,68 @@
       "published": true
     },
     {
+      "id": "ranking:grinding-wheel-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-4plus-establishments",
+      "title": "研削砥石製造業の事業所数",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:grinding-wheel-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-capital-investment",
+      "title": "研削砥石製造業の設備投資額",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:grinding-wheel-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "grinding-wheel-manufacturing-industry-employee-count",
       "title": "研削砥石製造業の従業者数",
       "href": "/ranking/grinding-wheel-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:grinding-wheel-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-material-cost",
+      "title": "研削砥石製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:grinding-wheel-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-personnel-cost",
+      "title": "研削砥石製造業の人件費",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:grinding-wheel-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-production-value",
+      "title": "研削砥石製造業の生産額",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:grinding-wheel-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-shipment-value",
+      "title": "研削砥石製造業の出荷額",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:grinding-wheel-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "grinding-wheel-manufacturing-industry-value-added",
+      "title": "研削砥石製造業の付加価値額",
+      "href": "/ranking/grinding-wheel-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:gross-capital-formation-nominal-h17",
@@ -8186,12 +8890,60 @@
       "published": true
     },
     {
+      "id": "ranking:gypsum-product-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "gypsum-product-manufacturing-industry-4plus-establishments",
+      "title": "石こう製品製造業の事業所数",
+      "href": "/ranking/gypsum-product-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:gypsum-product-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "gypsum-product-manufacturing-industry-employee-count",
       "title": "石こう製品製造業の従業者数",
       "href": "/ranking/gypsum-product-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:gypsum-product-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "gypsum-product-manufacturing-industry-material-cost",
+      "title": "石こう製品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/gypsum-product-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:gypsum-product-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "gypsum-product-manufacturing-industry-personnel-cost",
+      "title": "石こう製品製造業の人件費",
+      "href": "/ranking/gypsum-product-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:gypsum-product-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "gypsum-product-manufacturing-industry-production-value",
+      "title": "石こう製品製造業の生産額",
+      "href": "/ranking/gypsum-product-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gypsum-product-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "gypsum-product-manufacturing-industry-shipment-value",
+      "title": "石こう製品製造業の出荷額",
+      "href": "/ranking/gypsum-product-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gypsum-product-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "gypsum-product-manufacturing-industry-value-added",
+      "title": "石こう製品製造業の付加価値額",
+      "href": "/ranking/gypsum-product-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:gyudon-eating-out-price",

@@ -15,13 +15,14 @@ export const retailGoodsInventoryAmount: MetricConfig = {
   },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -31,11 +32,21 @@ export const retailGoodsInventoryAmount: MetricConfig = {
     "isCalculated": false,
     "normalizationOptions": [
       {
-        "denominator": { "kind": "population", "per": 1 },
+        "denominator": {
+          "kind": "population",
+          "per": 1
+        },
         "unit": "百万円/人",
-        "decimalPlaces": 2,
+        "decimalPlaces": 2
       }
     ]
   },
   "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014408",
+    "cdCat01": "050000000",
+    "cdCat02": "2",
+    "displayName": "商業統計調査"
+  }
 };

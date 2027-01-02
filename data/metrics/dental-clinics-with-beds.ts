@@ -5,7 +5,7 @@ export const dentalClinicsWithBeds: MetricConfig = {
   "key": "dental-clinics-with-beds",
   "title": "入院用のベッドがある歯科診療所の数",
   "description": "入院用の病床を持つ歯科診療所の数。",
-  "note": "歯科診療所の所在地で数える。各年10月1日現在。該当が無い県は値が出ない。",
+  "note": "歯科診療所の所在地で数える。各年10月1日現在。該当が無い県や市区町村は値が出ない。市区町村の値は2008年だけ。政令指定都市は区ごとの値で、市全体の値は無い。今の市区町村に無いコードの地域（再編前の浜松市の区、政令指定都市になる前の熊本市・相模原市・岡山市など）の値は載らない。",
   "unit": "施設",
   "category": "socialsecurity",
   "source": {
@@ -23,7 +23,8 @@ export const dentalClinicsWithBeds: MetricConfig = {
   },
   "surveyId": "medical-facility-survey",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -63,7 +64,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -81,7 +85,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -99,7 +106,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -117,7 +127,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -135,7 +148,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -153,7 +169,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -171,7 +190,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -189,7 +211,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -207,7 +232,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -225,7 +253,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -243,7 +274,10 @@ export const dentalClinicsWithBeds: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "denominator": "none",
@@ -255,5 +289,17 @@ export const dentalClinicsWithBeds: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003026924",
+    "cdTab": "11",
+    "cdCat01": "6",
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "code-name"
+    },
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003026924",
+    "displayName": "医療施設調査"
+  }
 };

@@ -26,15 +26,19 @@ export const butaneGasRetailGoodsSellerCount: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [2002],
+      "years": [
+        2002
+      ],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
         "displayName": "経済産業省「商業統計調査」",
-        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
       },
-      "entities": ["prefecture"],
-      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+      "entities": [
+        "prefecture"
+      ],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る"
     },
     {
       "years": [
@@ -73,6 +77,40 @@ export const butaneGasRetailGoodsSellerCount: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "010000000",
+        "cdCat02": "60314",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149508",
+        "cdCat01": "0010200",
+        "cdCat02": "60514",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
     }
   ],
   "denominator": "none",
@@ -86,13 +124,18 @@ export const butaneGasRetailGoodsSellerCount: MetricConfig = {
     "city"
   ],
   "years": {
-    "years": [2002, 2007, 2014, 2021]
+    "years": [
+      2002,
+      2007,
+      2014,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

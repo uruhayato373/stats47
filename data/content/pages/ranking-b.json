@@ -66,6 +66,70 @@
       "published": true
     },
     {
+      "id": "ranking:bag-luggage-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-4plus-establishments",
+      "title": "かばん製造業の事業所数",
+      "href": "/ranking/bag-luggage-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-capital-investment",
+      "title": "かばん製造業の設備投資額",
+      "href": "/ranking/bag-luggage-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-employee-count",
+      "title": "かばん製造業の従業者数",
+      "href": "/ranking/bag-luggage-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-material-cost",
+      "title": "かばん製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bag-luggage-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-personnel-cost",
+      "title": "かばん製造業の人件費",
+      "href": "/ranking/bag-luggage-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-production-value",
+      "title": "かばん製造業の生産額",
+      "href": "/ranking/bag-luggage-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-shipment-value",
+      "title": "かばん製造業の出荷額",
+      "href": "/ranking/bag-luggage-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-luggage-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bag-luggage-manufacturing-industry-value-added",
+      "title": "かばん製造業の付加価値額",
+      "href": "/ranking/bag-luggage-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:bag-maker-establishments",
       "kind": "ranking",
       "key": "bag-maker-establishments",
@@ -82,6 +146,14 @@
       "published": true
     },
     {
+      "id": "ranking:bag-pouch-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-4plus-establishments",
+      "title": "袋物製造業の事業所数",
+      "href": "/ranking/bag-pouch-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:bag-pouch-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bag-pouch-manufacturing-industry-employee-count",
@@ -90,12 +162,68 @@
       "published": true
     },
     {
+      "id": "ranking:bag-pouch-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-material-cost",
+      "title": "袋物製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bag-pouch-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-personnel-cost",
+      "title": "袋物製造業の人件費",
+      "href": "/ranking/bag-pouch-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-production-value",
+      "title": "袋物製造業の生産額",
+      "href": "/ranking/bag-pouch-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-shipment-value",
+      "title": "袋物製造業の出荷額",
+      "href": "/ranking/bag-pouch-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-value-added",
+      "title": "袋物製造業の付加価値額",
+      "href": "/ranking/bag-pouch-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:bag-pouch-retail-goods-seller-count",
       "kind": "ranking",
       "key": "bag-pouch-retail-goods-seller-count",
       "title": "かばん・袋物を売る店の数",
       "href": "/ranking/bag-pouch-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "ranking:bag-pouch-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "bag-pouch-wholesale-goods-sales",
+      "title": "かばん・袋物の卸売販売額",
+      "href": "/ranking/bag-pouch-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "bag-pouch-wholesale-goods-seller-count",
+      "title": "かばん・袋物を扱う卸売事業所の数",
+      "href": "/ranking/bag-pouch-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:bag-snatching-arrestee-count",
@@ -250,12 +378,68 @@
       "published": true
     },
     {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-4plus-establishments",
+      "title": "玉軸受・ころ軸受製造業の事業所数",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-capital-investment",
+      "title": "玉軸受・ころ軸受製造業の設備投資額",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:ball-roller-bearing-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "ball-roller-bearing-manufacturing-industry-employee-count",
       "title": "玉軸受・ころ軸受製造業の従業者数",
       "href": "/ranking/ball-roller-bearing-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-material-cost",
+      "title": "玉軸受・ころ軸受製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-personnel-cost",
+      "title": "玉軸受・ころ軸受製造業の人件費",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-production-value",
+      "title": "玉軸受・ころ軸受製造業の生産額",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-shipment-value",
+      "title": "玉軸受・ころ軸受製造業の出荷額",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-value-added",
+      "title": "玉軸受・ころ軸受製造業の付加価値額",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:ballpoint-pen-former-spec-price",
@@ -328,6 +512,62 @@
       "title": "竹材生産量",
       "href": "/ranking/bamboo-production",
       "published": true
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-4plus-establishments",
+      "title": "竹・とう・きりゅう等容器製造業の事業所数",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-employee-count",
+      "title": "竹・とう・きりゅう等容器製造業の従業者数",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-material-cost",
+      "title": "竹・とう・きりゅう等容器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-personnel-cost",
+      "title": "竹・とう・きりゅう等容器製造業の人件費",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-production-value",
+      "title": "竹・とう・きりゅう等容器製造業の生産額",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-shipment-value",
+      "title": "竹・とう・きりゅう等容器製造業の出荷額",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-rattan-container-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bamboo-rattan-container-manufacturing-industry-value-added",
+      "title": "竹・とう・きりゅう等容器製造業の付加価値額",
+      "href": "/ranking/bamboo-rattan-container-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:bamboo-shoot-consumption-expenditure",
@@ -682,6 +922,62 @@
       "published": true
     },
     {
+      "id": "ranking:barrel-tub-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-4plus-establishments",
+      "title": "たる・おけ製造業の事業所数",
+      "href": "/ranking/barrel-tub-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:barrel-tub-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-employee-count",
+      "title": "たる・おけ製造業の従業者数",
+      "href": "/ranking/barrel-tub-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:barrel-tub-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-material-cost",
+      "title": "たる・おけ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/barrel-tub-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:barrel-tub-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-personnel-cost",
+      "title": "たる・おけ製造業の人件費",
+      "href": "/ranking/barrel-tub-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:barrel-tub-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-production-value",
+      "title": "たる・おけ製造業の生産額",
+      "href": "/ranking/barrel-tub-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:barrel-tub-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-shipment-value",
+      "title": "たる・おけ製造業の出荷額",
+      "href": "/ranking/barrel-tub-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:barrel-tub-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "barrel-tub-manufacturing-industry-value-added",
+      "title": "たる・おけ製造業の付加価値額",
+      "href": "/ranking/barrel-tub-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:barrier-free-housing-rate",
       "kind": "ranking",
       "key": "barrier-free-housing-rate",
@@ -986,12 +1282,68 @@
       "published": false
     },
     {
+      "id": "ranking:bean-paste-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-4plus-establishments",
+      "title": "あんこ（あん類）製造業の事業所数",
+      "href": "/ranking/bean-paste-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-capital-investment",
+      "title": "あんこ（あん類）製造業の設備投資額",
+      "href": "/ranking/bean-paste-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:bean-paste-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bean-paste-manufacturing-industry-employee-count",
       "title": "あんこ（あん類）製造業の従業者数",
       "href": "/ranking/bean-paste-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-material-cost",
+      "title": "あんこ（あん類）製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bean-paste-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-personnel-cost",
+      "title": "あんこ（あん類）製造業の人件費",
+      "href": "/ranking/bean-paste-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-production-value",
+      "title": "あんこ（あん類）製造業の生産額",
+      "href": "/ranking/bean-paste-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-shipment-value",
+      "title": "あんこ（あん類）製造業の出荷額",
+      "href": "/ranking/bean-paste-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-value-added",
+      "title": "あんこ（あん類）製造業の付加価値額",
+      "href": "/ranking/bean-paste-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:bean-paste-producer-establishment-count",
@@ -1194,12 +1546,68 @@
       "published": true
     },
     {
+      "id": "ranking:bedding-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-4plus-establishments",
+      "title": "寝具製造業の事業所数",
+      "href": "/ranking/bedding-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-capital-investment",
+      "title": "寝具製造業の設備投資額",
+      "href": "/ranking/bedding-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:bedding-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bedding-manufacturing-industry-employee-count",
       "title": "寝具製造業の従業者数",
       "href": "/ranking/bedding-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-material-cost",
+      "title": "寝具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bedding-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-personnel-cost",
+      "title": "寝具製造業の人件費",
+      "href": "/ranking/bedding-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-production-value",
+      "title": "寝具製造業の生産額",
+      "href": "/ranking/bedding-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-shipment-value",
+      "title": "寝具製造業の出荷額",
+      "href": "/ranking/bedding-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-value-added",
+      "title": "寝具製造業の付加価値額",
+      "href": "/ranking/bedding-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:bedding-plant-area",
@@ -1328,6 +1736,22 @@
       "title": "寝具の卸売事業所の数",
       "href": "/ranking/bedding-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:bedding-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "bedding-wholesale-goods-sales",
+      "title": "寝具類の卸売販売額",
+      "href": "/ranking/bedding-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "bedding-wholesale-goods-seller-count",
+      "title": "寝具類を扱う卸売事業所の数",
+      "href": "/ranking/bedding-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:bedding-wholesale-sales",
@@ -1738,12 +2162,68 @@
       "published": false
     },
     {
+      "id": "ranking:beer-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-4plus-establishments",
+      "title": "ビール類製造業の事業所数",
+      "href": "/ranking/beer-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-capital-investment",
+      "title": "ビール類製造業の設備投資額",
+      "href": "/ranking/beer-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:beer-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "beer-manufacturing-industry-employee-count",
       "title": "ビール類製造業の従業者数",
       "href": "/ranking/beer-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-material-cost",
+      "title": "ビール類製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/beer-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-personnel-cost",
+      "title": "ビール類製造業の人件費",
+      "href": "/ranking/beer-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-production-value",
+      "title": "ビール類製造業の生産額",
+      "href": "/ranking/beer-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-shipment-value",
+      "title": "ビール類製造業の出荷額",
+      "href": "/ranking/beer-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-value-added",
+      "title": "ビール類製造業の付加価値額",
+      "href": "/ranking/beer-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:beer-six-pack-price",
@@ -2042,6 +2522,14 @@
       "published": true
     },
     {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishments-10-299-employees",
+      "title": "飲料・たばこ・飼料製造業の事業所数",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
@@ -2055,6 +2543,14 @@
       "key": "beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
       "title": "飲料・たばこ・飼料製造業の事業所数",
       "href": "/ranking/beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-fixed-assets-10plus",
+      "title": "飲料・たばこ・飼料製造業の有形固定資産額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -2154,6 +2650,22 @@
       "published": true
     },
     {
+      "id": "ranking:beverage-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "beverage-wholesale-goods-sales",
+      "title": "飲料（茶類飲料を含む）の卸売販売額",
+      "href": "/ranking/beverage-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "beverage-wholesale-goods-seller-count",
+      "title": "飲料（茶類飲料を含む）を扱う卸売事業所の数",
+      "href": "/ranking/beverage-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:beverage-wholesale-sales",
       "kind": "ranking",
       "key": "beverage-wholesale-sales",
@@ -2210,12 +2722,68 @@
       "published": true
     },
     {
+      "id": "ranking:bicycle-parts-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-4plus-establishments",
+      "title": "自転車と部品の製造業の事業所数",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-capital-investment",
+      "title": "自転車と部品の製造業の設備投資額",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:bicycle-parts-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bicycle-parts-manufacturing-industry-employee-count",
       "title": "自転車と部品の製造業の従業者数",
       "href": "/ranking/bicycle-parts-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-material-cost",
+      "title": "自転車と部品の製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-personnel-cost",
+      "title": "自転車と部品の製造業の人件費",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-production-value",
+      "title": "自転車と部品の製造業の生産額",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-shipment-value",
+      "title": "自転車と部品の製造業の出荷額",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-value-added",
+      "title": "自転車と部品の製造業の付加価値額",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:bicycle-purchases-group-consumption-expenditure",
@@ -2256,6 +2824,14 @@
       "title": "自転車店の売場面積",
       "href": "/ranking/bicycle-store-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:bicycle-store-inventory",
+      "kind": "ranking",
+      "key": "bicycle-store-inventory",
+      "title": "自転車店の商品手持額",
+      "href": "/ranking/bicycle-store-inventory",
+      "published": false
     },
     {
       "id": "ranking:bicycle-store-sales",
@@ -2352,6 +2928,70 @@
       "title": "ビリヤード場で働く人の数",
       "href": "/ranking/billiard-hall-workers",
       "published": true
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-4plus-establishments",
+      "title": "生物学的製剤製造業の事業所数",
+      "href": "/ranking/biological-drug-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-capital-investment",
+      "title": "生物学的製剤製造業の設備投資額",
+      "href": "/ranking/biological-drug-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-employee-count",
+      "title": "生物学的製剤製造業の従業者数",
+      "href": "/ranking/biological-drug-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-material-cost",
+      "title": "生物学的製剤製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/biological-drug-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-personnel-cost",
+      "title": "生物学的製剤製造業の人件費",
+      "href": "/ranking/biological-drug-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-production-value",
+      "title": "生物学的製剤製造業の生産額",
+      "href": "/ranking/biological-drug-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-shipment-value",
+      "title": "生物学的製剤製造業の出荷額",
+      "href": "/ranking/biological-drug-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:biological-drug-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "biological-drug-manufacturing-industry-value-added",
+      "title": "生物学的製剤製造業の付加価値額",
+      "href": "/ranking/biological-drug-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:biomass-power-station-count",
@@ -2874,12 +3514,68 @@
       "published": true
     },
     {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-4plus-establishments",
+      "title": "ビスケット類・干菓子製造業の事業所数",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-capital-investment",
+      "title": "ビスケット類・干菓子製造業の設備投資額",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "biscuit-dry-confectionery-manufacturing-industry-employee-count",
       "title": "ビスケット類・干菓子製造業の従業者数",
       "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-material-cost",
+      "title": "ビスケット類・干菓子製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-personnel-cost",
+      "title": "ビスケット類・干菓子製造業の人件費",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-production-value",
+      "title": "ビスケット類・干菓子製造業の生産額",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-shipment-value",
+      "title": "ビスケット類・干菓子製造業の出荷額",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-value-added",
+      "title": "ビスケット類・干菓子製造業の付加価値額",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:biscuit-dry-confectionery-producer-establishment-count",
@@ -3114,12 +3810,84 @@
       "published": true
     },
     {
+      "id": "ranking:blanket-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-4plus-establishments",
+      "title": "毛布製造業の事業所数",
+      "href": "/ranking/blanket-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:blanket-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-employee-count",
+      "title": "毛布製造業の従業者数",
+      "href": "/ranking/blanket-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:blanket-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-material-cost",
+      "title": "毛布製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/blanket-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:blanket-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-personnel-cost",
+      "title": "毛布製造業の人件費",
+      "href": "/ranking/blanket-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:blanket-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-production-value",
+      "title": "毛布製造業の生産額",
+      "href": "/ranking/blanket-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:blanket-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-shipment-value",
+      "title": "毛布製造業の出荷額",
+      "href": "/ranking/blanket-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:blanket-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "blanket-manufacturing-industry-value-added",
+      "title": "毛布製造業の付加価値額",
+      "href": "/ranking/blanket-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:blanket-price",
       "kind": "ranking",
       "key": "blanket-price",
       "title": "毛布の価格",
       "href": "/ranking/blanket-price",
       "published": true
+    },
+    {
+      "id": "ranking:blast-furnace-ironmaking-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "blast-furnace-ironmaking-manufacturing-industry-4plus-establishments",
+      "title": "高炉による製鉄業の事業所数",
+      "href": "/ranking/blast-furnace-ironmaking-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:blast-furnace-ironmaking-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "blast-furnace-ironmaking-manufacturing-industry-employee-count",
+      "title": "高炉による製鉄業の従業者数",
+      "href": "/ranking/blast-furnace-ironmaking-manufacturing-industry-employee-count",
+      "published": false
     },
     {
       "id": "ranking:bleach-price",
@@ -3152,6 +3920,70 @@
       "title": "盲児施設在所者数",
       "href": "/ranking/blind-children-facility-residents",
       "published": true
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-4plus-establishments",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の事業所数",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-capital-investment",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の設備投資額",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-employee-count",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の従業者数",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-material-cost",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-personnel-cost",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の人件費",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-production-value",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の生産額",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-shipment-value",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の出荷額",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-folding-screen-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "blind-folding-screen-manufacturing-industry-value-added",
+      "title": "窓用・扉用日よけ、日本びょうぶ等製造業の付加価値額",
+      "href": "/ranking/blind-folding-screen-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:block-park-area",
@@ -3338,12 +4170,180 @@
       "published": true
     },
     {
+      "id": "ranking:boards-with-concurrent-social-sports-staff",
+      "kind": "ranking",
+      "key": "boards-with-concurrent-social-sports-staff",
+      "title": "社会体育の兼任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-concurrent-social-sports-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-concurrent-social-sports-staff-city",
+      "kind": "ranking",
+      "key": "boards-with-concurrent-social-sports-staff-city",
+      "title": "社会体育の兼任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-concurrent-social-sports-staff-city",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-concurrent-social-sports-staff-prefectural",
+      "kind": "ranking",
+      "key": "boards-with-concurrent-social-sports-staff-prefectural",
+      "title": "社会体育の兼任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-concurrent-social-sports-staff-prefectural",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-concurrent-social-sports-staff-town",
+      "kind": "ranking",
+      "key": "boards-with-concurrent-social-sports-staff-town",
+      "title": "社会体育の兼任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-concurrent-social-sports-staff-town",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-concurrent-social-sports-staff-village",
+      "kind": "ranking",
+      "key": "boards-with-concurrent-social-sports-staff-village",
+      "title": "社会体育の兼任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-concurrent-social-sports-staff-village",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-full-time-social-sports-staff",
+      "kind": "ranking",
+      "key": "boards-with-full-time-social-sports-staff",
+      "title": "社会体育の専任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-full-time-social-sports-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-full-time-social-sports-staff-city",
+      "kind": "ranking",
+      "key": "boards-with-full-time-social-sports-staff-city",
+      "title": "社会体育の専任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-full-time-social-sports-staff-city",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-full-time-social-sports-staff-prefectural",
+      "kind": "ranking",
+      "key": "boards-with-full-time-social-sports-staff-prefectural",
+      "title": "社会体育の専任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-full-time-social-sports-staff-prefectural",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-full-time-social-sports-staff-town",
+      "kind": "ranking",
+      "key": "boards-with-full-time-social-sports-staff-town",
+      "title": "社会体育の専任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-full-time-social-sports-staff-town",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-full-time-social-sports-staff-union",
+      "kind": "ranking",
+      "key": "boards-with-full-time-social-sports-staff-union",
+      "title": "社会体育の専任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-full-time-social-sports-staff-union",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-full-time-social-sports-staff-village",
+      "kind": "ranking",
+      "key": "boards-with-full-time-social-sports-staff-village",
+      "title": "社会体育の専任担当職員がいる教育委員会の数",
+      "href": "/ranking/boards-with-full-time-social-sports-staff-village",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-only-part-time-social-sports-staff",
+      "kind": "ranking",
+      "key": "boards-with-only-part-time-social-sports-staff",
+      "title": "社会体育の担当が非常勤職員だけの教育委員会の数",
+      "href": "/ranking/boards-with-only-part-time-social-sports-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-only-part-time-social-sports-staff-city",
+      "kind": "ranking",
+      "key": "boards-with-only-part-time-social-sports-staff-city",
+      "title": "社会体育の担当が非常勤職員だけの教育委員会の数",
+      "href": "/ranking/boards-with-only-part-time-social-sports-staff-city",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-only-part-time-social-sports-staff-town",
+      "kind": "ranking",
+      "key": "boards-with-only-part-time-social-sports-staff-town",
+      "title": "社会体育の担当が非常勤職員だけの教育委員会の数",
+      "href": "/ranking/boards-with-only-part-time-social-sports-staff-town",
+      "published": false
+    },
+    {
+      "id": "ranking:boards-with-only-part-time-social-sports-staff-village",
+      "kind": "ranking",
+      "key": "boards-with-only-part-time-social-sports-staff-village",
+      "title": "社会体育の担当が非常勤職員だけの教育委員会の数",
+      "href": "/ranking/boards-with-only-part-time-social-sports-staff-village",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-4plus-establishments",
+      "title": "ボートなど舟艇の製造・修理業の事業所数",
+      "href": "/ranking/boat-building-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
       "id": "ranking:boat-building-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "boat-building-manufacturing-industry-employee-count",
       "title": "ボートなど舟艇の製造・修理業の従業者数",
       "href": "/ranking/boat-building-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-material-cost",
+      "title": "ボートなど舟艇の製造・修理業の原材料・燃料・電力の使用額",
+      "href": "/ranking/boat-building-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-personnel-cost",
+      "title": "ボートなど舟艇の製造・修理業の人件費",
+      "href": "/ranking/boat-building-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-production-value",
+      "title": "ボートなど舟艇の製造・修理業の生産額",
+      "href": "/ranking/boat-building-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-shipment-value",
+      "title": "ボートなど舟艇の製造・修理業の出荷額",
+      "href": "/ranking/boat-building-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-value-added",
+      "title": "ボートなど舟艇の製造・修理業の付加価値額",
+      "href": "/ranking/boat-building-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:boat-seine-fishery-output-value",
@@ -3466,12 +4466,68 @@
       "published": true
     },
     {
+      "id": "ranking:boiler-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-4plus-establishments",
+      "title": "ボイラ製造業の事業所数",
+      "href": "/ranking/boiler-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-capital-investment",
+      "title": "ボイラ製造業の設備投資額",
+      "href": "/ranking/boiler-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:boiler-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "boiler-manufacturing-industry-employee-count",
       "title": "ボイラ製造業の従業者数",
       "href": "/ranking/boiler-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-material-cost",
+      "title": "ボイラ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/boiler-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-personnel-cost",
+      "title": "ボイラ製造業の人件費",
+      "href": "/ranking/boiler-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-production-value",
+      "title": "ボイラ製造業の生産額",
+      "href": "/ranking/boiler-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-shipment-value",
+      "title": "ボイラ製造業の出荷額",
+      "href": "/ranking/boiler-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-value-added",
+      "title": "ボイラ製造業の付加価値額",
+      "href": "/ranking/boiler-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:boiler-nitrogen-oxide-emissions",
@@ -3552,6 +4608,70 @@
       "title": "ボルト・ナットの出荷額",
       "href": "/ranking/bolt-and-nut-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-4plus-establishments",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の事業所数",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-capital-investment",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の設備投資額",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-employee-count",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の従業者数",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-material-cost",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-personnel-cost",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の人件費",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-production-value",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の生産額",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-shipment-value",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の出荷額",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-nut-screw-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bolt-nut-screw-manufacturing-industry-value-added",
+      "title": "ボルト・ナット・リベット・小ねじ・木ねじ等製造業の付加価値額",
+      "href": "/ranking/bolt-nut-screw-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:bond-holdings-per-household",
@@ -4202,6 +5322,14 @@
       "published": true
     },
     {
+      "id": "ranking:book-magazine-2007-retail-item-sales",
+      "kind": "ranking",
+      "key": "book-magazine-2007-retail-item-sales",
+      "title": "書籍・雑誌の小売販売額",
+      "href": "/ranking/book-magazine-2007-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "ranking:book-magazine-publishing-employee-count",
       "kind": "ranking",
       "key": "book-magazine-publishing-employee-count",
@@ -4258,6 +5386,22 @@
       "published": true
     },
     {
+      "id": "ranking:book-magazine-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "book-magazine-wholesale-goods-sales",
+      "title": "書籍・雑誌の卸売販売額",
+      "href": "/ranking/book-magazine-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "book-magazine-wholesale-goods-seller-count",
+      "title": "書籍・雑誌を扱う卸売事業所の数",
+      "href": "/ranking/book-magazine-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:book-magazine-wholesale-sales",
       "kind": "ranking",
       "key": "book-magazine-wholesale-sales",
@@ -4280,6 +5424,22 @@
       "title": "書店・文房具店の売場面積",
       "href": "/ranking/book-stationery-store-floor-area",
       "published": true
+    },
+    {
+      "id": "ranking:book-stationery-store-inventory",
+      "kind": "ranking",
+      "key": "book-stationery-store-inventory",
+      "title": "書店・文房具店の商品手持額",
+      "href": "/ranking/book-stationery-store-inventory",
+      "published": false
+    },
+    {
+      "id": "ranking:book-stationery-store-sales",
+      "kind": "ranking",
+      "key": "book-stationery-store-sales",
+      "title": "書店・文房具店の年間販売額",
+      "href": "/ranking/book-stationery-store-sales",
+      "published": false
     },
     {
       "id": "ranking:book-stationery-store-workers",
@@ -4306,12 +5466,68 @@
       "published": true
     },
     {
+      "id": "ranking:bookbinding-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-4plus-establishments",
+      "title": "製本業の事業所数",
+      "href": "/ranking/bookbinding-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-capital-investment",
+      "title": "製本業の設備投資額",
+      "href": "/ranking/bookbinding-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:bookbinding-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bookbinding-manufacturing-industry-employee-count",
       "title": "製本業の従業者数",
       "href": "/ranking/bookbinding-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-material-cost",
+      "title": "製本業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bookbinding-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-personnel-cost",
+      "title": "製本業の人件費",
+      "href": "/ranking/bookbinding-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-production-value",
+      "title": "製本業の生産額",
+      "href": "/ranking/bookbinding-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-shipment-value",
+      "title": "製本業の出荷額",
+      "href": "/ranking/bookbinding-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-value-added",
+      "title": "製本業の付加価値額",
+      "href": "/ranking/bookbinding-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:books-consumption-expenditure",
@@ -4738,6 +5954,62 @@
       "published": false
     },
     {
+      "id": "ranking:braided-cord-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-4plus-establishments",
+      "title": "組ひも製造業の事業所数",
+      "href": "/ranking/braided-cord-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:braided-cord-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-employee-count",
+      "title": "組ひも製造業の従業者数",
+      "href": "/ranking/braided-cord-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:braided-cord-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-material-cost",
+      "title": "組ひも製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/braided-cord-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:braided-cord-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-personnel-cost",
+      "title": "組ひも製造業の人件費",
+      "href": "/ranking/braided-cord-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:braided-cord-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-production-value",
+      "title": "組ひも製造業の生産額",
+      "href": "/ranking/braided-cord-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:braided-cord-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-shipment-value",
+      "title": "組ひも製造業の出荷額",
+      "href": "/ranking/braided-cord-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:braided-cord-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "braided-cord-manufacturing-industry-value-added",
+      "title": "組ひも製造業の付加価値額",
+      "href": "/ranking/braided-cord-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:branch-establishment-share",
       "kind": "ranking",
       "key": "branch-establishment-share",
@@ -4882,12 +6154,68 @@
       "published": true
     },
     {
+      "id": "ranking:bread-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-4plus-establishments",
+      "title": "パン製造業の事業所数",
+      "href": "/ranking/bread-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-capital-investment",
+      "title": "パン製造業の設備投資額",
+      "href": "/ranking/bread-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:bread-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bread-manufacturing-industry-employee-count",
       "title": "パン製造業の従業者数",
       "href": "/ranking/bread-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-material-cost",
+      "title": "パン製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/bread-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-personnel-cost",
+      "title": "パン製造業の人件費",
+      "href": "/ranking/bread-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-production-value",
+      "title": "パン製造業の生産額",
+      "href": "/ranking/bread-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-shipment-value",
+      "title": "パン製造業の出荷額",
+      "href": "/ranking/bread-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-value-added",
+      "title": "パン製造業の付加価値額",
+      "href": "/ranking/bread-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:bread-retail-store-establishments",
@@ -5442,6 +6770,22 @@
       "published": false
     },
     {
+      "id": "ranking:broom-brush-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-4plus-establishments",
+      "title": "ほうき・ブラシ製造業の事業所数",
+      "href": "/ranking/broom-brush-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:broom-brush-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-capital-investment",
+      "title": "ほうき・ブラシ製造業の設備投資額",
+      "href": "/ranking/broom-brush-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:broom-brush-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "broom-brush-manufacturing-industry-employee-count",
@@ -5450,12 +6794,108 @@
       "published": true
     },
     {
+      "id": "ranking:broom-brush-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-material-cost",
+      "title": "ほうき・ブラシ製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/broom-brush-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:broom-brush-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-personnel-cost",
+      "title": "ほうき・ブラシ製造業の人件費",
+      "href": "/ranking/broom-brush-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:broom-brush-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-production-value",
+      "title": "ほうき・ブラシ製造業の生産額",
+      "href": "/ranking/broom-brush-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:broom-brush-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-shipment-value",
+      "title": "ほうき・ブラシ製造業の出荷額",
+      "href": "/ranking/broom-brush-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:broom-brush-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-value-added",
+      "title": "ほうき・ブラシ製造業の付加価値額",
+      "href": "/ranking/broom-brush-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:brown-rice-farm-gate-price",
       "kind": "ranking",
       "key": "brown-rice-farm-gate-price",
       "title": "うるち玄米の農家の販売価格",
       "href": "/ranking/brown-rice-farm-gate-price",
       "published": true
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-4plus-establishments",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の事業所数",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-employee-count",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の従業者数",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-material-cost",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の原材料・燃料・電力の使用額",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-personnel-cost",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の人件費",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-production-value",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の生産額",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-shipment-value",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の出荷額",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:brush-painting-supplies-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "brush-painting-supplies-manufacturing-industry-value-added",
+      "title": "毛筆・絵画用品製造業（鉛筆を除く）の付加価値額",
+      "href": "/ranking/brush-painting-supplies-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:brussels-sprout-harvest-volume",
@@ -5842,12 +7282,36 @@
       "published": true
     },
     {
+      "id": "ranking:building-material-group-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "building-material-group-wholesale-goods-sales",
+      "title": "建築材料の商品の卸売販売額",
+      "href": "/ranking/building-material-group-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-group-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "building-material-group-wholesale-goods-seller-count",
+      "title": "建築材料の商品を扱う卸売事業所の延べ数",
+      "href": "/ranking/building-material-group-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "ranking:building-material-mineral-metal-wholesale-establishments",
       "kind": "ranking",
       "key": "building-material-mineral-metal-wholesale-establishments",
       "title": "建築材料・鉱物・金属の卸売事業所の数",
       "href": "/ranking/building-material-mineral-metal-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:building-material-mineral-metal-wholesale-inventory",
+      "kind": "ranking",
+      "key": "building-material-mineral-metal-wholesale-inventory",
+      "title": "建築材料・鉱物・金属の卸売の商品手持額",
+      "href": "/ranking/building-material-mineral-metal-wholesale-inventory",
+      "published": false
     },
     {
       "id": "ranking:building-material-mineral-metal-wholesale-sales",
@@ -5914,6 +7378,14 @@
       "published": true
     },
     {
+      "id": "ranking:building-material-wholesale-inventory",
+      "kind": "ranking",
+      "key": "building-material-wholesale-inventory",
+      "title": "建築材料の卸売の商品手持額",
+      "href": "/ranking/building-material-wholesale-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:building-material-wholesale-sales",
       "kind": "ranking",
       "key": "building-material-wholesale-sales",
@@ -5944,6 +7416,22 @@
       "title": "建築用金属製品の卸売事業所の数",
       "href": "/ranking/building-metal-product-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:building-metal-product-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "building-metal-product-wholesale-goods-sales",
+      "title": "建築用金属製品（建築用金物を除く）の卸売販売額",
+      "href": "/ranking/building-metal-product-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-metal-product-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "building-metal-product-wholesale-goods-seller-count",
+      "title": "建築用金属製品（建築用金物を除く）を扱う卸売事業所の数",
+      "href": "/ranking/building-metal-product-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:building-metal-product-wholesale-sales",
@@ -6114,6 +7602,110 @@
       "published": true
     },
     {
+      "id": "ranking:bullying-council-government-ordinance",
+      "kind": "ranking",
+      "key": "bullying-council-government-ordinance",
+      "title": "都道府県と指定都市のいじめ問題対策連絡協議会の設置状況",
+      "href": "/ranking/bullying-council-government-ordinance",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-government-other-body",
+      "kind": "ranking",
+      "key": "bullying-council-government-other-body",
+      "title": "都道府県と指定都市のいじめ問題対策連絡協議会の設置状況",
+      "href": "/ranking/bullying-council-government-other-body",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-government-preparing",
+      "kind": "ranking",
+      "key": "bullying-council-government-preparing",
+      "title": "都道府県と指定都市のいじめ問題対策連絡協議会の設置状況",
+      "href": "/ranking/bullying-council-government-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-count-considering",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-count-considering",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村数",
+      "href": "/ranking/bullying-council-municipality-count-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-count-none",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-count-none",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村数",
+      "href": "/ranking/bullying-council-municipality-count-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-count-ordinance",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-count-ordinance",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村数",
+      "href": "/ranking/bullying-council-municipality-count-ordinance",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-count-other-body",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-count-other-body",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村数",
+      "href": "/ranking/bullying-council-municipality-count-other-body",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-count-preparing",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-count-preparing",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村数",
+      "href": "/ranking/bullying-council-municipality-count-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-share-considering",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-share-considering",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-council-municipality-share-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-share-none",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-share-none",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-council-municipality-share-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-share-ordinance",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-share-ordinance",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-council-municipality-share-ordinance",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-share-other-body",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-share-other-body",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-council-municipality-share-other-body",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-council-municipality-share-preparing",
+      "kind": "ranking",
+      "key": "bullying-council-municipality-share-preparing",
+      "title": "いじめ問題対策連絡協議会の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-council-municipality-share-preparing",
+      "published": false
+    },
+    {
       "id": "ranking:bullying-detected-by-guardian-report-share",
       "kind": "ranking",
       "key": "bullying-detected-by-guardian-report-share",
@@ -6178,12 +7770,300 @@
       "published": true
     },
     {
+      "id": "ranking:bullying-inquiry-body-government-board-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-board-considering",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-board-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-board-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-board-established",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-board-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-board-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-board-none",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-board-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-board-preparing",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-board-preparing",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-board-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-board-preparing-designated-city",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-board-preparing-designated-city",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-board-preparing-designated-city",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-private-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-private-considering",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-private-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-private-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-private-established",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-private-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-private-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-private-none",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-private-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-public-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-public-considering",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-public-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-public-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-public-established",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-public-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-public-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-public-none",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-public-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-government-head-public-preparing",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-government-head-public-preparing",
+      "title": "都道府県と指定都市のいじめ重大事態の調査機関の設置状況",
+      "href": "/ranking/bullying-inquiry-body-government-head-public-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-board-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-board-considering",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-board-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-board-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-board-established",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-board-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-board-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-board-none",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-board-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-board-preparing",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-board-preparing",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-board-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-head-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-head-considering",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-head-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-head-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-head-established",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-head-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-head-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-head-none",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-head-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-count-head-preparing",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-count-head-preparing",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村数",
+      "href": "/ranking/bullying-inquiry-body-municipality-count-head-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-board-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-board-considering",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-board-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-board-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-board-established",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-board-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-board-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-board-none",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-board-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-board-preparing",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-board-preparing",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-board-preparing",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-head-considering",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-head-considering",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-head-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-head-established",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-head-established",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-head-established",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-head-none",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-head-none",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-head-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-inquiry-body-municipality-share-head-preparing",
+      "kind": "ranking",
+      "key": "bullying-inquiry-body-municipality-share-head-preparing",
+      "title": "いじめ重大事態の調査機関の設置状況別の市町村の割合",
+      "href": "/ranking/bullying-inquiry-body-municipality-share-head-preparing",
+      "published": false
+    },
+    {
       "id": "ranking:bullying-partly-resolved-share",
       "kind": "ranking",
       "key": "bullying-partly-resolved-share",
       "title": "解消に向けた支援が続いているいじめの割合",
       "href": "/ranking/bullying-partly-resolved-share",
       "published": true
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-count-adopted",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-count-adopted",
+      "title": "いじめ防止基本方針の策定状況別の市町村数",
+      "href": "/ranking/bullying-policy-municipality-count-adopted",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-count-considering",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-count-considering",
+      "title": "いじめ防止基本方針の策定状況別の市町村数",
+      "href": "/ranking/bullying-policy-municipality-count-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-count-drafting",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-count-drafting",
+      "title": "いじめ防止基本方針の策定状況別の市町村数",
+      "href": "/ranking/bullying-policy-municipality-count-drafting",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-count-none",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-count-none",
+      "title": "いじめ防止基本方針の策定状況別の市町村数",
+      "href": "/ranking/bullying-policy-municipality-count-none",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-share-adopted",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-share-adopted",
+      "title": "いじめ防止基本方針の策定状況別の市町村の割合",
+      "href": "/ranking/bullying-policy-municipality-share-adopted",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-share-considering",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-share-considering",
+      "title": "いじめ防止基本方針の策定状況別の市町村の割合",
+      "href": "/ranking/bullying-policy-municipality-share-considering",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-share-drafting",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-share-drafting",
+      "title": "いじめ防止基本方針の策定状況別の市町村の割合",
+      "href": "/ranking/bullying-policy-municipality-share-drafting",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-policy-municipality-share-none",
+      "kind": "ranking",
+      "key": "bullying-policy-municipality-share-none",
+      "title": "いじめ防止基本方針の策定状況別の市町村の割合",
+      "href": "/ranking/bullying-policy-municipality-share-none",
+      "published": false
     },
     {
       "id": "ranking:bullying-recognized-cases",
@@ -6248,6 +8128,22 @@
       "title": "いじめの解消率",
       "href": "/ranking/bullying-resolved-share",
       "published": true
+    },
+    {
+      "id": "ranking:bullying-survey-municipality-total",
+      "kind": "ranking",
+      "key": "bullying-survey-municipality-total",
+      "title": "いじめの調査で数えた市町村の数",
+      "href": "/ranking/bullying-survey-municipality-total",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-survey-municipality-total-inquiry-board",
+      "kind": "ranking",
+      "key": "bullying-survey-municipality-total-inquiry-board",
+      "title": "いじめの調査で数えた市町村の数",
+      "href": "/ranking/bullying-survey-municipality-total-inquiry-board",
+      "published": false
     },
     {
       "id": "ranking:bumblebee-pollination-greenhouse-area",
@@ -6762,6 +8658,14 @@
       "published": true
     },
     {
+      "id": "ranking:business-machinery-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-establishments-10-299-employees",
+      "title": "業務用機械製造業の事業所数",
+      "href": "/ranking/business-machinery-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:business-machinery-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "business-machinery-manufacturing-establishments-30-299-employees",
@@ -6775,6 +8679,14 @@
       "key": "business-machinery-manufacturing-establishments-300-plus-employees",
       "title": "業務用機械製造業の事業所数",
       "href": "/ranking/business-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-fixed-assets-10plus",
+      "title": "業務用機械製造業の有形固定資産額",
+      "href": "/ranking/business-machinery-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -7088,6 +9000,70 @@
       "title": "ふきの市場出荷量",
       "href": "/ranking/butterbur-wholesale-market-shipment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-4plus-establishments",
+      "title": "ボタン製造業の事業所数",
+      "href": "/ranking/button-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-capital-investment",
+      "title": "ボタン製造業の設備投資額",
+      "href": "/ranking/button-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-employee-count",
+      "title": "ボタン製造業の従業者数",
+      "href": "/ranking/button-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-material-cost",
+      "title": "ボタン製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/button-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-personnel-cost",
+      "title": "ボタン製造業の人件費",
+      "href": "/ranking/button-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-production-value",
+      "title": "ボタン製造業の生産額",
+      "href": "/ranking/button-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-shipment-value",
+      "title": "ボタン製造業の出荷額",
+      "href": "/ranking/button-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:button-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "button-manufacturing-industry-value-added",
+      "title": "ボタン製造業の付加価値額",
+      "href": "/ranking/button-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:button-mushroom-harvest-volume",

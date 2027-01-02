@@ -153,6 +153,7 @@ const BASE_UNITS = [
   ["法人", "count"],
   ["団体", "count"],
   ["委員会", "count"],
+  ["自治体", "count"],
   ["事業場", "count"],
   ["店舗", "count"],
   ["地区", "count"],

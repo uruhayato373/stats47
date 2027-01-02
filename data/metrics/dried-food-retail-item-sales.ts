@@ -50,11 +50,48 @@ export const driedFoodRetailItemSales: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "030000000",
+        "cdCat02": "57971",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149508",
+        "cdCat01": "0031000",
+        "cdCat02": "58981",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は同じ表の市区町村の行にある"
     }
   ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
       2007,
@@ -66,7 +103,7 @@ export const driedFoodRetailItemSales: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

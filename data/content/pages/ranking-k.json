@@ -650,6 +650,14 @@
       "published": true
     },
     {
+      "id": "ranking:kimono-bedding-store-inventory",
+      "kind": "ranking",
+      "key": "kimono-bedding-store-inventory",
+      "title": "呉服店・布団店などの和服・寝具の店の商品手持額",
+      "href": "/ranking/kimono-bedding-store-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:kimono-bedding-store-sales",
       "kind": "ranking",
       "key": "kimono-bedding-store-sales",
@@ -1218,12 +1226,68 @@
       "published": false
     },
     {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-4plus-establishments",
+      "title": "厨房機器製造業の事業所数",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-capital-investment",
+      "title": "厨房機器製造業の設備投資額",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:kitchen-appliance-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "kitchen-appliance-manufacturing-industry-employee-count",
       "title": "厨房機器製造業の従業者数",
       "href": "/ranking/kitchen-appliance-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-material-cost",
+      "title": "厨房機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-personnel-cost",
+      "title": "厨房機器製造業の人件費",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-production-value",
+      "title": "厨房機器製造業の生産額",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-shipment-value",
+      "title": "厨房機器製造業の出荷額",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-value-added",
+      "title": "厨房機器製造業の付加価値額",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:kitchen-appliance-part-producer-establishment-count",
@@ -1280,6 +1344,22 @@
       "title": "スポンジたわしの価格",
       "href": "/ranking/kitchen-sponge-price",
       "published": true
+    },
+    {
+      "id": "ranking:kitchen-sundries-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "kitchen-sundries-wholesale-goods-sales",
+      "title": "荒物の卸売販売額",
+      "href": "/ranking/kitchen-sundries-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-sundries-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "kitchen-sundries-wholesale-goods-seller-count",
+      "title": "荒物を扱う卸売事業所の数",
+      "href": "/ranking/kitchen-sundries-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:kitsune-udon-eating-out-price",
@@ -1442,12 +1522,148 @@
       "published": true
     },
     {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-4plus-establishments",
+      "title": "ニット・レース染色整理業の事業所数",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-capital-investment",
+      "title": "ニット・レース染色整理業の設備投資額",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-employee-count",
+      "title": "ニット・レース染色整理業の従業者数",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-material-cost",
+      "title": "ニット・レース染色整理業の原材料・燃料・電力の使用額",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-personnel-cost",
+      "title": "ニット・レース染色整理業の人件費",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-production-value",
+      "title": "ニット・レース染色整理業の生産額",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-shipment-value",
+      "title": "ニット・レース染色整理業の出荷額",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-lace-dyeing-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "knit-lace-dyeing-manufacturing-industry-value-added",
+      "title": "ニット・レース染色整理業の付加価値額",
+      "href": "/ranking/knit-lace-dyeing-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-4plus-establishments",
+      "title": "ニット製アウターシャツ類製造業の事業所数",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-capital-investment",
+      "title": "ニット製アウターシャツ類製造業の設備投資額",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:knit-outer-shirt-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "knit-outer-shirt-manufacturing-industry-employee-count",
       "title": "ニット製アウターシャツ類製造業の従業者数",
       "href": "/ranking/knit-outer-shirt-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-material-cost",
+      "title": "ニット製アウターシャツ類製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-personnel-cost",
+      "title": "ニット製アウターシャツ類製造業の人件費",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-production-value",
+      "title": "ニット製アウターシャツ類製造業の生産額",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-shipment-value",
+      "title": "ニット製アウターシャツ類製造業の出荷額",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-value-added",
+      "title": "ニット製アウターシャツ類製造業の付加価値額",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-4plus-establishments",
+      "title": "ニット製外衣製造業の事業所数",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-capital-investment",
+      "title": "ニット製外衣製造業の設備投資額",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-capital-investment",
+      "published": false
     },
     {
       "id": "ranking:knit-outerwear-manufacturing-industry-employee-count",
@@ -1458,12 +1674,108 @@
       "published": true
     },
     {
+      "id": "ranking:knit-outerwear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-material-cost",
+      "title": "ニット製外衣製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-personnel-cost",
+      "title": "ニット製外衣製造業の人件費",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-production-value",
+      "title": "ニット製外衣製造業の生産額",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-shipment-value",
+      "title": "ニット製外衣製造業の出荷額",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-value-added",
+      "title": "ニット製外衣製造業の付加価値額",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-4plus-establishments",
+      "title": "ニット製下着製造業の事業所数",
+      "href": "/ranking/knit-underwear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-capital-investment",
+      "title": "ニット製下着製造業の設備投資額",
+      "href": "/ranking/knit-underwear-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:knit-underwear-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "knit-underwear-manufacturing-industry-employee-count",
       "title": "ニット製下着製造業の従業者数",
       "href": "/ranking/knit-underwear-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-material-cost",
+      "title": "ニット製下着製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/knit-underwear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-personnel-cost",
+      "title": "ニット製下着製造業の人件費",
+      "href": "/ranking/knit-underwear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-production-value",
+      "title": "ニット製下着製造業の生産額",
+      "href": "/ranking/knit-underwear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-shipment-value",
+      "title": "ニット製下着製造業の出荷額",
+      "href": "/ranking/knit-underwear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-value-added",
+      "title": "ニット製下着製造業の付加価値額",
+      "href": "/ranking/knit-underwear-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:knit-womens-sweater-producer-establishment-count",

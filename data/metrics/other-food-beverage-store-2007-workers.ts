@@ -1,0 +1,53 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const otherFoodBeverageStore2007Workers: MetricConfig = {
+  "key": "other-food-beverage-store-2007-workers",
+  "title": "その他の飲食料品店で働く人の数",
+  "subtitle": "2007年調査の区分",
+  "description": "商業統計調査の産業分類別の集計で、「その他の飲食料品小売業」に分類される事業所で働く人の数。",
+  "note": "値が伏せられた地域は順位に含まれない。2014年以降の調査とは産業の区分が違うため、別の指標にしている。",
+  "unit": "人",
+  "category": "commercial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003014349",
+    "cdCat01": "020010000",
+    "cdCat02": "020020000",
+    "cdCat03": "579",
+    "displayName": "商業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003014349"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014408",
+    "cdCat01": "020020000",
+    "cdCat02": "579",
+    "displayName": "商業統計調査"
+  },
+  "surveyId": "commercial-statistics",
+  "entities": [
+    "prefecture",
+    "city"
+  ],
+  "years": {
+    "years": [
+      2007
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

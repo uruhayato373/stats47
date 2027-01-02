@@ -1,0 +1,1142 @@
+{
+  "statsDataId": "0003014454",
+  "title": "統計表 区市郡別、商品（卸売）別の事業所数及び年間商品販売額 第4巻　品目編",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "確報・集計項目",
+      "valueCount": 2,
+      "sampleValues": [
+        {
+          "code": "010000000",
+          "name": "事業所数",
+          "unit": null
+        },
+        {
+          "code": "030000000",
+          "name": "年間商品販売額　(百万円)",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "商品",
+      "valueCount": 118,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "合 計",
+          "unit": null
+        },
+        {
+          "code": "5",
+          "name": "卸売計",
+          "unit": null
+        },
+        {
+          "code": "501",
+          "name": "繊維品卸売（衣服、身の回り品を除く）",
+          "unit": null
+        },
+        {
+          "code": "50111",
+          "name": "生糸・繭卸売",
+          "unit": null
+        },
+        {
+          "code": "50121",
+          "name": "化学繊維卸売",
+          "unit": null
+        },
+        {
+          "code": "50129",
+          "name": "他の繊維原料卸売(生糸、繭を除く)",
+          "unit": null
+        },
+        {
+          "code": "50131",
+          "name": "糸 卸売",
+          "unit": null
+        },
+        {
+          "code": "50141",
+          "name": "織物卸売(室内装飾繊維品を除く)",
+          "unit": null
+        },
+        {
+          "code": "502",
+          "name": "衣服・  身の回り品卸売",
+          "unit": null
+        },
+        {
+          "code": "50211",
+          "name": "男子服卸売",
+          "unit": null
+        },
+        {
+          "code": "50221",
+          "name": "婦人・子供服卸売",
+          "unit": null
+        },
+        {
+          "code": "50231",
+          "name": "下着類卸売",
+          "unit": null
+        },
+        {
+          "code": "50241",
+          "name": "寝具類卸売",
+          "unit": null
+        },
+        {
+          "code": "50251",
+          "name": "靴卸売",
+          "unit": null
+        },
+        {
+          "code": "50261",
+          "name": "履物卸売（靴を除く）",
+          "unit": null
+        },
+        {
+          "code": "50271",
+          "name": "かばん・袋物卸売",
+          "unit": null
+        },
+        {
+          "code": "50291",
+          "name": "他の衣服・身の回り品卸売",
+          "unit": null
+        },
+        {
+          "code": "511",
+          "name": "農畜産物・水産物卸売",
+          "unit": null
+        },
+        {
+          "code": "51111",
+          "name": "米麦卸売",
+          "unit": null
+        },
+        {
+          "code": "51121",
+          "name": "雑穀・豆類卸売",
+          "unit": null
+        },
+        {
+          "code": "51131",
+          "name": "野菜卸売",
+          "unit": null
+        },
+        {
+          "code": "51141",
+          "name": "果実卸売",
+          "unit": null
+        },
+        {
+          "code": "51151",
+          "name": "食肉卸売",
+          "unit": null
+        },
+        {
+          "code": "51161",
+          "name": "生鮮魚介卸売",
+          "unit": null
+        },
+        {
+          "code": "51191",
+          "name": "他の農畜産物・水産物卸売",
+          "unit": null
+        },
+        {
+          "code": "512",
+          "name": "食料・飲料卸売",
+          "unit": null
+        },
+        {
+          "code": "51211",
+          "name": "砂糖卸売",
+          "unit": null
+        },
+        {
+          "code": "51221",
+          "name": "味そ・しょう油卸売",
+          "unit": null
+        },
+        {
+          "code": "51231",
+          "name": "酒類卸売",
+          "unit": null
+        },
+        {
+          "code": "51241",
+          "name": "乾物卸売",
+          "unit": null
+        },
+        {
+          "code": "51251",
+          "name": "缶詰・瓶詰食品卸売(気密容器入りのもの)",
+          "unit": null
+        },
+        {
+          "code": "51261",
+          "name": "菓子・パン類卸売",
+          "unit": null
+        },
+        {
+          "code": "51271",
+          "name": "飲料卸売(茶類飲料を含む)",
+          "unit": null
+        },
+        {
+          "code": "51281",
+          "name": "茶類卸売",
+          "unit": null
+        },
+        {
+          "code": "51291",
+          "name": "牛乳・乳製品卸売",
+          "unit": null
+        },
+        {
+          "code": "51299",
+          "name": "他の食料・飲料卸売",
+          "unit": null
+        },
+        {
+          "code": "521",
+          "name": "建築材料卸売",
+          "unit": null
+        },
+        {
+          "code": "52111",
+          "name": "木材・竹材卸売",
+          "unit": null
+        },
+        {
+          "code": "52121",
+          "name": "セメント卸売",
+          "unit": null
+        },
+        {
+          "code": "52131",
+          "name": "板ガラス卸売",
+          "unit": null
+        },
+        {
+          "code": "52191",
+          "name": "他の建築材料卸売",
+          "unit": null
+        },
+        {
+          "code": "522",
+          "name": "化学製品卸売",
+          "unit": null
+        },
+        {
+          "code": "52211",
+          "name": "塗料卸売",
+          "unit": null
+        },
+        {
+          "code": "52221",
+          "name": "染料・顔料卸売",
+          "unit": null
+        },
+        {
+          "code": "52231",
+          "name": "油脂・ろう卸売",
+          "unit": null
+        },
+        {
+          "code": "52291",
+          "name": "他の化学製品卸売",
+          "unit": null
+        },
+        {
+          "code": "523",
+          "name": "鉱物・金属材料卸売",
+          "unit": null
+        },
+        {
+          "code": "52311",
+          "name": "原油卸売",
+          "unit": null
+        },
+        {
+          "code": "52312",
+          "name": "揮発油卸売",
+          "unit": null
+        },
+        {
+          "code": "52313",
+          "name": "灯油卸売",
+          "unit": null
+        },
+        {
+          "code": "52314",
+          "name": "軽油卸売",
+          "unit": null
+        },
+        {
+          "code": "52315",
+          "name": "重油卸売",
+          "unit": null
+        },
+        {
+          "code": "52316",
+          "name": "液化石油ガス(LPG)卸売",
+          "unit": null
+        },
+        {
+          "code": "52319",
+          "name": "他の石油卸売",
+          "unit": null
+        },
+        {
+          "code": "52321",
+          "name": "鉱物卸売(石油を除く)",
+          "unit": null
+        },
+        {
+          "code": "52331",
+          "name": "鉄鋼粗製品卸売",
+          "unit": null
+        },
+        {
+          "code": "52332",
+          "name": "鉄鋼一次製品卸売",
+          "unit": null
+        },
+        {
+          "code": "52339",
+          "name": "他の鉄鋼製品卸売",
+          "unit": null
+        },
+        {
+          "code": "52341",
+          "name": "非鉄金属地金卸売",
+          "unit": null
+        },
+        {
+          "code": "52342",
+          "name": "非鉄金属製品卸売",
+          "unit": null
+        },
+        {
+          "code": "524",
+          "name": "再生資源卸売",
+          "unit": null
+        },
+        {
+          "code": "52411",
+          "name": "空瓶・空缶等空容器卸売",
+          "unit": null
+        },
+        {
+          "code": "52421",
+          "name": "鉄スクラップ卸売",
+          "unit": null
+        },
+        {
+          "code": "52431",
+          "name": "非鉄金属スクラップ卸売",
+          "unit": null
+        },
+        {
+          "code": "52441",
+          "name": "古紙卸売",
+          "unit": null
+        },
+        {
+          "code": "52491",
+          "name": "他の再生資源卸売",
+          "unit": null
+        },
+        {
+          "code": "531",
+          "name": "一般機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53111",
+          "name": "農業用機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53121",
+          "name": "建設機械・鉱山機械卸売",
+          "unit": null
+        },
+        {
+          "code": "53131",
+          "name": "金属加工機械卸売",
+          "unit": null
+        },
+        {
+          "code": "53141",
+          "name": "事務用機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53191",
+          "name": "はん用内燃機関卸売",
+          "unit": null
+        },
+        {
+          "code": "53192",
+          "name": "繊維機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53193",
+          "name": "ポンプ・圧縮機卸売",
+          "unit": null
+        },
+        {
+          "code": "53199",
+          "name": "他の一般機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "532",
+          "name": "自動車卸売",
+          "unit": null
+        },
+        {
+          "code": "53211",
+          "name": "乗用車卸売",
+          "unit": null
+        },
+        {
+          "code": "53212",
+          "name": "トラック卸売",
+          "unit": null
+        },
+        {
+          "code": "53213",
+          "name": "二輪自動車卸売",
+          "unit": null
+        },
+        {
+          "code": "53219",
+          "name": "他の自動車卸売",
+          "unit": null
+        },
+        {
+          "code": "53221",
+          "name": "自動車部分品・付属品卸売(中古品を除く)",
+          "unit": null
+        },
+        {
+          "code": "53231",
+          "name": "自動車中古部品卸売",
+          "unit": null
+        },
+        {
+          "code": "533",
+          "name": "電気機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53311",
+          "name": "家庭用電気機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53321",
+          "name": "電気機械器具卸売（家電を除く）",
+          "unit": null
+        },
+        {
+          "code": "534",
+          "name": "その他の機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53911",
+          "name": "自転車卸売",
+          "unit": null
+        },
+        {
+          "code": "53919",
+          "name": "他の輸送用機械器具卸売(自動車を除く)",
+          "unit": null
+        },
+        {
+          "code": "53921",
+          "name": "写真機卸売",
+          "unit": null
+        },
+        {
+          "code": "53922",
+          "name": "時計卸売",
+          "unit": null
+        },
+        {
+          "code": "53929",
+          "name": "他の精密機械器具卸売",
+          "unit": null
+        },
+        {
+          "code": "53931",
+          "name": "医療用機械器具卸売(歯科用を含む)",
+          "unit": null
+        },
+        {
+          "code": "541",
+          "name": "家具・建具・じゅう器等卸売",
+          "unit": null
+        },
+        {
+          "code": "54111",
+          "name": "家具・建具卸売",
+          "unit": null
+        },
+        {
+          "code": "54121",
+          "name": "荒物卸売",
+          "unit": null
+        },
+        {
+          "code": "54131",
+          "name": "畳卸売",
+          "unit": null
+        },
+        {
+          "code": "54141",
+          "name": "室内装飾繊維品卸売",
+          "unit": null
+        },
+        {
+          "code": "54151",
+          "name": "陶磁器・ガラス器卸売",
+          "unit": null
+        },
+        {
+          "code": "54191",
+          "name": "他のじゅう器卸売",
+          "unit": null
+        },
+        {
+          "code": "542",
+          "name": "医薬品・化粧品等卸売",
+          "unit": null
+        },
+        {
+          "code": "54211",
+          "name": "医薬品卸売",
+          "unit": null
+        },
+        {
+          "code": "54221",
+          "name": "医療用品卸売",
+          "unit": null
+        },
+        {
+          "code": "54231",
+          "name": "化粧品卸売",
+          "unit": null
+        },
+        {
+          "code": "54232",
+          "name": "石けん卸売",
+          "unit": null
+        },
+        {
+          "code": "54241",
+          "name": "合成洗剤卸売",
+          "unit": null
+        },
+        {
+          "code": "549",
+          "name": "他に分類されない卸売",
+          "unit": null
+        },
+        {
+          "code": "54911",
+          "name": "紙卸売",
+          "unit": null
+        },
+        {
+          "code": "54912",
+          "name": "紙製品卸売",
+          "unit": null
+        },
+        {
+          "code": "54921",
+          "name": "金物卸売",
+          "unit": null
+        },
+        {
+          "code": "54931",
+          "name": "肥料・飼料卸売",
+          "unit": null
+        },
+        {
+          "code": "54941",
+          "name": "スポーツ用品卸売",
+          "unit": null
+        },
+        {
+          "code": "54942",
+          "name": "娯楽用品・がん具卸売",
+          "unit": null
+        },
+        {
+          "code": "54951",
+          "name": "たばこ卸売",
+          "unit": null
+        },
+        {
+          "code": "54961",
+          "name": "ジュエリー製品卸売",
+          "unit": null
+        },
+        {
+          "code": "54991",
+          "name": "書籍・雑誌卸売",
+          "unit": null
+        },
+        {
+          "code": "54992",
+          "name": "なめし革卸売",
+          "unit": null
+        },
+        {
+          "code": "54999",
+          "name": "その他卸売",
+          "unit": null
+        },
+        {
+          "code": "55",
+          "name": "小売計",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "区市郡",
+      "valueCount": 103,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "01100",
+          "name": "札幌市",
+          "unit": null
+        },
+        {
+          "code": "01101",
+          "name": "中央区",
+          "unit": null
+        },
+        {
+          "code": "01102",
+          "name": "北区",
+          "unit": null
+        },
+        {
+          "code": "01103",
+          "name": "東区",
+          "unit": null
+        },
+        {
+          "code": "01104",
+          "name": "白石区",
+          "unit": null
+        },
+        {
+          "code": "01105",
+          "name": "豊平区",
+          "unit": null
+        },
+        {
+          "code": "01106",
+          "name": "南区",
+          "unit": null
+        },
+        {
+          "code": "01107",
+          "name": "西区",
+          "unit": null
+        },
+        {
+          "code": "01108",
+          "name": "厚別区",
+          "unit": null
+        },
+        {
+          "code": "01109",
+          "name": "手稲区",
+          "unit": null
+        },
+        {
+          "code": "01110",
+          "name": "清田区",
+          "unit": null
+        },
+        {
+          "code": "01202",
+          "name": "函館市",
+          "unit": null
+        },
+        {
+          "code": "01203",
+          "name": "小樽市",
+          "unit": null
+        },
+        {
+          "code": "01204",
+          "name": "旭川市",
+          "unit": null
+        },
+        {
+          "code": "01205",
+          "name": "室蘭市",
+          "unit": null
+        },
+        {
+          "code": "01206",
+          "name": "釧路市",
+          "unit": null
+        },
+        {
+          "code": "01207",
+          "name": "帯広市",
+          "unit": null
+        },
+        {
+          "code": "01208",
+          "name": "北見市",
+          "unit": null
+        },
+        {
+          "code": "01209",
+          "name": "夕張市",
+          "unit": null
+        },
+        {
+          "code": "01210",
+          "name": "岩見沢市",
+          "unit": null
+        },
+        {
+          "code": "01211",
+          "name": "網走市",
+          "unit": null
+        },
+        {
+          "code": "01212",
+          "name": "留萌市",
+          "unit": null
+        },
+        {
+          "code": "01213",
+          "name": "苫小牧市",
+          "unit": null
+        },
+        {
+          "code": "01214",
+          "name": "稚内市",
+          "unit": null
+        },
+        {
+          "code": "01215",
+          "name": "美唄市",
+          "unit": null
+        },
+        {
+          "code": "01216",
+          "name": "芦別市",
+          "unit": null
+        },
+        {
+          "code": "01217",
+          "name": "江別市",
+          "unit": null
+        },
+        {
+          "code": "01218",
+          "name": "赤平市",
+          "unit": null
+        },
+        {
+          "code": "01219",
+          "name": "紋別市",
+          "unit": null
+        },
+        {
+          "code": "01220",
+          "name": "士別市",
+          "unit": null
+        },
+        {
+          "code": "01221",
+          "name": "名寄市",
+          "unit": null
+        },
+        {
+          "code": "01222",
+          "name": "三笠市",
+          "unit": null
+        },
+        {
+          "code": "01223",
+          "name": "根室市",
+          "unit": null
+        },
+        {
+          "code": "01224",
+          "name": "千歳市",
+          "unit": null
+        },
+        {
+          "code": "01225",
+          "name": "滝川市",
+          "unit": null
+        },
+        {
+          "code": "01226",
+          "name": "砂川市",
+          "unit": null
+        },
+        {
+          "code": "01227",
+          "name": "歌志内市",
+          "unit": null
+        },
+        {
+          "code": "01228",
+          "name": "深川市",
+          "unit": null
+        },
+        {
+          "code": "01229",
+          "name": "富良野市",
+          "unit": null
+        },
+        {
+          "code": "01230",
+          "name": "登別市",
+          "unit": null
+        },
+        {
+          "code": "01231",
+          "name": "恵庭市",
+          "unit": null
+        },
+        {
+          "code": "01233",
+          "name": "伊達市",
+          "unit": null
+        },
+        {
+          "code": "01234",
+          "name": "北広島市",
+          "unit": null
+        },
+        {
+          "code": "01235",
+          "name": "石狩市",
+          "unit": null
+        },
+        {
+          "code": "01236",
+          "name": "北斗市",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "02201",
+          "name": "青森市",
+          "unit": null
+        },
+        {
+          "code": "02202",
+          "name": "弘前市",
+          "unit": null
+        },
+        {
+          "code": "02203",
+          "name": "八戸市",
+          "unit": null
+        },
+        {
+          "code": "02204",
+          "name": "黒石市",
+          "unit": null
+        },
+        {
+          "code": "02205",
+          "name": "五所川原市",
+          "unit": null
+        },
+        {
+          "code": "02206",
+          "name": "十和田市",
+          "unit": null
+        },
+        {
+          "code": "02207",
+          "name": "三沢市",
+          "unit": null
+        },
+        {
+          "code": "02208",
+          "name": "むつ市",
+          "unit": null
+        },
+        {
+          "code": "02209",
+          "name": "つがる市",
+          "unit": null
+        },
+        {
+          "code": "02210",
+          "name": "平川市",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "03201",
+          "name": "盛岡市",
+          "unit": null
+        },
+        {
+          "code": "03202",
+          "name": "宮古市",
+          "unit": null
+        },
+        {
+          "code": "03203",
+          "name": "大船渡市",
+          "unit": null
+        },
+        {
+          "code": "03205",
+          "name": "花巻市",
+          "unit": null
+        },
+        {
+          "code": "03206",
+          "name": "北上市",
+          "unit": null
+        },
+        {
+          "code": "03207",
+          "name": "久慈市",
+          "unit": null
+        },
+        {
+          "code": "03208",
+          "name": "遠野市",
+          "unit": null
+        },
+        {
+          "code": "03209",
+          "name": "一関市",
+          "unit": null
+        },
+        {
+          "code": "03210",
+          "name": "陸前高田市",
+          "unit": null
+        },
+        {
+          "code": "03211",
+          "name": "釜石市",
+          "unit": null
+        },
+        {
+          "code": "03213",
+          "name": "二戸市",
+          "unit": null
+        },
+        {
+          "code": "03214",
+          "name": "八幡平市",
+          "unit": null
+        },
+        {
+          "code": "03215",
+          "name": "奥州市",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "04100",
+          "name": "仙台市",
+          "unit": null
+        },
+        {
+          "code": "04101",
+          "name": "青葉区",
+          "unit": null
+        },
+        {
+          "code": "04102",
+          "name": "宮城野区",
+          "unit": null
+        },
+        {
+          "code": "04103",
+          "name": "若林区",
+          "unit": null
+        },
+        {
+          "code": "04104",
+          "name": "太白区",
+          "unit": null
+        },
+        {
+          "code": "04105",
+          "name": "泉区",
+          "unit": null
+        },
+        {
+          "code": "04202",
+          "name": "石巻市",
+          "unit": null
+        },
+        {
+          "code": "04203",
+          "name": "塩竈市",
+          "unit": null
+        },
+        {
+          "code": "04205",
+          "name": "気仙沼市",
+          "unit": null
+        },
+        {
+          "code": "04206",
+          "name": "白石市",
+          "unit": null
+        },
+        {
+          "code": "04207",
+          "name": "名取市",
+          "unit": null
+        },
+        {
+          "code": "04208",
+          "name": "角田市",
+          "unit": null
+        },
+        {
+          "code": "04209",
+          "name": "多賀城市",
+          "unit": null
+        },
+        {
+          "code": "04211",
+          "name": "岩沼市",
+          "unit": null
+        },
+        {
+          "code": "04212",
+          "name": "登米市",
+          "unit": null
+        },
+        {
+          "code": "04213",
+          "name": "栗原市",
+          "unit": null
+        },
+        {
+          "code": "04214",
+          "name": "東松島市",
+          "unit": null
+        },
+        {
+          "code": "04215",
+          "name": "大崎市",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "05201",
+          "name": "秋田市",
+          "unit": null
+        },
+        {
+          "code": "05202",
+          "name": "能代市",
+          "unit": null
+        },
+        {
+          "code": "05203",
+          "name": "横手市",
+          "unit": null
+        },
+        {
+          "code": "05204",
+          "name": "大館市",
+          "unit": null
+        },
+        {
+          "code": "05206",
+          "name": "男鹿市",
+          "unit": null
+        },
+        {
+          "code": "05207",
+          "name": "湯沢市",
+          "unit": null
+        },
+        {
+          "code": "05209",
+          "name": "鹿角市",
+          "unit": null
+        },
+        {
+          "code": "05210",
+          "name": "由利本荘市",
+          "unit": null
+        },
+        {
+          "code": "05211",
+          "name": "潟上市",
+          "unit": null
+        },
+        {
+          "code": "05212",
+          "name": "大仙市",
+          "unit": null
+        },
+        {
+          "code": "05213",
+          "name": "北秋田市",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

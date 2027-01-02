@@ -176,7 +176,10 @@ export const machineryEquipmentRetailEmployeeCount: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
       2001,
@@ -194,7 +197,7 @@ export const machineryEquipmentRetailEmployeeCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -213,5 +216,6 @@ export const machineryEquipmentRetailEmployeeCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "経済センサスなど"
 };

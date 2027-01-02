@@ -1,29 +1,5 @@
 import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
-import type { EstatSource, MetricConfig } from "../../packages/data-configs/src/types";
-
-/**
- * 経済構造実態調査 (製造業事業所調査) 地域編 0004068343 の粗付加価値額 (cat01 000004080080) ÷
- * 製造品出荷額等 (000004080070) × 100。同じ表・同じ 2024 年・産業 00 (製造業計) どうしで割る。
- * 年・地域・産業は cat02 の名称に入っている (`compound-name`)。
- */
-const source: EstatSource = {
-  "kind": "estat",
-  "statsDataId": "0004068343",
-  "axisRatio": {
-    "axis": "cat01",
-    "numeratorCodes": ["000004080080"],
-    "denominatorCodes": ["000004080070"],
-  },
-  "areaAxis": {
-    "axis": "cat02",
-    "scheme": "compound-name",
-    "separator": "_",
-    "fields": ["time", "year", "area", "areaName", "class", "className"],
-    "classCode": "00",
-  },
-  "displayName": "経済構造実態調査（製造業事業所調査）",
-  "url": "https://www.e-stat.go.jp/dbview?sid=0004068343",
-};
+import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const manufacturingValueAddedRatio: MetricConfig = {
   "key": "manufacturing-value-added-ratio",
@@ -33,29 +9,85 @@ export const manufacturingValueAddedRatio: MetricConfig = {
   "unit": "％",
   "category": "miningindustry",
   "surveyId": "economic-structure-survey",
-  "source": source,
-  // 市区町村の行も同じ表の同じ名称から取る (県と市区町村が 1 つの分類軸に並んでいる)
-  "citySource": source,
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004068343",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "000004080080"
+      ],
+      "denominatorCodes": [
+        "000004080070"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "compound-name",
+      "separator": "_",
+      "fields": [
+        "time",
+        "year",
+        "area",
+        "areaName",
+        "class",
+        "className"
+      ],
+      "classCode": "00"
+    },
+    "displayName": "経済構造実態調査（製造業事業所調査）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004068343"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004068343",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "000004080080"
+      ],
+      "denominatorCodes": [
+        "000004080070"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "compound-name",
+      "separator": "_",
+      "fields": [
+        "time",
+        "year",
+        "area",
+        "areaName",
+        "class",
+        "className"
+      ],
+      "classCode": "00"
+    },
+    "displayName": "経済構造実態調査（製造業事業所調査）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004068343"
+  },
   "entities": [
     "prefecture",
-    "city",
+    "city"
   ],
   "years": {
     "from": 2024,
-    "to": 2024,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
-    "decimalPlaces": 1,
+    "decimalPlaces": 1
   },
   "calculation": {
-    "isCalculated": false,
+    "isCalculated": false
   },
   "isActive": true,
+  "subtitle": "総数"
 };

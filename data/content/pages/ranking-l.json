@@ -10,6 +10,70 @@
       "published": true
     },
     {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-4plus-establishments",
+      "title": "理化学用・医療用ガラス器具製造業の事業所数",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-capital-investment",
+      "title": "理化学用・医療用ガラス器具製造業の設備投資額",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-employee-count",
+      "title": "理化学用・医療用ガラス器具製造業の従業者数",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-material-cost",
+      "title": "理化学用・医療用ガラス器具製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-personnel-cost",
+      "title": "理化学用・医療用ガラス器具製造業の人件費",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-production-value",
+      "title": "理化学用・医療用ガラス器具製造業の生産額",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-shipment-value",
+      "title": "理化学用・医療用ガラス器具製造業の出荷額",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lab-medical-glassware-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "lab-medical-glassware-manufacturing-industry-value-added",
+      "title": "理化学用・医療用ガラス器具製造業の付加価値額",
+      "href": "/ranking/lab-medical-glassware-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:labor-accident-severity-rate",
       "kind": "ranking",
       "key": "labor-accident-severity-rate",
@@ -210,6 +274,62 @@
       "published": true
     },
     {
+      "id": "ranking:lace-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-4plus-establishments",
+      "title": "レース製造業の事業所数",
+      "href": "/ranking/lace-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lace-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-employee-count",
+      "title": "レース製造業の従業者数",
+      "href": "/ranking/lace-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lace-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-material-cost",
+      "title": "レース製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/lace-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lace-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-personnel-cost",
+      "title": "レース製造業の人件費",
+      "href": "/ranking/lace-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lace-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-production-value",
+      "title": "レース製造業の生産額",
+      "href": "/ranking/lace-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lace-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-shipment-value",
+      "title": "レース製造業の出荷額",
+      "href": "/ranking/lace-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lace-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "lace-manufacturing-industry-value-added",
+      "title": "レース製造業の付加価値額",
+      "href": "/ranking/lace-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:lack-of-free-time-worry-person-count",
       "kind": "ranking",
       "key": "lack-of-free-time-worry-person-count",
@@ -232,6 +352,62 @@
       "title": "漆器の製造所で働く人の数",
       "href": "/ranking/lacquerware-maker-workers",
       "published": true
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-4plus-establishments",
+      "title": "漆器製造業の事業所数",
+      "href": "/ranking/lacquerware-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-employee-count",
+      "title": "漆器製造業の従業者数",
+      "href": "/ranking/lacquerware-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-material-cost",
+      "title": "漆器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/lacquerware-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-personnel-cost",
+      "title": "漆器製造業の人件費",
+      "href": "/ranking/lacquerware-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-production-value",
+      "title": "漆器製造業の生産額",
+      "href": "/ranking/lacquerware-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-shipment-value",
+      "title": "漆器製造業の出荷額",
+      "href": "/ranking/lacquerware-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "lacquerware-manufacturing-industry-value-added",
+      "title": "漆器製造業の付加価値額",
+      "href": "/ranking/lacquerware-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:lactic-acid-bacteria-beverage-production",
@@ -274,12 +450,68 @@
       "published": true
     },
     {
+      "id": "ranking:laminated-wood-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-4plus-establishments",
+      "title": "集成材製造業の事業所数",
+      "href": "/ranking/laminated-wood-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-capital-investment",
+      "title": "集成材製造業の設備投資額",
+      "href": "/ranking/laminated-wood-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:laminated-wood-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "laminated-wood-manufacturing-industry-employee-count",
       "title": "集成材製造業の従業者数",
       "href": "/ranking/laminated-wood-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-material-cost",
+      "title": "集成材製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/laminated-wood-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-personnel-cost",
+      "title": "集成材製造業の人件費",
+      "href": "/ranking/laminated-wood-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-production-value",
+      "title": "集成材製造業の生産額",
+      "href": "/ranking/laminated-wood-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-shipment-value",
+      "title": "集成材製造業の出荷額",
+      "href": "/ranking/laminated-wood-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-value-added",
+      "title": "集成材製造業の付加価値額",
+      "href": "/ranking/laminated-wood-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:laminated-wood-producer-establishment-count",
@@ -2586,6 +2818,70 @@
       "published": true
     },
     {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-4plus-establishments",
+      "title": "衣料衛生関連機器製造業の事業所数",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-capital-investment",
+      "title": "衣料衛生関連機器製造業の設備投資額",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-employee-count",
+      "title": "衣料衛生関連機器製造業の従業者数",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-material-cost",
+      "title": "衣料衛生関連機器製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-personnel-cost",
+      "title": "衣料衛生関連機器製造業の人件費",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-production-value",
+      "title": "衣料衛生関連機器製造業の生産額",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-shipment-value",
+      "title": "衣料衛生関連機器製造業の出荷額",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sanitary-appliance-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "laundry-sanitary-appliance-manufacturing-industry-value-added",
+      "title": "衣料衛生関連機器製造業の付加価値額",
+      "href": "/ranking/laundry-sanitary-appliance-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:laundry-service-consumption-expenditure",
       "kind": "ranking",
       "key": "laundry-service-consumption-expenditure",
@@ -2826,6 +3122,62 @@
       "published": false
     },
     {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-4plus-establishments",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の事業所数",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-employee-count",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の従業者数",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-material-cost",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の原材料・燃料・電力の使用額",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-personnel-cost",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の人件費",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-production-value",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の生産額",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-shipment-value",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の出荷額",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lead-secondary-smelting-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "lead-secondary-smelting-manufacturing-industry-value-added",
+      "title": "鉛第２次製錬・精製業（鉛合金製造業を含む）の付加価値額",
+      "href": "/ranking/lead-secondary-smelting-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:leaf-ginger-harvest-volume",
       "kind": "ranking",
       "key": "leaf-ginger-harvest-volume",
@@ -2888,6 +3240,14 @@
       "title": "葉たばこの農業産出額",
       "href": "/ranking/leaf-tobacco-agricultural-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:leaf-tobacco-processing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "leaf-tobacco-processing-manufacturing-industry-employee-count",
+      "title": "葉たばこ処理業の従業者数",
+      "href": "/ranking/leaf-tobacco-processing-manufacturing-industry-employee-count",
+      "published": false
     },
     {
       "id": "ranking:leafy-nabana-harvest-volume",
@@ -3050,6 +3410,126 @@
       "published": true
     },
     {
+      "id": "ranking:leather-footwear-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-4plus-establishments",
+      "title": "革製履物製造業の事業所数",
+      "href": "/ranking/leather-footwear-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-capital-investment",
+      "title": "革製履物製造業の設備投資額",
+      "href": "/ranking/leather-footwear-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-employee-count",
+      "title": "革製履物製造業の従業者数",
+      "href": "/ranking/leather-footwear-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-material-cost",
+      "title": "革製履物製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/leather-footwear-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-personnel-cost",
+      "title": "革製履物製造業の人件費",
+      "href": "/ranking/leather-footwear-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-production-value",
+      "title": "革製履物製造業の生産額",
+      "href": "/ranking/leather-footwear-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-shipment-value",
+      "title": "革製履物製造業の出荷額",
+      "href": "/ranking/leather-footwear-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-industry-value-added",
+      "title": "革製履物製造業の付加価値額",
+      "href": "/ranking/leather-footwear-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-4plus-establishments",
+      "title": "革製履物用材料・同附属品製造業の事業所数",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-employee-count",
+      "title": "革製履物用材料・同附属品製造業の従業者数",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-material-cost",
+      "title": "革製履物用材料・同附属品製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-personnel-cost",
+      "title": "革製履物用材料・同附属品製造業の人件費",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-production-value",
+      "title": "革製履物用材料・同附属品製造業の生産額",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-shipment-value",
+      "title": "革製履物用材料・同附属品製造業の出荷額",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-material-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "leather-footwear-material-manufacturing-industry-value-added",
+      "title": "革製履物用材料・同附属品製造業の付加価値額",
+      "href": "/ranking/leather-footwear-material-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:leather-footwear-parts-manufacturing-employee-count",
       "kind": "ranking",
       "key": "leather-footwear-parts-manufacturing-employee-count",
@@ -3098,11 +3578,35 @@
       "published": true
     },
     {
+      "id": "ranking:leather-fur-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-establishments-10-299-employees",
+      "title": "革製品・毛皮製造業の事業所数",
+      "href": "/ranking/leather-fur-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:leather-fur-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "leather-fur-manufacturing-establishments-30-299-employees",
       "title": "革製品・毛皮製造業の事業所数",
       "href": "/ranking/leather-fur-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-establishments-300-plus-employees",
+      "title": "革製品・毛皮製造業の事業所数",
+      "href": "/ranking/leather-fur-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-fixed-assets-10plus",
+      "title": "革製品・毛皮製造業の有形固定資産額",
+      "href": "/ranking/leather-fur-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {
@@ -3200,6 +3704,62 @@
       "title": "革製手袋製造業の事業所数",
       "href": "/ranking/leather-glove-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-4plus-establishments",
+      "title": "革製手袋製造業の事業所数",
+      "href": "/ranking/leather-glove-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-employee-count",
+      "title": "革製手袋製造業の従業者数",
+      "href": "/ranking/leather-glove-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-material-cost",
+      "title": "革製手袋製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/leather-glove-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-personnel-cost",
+      "title": "革製手袋製造業の人件費",
+      "href": "/ranking/leather-glove-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-production-value",
+      "title": "革製手袋製造業の生産額",
+      "href": "/ranking/leather-glove-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-shipment-value",
+      "title": "革製手袋製造業の出荷額",
+      "href": "/ranking/leather-glove-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-industry-value-added",
+      "title": "革製手袋製造業の付加価値額",
+      "href": "/ranking/leather-glove-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:leather-handbag-price",
@@ -4506,6 +5066,70 @@
       "published": true
     },
     {
+      "id": "ranking:light-bulb-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-4plus-establishments",
+      "title": "電球製造業の事業所数",
+      "href": "/ranking/light-bulb-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-capital-investment",
+      "title": "電球製造業の設備投資額",
+      "href": "/ranking/light-bulb-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-employee-count",
+      "title": "電球製造業の従業者数",
+      "href": "/ranking/light-bulb-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-material-cost",
+      "title": "電球製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/light-bulb-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-personnel-cost",
+      "title": "電球製造業の人件費",
+      "href": "/ranking/light-bulb-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-production-value",
+      "title": "電球製造業の生産額",
+      "href": "/ranking/light-bulb-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-shipment-value",
+      "title": "電球製造業の出荷額",
+      "href": "/ranking/light-bulb-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulb-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "light-bulb-manufacturing-industry-value-added",
+      "title": "電球製造業の付加価値額",
+      "href": "/ranking/light-bulb-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:light-bulb-price",
       "kind": "ranking",
       "key": "light-bulb-price",
@@ -4738,12 +5362,68 @@
       "published": false
     },
     {
+      "id": "ranking:lime-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-4plus-establishments",
+      "title": "石灰製造業の事業所数",
+      "href": "/ranking/lime-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-capital-investment",
+      "title": "石灰製造業の設備投資額",
+      "href": "/ranking/lime-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
       "id": "ranking:lime-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "lime-manufacturing-industry-employee-count",
       "title": "石灰製造業の従業者数",
       "href": "/ranking/lime-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-material-cost",
+      "title": "石灰製造業の原材料・燃料・電力の使用額",
+      "href": "/ranking/lime-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-personnel-cost",
+      "title": "石灰製造業の人件費",
+      "href": "/ranking/lime-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-production-value",
+      "title": "石灰製造業の生産額",
+      "href": "/ranking/lime-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-shipment-value",
+      "title": "石灰製造業の出荷額",
+      "href": "/ranking/lime-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-value-added",
+      "title": "石灰製造業の付加価値額",
+      "href": "/ranking/lime-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:limestone-seaborne-cargo",
@@ -4832,6 +5512,62 @@
       "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）で働く人の数",
       "href": "/ranking/linen-supply-workers",
       "published": true
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-4plus-establishments",
+      "title": "麻織物業の事業所数",
+      "href": "/ranking/linen-weaving-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-employee-count",
+      "title": "麻織物業の従業者数",
+      "href": "/ranking/linen-weaving-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-material-cost",
+      "title": "麻織物業の原材料・燃料・電力の使用額",
+      "href": "/ranking/linen-weaving-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-personnel-cost",
+      "title": "麻織物業の人件費",
+      "href": "/ranking/linen-weaving-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-production-value",
+      "title": "麻織物業の生産額",
+      "href": "/ranking/linen-weaving-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-shipment-value",
+      "title": "麻織物業の出荷額",
+      "href": "/ranking/linen-weaving-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-weaving-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "linen-weaving-manufacturing-industry-value-added",
+      "title": "麻織物業の付加価値額",
+      "href": "/ranking/linen-weaving-manufacturing-industry-value-added",
+      "published": false
     },
     {
       "id": "ranking:lipstick-consumption-expenditure",
@@ -4930,6 +5666,14 @@
       "published": true
     },
     {
+      "id": "ranking:liquor-store-inventory",
+      "kind": "ranking",
+      "key": "liquor-store-inventory",
+      "title": "酒屋の商品手持額",
+      "href": "/ranking/liquor-store-inventory",
+      "published": false
+    },
+    {
       "id": "ranking:liquor-store-sales",
       "kind": "ranking",
       "key": "liquor-store-sales",
@@ -4952,6 +5696,22 @@
       "title": "酒類の卸売事業所の数",
       "href": "/ranking/liquor-wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:liquor-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "liquor-wholesale-goods-sales",
+      "title": "酒類の卸売販売額",
+      "href": "/ranking/liquor-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "liquor-wholesale-goods-seller-count",
+      "title": "酒類を扱う卸売事業所の数",
+      "href": "/ranking/liquor-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:liquor-wholesale-sales",
@@ -6810,6 +7570,70 @@
       "published": true
     },
     {
+      "id": "ranking:lubricant-grease-manufacturing-industry-4plus-establishments",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-4plus-establishments",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の事業所数",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-4plus-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-capital-investment",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-capital-investment",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の設備投資額",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-employee-count",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の従業者数",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-material-cost",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-material-cost",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の原材料・燃料・電力の使用額",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-personnel-cost",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-personnel-cost",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の人件費",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-production-value",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-production-value",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の生産額",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-production-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-shipment-value",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-shipment-value",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の出荷額",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricant-grease-manufacturing-industry-value-added",
+      "kind": "ranking",
+      "key": "lubricant-grease-manufacturing-industry-value-added",
+      "title": "潤滑油・グリース製造業（石油精製業によらないもの）の付加価値額",
+      "href": "/ranking/lubricant-grease-manufacturing-industry-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:lubricating-oil-manufacturing-employee-count",
       "kind": "ranking",
       "key": "lubricating-oil-manufacturing-employee-count",
@@ -6832,6 +7656,22 @@
       "title": "潤滑油の販売量",
       "href": "/ranking/lubricating-oil-sales-volume-refiners",
       "published": true
+    },
+    {
+      "id": "ranking:lumber-bamboo-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "lumber-bamboo-wholesale-goods-sales",
+      "title": "木材・竹材の卸売販売額",
+      "href": "/ranking/lumber-bamboo-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-bamboo-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "lumber-bamboo-wholesale-goods-seller-count",
+      "title": "木材・竹材を扱う卸売事業所の数",
+      "href": "/ranking/lumber-bamboo-wholesale-goods-seller-count",
+      "published": false
     },
     {
       "id": "ranking:lumber-board-producer-establishment-count",
@@ -6970,6 +7810,14 @@
       "published": true
     },
     {
+      "id": "ranking:lumber-wood-manufacturing-establishments-10-299-employees",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-establishments-10-299-employees",
+      "title": "木材・木製品製造業の事業所数",
+      "href": "/ranking/lumber-wood-manufacturing-establishments-10-299-employees",
+      "published": false
+    },
+    {
       "id": "ranking:lumber-wood-manufacturing-establishments-30-299-employees",
       "kind": "ranking",
       "key": "lumber-wood-manufacturing-establishments-30-299-employees",
@@ -6983,6 +7831,14 @@
       "key": "lumber-wood-manufacturing-establishments-300-plus-employees",
       "title": "木材・木製品製造業の事業所数",
       "href": "/ranking/lumber-wood-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-fixed-assets-10plus",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-fixed-assets-10plus",
+      "title": "木材・木製品製造業の有形固定資産額",
+      "href": "/ranking/lumber-wood-manufacturing-fixed-assets-10plus",
       "published": false
     },
     {

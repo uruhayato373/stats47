@@ -5,7 +5,7 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
   "key": "wood-chip-manufacturing-industry-employee-count",
   "title": "木材チップ製造業の従業者数",
   "description": "工業統計調査の産業分類「木材チップ製造業」の事業所で働く人の数。",
-  "note": "2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。事業所は主に作っている品で1つの業種に分けている。値が伏せられた都道府県は順位に含まれない。",
+  "note": "2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。事業所は主に作っている品で1つの業種に分けている。値が伏せられた都道府県は順位に含まれない。2011年の値は平成24年経済センサス‐活動調査によるもので、事業所の少ない業種は県によって前後の年と大きく違うことがある。",
   "unit": "人",
   "category": "miningindustry",
   "source": {
@@ -21,9 +21,6 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
   "surveyId": "industrial-statistics",
   "supplementalSources": [
     {
-      "years": [
-        2019
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003432912",
@@ -33,12 +30,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003432912"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "years": [
+        2019
+      ]
     },
     {
-      "years": [
-        2018
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003389997",
@@ -48,12 +45,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389997"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "years": [
+        2018
+      ]
     },
     {
-      "years": [
-        2017
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003325926",
@@ -63,12 +60,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003325926"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "years": [
+        2017
+      ]
     },
     {
-      "years": [
-        2014
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003144200",
@@ -77,12 +74,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144200"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2014
+      ]
     },
     {
-      "years": [
-        2013
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003135454",
@@ -91,12 +88,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003135454"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2013
+      ]
     },
     {
-      "years": [
-        2012
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003097984",
@@ -105,12 +102,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003097984"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2012
+      ]
     },
     {
-      "years": [
-        2010
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003094973",
@@ -119,12 +116,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094973"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2010
+      ]
     },
     {
-      "years": [
-        2009
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003086637",
@@ -133,12 +130,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086637"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2009
+      ]
     },
     {
-      "years": [
-        2008
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003031621",
@@ -147,12 +144,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003031621"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2008
+      ]
     },
     {
-      "years": [
-        2007
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003014166",
@@ -161,12 +158,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003014166"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "years": [
+        2007
+      ]
     },
     {
-      "years": [
-        2021
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004004011",
@@ -189,12 +186,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004004011"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "years": [
+        2021
+      ]
     },
     {
-      "years": [
-        2022
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004048586",
@@ -217,12 +214,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004048586"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "years": [
+        2022
+      ]
     },
     {
-      "years": [
-        2023
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004028806",
@@ -245,12 +242,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004028806"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "years": [
+        2023
+      ]
     },
     {
-      "years": [
-        2024
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004069479",
@@ -273,12 +270,12 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004069479"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "years": [
+        2024
+      ]
     },
     {
-      "years": [
-        2025
-      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004068341",
@@ -301,7 +298,32 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004068341"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "years": [
+        2025
+      ]
+    },
+    {
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389798",
+        "cdTab": "812",
+        "cdCat01": "3650",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389798"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ],
+      "years": [
+        2011
+      ]
     }
   ],
   "entities": [
@@ -313,6 +335,7 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
       2012,
       2013,
       2014,
@@ -331,7 +354,7 @@ export const woodChipManufacturingIndustryEmployeeCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

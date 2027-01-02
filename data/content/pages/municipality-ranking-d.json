@@ -1106,6 +1106,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:dental-clinics-with-beds",
+      "kind": "municipality-ranking",
+      "key": "dental-clinics-with-beds",
+      "title": "入院用のベッドがある歯科診療所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/dental-clinics-with-beds",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dental-clinics-without-beds",
+      "kind": "municipality-ranking",
+      "key": "dental-clinics-without-beds",
+      "title": "入院用のベッドがない歯科診療所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/dental-clinics-without-beds",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:dental-laboratory-establishments-census",
       "kind": "municipality-ranking",
       "key": "dental-laboratory-establishments-census",
@@ -1138,6 +1154,78 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:department-gms-industry-annual-sales",
+      "kind": "municipality-ranking",
+      "key": "department-gms-industry-annual-sales",
+      "title": "百貨店・総合スーパーの年間商品販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-gms-industry-annual-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-gms-industry-establishments",
+      "kind": "municipality-ranking",
+      "key": "department-gms-industry-establishments",
+      "title": "百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-gms-industry-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-gms-industry-inventory",
+      "kind": "municipality-ranking",
+      "key": "department-gms-industry-inventory",
+      "title": "百貨店・総合スーパーの商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-gms-industry-inventory",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-gms-industry-sales-floor-area",
+      "kind": "municipality-ranking",
+      "key": "department-gms-industry-sales-floor-area",
+      "title": "百貨店・総合スーパーの売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/department-gms-industry-sales-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-accessory-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-accessory-retail-goods-seller-count",
+      "title": "身の回り品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-accessory-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-accessory-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-accessory-retail-item-sales",
+      "title": "百貨店・総合スーパーの身の回り品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-accessory-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-all-items-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-all-items-retail-goods-seller-count",
+      "title": "百貨店・総合スーパーが扱う品目の延べ数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-all-items-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-appliance-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-appliance-retail-goods-seller-count",
+      "title": "家庭用電気機械器具を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-appliance-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-appliance-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-appliance-retail-item-sales",
+      "title": "百貨店・総合スーパーの家庭用電気機械器具の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-appliance-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:department-store-count-per-100k",
       "kind": "municipality-ranking",
       "key": "department-store-count-per-100k",
@@ -1146,12 +1234,124 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:department-store-food-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-food-retail-goods-seller-count",
+      "title": "飲食料品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-food-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-food-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-food-retail-item-sales",
+      "title": "百貨店・総合スーパーの飲食料品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-food-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-furniture-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-furniture-retail-goods-seller-count",
+      "title": "家具を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-furniture-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-furniture-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-furniture-retail-item-sales",
+      "title": "百貨店・総合スーパーの家具の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-furniture-retail-item-sales",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:department-store-gms-workers",
       "kind": "municipality-ranking",
       "key": "department-store-gms-workers",
       "title": "百貨店・総合スーパーで働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/department-store-gms-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:department-store-household-goods-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-household-goods-retail-goods-seller-count",
+      "title": "家庭用品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-household-goods-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-household-goods-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-household-goods-retail-item-sales",
+      "title": "百貨店・総合スーパーの家庭用品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-household-goods-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-mens-clothing-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-mens-clothing-retail-goods-seller-count",
+      "title": "紳士服・洋品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-mens-clothing-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-mens-clothing-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-mens-clothing-retail-item-sales",
+      "title": "百貨店・総合スーパーの紳士服・洋品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-mens-clothing-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-other-clothing-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-other-clothing-retail-goods-seller-count",
+      "title": "その他の衣料品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-other-clothing-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-other-clothing-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-other-clothing-retail-item-sales",
+      "title": "百貨店・総合スーパーのその他の衣料品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-other-clothing-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-other-goods-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-other-goods-retail-goods-seller-count",
+      "title": "その他商品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-other-goods-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-other-goods-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-other-goods-retail-item-sales",
+      "title": "百貨店・総合スーパーのその他商品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-other-goods-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-womens-childrens-clothing-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "department-store-womens-childrens-clothing-retail-goods-seller-count",
+      "title": "婦人・子供服・洋品を扱う百貨店・総合スーパーの数の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-womens-childrens-clothing-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:department-store-womens-childrens-clothing-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "department-store-womens-childrens-clothing-retail-item-sales",
+      "title": "百貨店・総合スーパーの婦人・子供服・洋品の販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/department-store-womens-childrens-clothing-retail-item-sales",
+      "published": false
     },
     {
       "id": "municipality-ranking:department-stores-10-per",
@@ -1263,6 +1463,14 @@
       "key": "designated-city-mayor-salary",
       "title": "政令指定都市の市長の給料月額の市区町村ランキング",
       "href": "/municipalities/ranking/designated-city-mayor-salary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:designated-emergency-hospital-count",
+      "kind": "municipality-ranking",
+      "key": "designated-emergency-hospital-count",
+      "title": "救急告示病院数の市区町村ランキング",
+      "href": "/municipalities/ranking/designated-emergency-hospital-count",
       "published": false
     },
     {
@@ -2106,6 +2314,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:dried-food-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "dried-food-wholesale-goods-sales",
+      "title": "乾物の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/dried-food-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dried-food-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "dried-food-wholesale-goods-seller-count",
+      "title": "乾物を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/dried-food-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:drug-cosmetics-store-establishments",
       "kind": "municipality-ranking",
       "key": "drug-cosmetics-store-establishments",
@@ -2120,6 +2344,14 @@
       "title": "ドラッグストア・薬店・化粧品店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/drug-cosmetics-store-floor-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:drug-cosmetics-store-inventory",
+      "kind": "municipality-ranking",
+      "key": "drug-cosmetics-store-inventory",
+      "title": "ドラッグストア・薬店・化粧品店の商品手持額の市区町村ランキング",
+      "href": "/municipalities/ranking/drug-cosmetics-store-inventory",
+      "published": false
     },
     {
       "id": "municipality-ranking:drug-cosmetics-store-sales",
@@ -2575,6 +2807,14 @@
       "key": "dwellings-with-flush-toilet",
       "title": "水洗トイレのある住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-flush-toilet",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dye-pigment-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "dye-pigment-wholesale-goods-sales",
+      "title": "染料・顔料の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/dye-pigment-wholesale-goods-sales",
       "published": false
     },
     {

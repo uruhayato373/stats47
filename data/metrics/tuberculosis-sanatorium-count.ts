@@ -5,7 +5,7 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
   "key": "tuberculosis-sanatorium-count",
   "title": "結核療養所の数",
   "description": "結核の患者を入院させる結核療養所の数。",
-  "note": "病院の所在地で数える。各年10月1日現在。該当が無い県は値が出ない。",
+  "note": "病院の所在地で数える。各年10月1日現在。該当が無い県や市区町村は値が出ない。市区町村の値は2008〜2012年。政令指定都市は区ごとの値で、市全体の値は無い。今の市区町村に無いコードの地域（再編前の浜松市の区、政令指定都市になる前の熊本市・相模原市・岡山市など）の値は載らない。",
   "unit": "施設",
   "category": "socialsecurity",
   "source": {
@@ -23,7 +23,8 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
   },
   "surveyId": "medical-facility-survey",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -56,7 +57,10 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -74,7 +78,10 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -92,7 +99,10 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -110,7 +120,94 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
         },
         "displayName": "医療施設調査"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027866",
+        "cdTab": "58",
+        "cdCat01": "3",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027866",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2008年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027878",
+        "cdTab": "58",
+        "cdCat01": "3",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027878",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2009年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079232",
+        "cdTab": "01",
+        "cdCat01": "3",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079232",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2010年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003074490",
+        "cdTab": "58",
+        "cdCat01": "3",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "code-name"
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003074490",
+        "displayName": "医療施設調査"
+      },
+      "reason": "市区町村の2011年の値は、この年の二次医療圏・市区町村別の表にしか無い。",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "denominator": "none",
@@ -122,5 +219,17 @@ export const tuberculosisSanatoriumCount: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003092877",
+    "cdTab": "58",
+    "cdCat01": "3",
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "code-name"
+    },
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003092877",
+    "displayName": "医療施設調査"
+  }
 };

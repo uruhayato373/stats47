@@ -201,15 +201,30 @@ export const tobaccoManufacturingEstablishmentCount: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": ["prefecture"],
+  "entities": [
+    "prefecture"
+  ],
   "years": {
-    "years": [1981, 1986, 1991, 1994, 1996, 1999, 2001, 2004, 2006, 2009, 2012, 2014]
+    "years": [
+      1981,
+      1986,
+      1991,
+      1994,
+      1996,
+      1999,
+      2001,
+      2004,
+      2006,
+      2009,
+      2012,
+      2014
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -228,5 +243,6 @@ export const tobaccoManufacturingEstablishmentCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };

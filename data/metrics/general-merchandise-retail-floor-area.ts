@@ -39,6 +39,74 @@ export const generalMerchandiseRetailFloorArea: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014408",
+        "cdCat01": "060000000",
+        "cdCat02": "55",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014408"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014409",
+        "cdCat01": "060000000",
+        "cdCat02": "55",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014409"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149505",
+        "cdCat01": "0061000",
+        "cdCat02": "56",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149505"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149506",
+        "cdCat01": "0061000",
+        "cdCat02": "56",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149506"
+      },
+      "entities": [
+        "city"
+      ],
+      "reason": "市区町村の値は年ごとに別の表で公表される"
     }
   ],
   "entities": [

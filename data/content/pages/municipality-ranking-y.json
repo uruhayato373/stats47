@@ -50,6 +50,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:yarn-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "yarn-wholesale-goods-sales",
+      "title": "糸の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/yarn-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:yarn-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "yarn-wholesale-goods-seller-count",
+      "title": "糸を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/yarn-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:yogurt-special-sale-price",
       "kind": "municipality-ranking",
       "key": "yogurt-special-sale-price",

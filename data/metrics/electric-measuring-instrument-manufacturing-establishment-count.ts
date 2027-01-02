@@ -511,5 +511,6 @@ export const electricMeasuringInstrumentManufacturingEstablishmentCount: MetricC
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "subtitle": "総数"
 };
