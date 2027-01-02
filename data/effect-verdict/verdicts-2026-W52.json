@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "week": "2026-W52",
+  "decidedAt": "2027-01-01T23:12:29.469Z",
+  "assessmentContractVersion": 1,
+  "thresholdsVersion": "1.0.0",
+  "thresholdsPath": "packages/ops/src/effect-verdict/thresholds.mjs",
+  "note": "閾値エンジンによる effect ラベルの確定記録。ガード hit は effect/pending に留まる。backlog の status 反映は improvement-triage が行う (本 CLI は書かない)。",
+  "summary": {
+    "total": 1,
+    "byLabel": {
+      "effect/pending": 1
+    },
+    "byGuard": {
+      "insufficient-window": 1,
+      "insufficient-target": 1
+    }
+  },
+  "verdicts": [
+    {
+      "domainId": "gsc-blog-wave",
+      "subjectId": "BLOG-WAVE-2026-12-22-year-refresh",
+      "assessment": {
+        "kind": "effect-experiment"
+      },
+      "label": "effect/pending",
+      "reason": "ガード insufficient-window, insufficient-target により判定不能",
+      "thresholdsVersion": "1.0.0",
+      "guards": [
+        {
+          "code": "insufficient-window",
+          "detail": "判定窓が不足 (経過 0 週 < window.minWeeks 2)"
+        },
+        {
+          "code": "insufficient-target",
+          "detail": "想定効果値 (target delta) が機械可読な形で登録されていない"
+        }
+      ],
+      "before": {
+        "value": 347,
+        "impressions": 25817
+      },
+      "after": {
+        "value": 298,
+        "impressions": 22941
+      },
+      "delta": -49,
+      "relativeDelta": -0.14121,
+      "target": null,
+      "attainment": null,
+      "boundaries": {
+        "attainmentFull": 0.8,
+        "attainmentPartial": 0.3,
+        "adverseRelativeDrop": -0.1
+      },
+      "window": {
+        "beforeWeek": "2026-W51",
+        "afterWeek": "2026-W52",
+        "elapsedWeeks": 0,
+        "minWeeks": 2
+      },
+      "sources": [
+        {
+          "name": "gsc:snapshots/2026-W52/pages.csv",
+          "observedAt": "2026-12-27",
+          "freshness": "fresh"
+        }
+      ],
+      "confounders": {
+        "coDeployed": [],
+        "laterContaminators": []
+      },
+      "pastEffectKeys": [
+        "/blog/average-height-primary-school-fifth-grade-male-vs-other",
+        "/blog/bacon-consumption-expenditure-prefecture-gap",
+        "/blog/bonito-catch-prefecture",
+        "/blog/cabbage-consumption-quantity-prefecture-gap",
+        "/blog/carrot-consumption-quantity-prefecture-gap",
+        "/blog/confectionery-consumption-expenditure-prefecture-gap",
+        "/blog/consumer-price-regional-gap",
+        "/blog/daikon-consumption-quantity-prefecture-gap",
+        "/blog/designated-difficult-disease-prefecture-gap",
+        "/blog/dining-out-expenditure-ranking",
+        "/blog/electricity-consumption-quantity-prefecture-gap",
+        "/blog/fiscal-health-50years-trend",
+        "/blog/fresh-seafood-consumption-quantity-prefecture-gap",
+        "/blog/fresh-vegetables-consumption-quantity-prefecture-gap",
+        "/blog/gasoline-consumption-quantity-vs-densely-inhabited-district",
+        "/blog/hamburger-consumption-expenditure-prefecture-gap",
+        "/blog/household-income-tokyo-okinawa",
+        "/blog/ketchup-consumption-quantity-prefecture-gap",
+        "/blog/manufacturing-aichi-dominance",
+        "/blog/manufacturing-labor-productivity-pref",
+        "/blog/manufacturing-productivity",
+        "/blog/noodle-consumption-prefecture-character",
+        "/blog/onion-consumption-quantity-prefecture-gap",
+        "/blog/other-meat-consumption-quantity-prefecture-gap",
+        "/blog/persimmon-consumption-quantity-prefecture-gap",
+        "/blog/pharma-medical-device-production-map",
+        "/blog/sashimi-platter-consumption-quantity-prefecture-gap",
+        "/blog/sausage-consumption-quantity-prefecture-gap",
+        "/blog/train-fare-consumption-expenditure-prefecture-gap",
+        "/blog/tuna-consumption-quantity-vs-sex-ratio-total",
+        "/blog/white-bread-consumption-quantity-prefecture-gap"
+      ],
+      "logPath": "data/improvement/gsc-improvement/improvement-log.md",
+      "reproduceCommand": "node .claude/scripts/blog/measure-gsc-impact.mjs --wave 2026-12-22-year-refresh",
+      "skipped": false
+    }
+  ]
+}

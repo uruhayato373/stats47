@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "articles": 360,
-    "figures": 1223,
+    "articles": 374,
+    "figures": 1239,
     "byValueCheck": {
-      "no-data-figure": 132,
+      "no-data-figure": 145,
       "match": 173,
       "year-gone": 1,
       "body-differs": 2,
-      "body-match": 35,
+      "body-match": 36,
       "no-year": 1,
       "product-sample": 2,
       "product-untyped": 14
@@ -5296,6 +5296,199 @@
         }
       ],
       "valueCheck": "no-year"
+    },
+    {
+      "key": "h-practice-p-01",
+      "noteUrl": "https://note.com/stats47/n/nb62629255976",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-aging-count-rate.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-02",
+      "noteUrl": "https://note.com/stats47/n/n3ef0dc01cd55",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-ratio-parts.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-03",
+      "noteUrl": "https://note.com/stats47/n/n7f7df14b4de0",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-guests-occupancy.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-04",
+      "noteUrl": "https://note.com/stats47/n/ncca32bfeb818",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-fiscal-pair.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-05",
+      "noteUrl": "https://note.com/stats47/n/n7fd73d827bda",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-denominators.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-06",
+      "noteUrl": "https://note.com/stats47/n/n132496288965",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-per-teacher-class.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-07",
+      "noteUrl": "https://note.com/stats47/n/n170b2b054829",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-price-overall-housing.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-08",
+      "noteUrl": "https://note.com/stats47/n/n6f8f5ed5ba89",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-sales-per-establishment.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-09",
+      "noteUrl": "https://note.com/stats47/n/n458bf0a2fdcb",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-shipments-workers.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-10",
+      "noteUrl": "https://note.com/stats47/n/n14cbc66ee727",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-sewer-damage.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-11",
+      "noteUrl": "https://note.com/stats47/n/neb81d4c1e4e8",
+      "isPaid": false,
+      "store": "r2-public",
+      "rankingKey": "active-job-opening-ratio",
+      "year": "2022",
+      "figures": [
+        {
+          "file": "images/01-map-color.png",
+          "kind": "ranking-map"
+        },
+        {
+          "file": "images/02-map-gray.png",
+          "kind": "diagram"
+        },
+        {
+          "file": "images/03-map-single-hue-gray.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "body-match"
+    },
+    {
+      "key": "h-practice-p-12",
+      "noteUrl": "https://note.com/stats47/n/nb6beb890d701",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-three-periods.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-p-14",
+      "noteUrl": "https://note.com/stats47/n/nd312c837495c",
+      "isPaid": false,
+      "store": "r2-public",
+      "figures": [
+        {
+          "file": "images/01-beef-yen-gram.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
+    },
+    {
+      "key": "h-practice-sunshine-rank",
+      "noteUrl": "https://note.com/stats47/n/n679e70ba5a1d",
+      "isPaid": false,
+      "store": "r2-public",
+      "rankingKey": "annual-sunshine-duration",
+      "figures": [
+        {
+          "file": "images/01-sunshine-trend.png",
+          "kind": "diagram"
+        }
+      ],
+      "valueCheck": "no-data-figure"
     },
     {
       "key": "koumuin-gis-01-depopulation-medical",

@@ -232,6 +232,21 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [GSC-COV-404-20270102] GSC 是正: sitemap に載っているのに 404 を返す 3 URL を直す
+
+タグ: [インフラ・計測] [種類:不具合] [実行:sweep] [検証:node .claude/scripts/gsc/build-coverage-queue.mjs --assert-handled data/gsc/coverage-remediation/backlog-batches/GSC-COV-404-20270102.txt] [起票:2027-01-02] [領域:サイト]
+
+- **担当工程** [S] `gsc-analyst` 是正キューの対象と現在の公開状態を照合する。
+- **自動起票**: `sync-coverage-backlog.mjs` が是正キュー (`data/gsc/coverage-remediation/coverage-remediation-queue.json`) の pending から作った。対象 URL の一覧は `data/gsc/coverage-remediation/backlog-batches/GSC-COV-404-20270102.txt`。手順の正典は `.claude/skills/analytics/gsc-coverage-remediation/SKILL.md` Phase 4。
+- **対象**:
+  - https://stats47.jp/municipalities/ranking/densely-inhabited-district-population/03000 (HTTP 404 / GSC: not-found-404 / sitemap 掲載 / 最終クロール 2026-12-29)
+  - https://stats47.jp/municipalities/ranking/densely-inhabited-district-population/46000 (HTTP 404 / GSC: not-found-404 / sitemap 掲載 / 最終クロール 2026-12-28)
+  - https://stats47.jp/municipalities/ranking/densely-populated-area/46000 (HTTP 404 / GSC: not-found-404 / sitemap 掲載 / 最終クロール 2026-12-29)
+- **次**: sitemap が 404 の URL を載せている。ページを復活させるか、sitemap の生成元 (`apps/web/src/app/sitemap.ts` と参照している config) から外す。
+- **記録**: 直した URL は `node .claude/scripts/gsc/build-coverage-queue.mjs --mark-in-progress <url> --note "<何を変えたか>"`、対応不要と判断した URL は `--mark-by-design <url> --note "<理由>"`。まとめて付けるときは `@data/gsc/coverage-remediation/backlog-batches/GSC-COV-404-20270102.txt` を渡す。本番反映後は日次の URL Inspection が登録を確かめて done にする。
+- **停止条件**: Indexing API を使わない。本番 deploy・R2 push をしない。判断できない URL は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全 URL が pending でなく、done 以外は理由 note 付き)。
+
 ### [ESTAT-EXPANSION-FINISH-01] e-Stat の展開の残り: 許可待ちの未判断 2 件と、本番反映の後の確認
 タグ: [インフラ・計測] [種類:制作] [実行:対話] [起票:2027-01-01] [領域:データ]
 
