@@ -3569,10 +3569,23 @@
                 "cdTab": "703-2021"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f5ea0da89011ffa3"
+        "configHash": "53b0b84e0fa84fe5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4842,6 +4855,30 @@
       ]
     },
     {
+      "metricKey": "exhibition-display-industry-sales-amount",
+      "pageId": null,
+      "title": "ディスプレイ業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232326"
+        },
+        "fetcherKey": "manual",
+        "configHash": "38a40c52ded0734d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:exhibition-display-industry-sales-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "farm-permanent-employee-person-days",
       "pageId": "ranking:farm-permanent-employee-person-days",
       "title": "農業の常雇いが働いた延べ日数",
@@ -5555,6 +5592,30 @@
       "consumers": [
         {
           "pageId": "ranking:flower-store-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-language-classroom-count",
+      "pageId": null,
+      "title": "外国語会話教室の教室数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229285"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4d4df3625bc33f11"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-language-classroom-count",
           "kind": "ranking"
         }
       ],
@@ -6633,10 +6694,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "935c2b2ded1b706c"
+        "configHash": "76f16d438ec04c26"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6917,8 +6992,23 @@
           "cdCat01": "110",
           "cdTab": "0890"
         },
-        "derived": false,
-        "configHash": "fc855d78d52d28bb"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e07ffd95fcae8ef8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9275,10 +9365,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "adeb75b4c849e827"
+        "configHash": "0d90304e5f232ccd"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10368,6 +10471,30 @@
       "themes": []
     },
     {
+      "metricKey": "national-health-insurance-facility-bed-count",
+      "pageId": null,
+      "title": "国保直営の病院・診療所の病床数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000004519253"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a36039c706f961a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-facility-bed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "new-condo-starts",
       "pageId": "ranking:new-condo-starts",
       "title": "着工新設分譲住宅数",
@@ -11171,10 +11298,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ae0eb76b252c68be"
+        "configHash": "66155d494fd86532"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12498,6 +12638,54 @@
       "consumers": [
         {
           "pageId": "ranking:pork-ham-cut-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-poinsettia-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのポインセチア1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-poinsettia-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-poinsettia-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのポインセチアの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-poinsettia-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -18624,6 +18812,30 @@
         },
         {
           "pageId": "ranking:tsuyu-tare-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-cold-storage-organization-count",
+      "pageId": null,
+      "title": "野菜の低温貯蔵庫を持つ集出荷組織の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398022"
+        },
+        "fetcherKey": "manual",
+        "configHash": "898fc23fc9d614a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-cold-storage-organization-count",
           "kind": "ranking"
         }
       ],

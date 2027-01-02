@@ -8048,10 +8048,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8ef1ce2a08a515ad"
+        "configHash": "7c95be00741044eb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11284,6 +11297,30 @@
       "consumers": [
         {
           "pageId": "ranking:land-gift-transfer-registration-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "large-corporation-owned-land-area",
+      "pageId": null,
+      "title": "大きな法人が所有する土地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f99fead8cbf5fd0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-corporation-owned-land-area",
           "kind": "ranking"
         }
       ],

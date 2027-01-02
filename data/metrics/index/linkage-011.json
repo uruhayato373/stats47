@@ -693,6 +693,30 @@
       "themes": []
     },
     {
+      "metricKey": "bedding-plant-large-grower-count",
+      "pageId": null,
+      "title": "花壇用の苗の出荷が多い農家の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398092"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5521742e4e7a6209"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bedding-plant-large-grower-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "broiler-processed-weight",
       "pageId": "ranking:broiler-processed-weight",
       "title": "ブロイラーの処理量",
@@ -1555,10 +1579,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2001,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3ab067387952b593"
+        "configHash": "5fc14ad718c42836"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4341,10 +4379,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "f2fa4c879e3fa18c"
+        "configHash": "0865fd09f084da8a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4461,6 +4518,54 @@
         },
         {
           "pageId": "ranking:fire-hydrant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishing-boat-angling-japanese-flying-squid-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったスルメイカの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-japanese-flying-squid-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fitness-club-count-survey",
+      "pageId": null,
+      "title": "フィットネスクラブの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229270"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1d8958462a58edf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fitness-club-count-survey",
           "kind": "ranking"
         }
       ],
@@ -5466,8 +5571,23 @@
           "cdCat01": "100",
           "cdTab": "0880"
         },
-        "derived": false,
-        "configHash": "ff59e33ada5d6ec1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bdc17c4f964da0f6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5502,8 +5622,33 @@
           "cdCat02": "100",
           "cdTab": "0360"
         },
-        "derived": false,
-        "configHash": "572d02ffb814bb32"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ca93ca21b1f92e1c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8465,10 +8610,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cd21563def7bbeb4"
+        "configHash": "aafbe10acef3b319"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10660,10 +10820,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "732d0a712c1a6aae"
+        "configHash": "4ea03e4d1e54c8a0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18944,10 +19117,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ceb12828898aacd3"
+        "configHash": "d7679c68283292ab"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19320,6 +19507,30 @@
       "themes": []
     },
     {
+      "metricKey": "welfare-office-staff-count",
+      "pageId": null,
+      "title": "福祉事務所の職員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008222008"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5b9658a68dff9289"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:welfare-office-staff-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "wide-farm-road-length",
       "pageId": "ranking:wide-farm-road-length",
       "title": "幅4m以上の農道の延長距離",
@@ -19499,10 +19710,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c8854d7231f24825"
+        "configHash": "b1be2b21ea65124e"
       },
       "dependencies": [],
       "normalizationDependencies": [],

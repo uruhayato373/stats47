@@ -4812,6 +4812,30 @@
       "themes": []
     },
     {
+      "metricKey": "education-farm-farmer-run-municipality-count",
+      "pageId": null,
+      "title": "農家や漁業者が教育ファームに取り組む市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-farmer-run-municipality-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-welfare-expenses-prefecture",
       "pageId": "ranking:elderly-welfare-expenses-prefecture",
       "title": "老人福祉費",
@@ -5992,10 +6016,28 @@
           "cdTab": "100"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "399e8e09dc0fc1f2"
+        "configHash": "4fae1edf02e1a4a2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6031,10 +6073,35 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "2819598c4237e92f"
+        "configHash": "c65feb2e7e055db9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9883,10 +9950,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8d00efb4401f1dcf"
+        "configHash": "88dfbf6ab82dbed1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10014,10 +10094,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "124038821448315d"
+        "configHash": "0fcfd648256190e3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10065,6 +10158,30 @@
       "consumers": [
         {
           "pageId": "ranking:kindergarten-classes-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "land-purchase-amount-by-individuals",
+      "pageId": null,
+      "title": "個人が買った土地の取引額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808495"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5481498e9dbaf441"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-purchase-amount-by-individuals",
           "kind": "ranking"
         }
       ],
@@ -13833,6 +13950,30 @@
       "consumers": [
         {
           "pageId": "ranking:port-vehicle-ferry-car",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-nonresidential-building-built-before-1951-floor-area",
+      "pageId": null,
+      "title": "戦前から戦後すぐに建った民間の住宅以外の建物の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ffbf407b85eabfd6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-nonresidential-building-built-before-1951-floor-area",
           "kind": "ranking"
         }
       ],

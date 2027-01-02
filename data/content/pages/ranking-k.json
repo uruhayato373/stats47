@@ -1490,6 +1490,14 @@
       "published": true
     },
     {
+      "id": "ranking:konjac-akagiodama-cultivated-area",
+      "kind": "ranking",
+      "key": "konjac-akagiodama-cultivated-area",
+      "title": "こんにゃくいも「あかぎおおだま」の栽培面積",
+      "href": "/ranking/konjac-akagiodama-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:konjac-farm-entity-count",
       "kind": "ranking",
       "key": "konjac-farm-entity-count",
@@ -1504,6 +1512,14 @@
       "title": "こんにゃくの価格",
       "href": "/ranking/konjac-former-spec-price",
       "published": true
+    },
+    {
+      "id": "ranking:konjac-native-variety-cultivated-area",
+      "kind": "ranking",
+      "key": "konjac-native-variety-cultivated-area",
+      "title": "在来種のこんにゃくいもの栽培面積",
+      "href": "/ranking/konjac-native-variety-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:konjac-potato-cultivated-area",

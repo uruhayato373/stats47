@@ -410,14 +410,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "ict",
     "representatives": [
       {
-        "rankingKey": "satellite-broadcast-reception-contracts",
-        "title": "衛星放送受信契約数",
-        "readerLabel": "衛星放送受信契約数"
-      },
-      {
         "rankingKey": "broadcast-reception-contracts",
         "title": "テレビ放送受信契約数",
         "readerLabel": "テレビ放送受信契約数"
+      },
+      {
+        "rankingKey": "satellite-broadcast-reception-contracts",
+        "title": "衛星放送受信契約数",
+        "readerLabel": "衛星放送受信契約数"
       }
     ]
   },
@@ -600,9 +600,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "商品手持額"
       },
       {
-        "rankingKey": "retail-goods-inventory-amount",
-        "title": "小売業商品手持額",
-        "readerLabel": "小売業商品手持額"
+        "rankingKey": "bookstore-stationery-retail-establishments",
+        "title": "書籍・文房具小売業事業所数",
+        "readerLabel": "書籍・文房具小売業事業所数"
       }
     ]
   },
@@ -682,9 +682,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "社会・人口統計体系"
       },
       {
-        "rankingKey": "k6-score10plus-estimated-persons-12plus",
-        "title": "K6が10点以上の推計人数（12歳以上）",
-        "readerLabel": "K6が10点以上の推計人数（12歳以上）"
+        "rankingKey": "stress-or-worry-rate-12plus",
+        "title": "悩みやストレスがある人の割合",
+        "readerLabel": "悩みやストレスがある人の割合",
+        "subtitle": "12歳以上"
       }
     ]
   },
@@ -822,6 +823,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
+        "rankingKey": "national-treasure-count",
+        "title": "国宝の件数",
+        "readerLabel": "国宝の件数",
+        "subtitle": "美術工芸品と建造物"
+      },
+      {
         "rankingKey": "historic-site-scenic-natural-monument-count",
         "title": "史跡・名勝・天然記念物の件数",
         "readerLabel": "史跡・名勝・天然記念物の件数",
@@ -832,12 +839,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "重要文化財の件数",
         "readerLabel": "重要文化財の件数",
         "subtitle": "国宝を含む・美術工芸品と建造物"
-      },
-      {
-        "rankingKey": "national-treasure-count",
-        "title": "国宝の件数",
-        "readerLabel": "国宝の件数",
-        "subtitle": "美術工芸品と建造物"
       }
     ]
   },
@@ -1145,14 +1146,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "農道の橋1本の平均の長さ"
       },
       {
-        "rankingKey": "farm-road-average-tunnel-length",
-        "title": "農道トンネル1本の平均の長さ",
-        "readerLabel": "農道トンネル1本の平均の長さ"
-      },
-      {
         "rankingKey": "farm-road-bridge-count",
         "title": "農道にかかる橋の数",
         "readerLabel": "農道にかかる橋の数"
+      },
+      {
+        "rankingKey": "farm-road-bridge-length",
+        "title": "農道の橋の延長距離",
+        "readerLabel": "農道の橋の延長距離"
       }
     ]
   },
@@ -1170,19 +1171,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "dry-field-conversion-area",
-        "title": "畑の転用面積",
-        "readerLabel": "畑の転用面積"
+        "rankingKey": "farmland-conversion-notified-area",
+        "title": "届出で転用した農地の面積",
+        "readerLabel": "届出で転用した農地の面積"
       },
       {
-        "rankingKey": "farmland-act-gratuitous-transfer-area",
-        "title": "農地の無償の所有権移転面積",
-        "readerLabel": "農地の無償の所有権移転面積"
+        "rankingKey": "farmland-conversion-permitted-area",
+        "title": "許可を受けて転用した農地の面積",
+        "readerLabel": "許可を受けて転用した農地の面積"
       },
       {
-        "rankingKey": "farmland-act-gratuitous-transfer-count",
-        "title": "農地の無償の所有権移転件数",
-        "readerLabel": "農地の無償の所有権移転件数"
+        "rankingKey": "farmland-promotion-act-sale-count",
+        "title": "市町村の計画による農地の売買件数",
+        "readerLabel": "市町村の計画による農地の売買件数"
       }
     ]
   },
@@ -1648,11 +1649,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "greenhouse-insurance-loss-ratio",
-        "title": "園芸施設共済の補償額に対する支払額の割合",
-        "readerLabel": "園芸施設共済の補償額に対する支払額の割合"
-      },
-      {
         "rankingKey": "greenhouse-insurance-area",
         "title": "園芸施設共済に加入した施設の面積",
         "readerLabel": "園芸施設共済に加入した施設の面積"
@@ -1661,6 +1657,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "greenhouse-insurance-coverage-amount",
         "title": "園芸施設共済の補償額",
         "readerLabel": "園芸施設共済の補償額"
+      },
+      {
+        "rankingKey": "greenhouse-insurance-crop-payout",
+        "title": "園芸施設内の農作物の支払共済金",
+        "readerLabel": "園芸施設内の農作物の支払共済金"
       }
     ]
   },
@@ -3225,14 +3226,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "tourism",
     "representatives": [
       {
-        "rankingKey": "onsen-flow-rate",
-        "title": "温泉の湧出量",
-        "readerLabel": "温泉の湧出量"
-      },
-      {
         "rankingKey": "onsen-annual-overnight-guest-count",
         "title": "温泉地の年度延宿泊利用人員",
         "readerLabel": "温泉地の年度延宿泊利用人員"
+      },
+      {
+        "rankingKey": "onsen-flow-rate",
+        "title": "温泉の湧出量",
+        "readerLabel": "温泉の湧出量"
       },
       {
         "rankingKey": "onsen-source-count",
@@ -4379,19 +4380,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "commercial",
     "representatives": [
       {
+        "rankingKey": "television-advertising-sales",
+        "title": "テレビ広告の年間売上高",
+        "readerLabel": "テレビ広告の年間売上高"
+      },
+      {
+        "rankingKey": "cinema-screen-count",
+        "title": "映画館のスクリーン数",
+        "readerLabel": "映画館のスクリーン数"
+      },
+      {
         "rankingKey": "private-tutoring-other-lesson-business-employee-count",
         "title": "家庭教師などその他の教室の従業者数",
         "readerLabel": "家庭教師などその他の教室の従業者数"
-      },
-      {
-        "rankingKey": "private-tutoring-other-lesson-business-establishment-count",
-        "title": "家庭教師などその他の教室の事業所数",
-        "readerLabel": "家庭教師などその他の教室の事業所数"
-      },
-      {
-        "rankingKey": "construction-machine-rental-sales",
-        "title": "土木・建設機械のレンタル売上高",
-        "readerLabel": "土木・建設機械のレンタル売上高"
       }
     ]
   },

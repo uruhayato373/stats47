@@ -9924,6 +9924,30 @@
       "themes": []
     },
     {
+      "metricKey": "manure-compost-livestock-waste-input-volume",
+      "pageId": null,
+      "title": "堆肥などの原料に使った家畜ふん尿の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000004857277"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55788ac80f0dff2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:manure-compost-livestock-waste-input-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "matsutake-producer-count",
       "pageId": "ranking:matsutake-producer-count",
       "title": "まつたけの生産者の数",
@@ -10835,6 +10859,30 @@
       "consumers": [
         {
           "pageId": "ranking:miscellaneous-school-full-time-teachers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "miso-factory-count",
+      "pageId": null,
+      "title": "みそ工場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655725"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f5c45c2b82caaa1a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miso-factory-count",
           "kind": "ranking"
         }
       ],
@@ -12958,6 +13006,30 @@
         },
         {
           "pageId": "ranking:population-aged-60-plus-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potato-norin-1-planted-area",
+      "pageId": null,
+      "title": "じゃがいも「農林1号」の作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519151"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1a1e9c9750a39bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potato-norin-1-planted-area",
           "kind": "ranking"
         }
       ],
@@ -19856,6 +19928,30 @@
       "consumers": [
         {
           "pageId": "ranking:turban-shell-fishery-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-ja-shipment-volume",
+      "pageId": null,
+      "title": "農協が出荷した野菜の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145001"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fa417c4b9b64067"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-ja-shipment-volume",
           "kind": "ranking"
         }
       ],

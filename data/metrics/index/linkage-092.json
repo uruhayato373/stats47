@@ -9776,10 +9776,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ff7fb74453f2874f"
+        "configHash": "ea9cc660bf19be5b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11056,10 +11069,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "85a41fb1fcec49fe"
+        "configHash": "a550eabd89d6c32c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14695,6 +14721,30 @@
         },
         {
           "pageId": "ranking:private-high-school-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-caseworker-certified-count",
+      "pageId": null,
+      "title": "社会福祉主事の資格があるケースワーカーの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626541"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ccd094e6a0888e5d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-caseworker-certified-count",
           "kind": "ranking"
         }
       ],

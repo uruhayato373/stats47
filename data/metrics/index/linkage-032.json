@@ -4814,10 +4814,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "41816910453cf0cb"
+        "configHash": "4d2c0a8eb8023895"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7625,10 +7644,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9f128b4578c36fda"
+        "configHash": "4ea530a7e424e336"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15144,6 +15176,30 @@
       "consumers": [
         {
           "pageId": "ranking:soy-sauce-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "soy-sauce-production-volume",
+      "pageId": null,
+      "title": "しょうゆの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655720"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7503547ede2f56ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:soy-sauce-production-volume",
           "kind": "ranking"
         }
       ],

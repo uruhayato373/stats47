@@ -5039,10 +5039,29 @@
           "cdTab": "120"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "82381df6988e64ad"
+        "configHash": "20ae5888feec6363"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5078,10 +5097,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "e5235c76abc9a6b5"
+        "configHash": "52c70e081ec548d3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5984,6 +6022,30 @@
       "themes": []
     },
     {
+      "metricKey": "funeral-company-annual-sales-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の葬儀会社の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229265"
+        },
+        "fetcherKey": "manual",
+        "configHash": "72a052f808bd476b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:funeral-company-annual-sales-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gas-stove-household-ownership-rate",
       "pageId": "ranking:gas-stove-household-ownership-rate",
       "title": "ガスストーブの普及率",
@@ -6706,6 +6768,30 @@
       "consumers": [
         {
           "pageId": "ranking:home-goods-specialty-shop-sales-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "homeless-count-women",
+      "pageId": null,
+      "title": "女性のホームレスの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031740732"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14e5fa517f5d9130"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:homeless-count-women",
           "kind": "ranking"
         }
       ],
@@ -13225,6 +13311,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-assistance-supervisor-count",
+      "pageId": null,
+      "title": "生活保護の査察指導員の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626542"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4d26c8f1f57d8068"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-supervisor-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-hall-coordinator-count",
       "pageId": "ranking:public-hall-coordinator-count",
       "title": "公民館主事の人数",
@@ -18042,10 +18152,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "48768b46ece62459"
+        "configHash": "9e3dd79ab762f815"
       },
       "dependencies": [],
       "normalizationDependencies": [

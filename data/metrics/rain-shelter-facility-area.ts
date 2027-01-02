@@ -1,0 +1,61 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const rainShelterFacilityArea: MetricConfig = {
+  "key": "rain-shelter-facility-area",
+  "title": "雨よけ施設の面積",
+  "unit": "ha",
+  "category": "agriculture",
+  "description": "野菜・花・果物を雨から守るため、屋根だけをビニールなどで覆った施設の面積。",
+  "note": "前の年の7月から1年間に栽培に使った施設を、県からの報告で集計した値。1つの県だけ値が前後の回から大きく外れた年は載せていない。",
+  "source": {
+    "kind": "external",
+    "fetcherKey": "manual",
+    "config": {
+      "source": {
+        "name": "農林水産省「園芸用施設及び農業用廃プラスチックに関する調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500502",
+        "license": "政府統計の総合窓口(e-Stat)利用規約 (https://www.e-stat.go.jp/terms-of-use)。出典を明記しstats47が抽出。"
+      },
+      "description": "雨よけ施設の面積の県別の値を、e-Stat の表計算ファイルから読む。",
+      "provenance": {
+        "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00500502",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719380",
+        "table": "都道府県別統計表_5_降雨防止品質向上施設(いわゆる雨よけ施設)の設置状況(栽培用)_設置実面積",
+        "valueColumn": "計",
+        "dataYear": "2001〜2009年",
+        "accessedAt": "2027-01-02",
+        "extraction": "年ごとのファイル・シート・列は台帳 estat.file-metrics の 00500502 にある。原本をSHA-256で照合し、列を見出しの文字で確かめる（packages/ops/src/open-data/ingest-estat-files.mjs）。",
+        "verification": "列の見出しと、県の行の並びが台帳と一致することを年ごとに確認。",
+        "restore": "node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric rain-shelter-facility-area --download /tmp/stats47-estat-files && node --import tsx packages/ops/src/open-data/ingest-estat-files.mjs --metric rain-shelter-facility-area --src-dir /tmp/stats47-estat-files --write-local --out /tmp/rain-shelter-facility-area.json"
+      }
+    },
+    "displayName": "農林水産省「園芸用施設及び農業用廃プラスチックに関する調査」",
+    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500502"
+  },
+  "seriesEnd": {
+    "lastYear": 2009,
+    "reason": "園芸用施設の設置等の状況の県別の表は2009年の回が最後"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [2001, 2003, 2005, 2007, 2009]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateOranges",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "surveyId": "horticultural-facility-survey",
+  "isActive": false
+};

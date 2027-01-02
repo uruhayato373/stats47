@@ -235,6 +235,30 @@
       ]
     },
     {
+      "metricKey": "agricultural-zone-pasture-area",
+      "pageId": null,
+      "title": "農業用に指定された区域の採草放牧地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000012884579"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0041522446091f87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agricultural-zone-pasture-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-fishery-smoke-facility-count",
       "pageId": "ranking:agriculture-forestry-fishery-smoke-facility-count",
       "title": "農林漁業のばい煙発生施設の数",
@@ -3088,6 +3112,30 @@
       "consumers": [
         {
           "pageId": "ranking:clinical-laboratory-test-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "closed-establishment-share-over-3-years",
+      "pageId": null,
+      "title": "約3年間になくなった事業所の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000296018"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ef364c2318f3681"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:closed-establishment-share-over-3-years",
           "kind": "ranking"
         }
       ],
@@ -7248,10 +7296,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5a014c0c6674de77"
+        "configHash": "d1978020404732cb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17934,6 +17995,30 @@
         },
         {
           "pageId": "ranking:upland-rural-settlement-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-sorting-facility-count",
+      "pageId": null,
+      "title": "野菜の選果場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398012"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6cdeae160f657e41"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-sorting-facility-count",
           "kind": "ranking"
         }
       ],

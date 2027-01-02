@@ -1145,6 +1145,30 @@
       "themes": []
     },
     {
+      "metricKey": "bedding-plant-wholesale-value",
+      "pageId": null,
+      "title": "卸売市場の花壇用の苗の取引額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bedding-plant-wholesale-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bookbinding-establishment-count",
       "pageId": "ranking:bookbinding-establishment-count",
       "title": "製本業・印刷物加工業の事業所数",
@@ -2082,10 +2106,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "71c157a0861e3bf3"
+        "configHash": "6d958a4ccea129af"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3007,6 +3044,30 @@
       "consumers": [
         {
           "pageId": "ranking:companies-50plus-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-daily-wage-rebar",
+      "pageId": null,
+      "title": "鉄筋工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-rebar",
           "kind": "ranking"
         }
       ],
@@ -5398,10 +5459,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d979f238faa75f9b"
+        "configHash": "a52fc416ee867281"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6275,6 +6349,54 @@
       "themes": []
     },
     {
+      "metricKey": "golf-range-booth-count",
+      "pageId": null,
+      "title": "ゴルフ練習場の打席数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229321"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b136837ddcb748d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-range-booth-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-facility-area",
+      "pageId": null,
+      "title": "園芸用ガラス室・ハウスの設置面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719367"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7464bf48bdfe303b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-facility-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hardware-retail-item-sales",
       "pageId": "ranking:hardware-retail-item-sales",
       "title": "金物の小売販売額",
@@ -6345,10 +6467,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4fdd5b19b8aa057e"
+        "configHash": "053ef3c5e6de6744"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10872,6 +11007,30 @@
       "themes": []
     },
     {
+      "metricKey": "mental-health-support-group-assistance-count",
+      "pageId": null,
+      "title": "患者会や家族会への保健所の支援件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384185"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8e8ec208e22ddba3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mental-health-support-group-assistance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "metalworking-machinery-part-shipment-value",
       "pageId": "ranking:metalworking-machinery-part-shipment-value",
       "title": "金属加工機械の部分品の出荷額",
@@ -11669,6 +11828,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-cervical-cancer-screening-recipients",
+      "pageId": null,
+      "title": "市町村の子宮がん検診の受診者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-cervical-cancer-screening-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "municipality-count",
       "pageId": "ranking:municipality-count",
       "title": "市町村数",
@@ -11904,6 +12087,30 @@
       "themes": [
         "local-finance"
       ]
+    },
+    {
+      "metricKey": "national-health-insurance-facility-claim-count",
+      "pageId": null,
+      "title": "国保直営の病院・診療所の診療件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000004519253"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a36039c706f961a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-facility-claim-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "net-value-added-private-retail",
@@ -13946,10 +14153,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b757bec25e32ffbd"
+        "configHash": "3458362c21431c1f"
       },
       "dependencies": [],
       "normalizationDependencies": [

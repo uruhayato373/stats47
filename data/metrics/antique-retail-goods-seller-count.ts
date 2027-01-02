@@ -19,6 +19,17 @@ export const antiqueRetailGoodsSellerCount: MetricConfig = {
   },
   "supplementalSources": [
     {
+      "years": [2002],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "経済産業省「商業統計調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2007
       ],
@@ -48,10 +59,7 @@ export const antiqueRetailGoodsSellerCount: MetricConfig = {
   },
   "entities": ["prefecture", "city"],
   "years": {
-    "years": [
-      2007,
-      2014
-    ]
+    "years": [2002, 2007, 2014]
   },
   "yearFormat": "calendar",
   "visualization": {

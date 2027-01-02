@@ -4669,10 +4669,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "394277dc560d5107"
+        "configHash": "851b28ba9f640ded"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5116,10 +5135,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2287b03e7ca56a25"
+        "configHash": "ab246d3234717bb1"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6781,8 +6813,23 @@
           "cdCat01": "120",
           "cdTab": "0890"
         },
-        "derived": false,
-        "configHash": "6318d1c312b28e62"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d476bc7c5c79752f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9224,6 +9271,30 @@
       ]
     },
     {
+      "metricKey": "large-corporation-landowner-count",
+      "pageId": null,
+      "title": "県内に土地を持つ大きな法人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f99fead8cbf5fd0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-corporation-landowner-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lesson-school-operating-expenses",
       "pageId": "ranking:lesson-school-operating-expenses",
       "title": "習い事の教室の年間営業費用",
@@ -9716,6 +9787,30 @@
       "consumers": [
         {
           "pageId": "ranking:midwife-graduate-local-employment-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "miso-production-volume",
+      "pageId": null,
+      "title": "みその生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655720"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7503547ede2f56ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miso-production-volume",
           "kind": "ranking"
         }
       ],
@@ -16730,10 +16825,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4d017523ac9d9302"
+        "configHash": "1c93a5f12ab8affe"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17266,10 +17374,28 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ff9495ebd054ba24"
+        "configHash": "fb18dea35c766d98"
       },
       "dependencies": [],
       "normalizationDependencies": [],

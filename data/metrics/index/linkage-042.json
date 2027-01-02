@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-age-30-34-calendar-year",
+      "pageId": null,
+      "title": "30〜34歳の女性の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384119"
+        },
+        "fetcherKey": "manual",
+        "configHash": "22b7ff57abc05362"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-age-30-34-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "abrasive-manufacturing-employee-count",
       "pageId": "ranking:abrasive-manufacturing-employee-count",
       "title": "研磨材・砥石などの製造業の従業者数",
@@ -4896,6 +4920,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-foreman",
+      "pageId": null,
+      "title": "建設現場の職長の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-foreman",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "construction-site-worker-share",
       "pageId": "ranking:construction-site-worker-share",
       "title": "建設業の従業者に占める現場労働者の割合",
@@ -5003,6 +5051,30 @@
         },
         {
           "pageId": "ranking:culture-recreation-expenditure-multi-person-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-statice-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のスターチス1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-statice-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -7322,6 +7394,54 @@
       "consumers": [
         {
           "pageId": "ranking:foreign-visitor-stay-4-6-days-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forestry-survey-worker-count",
+      "pageId": null,
+      "title": "木の伐採や運び出しで働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-survey-worker-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-dealer-shipment-volume",
+      "pageId": null,
+      "title": "産地の業者が出荷した果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145049"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1169c648c835e653"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-dealer-shipment-volume",
           "kind": "ranking"
         }
       ],
@@ -10124,6 +10244,30 @@
       "themes": []
     },
     {
+      "metricKey": "inspected-first-grade-wheat-ratio",
+      "pageId": null,
+      "title": "小麦の1等比率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007149861"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7841d28488ccbfe7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-first-grade-wheat-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "itching-symptom-person-count",
       "pageId": "ranking:itching-symptom-person-count",
       "title": "かゆみの自覚症状がある人の数",
@@ -12476,8 +12620,24 @@
           "statsDataId": "0000010109",
           "cdCat01": "I2801"
         },
-        "derived": false,
-        "configHash": "01b5521e76d00ead"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「地域保健事業報告（保健所運営報告）」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450030"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a4e9edb11a4620b0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13095,10 +13255,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "23398b855a975a58"
+        "configHash": "13e0b7d1782514ca"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15835,10 +16008,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3e42a1f046eb4213"
+        "configHash": "f3d84a26e6e56029"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -20482,10 +20668,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "de72b47df7c2469a"
+        "configHash": "60d88ccf9e114236"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -23034,6 +23233,30 @@
       "themes": []
     },
     {
+      "metricKey": "tea-saemidori-cultivated-area",
+      "pageId": null,
+      "title": "お茶の品種「さえみどり」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9430aa44822f1e57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tea-saemidori-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "theme-park-industry-sales-per-establishment",
       "pageId": "ranking:theme-park-industry-sales-per-establishment",
       "title": "遊園地・テーマパーク・公園の1事業所当たりの年間売上高",
@@ -24005,10 +24228,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "98eef3aa175c6755"
+        "configHash": "5568396098923153"
       },
       "dependencies": [],
       "normalizationDependencies": [

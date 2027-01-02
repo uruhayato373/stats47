@@ -3042,10 +3042,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "2bfbce0dbd67f3b6"
+        "configHash": "be559e5bb5956888"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4635,6 +4654,30 @@
       "consumers": [
         {
           "pageId": "ranking:foundry-mold-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-ja-shipment-volume",
+      "pageId": null,
+      "title": "農協が出荷した果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145049"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1169c648c835e653"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-ja-shipment-volume",
           "kind": "ranking"
         }
       ],
@@ -8348,6 +8391,30 @@
       "themes": []
     },
     {
+      "metricKey": "local-government-building-floor-area",
+      "pageId": null,
+      "title": "自治体が持つ建物の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757156"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14d9579557156438"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-government-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mail-door-sales-retail-workers",
       "pageId": "ranking:mail-door-sales-retail-workers",
       "title": "通信販売・訪問販売の事業所で働く人の数",
@@ -9750,6 +9817,30 @@
         },
         {
           "pageId": "ranking:never-married-population-female-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "newborn-home-visit-program-household-count",
+      "pageId": null,
+      "title": "全戸訪問で赤ちゃんのいる家庭を訪ねた数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028831188"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6a57c55f8626e9c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:newborn-home-visit-program-household-count",
           "kind": "ranking"
         }
       ],
@@ -14725,6 +14816,30 @@
         },
         {
           "pageId": "ranking:tablet-ownership-two-or-more-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "theater-own-play-performance-days",
+      "pageId": null,
+      "title": "劇場が自ら行う演劇公演の日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229324"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f336590fa0435fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:theater-own-play-performance-days",
           "kind": "ranking"
         }
       ],

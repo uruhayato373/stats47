@@ -62,10 +62,23 @@
           "cdTab": "0050"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2007
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "155640ead729de2d"
+        "configHash": "8ad8a0d0f7b18a03"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1416,6 +1429,30 @@
       "consumers": [
         {
           "pageId": "ranking:bean-paste-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "bedding-plant-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での花壇用の苗1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bedding-plant-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -3562,6 +3599,30 @@
       "consumers": [
         {
           "pageId": "ranking:condominium-title-registration-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-daily-wage-plumber",
+      "pageId": null,
+      "title": "配管工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-plumber",
           "kind": "ranking"
         }
       ],
@@ -6385,10 +6446,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "89cabd37fea2ab1e"
+        "configHash": "277e81eb0e959224"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7056,6 +7130,30 @@
       "consumers": [
         {
           "pageId": "ranking:general-merchandise-supermarket-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-gypsophila-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるかすみ草の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719378"
+        },
+        "fetcherKey": "manual",
+        "configHash": "97d55a9c3cd3fd97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-gypsophila-cultivation-area",
           "kind": "ranking"
         }
       ],

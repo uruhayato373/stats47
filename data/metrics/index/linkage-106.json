@@ -4013,8 +4013,33 @@
           "cdCat02": "130",
           "cdTab": "0360"
         },
-        "derived": false,
-        "configHash": "f1fd503050e151cb"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "998f1388bb95f3ab"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8005,6 +8030,30 @@
       "themes": []
     },
     {
+      "metricKey": "perilla-seed-harvest-volume",
+      "pageId": null,
+      "title": "えごまの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519095"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ced523c80132197"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:perilla-seed-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "persimmon-consumption-quantity",
       "pageId": "ranking:persimmon-consumption-quantity",
       "title": "柿消費量",
@@ -9757,6 +9806,30 @@
       "consumers": [
         {
           "pageId": "ranking:residential-aluminum-sash-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-land-public-development-area",
+      "pageId": null,
+      "title": "公共の発注で造成した住宅用地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008955824"
+        },
+        "fetcherKey": "manual",
+        "configHash": "89ff7acfac27005a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-public-development-area",
           "kind": "ranking"
         }
       ],

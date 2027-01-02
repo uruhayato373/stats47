@@ -810,6 +810,22 @@
       "published": false
     },
     {
+      "id": "ranking:day-labor-job-openings-person-days",
+      "kind": "ranking",
+      "key": "day-labor-job-openings-person-days",
+      "title": "日雇い求人の延べ人数",
+      "href": "/ranking/day-labor-job-openings-person-days",
+      "published": false
+    },
+    {
+      "id": "ranking:day-labor-placement-person-days",
+      "kind": "ranking",
+      "key": "day-labor-placement-person-days",
+      "title": "日雇いで働いた延べ人数",
+      "href": "/ranking/day-labor-placement-person-days",
+      "published": false
+    },
+    {
       "id": "ranking:day-rehabilitation-office-count-geriatric-health-facility",
       "kind": "ranking",
       "key": "day-rehabilitation-office-count-geriatric-health-facility",
@@ -3570,6 +3586,22 @@
       "published": true
     },
     {
+      "id": "ranking:design-industry-survey-employee-count",
+      "kind": "ranking",
+      "key": "design-industry-survey-employee-count",
+      "title": "特定サービス産業実態調査のデザイン業の従業者数",
+      "href": "/ranking/design-industry-survey-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:design-industry-survey-sales-amount",
+      "kind": "ranking",
+      "key": "design-industry-survey-sales-amount",
+      "title": "特定サービス産業実態調査のデザイン業の年間売上高",
+      "href": "/ranking/design-industry-survey-sales-amount",
+      "published": false
+    },
+    {
       "id": "ranking:design-registration-count",
       "kind": "ranking",
       "key": "design-registration-count",
@@ -5066,6 +5098,14 @@
       "published": true
     },
     {
+      "id": "ranking:disease-specific-nutrition-guidance-persons",
+      "kind": "ranking",
+      "key": "disease-specific-nutrition-guidance-persons",
+      "title": "病気に合わせた栄養指導を受けた延べ人数",
+      "href": "/ranking/disease-specific-nutrition-guidance-persons",
+      "published": false
+    },
+    {
       "id": "ranking:dish-detergent-special-sale-price",
       "kind": "ranking",
       "key": "dish-detergent-special-sale-price",
@@ -5128,6 +5168,14 @@
       "title": "派遣や下請けの人を受け入れている事業所の割合",
       "href": "/ranking/dispatched-or-subcontract-worker-accepting-establishment-share",
       "published": true
+    },
+    {
+      "id": "ranking:dispatched-subcontract-workers-received-count",
+      "kind": "ranking",
+      "key": "dispatched-subcontract-workers-received-count",
+      "title": "派遣・下請で来て働く人の数",
+      "href": "/ranking/dispatched-subcontract-workers-received-count",
+      "published": false
     },
     {
       "id": "ranking:dispatched-worker-accepting-establishment-share",
@@ -6178,6 +6226,14 @@
       "published": true
     },
     {
+      "id": "ranking:double-cocoon-harvest-volume",
+      "kind": "ranking",
+      "key": "double-cocoon-harvest-volume",
+      "title": "玉繭の生産量",
+      "href": "/ranking/double-cocoon-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:double-entry-bookkeeping-farm-household-count",
       "kind": "ranking",
       "key": "double-entry-bookkeeping-farm-household-count",
@@ -6362,6 +6418,14 @@
       "published": true
     },
     {
+      "id": "ranking:dried-chinese-noodle-production-volume",
+      "kind": "ranking",
+      "key": "dried-chinese-noodle-production-volume",
+      "title": "乾めんの中華めんの生産量",
+      "href": "/ranking/dried-chinese-noodle-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:dried-flounder-processing-plant-count",
       "kind": "ranking",
       "key": "dried-flounder-processing-plant-count",
@@ -6458,6 +6522,14 @@
       "published": true
     },
     {
+      "id": "ranking:dried-hiyamugi-production-volume",
+      "kind": "ranking",
+      "key": "dried-hiyamugi-production-volume",
+      "title": "乾めんのひやむぎの生産量",
+      "href": "/ranking/dried-hiyamugi-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:dried-horse-mackerel-price",
       "kind": "ranking",
       "key": "dried-horse-mackerel-price",
@@ -6512,6 +6584,14 @@
       "title": "さばの干物をつくる加工場の数",
       "href": "/ranking/dried-mackerel-processing-plant-count",
       "published": true
+    },
+    {
+      "id": "ranking:dried-noodle-production-volume",
+      "kind": "ranking",
+      "key": "dried-noodle-production-volume",
+      "title": "乾めんの生産量",
+      "href": "/ranking/dried-noodle-production-volume",
+      "published": false
     },
     {
       "id": "ranking:dried-nori-consumption-expenditure",
@@ -6626,6 +6706,22 @@
       "published": true
     },
     {
+      "id": "ranking:dried-soba-production-volume",
+      "kind": "ranking",
+      "key": "dried-soba-production-volume",
+      "title": "乾めんのそばの生産量",
+      "href": "/ranking/dried-soba-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:dried-somen-production-volume",
+      "kind": "ranking",
+      "key": "dried-somen-production-volume",
+      "title": "機械で作るそうめんの生産量",
+      "href": "/ranking/dried-somen-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:dried-soup-consumption-expenditure",
       "kind": "ranking",
       "key": "dried-soup-consumption-expenditure",
@@ -6640,6 +6736,14 @@
       "title": "干しうどんの価格",
       "href": "/ranking/dried-udon-250g-price",
       "published": true
+    },
+    {
+      "id": "ranking:dried-udon-production-volume",
+      "kind": "ranking",
+      "key": "dried-udon-production-volume",
+      "title": "乾めんのうどんの生産量",
+      "href": "/ranking/dried-udon-production-volume",
+      "published": false
     },
     {
       "id": "ranking:dried-udon-soba-consumption-expenditure",
@@ -7168,6 +7272,14 @@
       "title": "共働き世帯の妻の家事関連時間",
       "href": "/ranking/dual-income-wife-housework-childcare-time",
       "published": true
+    },
+    {
+      "id": "ranking:dumpling-wrapper-production-volume",
+      "kind": "ranking",
+      "key": "dumpling-wrapper-production-volume",
+      "title": "ぎょうざ・しゅうまいの皮の生産量",
+      "href": "/ranking/dumpling-wrapper-production-volume",
+      "published": false
     },
     {
       "id": "ranking:dust-conveyor-count",

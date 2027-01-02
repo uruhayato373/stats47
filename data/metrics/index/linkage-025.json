@@ -1568,6 +1568,30 @@
       "themes": []
     },
     {
+      "metricKey": "cinema-annual-admissions-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の映画館の年間入場者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229306"
+        },
+        "fetcherKey": "manual",
+        "configHash": "417903ec40246937"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cinema-annual-admissions-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "community-center-meeting-participants",
       "pageId": "ranking:community-center-meeting-participants",
       "title": "公民館諸集会実施参加者数",
@@ -4969,6 +4993,30 @@
       "consumers": [
         {
           "pageId": "ranking:game-facility-waste-cost-per-ton",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garden-tree-cultivation-area",
+      "pageId": null,
+      "title": "庭木や緑化樹の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008283767"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fe99eb4933abcd30"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garden-tree-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -9136,10 +9184,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "16af42d9f46cf874"
+        "configHash": "9351ffe38107db18"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10654,6 +10715,30 @@
       "themes": []
     },
     {
+      "metricKey": "noodle-factory-count",
+      "pageId": null,
+      "title": "めん類の工場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655760"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d7fc47ea4823ead1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:noodle-factory-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupation-personal-service-female",
       "pageId": "ranking:occupation-personal-service-female",
       "title": "個人サービス人",
@@ -10988,6 +11073,30 @@
       "consumers": [
         {
           "pageId": "ranking:postnatal-health-guidance-count-municipality",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-plant-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えの花・植物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -11561,6 +11670,30 @@
         },
         {
           "pageId": "ranking:rice-cracker-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-farm-glutinous-food-consumption-volume",
+      "pageId": null,
+      "title": "農家が食べたもち米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563092"
+        },
+        "fetcherKey": "manual",
+        "configHash": "52032f133138781e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-glutinous-food-consumption-volume",
           "kind": "ranking"
         }
       ],
@@ -14081,10 +14214,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "97ff18e6edf8af65"
+        "configHash": "4634a0342ae4296f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14526,6 +14672,30 @@
       "consumers": [
         {
           "pageId": "ranking:water-wasabi-leaf-stalk-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wedding-chapel-style-count",
+      "pageId": null,
+      "title": "キリスト教式の結婚式の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229280"
+        },
+        "fetcherKey": "manual",
+        "configHash": "68172ed7305489c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wedding-chapel-style-count",
           "kind": "ranking"
         }
       ],

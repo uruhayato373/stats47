@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600170",
+  "survey": "住宅用地完成面積調査",
+  "files": {
+    "000001202786": {
+      "sha256": "1006e38b145d2212e619e22df4aad51b2ed4308a6f81a5a234ebefc084e1e791",
+      "table": "発注者別、施工都道府県別"
+    },
+    "000001202788": {
+      "sha256": "770a40ee34ea951e6f5b69db066e49a210e0511298bca2dc334f428335686a3f",
+      "table": "発注者別、住宅用地種類別、施工都道府県別"
+    },
+    "000002617636": {
+      "sha256": "c26a9ec6211a0663aba68526c44f018c31c37dc2263e23425f53af5e38cd076a",
+      "table": "発注者別、住宅用地種類別、施工都道府県別"
+    },
+    "000007531679": {
+      "sha256": "1bea9a0a75b05243b8ed70b5bf02cc83adaeec872821bc6c87639751a76374ba",
+      "table": "発注者別、住宅用地種類別、施工都道府県別"
+    },
+    "000008955824": {
+      "sha256": "18e6586cb002ee64054c5888b0c24f98e955635c62675a2235315502da1b503d",
+      "table": "発注者別、住宅用地種類別、施工都道府県別"
+    }
+  },
+  "metrics": [
+    {
+      "key": "residential-land-development-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001202786",
+          "sheet": "第３表",
+          "column": 1,
+          "header": "第3表発注者別、施工都道府県別-住宅用地完成面積/17年度"
+        },
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "総数",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "総数",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "総数",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "総数",
+          "column": 3,
+          "header": "合計/完成面積"
+        }
+      ]
+    },
+    {
+      "key": "residential-land-development-project-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "総数",
+          "column": 2,
+          "header": "合計/工事件数"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "総数",
+          "column": 2,
+          "header": "合計/工事件数"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "総数",
+          "column": 2,
+          "header": "合計/工事件数"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "総数",
+          "column": 2,
+          "header": "合計/工事件数"
+        }
+      ]
+    },
+    {
+      "key": "residential-land-estate-development-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "総数",
+          "column": 5,
+          "header": "総数/(1)一団地/の住宅用地/完成面積"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "総数",
+          "column": 5,
+          "header": "総数/(1)一団地/の住宅用地/完成面積"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "総数",
+          "column": 5,
+          "header": "総数/(1)一団地/の住宅用地/完成面積"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "総数",
+          "column": 5,
+          "header": "総数/(1)一団地/の住宅用地/完成面積"
+        }
+      ]
+    },
+    {
+      "key": "residential-land-small-development-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "総数",
+          "column": 7,
+          "header": "総数/(2)小規模開発/の住宅用地/完成面積"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "総数",
+          "column": 7,
+          "header": "総数/(2)小規模開発/の住宅用地/完成面積"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "総数",
+          "column": 7,
+          "header": "総数/(2)小規模開発/の住宅用地/完成面積"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "総数",
+          "column": 7,
+          "header": "総数/(2)小規模開発/の住宅用地/完成面積"
+        }
+      ]
+    },
+    {
+      "key": "residential-land-small-development-project-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "総数",
+          "column": 6,
+          "header": "総数/(2)小規模開発/の住宅用地/工事件数"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "総数",
+          "column": 6,
+          "header": "総数/(2)小規模開発/の住宅用地/工事件数"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "総数",
+          "column": 6,
+          "header": "総数/(2)小規模開発/の住宅用地/工事件数"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "総数",
+          "column": 6,
+          "header": "総数/(2)小規模開発/の住宅用地/工事件数"
+        }
+      ]
+    },
+    {
+      "key": "residential-land-public-development-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "公共",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "公共",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "公共",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "公共",
+          "column": 3,
+          "header": "合計/完成面積"
+        }
+      ]
+    },
+    {
+      "key": "residential-land-private-development-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001202788",
+          "sheet": "民間",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2007,
+          "file": "000002617636",
+          "sheet": "民間",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2008,
+          "file": "000007531679",
+          "sheet": "民間",
+          "column": 3,
+          "header": "合計/完成面積"
+        },
+        {
+          "year": 2009,
+          "file": "000008955824",
+          "sheet": "民間",
+          "column": 3,
+          "header": "合計/完成面積"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "再開発的な住宅用地・別荘用地の件数と面積",
+      "reason": "全国でも年に100〜1400件ほどで、値のある県が少ないか年ごとに大きく揺れる"
+    },
+    {
+      "what": "発注者の細かい区分 (国・都道府県・市区町村・組合・会社など) と住宅用地の種類の掛け合わせ",
+      "reason": "2つの区分の掛け合わせになり、件数が少なく順位が揺れる"
+    },
+    {
+      "what": "構成比と前年度比",
+      "reason": "割合は採った面積から分かる。前年度比は順位にしない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "造成が終わった住宅用地の面積が広い都道府県は？",
+      "rankingKey": "residential-land-development-area"
+    },
+    {
+      "question": "造成が終わった住宅団地の面積が広い都道府県は？",
+      "rankingKey": "residential-land-estate-development-area"
+    },
+    {
+      "question": "小規模な住宅用地の造成工事の件数が多い都道府県は？",
+      "rankingKey": "residential-land-small-development-project-count"
+    }
+  ]
+}

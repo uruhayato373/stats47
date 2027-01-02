@@ -3720,6 +3720,30 @@
       "themes": []
     },
     {
+      "metricKey": "elderly-medical-care-certificate-holders",
+      "pageId": null,
+      "title": "老人医療の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384246"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67ec79e4ac00cd87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-medical-care-certificate-holders",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elementary-school-gymnasium-count",
       "pageId": "ranking:elementary-school-gymnasium-count",
       "title": "小学校体育館設置箇所数",
@@ -5150,6 +5174,30 @@
       "themes": []
     },
     {
+      "metricKey": "general-warehouse-stored-rice-weight",
+      "pageId": null,
+      "title": "普通倉庫に預けられている米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "39fa7f8093862a3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-warehouse-stored-rice-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-worker-scheduled-earnings-age-25-29",
       "pageId": "ranking:general-worker-scheduled-earnings-age-25-29",
       "title": "フルタイムで働く人の月給（残業代を除く）",
@@ -5547,8 +5595,27 @@
           "cdCat02": "210",
           "cdTab": "0360"
         },
-        "derived": false,
-        "configHash": "d9a4198395e508e2"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7c0939da747c900d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7940,6 +8007,30 @@
       "themes": []
     },
     {
+      "metricKey": "national-quasi-national-park-visitors",
+      "pageId": null,
+      "title": "国立公園と国定公園の年間利用者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031725929"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4a53b5d6a157cc9d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-quasi-national-park-visitors",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nemagaritake-bamboo-shoot-production-volume",
       "pageId": "ranking:nemagaritake-bamboo-shoot-production-volume",
       "title": "ねまがりたけの生産量",
@@ -10067,6 +10158,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-plant-shipping-organization-count",
+      "pageId": null,
+      "title": "鉢植えの花・植物の出荷をする組織の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398091"
+        },
+        "fetcherKey": "manual",
+        "configHash": "621c6fb935a94aa4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-shipping-organization-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-kindergarten-teacher-graduate-school-rate",
       "pageId": "ranking:private-kindergarten-teacher-graduate-school-rate",
       "title": "私立幼稚園の教員に占める大学院修了者の割合",
@@ -11621,6 +11736,30 @@
         },
         {
           "pageId": "ranking:specialized-school-students",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-certificate-holders",
+      "pageId": null,
+      "title": "特定疾患の医療受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-certificate-holders",
           "kind": "ranking"
         }
       ],

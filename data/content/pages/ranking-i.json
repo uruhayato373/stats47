@@ -962,6 +962,22 @@
       "published": true
     },
     {
+      "id": "ranking:indigo-cultivated-area",
+      "kind": "ranking",
+      "key": "indigo-cultivated-area",
+      "title": "藍の栽培面積",
+      "href": "/ranking/indigo-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:indigo-harvest-volume",
+      "kind": "ranking",
+      "key": "indigo-harvest-volume",
+      "title": "藍の収穫量",
+      "href": "/ranking/indigo-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:individual-car-lease-contract-vehicle-count",
       "kind": "ranking",
       "key": "individual-car-lease-contract-vehicle-count",
@@ -2482,6 +2498,14 @@
       "published": true
     },
     {
+      "id": "ranking:infant-health-checkup-recipients",
+      "kind": "ranking",
+      "key": "infant-health-checkup-recipients",
+      "title": "市町村の健診を受けた乳児の数",
+      "href": "/ranking/infant-health-checkup-recipients",
+      "published": false
+    },
+    {
       "id": "ranking:infant-health-guidance-count",
       "kind": "ranking",
       "key": "infant-health-guidance-count",
@@ -2664,6 +2688,14 @@
       "title": "インフルエンザによる死亡者数",
       "href": "/ranking/influenza-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:influenza-notified-patients",
+      "kind": "ranking",
+      "key": "influenza-notified-patients",
+      "title": "届け出られたインフルエンザの患者数",
+      "href": "/ranking/influenza-notified-patients",
+      "published": false
     },
     {
       "id": "ranking:influenza-vaccination-fee",
@@ -2896,6 +2928,22 @@
       "title": "情報サービス業の事業所数",
       "href": "/ranking/information-service-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:information-service-industry-employee-count",
+      "kind": "ranking",
+      "key": "information-service-industry-employee-count",
+      "title": "特定サービス産業実態調査の情報サービス業の従業者数",
+      "href": "/ranking/information-service-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-service-industry-sales-amount",
+      "kind": "ranking",
+      "key": "information-service-industry-sales-amount",
+      "title": "情報サービス業の年間売上高",
+      "href": "/ranking/information-service-industry-sales-amount",
+      "published": false
     },
     {
       "id": "ranking:information-services-internet-industry-sales",
@@ -3432,6 +3480,62 @@
       "title": "眠れない自覚症状がある人の数",
       "href": "/ranking/insomnia-symptom-person-count",
       "published": true
+    },
+    {
+      "id": "ranking:inspected-barley-volume",
+      "kind": "ranking",
+      "key": "inspected-barley-volume",
+      "title": "検査を受けた大麦の量",
+      "href": "/ranking/inspected-barley-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:inspected-brown-rice-volume",
+      "kind": "ranking",
+      "key": "inspected-brown-rice-volume",
+      "title": "検査を受けた米の量",
+      "href": "/ranking/inspected-brown-rice-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:inspected-first-grade-rice-ratio",
+      "kind": "ranking",
+      "key": "inspected-first-grade-rice-ratio",
+      "title": "米の1等米比率",
+      "href": "/ranking/inspected-first-grade-rice-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:inspected-first-grade-wheat-ratio",
+      "kind": "ranking",
+      "key": "inspected-first-grade-wheat-ratio",
+      "title": "小麦の1等比率",
+      "href": "/ranking/inspected-first-grade-wheat-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:inspected-glutinous-rice-volume",
+      "kind": "ranking",
+      "key": "inspected-glutinous-rice-volume",
+      "title": "検査を受けたもち米の量",
+      "href": "/ranking/inspected-glutinous-rice-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:inspected-sake-rice-volume",
+      "kind": "ranking",
+      "key": "inspected-sake-rice-volume",
+      "title": "検査を受けた酒米の量",
+      "href": "/ranking/inspected-sake-rice-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:inspected-wheat-volume",
+      "kind": "ranking",
+      "key": "inspected-wheat-volume",
+      "title": "検査を受けた小麦の量",
+      "href": "/ranking/inspected-wheat-volume",
+      "published": false
     },
     {
       "id": "ranking:inspection-service-employee-count",
@@ -4112,6 +4216,126 @@
       "title": "1学校当たりの電子黒板の整備台数",
       "href": "/ranking/interactive-whiteboards-per-school-special-needs",
       "published": true
+    },
+    {
+      "id": "ranking:intercity-air-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-air-trips-by-residents",
+      "title": "飛行機で県外へ旅行や出張をした県民の延べ人数",
+      "href": "/ranking/intercity-air-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-air-weekday-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-air-weekday-trips-by-residents",
+      "title": "平日1日に飛行機で県外へ移動した県民の数",
+      "href": "/ranking/intercity-air-weekday-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-bus-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-bus-trips-by-residents",
+      "title": "バスで県外へ旅行や出張をした県民の延べ人数",
+      "href": "/ranking/intercity-bus-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-car-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-car-trips-by-residents",
+      "title": "車で県外へ旅行や出張をした県民の延べ人数",
+      "href": "/ranking/intercity-car-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-access-car-drop-off-share",
+      "kind": "ranking",
+      "key": "intercity-rail-access-car-drop-off-share",
+      "title": "新幹線や特急の駅まで車で送ってもらう人の割合",
+      "href": "/ranking/intercity-rail-access-car-drop-off-share",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-access-car-park-and-ride-share",
+      "kind": "ranking",
+      "key": "intercity-rail-access-car-park-and-ride-share",
+      "title": "新幹線や特急の駅まで車で行き駐車する人の割合",
+      "href": "/ranking/intercity-rail-access-car-park-and-ride-share",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-access-city-bus-share",
+      "kind": "ranking",
+      "key": "intercity-rail-access-city-bus-share",
+      "title": "新幹線や特急の駅まで市内バスで行く人の割合",
+      "href": "/ranking/intercity-rail-access-city-bus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-access-taxi-share",
+      "kind": "ranking",
+      "key": "intercity-rail-access-taxi-share",
+      "title": "新幹線や特急の駅までタクシーで行く人の割合",
+      "href": "/ranking/intercity-rail-access-taxi-share",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-access-walk-bicycle-share",
+      "kind": "ranking",
+      "key": "intercity-rail-access-walk-bicycle-share",
+      "title": "新幹線や特急の駅まで歩きや自転車で行く人の割合",
+      "href": "/ranking/intercity-rail-access-walk-bicycle-share",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-departing-passengers",
+      "kind": "ranking",
+      "key": "intercity-rail-departing-passengers",
+      "title": "県内から新幹線や特急で出発した人の延べ人数",
+      "href": "/ranking/intercity-rail-departing-passengers",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-passengers-by-residence",
+      "kind": "ranking",
+      "key": "intercity-rail-passengers-by-residence",
+      "title": "新幹線や特急を利用した県民の延べ人数",
+      "href": "/ranking/intercity-rail-passengers-by-residence",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-rail-trips-by-residents",
+      "title": "鉄道で県外へ旅行や出張をした県民の延べ人数",
+      "href": "/ranking/intercity-rail-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-rail-weekday-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-rail-weekday-trips-by-residents",
+      "title": "平日1日に鉄道で県外へ移動した県民の数",
+      "href": "/ranking/intercity-rail-weekday-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-trips-by-residents",
+      "kind": "ranking",
+      "key": "intercity-trips-by-residents",
+      "title": "県外へ旅行や出張をした県民の延べ人数",
+      "href": "/ranking/intercity-trips-by-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:intercity-trips-to-tokyo-by-residents",
+      "kind": "ranking",
+      "key": "intercity-trips-to-tokyo-by-residents",
+      "title": "東京へ旅行や出張をした県民の延べ人数",
+      "href": "/ranking/intercity-trips-to-tokyo-by-residents",
+      "published": false
     },
     {
       "id": "ranking:interest-subsidy-future-expenditure",
@@ -4808,6 +5032,22 @@
       "title": "脳内出血による死亡者数",
       "href": "/ranking/intracerebral-hemorrhage-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:intractable-disease-consultation-persons",
+      "kind": "ranking",
+      "key": "intractable-disease-consultation-persons",
+      "title": "難病の相談などを受けた人の数",
+      "href": "/ranking/intractable-disease-consultation-persons",
+      "published": false
+    },
+    {
+      "id": "ranking:intractable-disease-study-session-participants",
+      "kind": "ranking",
+      "key": "intractable-disease-study-session-participants",
+      "title": "難病の患者と家族の学習会に参加した延べ人数",
+      "href": "/ranking/intractable-disease-study-session-participants",
+      "published": false
     },
     {
       "id": "ranking:inventory-change-nominal-h23",

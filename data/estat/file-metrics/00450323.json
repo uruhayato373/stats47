@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450323",
+  "survey": "ホームレスの実態に関する全国調査",
+  "files": {
+    "000031429212": {
+      "sha256": "685a89cb9dffc203c4bd9f7f484dbd52d782838e9dcd64c86c7f03e30b1b7918",
+      "table": "平成28年ホームレスの実態に関する全国調査（概数調査）"
+    },
+    "000031581132": {
+      "sha256": "bd465732562040d65b6a4615ffee918534246b3f25ebddef9503cdf8fa4d30bf",
+      "table": "平成29年ホームレスの実態に関する全国調査（概数調査）"
+    },
+    "000031740732": {
+      "sha256": "06ac64a12cc56f73f2c605a37a49c11864cf83351e00a52638ec56e2b1cc1ccd",
+      "table": "平成30年ホームレスの実態に関する全国調査（概数調査）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "homeless-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031429212",
+          "sheet": "表2",
+          "column": 10,
+          "header": "(参考)/24年調査"
+        },
+        {
+          "year": 2013,
+          "file": "000031429212",
+          "sheet": "表2",
+          "column": 9,
+          "header": "(参考)/25年調査"
+        },
+        {
+          "year": 2014,
+          "file": "000031429212",
+          "sheet": "表2",
+          "column": 8,
+          "header": "(参考)/26年調査"
+        },
+        {
+          "year": 2015,
+          "file": "000031429212",
+          "sheet": "表2",
+          "column": 6,
+          "header": "27年調査"
+        },
+        {
+          "year": 2016,
+          "file": "000031429212",
+          "sheet": "表2",
+          "column": 5,
+          "header": "平成28年調査/計"
+        },
+        {
+          "year": 2017,
+          "file": "000031581132",
+          "sheet": "表2",
+          "column": 5,
+          "header": "平成29年調査/計"
+        },
+        {
+          "year": 2018,
+          "file": "000031740732",
+          "sheet": "表2",
+          "column": 5,
+          "header": "平成30年調査/計"
+        }
+      ]
+    },
+    {
+      "key": "homeless-count-women",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000031429212",
+          "sheet": "表2",
+          "column": 3,
+          "header": "平成28年調査/女"
+        },
+        {
+          "year": 2017,
+          "file": "000031581132",
+          "sheet": "表2",
+          "column": 3,
+          "header": "平成29年調査/女"
+        },
+        {
+          "year": 2018,
+          "file": "000031740732",
+          "sheet": "表2",
+          "column": 3,
+          "header": "平成30年調査/女"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "前年からの増減",
+      "reason": "ホームレスの数から計算できる差で、単独の順位にしない"
+    },
+    {
+      "what": "男性・性別不明のホームレスの数",
+      "reason": "男性は9割以上を占め総数と同じ並びになり、性別不明は調べ方による値のため"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "ホームレスの数が多い都道府県は？",
+      "rankingKey": "homeless-count"
+    },
+    {
+      "question": "女性のホームレスの数が多い都道府県は？",
+      "rankingKey": "homeless-count-women"
+    }
+  ]
+}

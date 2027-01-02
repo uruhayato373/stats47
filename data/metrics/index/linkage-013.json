@@ -2867,6 +2867,30 @@
       ]
     },
     {
+      "metricKey": "company-count-establishment-census",
+      "pageId": null,
+      "title": "会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000290228"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2387dd7bd1315ce2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:company-count-establishment-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "construction-employed-ratio",
       "pageId": "ranking:construction-employed-ratio",
       "title": "建設業で働く人の割合",
@@ -5306,10 +5330,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c507cc32f156d435"
+        "configHash": "36e86961047d6646"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5343,10 +5382,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "cde36b354d2399ce"
+        "configHash": "01ec6993a08bc1b8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6391,6 +6449,30 @@
       ]
     },
     {
+      "metricKey": "fishing-boat-angling-grunt-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったイサキの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-grunt-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fixed-term-temporary-worker-share-manufacturing",
       "pageId": "ranking:fixed-term-temporary-worker-share-manufacturing",
       "title": "製造業で働く人に占める有期雇用・臨時雇用の割合",
@@ -7402,10 +7484,33 @@
           "cdTab": "0760"
         },
         "ops": {
-          "valueScale": 0.000001
+          "valueScale": 0.000001,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "324cac9781ab613c"
+        "configHash": "c744425a011ef74d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8346,6 +8451,30 @@
       "consumers": [
         {
           "pageId": "ranking:individual-car-lease-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intercity-car-trips-by-residents",
+      "pageId": null,
+      "title": "車で県外へ旅行や出張をした県民の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193111"
+        },
+        "fetcherKey": "manual",
+        "configHash": "26d22394da1b7d7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-car-trips-by-residents",
           "kind": "ranking"
         }
       ],
@@ -9904,6 +10033,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-colorectal-cancer-screening-rate",
+      "pageId": null,
+      "title": "市町村の大腸がん検診の受診率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-colorectal-cancer-screening-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-medical-expense-per-person",
       "pageId": "ranking:national-health-insurance-medical-expense-per-person",
       "title": "国民健康保険診療費",
@@ -10352,10 +10505,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a432174786d5bf0e"
+        "configHash": "ee2ab293f77a7ddc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11166,6 +11332,30 @@
       "themes": []
     },
     {
+      "metricKey": "parttime-new-job-openings-temporary",
+      "pageId": null,
+      "title": "パートタイム新規求人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340307"
+        },
+        "fetcherKey": "manual",
+        "configHash": "44e044f1bf1474d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-new-job-openings-temporary",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "patient-survey-outpatients-lifestyle-disease-patient-residence",
       "pageId": "ranking:patient-survey-outpatients-lifestyle-disease-patient-residence",
       "title": "医療施設推計外来患者数",
@@ -11821,6 +12011,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-cactus-succulent-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのサボテン・多肉植物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cactus-succulent-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefab-owner-occupied-housing-starts",
       "pageId": "ranking:prefab-owner-occupied-housing-starts",
       "title": "プレハブの持ち家の着工戸数",
@@ -11953,6 +12167,30 @@
       "consumers": [
         {
           "pageId": "ranking:private-certified-childcare-center-teacher-aged-50-plus-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-wooden-nonresidential-building-stock-floor-area",
+      "pageId": null,
+      "title": "住宅以外の民間の木造の建物の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ffbf407b85eabfd6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-wooden-nonresidential-building-stock-floor-area",
           "kind": "ranking"
         }
       ],
@@ -12584,6 +12822,30 @@
       "consumers": [
         {
           "pageId": "ranking:rash-symptom-person-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "recycled-aggregate-production-weight",
+      "pageId": null,
+      "title": "再生骨材の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:recycled-aggregate-production-weight",
           "kind": "ranking"
         }
       ],

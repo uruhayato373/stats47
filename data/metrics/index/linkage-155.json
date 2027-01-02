@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-age-20-24-calendar-year",
+      "pageId": null,
+      "title": "20〜24歳の女性の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384119"
+        },
+        "fetcherKey": "manual",
+        "configHash": "22b7ff57abc05362"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-age-20-24-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "age-20-24-female-moved-out-of-prefecture-share",
       "pageId": "ranking:age-20-24-female-moved-out-of-prefecture-share",
       "title": "20〜24歳女性の県外転出者の割合",
@@ -107,6 +131,30 @@
         },
         {
           "pageId": "ranking:age-20-24-female-moved-out-of-prefecture-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "amusement-theme-park-count-survey",
+      "pageId": null,
+      "title": "遊園地・テーマパークの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229318"
+        },
+        "fetcherKey": "manual",
+        "configHash": "37a0123d6fd2fe88"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:amusement-theme-park-count-survey",
           "kind": "ranking"
         }
       ],
@@ -2276,10 +2324,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4d87cd1a169ef2fd"
+        "configHash": "d508a36c8b64fcf7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9543,6 +9604,30 @@
       "themes": []
     },
     {
+      "metricKey": "national-health-insurance-facility-doctor-count",
+      "pageId": null,
+      "title": "国保直営の病院・診療所の医師数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000004519253"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a36039c706f961a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-facility-doctor-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-premium-exemption-household-rate",
       "pageId": "ranking:national-health-insurance-premium-exemption-household-rate",
       "title": "国民健康保険料の減免を受ける世帯の割合",
@@ -13490,6 +13575,30 @@
       "themes": []
     },
     {
+      "metricKey": "silk-cocoon-yield-per-egg-box",
+      "pageId": null,
+      "title": "カイコの卵1箱当たりの繭の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145475"
+        },
+        "fetcherKey": "manual",
+        "configHash": "08799bb905df5510"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:silk-cocoon-yield-per-egg-box",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-mother-household-public-rental-rate",
       "pageId": "ranking:single-mother-household-public-rental-rate",
       "title": "公営住宅に住む母子世帯の割合",
@@ -14890,6 +14999,54 @@
       "themes": []
     },
     {
+      "metricKey": "sweet-potato-beniaka-planted-area",
+      "pageId": null,
+      "title": "紅赤(金時)の作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519148"
+        },
+        "fetcherKey": "manual",
+        "configHash": "438d59278bc006ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sweet-potato-beniaka-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sweet-potato-koganesengan-planted-area",
+      "pageId": null,
+      "title": "コガネセンガンの作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519148"
+        },
+        "fetcherKey": "manual",
+        "configHash": "438d59278bc006ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sweet-potato-koganesengan-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tatami-replacement-consumption-quantity",
       "pageId": "ranking:tatami-replacement-consumption-quantity",
       "title": "畳替え消費量",
@@ -15638,6 +15795,30 @@
         },
         {
           "pageId": "ranking:textbooks-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tuberculosis-patients-found-by-checkup",
+      "pageId": null,
+      "title": "結核の健康診断で見つかった患者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384196"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51f89c6c0fc26b37"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tuberculosis-patients-found-by-checkup",
           "kind": "ranking"
         }
       ],

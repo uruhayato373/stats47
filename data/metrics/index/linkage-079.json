@@ -2045,6 +2045,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-painter",
+      "pageId": null,
+      "title": "塗装工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-painter",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "credit-card-payment-online-shopper-rate",
       "pageId": "ranking:credit-card-payment-online-shopper-rate",
       "title": "ネット購入をクレジットカードで払う人の割合",
@@ -2806,6 +2830,30 @@
       "consumers": [
         {
           "pageId": "ranking:divorce-rate-wife-under-30",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "double-cocoon-harvest-volume",
+      "pageId": null,
+      "title": "玉繭の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145475"
+        },
+        "fetcherKey": "manual",
+        "configHash": "08799bb905df5510"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:double-cocoon-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -5596,6 +5644,30 @@
       "consumers": [
         {
           "pageId": "ranking:green-onion-shipment-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-mandarin-orange-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるみかんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719379"
+        },
+        "fetcherKey": "manual",
+        "configHash": "66ecc10de0e77d28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-mandarin-orange-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -8999,6 +9071,30 @@
       "themes": []
     },
     {
+      "metricKey": "local-government-education-building-floor-area",
+      "pageId": null,
+      "title": "自治体が持つ教育施設の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757156"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14d9579557156438"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-government-education-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lumber-hikikaku-shipment-value",
       "pageId": "ranking:lumber-hikikaku-shipment-value",
       "title": "製材の角材（ひき角類）の出荷額",
@@ -11194,8 +11290,23 @@
           "cdCat01": "0010200",
           "cdCat02": "54213"
         },
-        "derived": false,
-        "configHash": "6fadfe57ebb650fc"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c79c2562feba6b69"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12205,6 +12316,30 @@
         },
         {
           "pageId": "ranking:population-age-95-99",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-plant-direct-sale-volume",
+      "pageId": null,
+      "title": "消費者に直接売った鉢植えの花・植物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398163"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a89d3dd7320dfae6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-direct-sale-volume",
           "kind": "ranking"
         }
       ],

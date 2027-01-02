@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-30T08:30:00.662Z",
-  "masterSurveyCount": 247,
+  "masterSurveyCount": 284,
   "ranking": {
-    "metrics": 20888,
+    "metrics": 21587,
     "activeMetrics": 20718,
-    "applicableMetrics": 20609,
+    "applicableMetrics": 21308,
     "activeApplicableMetrics": 20455,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 20609,
+    "resolved": 21308,
     "unresolved": 0,
     "coveragePct": 100,
     "activeResolved": 20455,
@@ -8502,6 +8502,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "agricultural-resources-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "agricultural-structure-survey",
       "rankingCount": 6,
       "themeKeys": [],
@@ -8658,6 +8664,12 @@
       "blogSlugs": [
         "disaster-housing-loss-count-difference-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "building-stock-statistics",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "buried-cultural-property-statistics",
@@ -9513,6 +9525,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "child-protection-network-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "childcare-related-status-report",
       "rankingCount": 2,
       "themeKeys": [
@@ -9659,6 +9677,12 @@
       ]
     },
     {
+      "surveyId": "corporate-building-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "corporate-land-building-survey",
       "rankingCount": 113,
       "themeKeys": [],
@@ -9739,6 +9763,12 @@
         "watermelon-harvest-volume-top10-overlap-prefecture-gap",
         "yam-harvest-volume-difference-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "crushed-stone-statistics",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "cultural-property-designation-counts",
@@ -10190,6 +10220,18 @@
       ]
     },
     {
+      "surveyId": "education-farm-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "elderly-health-project-report",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "electric-power-survey-statistics",
       "rankingCount": 0,
       "themeKeys": [],
@@ -10516,8 +10558,20 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "flower-wholesale-market-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "food-poisoning-statistics",
       "rankingCount": 16,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "food-supply-statistics-yearbook",
+      "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -10585,6 +10639,12 @@
       ]
     },
     {
+      "surveyId": "forestry-worker-wage-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "freight-regional-flow-survey",
       "rankingCount": 3,
       "themeKeys": [
@@ -10627,6 +10687,12 @@
     {
       "surveyId": "greenhouse-mutual-aid-statistics",
       "rankingCount": 38,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "greening-tree-production-survey",
+      "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -10724,6 +10790,18 @@
     {
       "surveyId": "home-visit-nursing-expense-survey",
       "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "homeless-count-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "horticultural-facility-survey",
+      "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -11249,6 +11327,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "infectious-disease-statistics-1998",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "information-communications-industry-survey",
       "rankingCount": 15,
       "themeKeys": [],
@@ -11287,6 +11371,18 @@
         "voluntary-car-insurance-rate-property-difference-prefecture-gap",
         "voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "intercity-passenger-flow-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "intercity-rail-passenger-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "japan-post-statistics",
@@ -12522,6 +12618,18 @@
       ]
     },
     {
+      "surveyId": "land-dynamics-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "land-ownership-transfer-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "late-elderly-medical-annual-report",
       "rankingCount": 4,
       "themeKeys": [
@@ -13246,6 +13354,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "maternal-protection-statistics",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "meat-inspection-survey",
       "rankingCount": 8,
       "themeKeys": [],
@@ -13784,6 +13898,12 @@
       ]
     },
     {
+      "surveyId": "national-forest-insurance-statistics",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "national-forest-statistics",
       "rankingCount": 15,
       "themeKeys": [],
@@ -13821,6 +13941,12 @@
         "nhi-insured-persons-similar-size-cities-basics",
         "tuna-consumption-medical-expense-correlation"
       ]
+    },
+    {
+      "surveyId": "national-health-insurance-clinic-report",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "national-health-insurance-survey",
@@ -14026,6 +14152,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "newborn-longitudinal-survey-2001",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "noise-control-law-status-survey",
       "rankingCount": 0,
       "themeKeys": [],
@@ -14052,6 +14184,12 @@
     },
     {
       "surveyId": "onsen-usage-status",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "outdoor-worker-wage-survey",
       "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []
@@ -14863,6 +15001,18 @@
       ]
     },
     {
+      "surveyId": "processed-grain-production-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "produce-flower-shipping-organization-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "producer-rice-stock-survey",
       "rankingCount": 12,
       "themeKeys": [],
@@ -14932,6 +15082,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "public-health-center-report",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "public-pension-enrollment-survey",
       "rankingCount": 4,
       "themeKeys": [],
@@ -14940,6 +15096,18 @@
     {
       "surveyId": "public-works-disaster-statistics",
       "rankingCount": 68,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "ready-mixed-concrete-statistics",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "recreational-fishing-catch-survey",
+      "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -15766,6 +15934,12 @@
       ]
     },
     {
+      "surveyId": "residential-land-completion-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "retail-price-survey",
       "rankingCount": 16,
       "themeKeys": [
@@ -15843,6 +16017,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "rice-distribution-consumption-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "road-statistics",
       "rankingCount": 25,
       "themeKeys": [
@@ -15883,6 +16063,12 @@
         "safe-driving-5-features",
         "traffic-accident-deaths-regional-risk"
       ]
+    },
+    {
+      "surveyId": "rural-resources-environment-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "school-basic-survey",
@@ -16150,6 +16336,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "sericulture-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "service-industry-basic-survey",
       "rankingCount": 101,
       "themeKeys": [],
@@ -16180,6 +16372,12 @@
         "water-sewage-crisis",
         "water-supply-annual-volume-rank-shift-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "silk-cocoon-production-statistics",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "sixth-industry-survey",
@@ -16546,6 +16744,12 @@
     {
       "surveyId": "special-fruit-production-survey",
       "rankingCount": 110,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "specialty-crop-production-survey",
+      "rankingCount": 0,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -16985,6 +17189,12 @@
       ]
     },
     {
+      "surveyId": "warehouse-statistics-quarterly",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "waste-management-survey",
       "rankingCount": 21,
       "themeKeys": [
@@ -17199,6 +17409,18 @@
         "welfare-commissioner-count-per-100k-long-term-prefecture-gap",
         "welfare-commissioner-count-similar-pairs-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "welfare-office-staffing-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "welfare-office-status-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "wildlife-resource-use-survey",

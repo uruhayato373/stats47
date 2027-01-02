@@ -985,6 +985,54 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-burden-no-nearby-doctor",
+      "pageId": null,
+      "title": "子どもの急病時に近くに医者がいないことが悩みの人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000008537779"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5c196ba59a96ddac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-burden-no-nearby-doctor",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-toddler-slides-playground",
+      "pageId": null,
+      "title": "1歳半の子の遊びがすべり台など外の遊具の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516356"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55748a67a9ff5f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-slides-playground",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "blouse-long-sleeve-price",
       "pageId": "ranking:blouse-long-sleeve-price",
       "title": "ブラウスの価格",
@@ -4882,16 +4930,59 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5ec4a5207c566133"
+        "configHash": "1cdfc01ea79273ad"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farmland-conversion-small-farm-facility-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-sale-reason-retired-same-town-count",
+      "pageId": null,
+      "title": "農業をやめて地元に残る人が売った農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1fb5f51ce9154a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-reason-retired-same-town-count",
           "kind": "ranking"
         }
       ],
@@ -5555,6 +5646,78 @@
       ]
     },
     {
+      "metricKey": "forest-flood-damage-amount",
+      "pageId": null,
+      "title": "水害による森林の被害額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-flood-damage-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-shipping-ja-count",
+      "pageId": null,
+      "title": "果物の集出荷をする農協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145049"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1169c648c835e653"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-shipping-ja-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garden-tree-producer-count",
+      "pageId": null,
+      "title": "庭木や緑化樹を生産する農家などの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008283765"
+        },
+        "fetcherKey": "manual",
+        "configHash": "21eea8ef0e596fb2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garden-tree-producer-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clerk-count",
       "pageId": "ranking:general-clerk-count",
       "title": "一般事務員の人数",
@@ -5857,6 +6020,30 @@
         },
         {
           "pageId": "ranking:general-hospital-count-neurological-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "golf-range-annual-sales-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査のゴルフ練習場の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229321"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b136837ddcb748d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-range-annual-sales-survey",
           "kind": "ranking"
         }
       ],
@@ -6644,10 +6831,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1d58aa8721d3889a"
+        "configHash": "53c571a3db0db338"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10134,6 +10334,30 @@
       "consumers": [
         {
           "pageId": "ranking:monthly-spending-tuition-nsfie",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mulberry-field-area",
+      "pageId": null,
+      "title": "桑畑の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145475"
+        },
+        "fetcherKey": "manual",
+        "configHash": "08799bb905df5510"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mulberry-field-area",
           "kind": "ranking"
         }
       ],
@@ -17786,6 +18010,30 @@
       "consumers": [
         {
           "pageId": "ranking:water-seaborne-cargo",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "welfare-office-public-health-nurse-count",
+      "pageId": null,
+      "title": "福祉事務所の専任の保健師の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626544"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4d919c934fa22d2e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:welfare-office-public-health-nurse-count",
           "kind": "ranking"
         }
       ],

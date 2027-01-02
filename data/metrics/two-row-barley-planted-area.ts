@@ -30,6 +30,17 @@ export const twoRowBarleyPlantedArea: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "supplementalSources": [
+    {
+      "years": [2007, 2008],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「食糧統計年報」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
     {"years": [2020], "source": {"kind": "estat", "statsDataId": "0001920516", "cdCat02": "001", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001920516"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {"years": [2019], "source": {"kind": "estat", "statsDataId": "0003418948", "cdCat01": "100", "cdCat02": "110", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003418948"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {"years": [2018], "source": {"kind": "estat", "statsDataId": "0003419941", "cdCat01": "001", "areaAxis": {"axis": "cat02", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003419941"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},

@@ -6865,6 +6865,30 @@
       "themes": []
     },
     {
+      "metricKey": "forest-insurance-coverage-amount",
+      "pageId": null,
+      "title": "森林保険の補償額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359736"
+        },
+        "fetcherKey": "manual",
+        "configHash": "241f037be3215016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-insurance-coverage-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forestry-cooperative-swing-yarder-count",
       "pageId": "ranking:forestry-cooperative-swing-yarder-count",
       "title": "森林組合が持つワイヤー集材機(スイングヤーダ)の台数",
@@ -7116,6 +7140,30 @@
       "consumers": [
         {
           "pageId": "ranking:game-console-internet-household-ownership-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garden-tree-evergreen-broadleaf-production-count",
+      "pageId": null,
+      "title": "庭木や緑化樹の常緑広葉樹の生産本数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008283769"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0c682b332a5810e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garden-tree-evergreen-broadleaf-production-count",
           "kind": "ranking"
         }
       ],
@@ -7479,10 +7527,33 @@
           "cdTab": "0670"
         },
         "ops": {
-          "valueScale": 0.000001
+          "valueScale": 0.000001,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "8f28d34dc32cc462"
+        "configHash": "1b7a64149484902f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12357,10 +12428,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2000,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a002f56c2c76a53f"
+        "configHash": "a2df59931a2ee742"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15175,6 +15260,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-farm-purchase-volume",
+      "pageId": null,
+      "title": "農家が買い入れた米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563095"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4796244098516d2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-purchase-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "robbery-clearance-count",
       "pageId": "ranking:robbery-clearance-count",
       "title": "強盗の検挙件数",
@@ -17731,6 +17840,30 @@
       "themes": []
     },
     {
+      "metricKey": "tea-yutakamidori-cultivated-area",
+      "pageId": null,
+      "title": "お茶の品種「ゆたかみどり」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9430aa44822f1e57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tea-yutakamidori-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "theater-elevator-rate",
       "pageId": "ranking:theater-elevator-rate",
       "title": "エレベーターがある劇場・音楽堂の割合",
@@ -17968,6 +18101,30 @@
       "consumers": [
         {
           "pageId": "ranking:turf-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-shipment-to-retail-store-volume",
+      "pageId": null,
+      "title": "農協や業者が小売店へ出荷した野菜の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397761"
+        },
+        "fetcherKey": "manual",
+        "configHash": "15f12fc646da7459"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-shipment-to-retail-store-volume",
           "kind": "ranking"
         }
       ],

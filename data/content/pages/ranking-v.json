@@ -354,6 +354,22 @@
       "published": true
     },
     {
+      "id": "ranking:vegetable-cold-storage-organization-count",
+      "kind": "ranking",
+      "key": "vegetable-cold-storage-organization-count",
+      "title": "野菜の低温貯蔵庫を持つ集出荷組織の数",
+      "href": "/ranking/vegetable-cold-storage-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-collection-point-count",
+      "kind": "ranking",
+      "key": "vegetable-collection-point-count",
+      "title": "野菜の集荷場の数",
+      "href": "/ranking/vegetable-collection-point-count",
+      "published": false
+    },
+    {
       "id": "ranking:vegetable-contract-work-entity-count",
       "kind": "ranking",
       "key": "vegetable-contract-work-entity-count",
@@ -368,6 +384,14 @@
       "title": "野菜作付面積 都道府県別合計（だいこん）",
       "href": "/ranking/vegetable-cultivation-area",
       "published": true
+    },
+    {
+      "id": "ranking:vegetable-dealer-shipment-volume",
+      "kind": "ranking",
+      "key": "vegetable-dealer-shipment-volume",
+      "title": "産地の業者が出荷した野菜の量",
+      "href": "/ranking/vegetable-dealer-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:vegetable-growing-farm-entity-count",
@@ -394,6 +418,14 @@
       "published": true
     },
     {
+      "id": "ranking:vegetable-ja-shipment-volume",
+      "kind": "ranking",
+      "key": "vegetable-ja-shipment-volume",
+      "title": "農協が出荷した野菜の量",
+      "href": "/ranking/vegetable-ja-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:vegetable-juice-former-spec-price",
       "kind": "ranking",
       "key": "vegetable-juice-former-spec-price",
@@ -416,6 +448,14 @@
       "title": "野菜づくりが稼ぎ頭の農業経営体の割合",
       "href": "/ranking/vegetable-main-farm-entity-share",
       "published": true
+    },
+    {
+      "id": "ranking:vegetable-organized-shipment-volume",
+      "kind": "ranking",
+      "key": "vegetable-organized-shipment-volume",
+      "title": "農協や組合が集めて出荷した野菜の量",
+      "href": "/ranking/vegetable-organized-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:vegetable-output-national-share",
@@ -456,6 +496,70 @@
       "title": "農業産出額に占める野菜の割合",
       "href": "/ranking/vegetable-share-of-agricultural-output",
       "published": true
+    },
+    {
+      "id": "ranking:vegetable-shipment-to-direct-sale-volume",
+      "kind": "ranking",
+      "key": "vegetable-shipment-to-direct-sale-volume",
+      "title": "農協や業者が消費者に直接売った野菜の量",
+      "href": "/ranking/vegetable-shipment-to-direct-sale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-shipment-to-processor-volume",
+      "kind": "ranking",
+      "key": "vegetable-shipment-to-processor-volume",
+      "title": "農協や業者が加工業者へ出荷した野菜の量",
+      "href": "/ranking/vegetable-shipment-to-processor-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-shipment-to-retail-store-volume",
+      "kind": "ranking",
+      "key": "vegetable-shipment-to-retail-store-volume",
+      "title": "農協や業者が小売店へ出荷した野菜の量",
+      "href": "/ranking/vegetable-shipment-to-retail-store-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-shipment-to-wholesale-market-volume",
+      "kind": "ranking",
+      "key": "vegetable-shipment-to-wholesale-market-volume",
+      "title": "農協や業者が卸売市場へ出荷した野菜の量",
+      "href": "/ranking/vegetable-shipment-to-wholesale-market-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-shipping-dealer-count",
+      "kind": "ranking",
+      "key": "vegetable-shipping-dealer-count",
+      "title": "野菜の産地の集荷業者の数",
+      "href": "/ranking/vegetable-shipping-dealer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-shipping-ja-count",
+      "kind": "ranking",
+      "key": "vegetable-shipping-ja-count",
+      "title": "野菜の集出荷をする農協の数",
+      "href": "/ranking/vegetable-shipping-ja-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-shipping-organization-count",
+      "kind": "ranking",
+      "key": "vegetable-shipping-organization-count",
+      "title": "野菜を集めて出荷する農協や組合の数",
+      "href": "/ranking/vegetable-shipping-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-sorting-facility-count",
+      "kind": "ranking",
+      "key": "vegetable-sorting-facility-count",
+      "title": "野菜の選果場の数",
+      "href": "/ranking/vegetable-sorting-facility-count",
+      "published": false
     },
     {
       "id": "ranking:vegetable-wholesale-establishments",

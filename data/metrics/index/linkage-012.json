@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-age-under20-calendar-year",
+      "pageId": null,
+      "title": "20歳未満の女性の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384119"
+        },
+        "fetcherKey": "manual",
+        "configHash": "22b7ff57abc05362"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-age-under20-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "academic-cultural-organization-establishment-count",
       "pageId": "ranking:academic-cultural-organization-establishment-count",
       "title": "学術・文化団体の事業所数",
@@ -1397,6 +1421,30 @@
       "consumers": [
         {
           "pageId": "ranking:beef-fattening-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-father-never-does-laundry",
+      "pageId": null,
+      "title": "赤ちゃんのいる家庭で洗濯をまったくしない父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-never-does-laundry",
           "kind": "ranking"
         }
       ],
@@ -5956,10 +6004,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "b35078975472d4d0"
+        "configHash": "70716a992d1f5bda"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18865,6 +18932,30 @@
       "consumers": [
         {
           "pageId": "ranking:theater-evaluation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "theater-rental-play-days",
+      "pageId": null,
+      "title": "演劇のために貸し出された劇場の日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229324"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f336590fa0435fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:theater-rental-play-days",
           "kind": "ranking"
         }
       ],

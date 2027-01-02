@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500243",
+  "survey": "農業農村地域資源・環境総合調査",
+  "files": {
+    "000004857277": {
+      "sha256": "79ebe126c913c54860dd2984ed0b3b4c2f61dec1702a5def902954c96ee50709",
+      "table": "自家発生の家畜排せつ物の利用状況_1_回答が得られた生産業者数及び特殊肥料の生産状況（都道府県別）"
+    },
+    "000006103520": {
+      "sha256": "e60654a76eca4676b63e95de671bb0b3dc5e91ab8d47c91e39f3d5940a2c8ad9",
+      "table": "都市と農山漁村の共生・対流への取組(市区町村アンケート結果)_2_農山漁村側の取組状況(政令指定都市・東京特別区を除く。)_都市と農山漁村の共生・対流の位置づけ、取組の状況"
+    },
+    "000006103525": {
+      "sha256": "bd98cd4c633f86059aa0773006c4d031fc078f82cb52ee7d2ff257150b541ebb",
+      "table": "都市と農山漁村の共生・対流への取組(市区町村アンケート結果)_2_農山漁村側の取組状況(政令指定都市・東京特別区を除く。)_取組を行わない理由、NPO法人への支援"
+    }
+  },
+  "metrics": [
+    {
+      "key": "manure-compost-producer-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000004857277",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "計"
+        }
+      ]
+    },
+    {
+      "key": "manure-compost-farm-producer-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000004857277",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "農家"
+        }
+      ]
+    },
+    {
+      "key": "manure-compost-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000004857277",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "単位:業者/特殊肥料の生産量(計)"
+        }
+      ]
+    },
+    {
+      "key": "manure-compost-livestock-waste-input-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000004857277",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "単位/単位:業者/原材料/家畜排せつ物"
+        }
+      ]
+    },
+    {
+      "key": "manure-compost-own-livestock-waste-share",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000004857277",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "実数:t/割合:%/原材料/家畜排せつ物/自家発生割合"
+        }
+      ]
+    },
+    {
+      "key": "urban-rural-exchange-priority-municipality-share",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006103520",
+          "sheet": "18-19",
+          "column": 3,
+          "header": "重要な課題と考えている/市町村"
+        }
+      ]
+    },
+    {
+      "key": "urban-rural-exchange-program-municipality-share",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006103520",
+          "sheet": "18-19",
+          "column": 11,
+          "header": "(2)農山漁村側の取組状況(政令指定都市・東京都特別区を除く。)/イ取組の状況/独自の事業を実施(支援事業を含む。)/市町村"
+        }
+      ]
+    },
+    {
+      "key": "urban-resident-farm-volunteer-municipality-share",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006103525",
+          "sheet": "28-29",
+          "column": 19,
+          "header": "(3)都市住民が参加した農山漁村の環境維持・/保全活動等/コNPO法人への支援/都市住民が農作業、植林、海浜清掃等のボランティア活動に参加/市町村"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "業者の種類別 (営農集団・会社・JA・第3セクターなど) の生産業者数",
+      "reason": "農家のほかは県ごとの数が小さく、順位が数業者で変わる"
+    },
+    {
+      "what": "農山村・漁村との交流の取組の内容と課題",
+      "reason": "分母が取り組む市町村だけで、少ない県は十数市町村 (漁村は数市町村) しか無く順位が揺れる"
+    },
+    {
+      "what": "交流に取り組まない理由",
+      "reason": "分母が取り組まない市町村だけで、少ない県は7市町村しか無い"
+    },
+    {
+      "what": "NPO法人への支援・環境保全の会員・アルバイトの割合",
+      "reason": "全国で3〜7%と低く、多くの県で数市町村の差で順位が決まる"
+    },
+    {
+      "what": "今後の予定・重要でないと答えた割合",
+      "reason": "採った2つの割合の裏返しになる"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "家畜ふん堆肥などの生産量が多い都道府県は？",
+      "rankingKey": "manure-compost-production-volume"
+    },
+    {
+      "question": "家畜ふん堆肥などを作る業者の数が多い都道府県は？",
+      "rankingKey": "manure-compost-producer-count"
+    },
+    {
+      "question": "堆肥の原料のうち自分の家畜のふん尿の割合が高い都道府県は？",
+      "rankingKey": "manure-compost-own-livestock-waste-share"
+    }
+  ]
+}

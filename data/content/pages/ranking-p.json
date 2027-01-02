@@ -826,6 +826,14 @@
       "published": true
     },
     {
+      "id": "ranking:paratyphoid-fever-patients",
+      "kind": "ranking",
+      "key": "paratyphoid-fever-patients",
+      "title": "パラチフスの患者数",
+      "href": "/ranking/paratyphoid-fever-patients",
+      "published": false
+    },
+    {
       "id": "ranking:parcel-delivery-fee",
       "kind": "ranking",
       "key": "parcel-delivery-fee",
@@ -840,6 +848,30 @@
       "title": "親権・未成年後見に関する届出の件数",
       "href": "/ranking/parental-authority-guardianship-notification-count",
       "published": true
+    },
+    {
+      "id": "ranking:parenting-class-participants",
+      "kind": "ranking",
+      "key": "parenting-class-participants",
+      "title": "育児学級に参加した延べ人数",
+      "href": "/ranking/parenting-class-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:parenting-class-sessions",
+      "kind": "ranking",
+      "key": "parenting-class-sessions",
+      "title": "育児学級の開催回数",
+      "href": "/ranking/parenting-class-sessions",
+      "published": false
+    },
+    {
+      "id": "ranking:parents-class-participants",
+      "kind": "ranking",
+      "key": "parents-class-participants",
+      "title": "両親学級・母親学級に参加した延べ人数",
+      "href": "/ranking/parents-class-participants",
+      "published": false
     },
     {
       "id": "ranking:park-amusement-park-employee-count",
@@ -1154,6 +1186,22 @@
       "published": true
     },
     {
+      "id": "ranking:parttime-monthly-active-job-openings-regular-annual-total",
+      "kind": "ranking",
+      "key": "parttime-monthly-active-job-openings-regular-annual-total",
+      "title": "パートタイム月間有効求人数（常用）",
+      "href": "/ranking/parttime-monthly-active-job-openings-regular-annual-total",
+      "published": false
+    },
+    {
+      "id": "ranking:parttime-monthly-active-job-openings-temporary-annual-total",
+      "kind": "ranking",
+      "key": "parttime-monthly-active-job-openings-temporary-annual-total",
+      "title": "パートタイム月間有効求人数（臨時）",
+      "href": "/ranking/parttime-monthly-active-job-openings-temporary-annual-total",
+      "published": false
+    },
+    {
       "id": "ranking:parttime-monthly-active-job-seekers-regular-annual-total",
       "kind": "ranking",
       "key": "parttime-monthly-active-job-seekers-regular-annual-total",
@@ -1184,6 +1232,22 @@
       "title": "パートタイム新規求職申込件数",
       "href": "/ranking/parttime-new-job-applications-temporary",
       "published": true
+    },
+    {
+      "id": "ranking:parttime-new-job-openings-regular",
+      "kind": "ranking",
+      "key": "parttime-new-job-openings-regular",
+      "title": "パートタイム新規求人数",
+      "href": "/ranking/parttime-new-job-openings-regular",
+      "published": false
+    },
+    {
+      "id": "ranking:parttime-new-job-openings-temporary",
+      "kind": "ranking",
+      "key": "parttime-new-job-openings-temporary",
+      "title": "パートタイム新規求人数",
+      "href": "/ranking/parttime-new-job-openings-temporary",
+      "published": false
     },
     {
       "id": "ranking:passenger-car-transport-persons-commercial",
@@ -2650,6 +2714,22 @@
       "published": true
     },
     {
+      "id": "ranking:perilla-seed-cultivated-area",
+      "kind": "ranking",
+      "key": "perilla-seed-cultivated-area",
+      "title": "えごまの栽培面積",
+      "href": "/ranking/perilla-seed-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:perilla-seed-harvest-volume",
+      "kind": "ranking",
+      "key": "perilla-seed-harvest-volume",
+      "title": "えごまの収穫量",
+      "href": "/ranking/perilla-seed-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:perinatal-condition-average-length-of-stay",
       "kind": "ranking",
       "key": "perinatal-condition-average-length-of-stay",
@@ -3304,6 +3384,14 @@
       "title": "有訴者数",
       "href": "/ranking/persons-with-subjective-symptoms",
       "published": true
+    },
+    {
+      "id": "ranking:pertussis-notified-patients",
+      "kind": "ranking",
+      "key": "pertussis-notified-patients",
+      "title": "届け出られた百日せきの患者数",
+      "href": "/ranking/pertussis-notified-patients",
+      "published": false
     },
     {
       "id": "ranking:pest-disease-researcher-count",
@@ -8202,6 +8290,22 @@
       "published": true
     },
     {
+      "id": "ranking:potato-danshaku-planted-area",
+      "kind": "ranking",
+      "key": "potato-danshaku-planted-area",
+      "title": "男爵いもの作付面積",
+      "href": "/ranking/potato-danshaku-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-dejima-planted-area",
+      "kind": "ranking",
+      "key": "potato-dejima-planted-area",
+      "title": "デジマ(暖かい地域のじゃがいも)の作付面積",
+      "href": "/ranking/potato-dejima-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:potato-farm-entity-count",
       "kind": "ranking",
       "key": "potato-farm-entity-count",
@@ -8234,6 +8338,22 @@
       "published": true
     },
     {
+      "id": "ranking:potato-kitaakari-planted-area",
+      "kind": "ranking",
+      "key": "potato-kitaakari-planted-area",
+      "title": "キタアカリの作付面積",
+      "href": "/ranking/potato-kitaakari-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-may-queen-planted-area",
+      "kind": "ranking",
+      "key": "potato-may-queen-planted-area",
+      "title": "メークインの作付面積",
+      "href": "/ranking/potato-may-queen-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:potato-mutual-aid-coverage-rate",
       "kind": "ranking",
       "key": "potato-mutual-aid-coverage-rate",
@@ -8264,6 +8384,22 @@
       "title": "ばれいしょの共済で支払われた共済金",
       "href": "/ranking/potato-mutual-aid-payout-amount",
       "published": true
+    },
+    {
+      "id": "ranking:potato-nishiyutaka-planted-area",
+      "kind": "ranking",
+      "key": "potato-nishiyutaka-planted-area",
+      "title": "ニシユタカ(暖かい地域のじゃがいも)の作付面積",
+      "href": "/ranking/potato-nishiyutaka-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-norin-1-planted-area",
+      "kind": "ranking",
+      "key": "potato-norin-1-planted-area",
+      "title": "じゃがいも「農林1号」の作付面積",
+      "href": "/ranking/potato-norin-1-planted-area",
+      "published": false
     },
     {
       "id": "ranking:potato-output-national-share",
@@ -8322,6 +8458,22 @@
       "published": true
     },
     {
+      "id": "ranking:potato-toyoshiro-planted-area",
+      "kind": "ranking",
+      "key": "potato-toyoshiro-planted-area",
+      "title": "ポテトチップス用の品種トヨシロの作付面積",
+      "href": "/ranking/potato-toyoshiro-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-waseshiro-planted-area",
+      "kind": "ranking",
+      "key": "potato-waseshiro-planted-area",
+      "title": "ワセシロ(じゃがいも)の作付面積",
+      "href": "/ranking/potato-waseshiro-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:potato-wholesale-market-shipment-volume",
       "kind": "ranking",
       "key": "potato-wholesale-market-shipment-volume",
@@ -8354,12 +8506,44 @@
       "published": true
     },
     {
+      "id": "ranking:potted-cactus-succulent-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-cactus-succulent-wholesale-price",
+      "title": "卸売市場での鉢植えのサボテン・多肉植物1鉢の価格",
+      "href": "/ranking/potted-cactus-succulent-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-cactus-succulent-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-cactus-succulent-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのサボテン・多肉植物の数",
+      "href": "/ranking/potted-cactus-succulent-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:potted-cyclamen-output-value",
       "kind": "ranking",
       "key": "potted-cyclamen-output-value",
       "title": "鉢植えのシクラメンの産出額",
       "href": "/ranking/potted-cyclamen-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:potted-cyclamen-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-cyclamen-wholesale-price",
+      "title": "卸売市場での鉢植えのシクラメン1鉢の価格",
+      "href": "/ranking/potted-cyclamen-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-cyclamen-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-cyclamen-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのシクラメンの数",
+      "href": "/ranking/potted-cyclamen-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:potted-flower-area",
@@ -8416,6 +8600,126 @@
       "title": "鉢植えの観葉植物の産出額",
       "href": "/ranking/potted-foliage-plant-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:potted-foliage-plant-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-foliage-plant-wholesale-price",
+      "title": "卸売市場での鉢植えの観葉植物1鉢の価格",
+      "href": "/ranking/potted-foliage-plant-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-foliage-plant-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-foliage-plant-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えの観葉植物の数",
+      "href": "/ranking/potted-foliage-plant-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-hydrangea-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-hydrangea-wholesale-price",
+      "title": "卸売市場での鉢植えのアジサイ1鉢の価格",
+      "href": "/ranking/potted-hydrangea-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-hydrangea-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-hydrangea-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのアジサイの数",
+      "href": "/ranking/potted-hydrangea-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-orchid-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-orchid-wholesale-price",
+      "title": "卸売市場での鉢植えの洋ラン1鉢の価格",
+      "href": "/ranking/potted-orchid-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-orchid-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-orchid-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えの洋ランの数",
+      "href": "/ranking/potted-orchid-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-direct-sale-volume",
+      "kind": "ranking",
+      "key": "potted-plant-direct-sale-volume",
+      "title": "消費者に直接売った鉢植えの花・植物の数",
+      "href": "/ranking/potted-plant-direct-sale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-farm-shop-sale-volume",
+      "kind": "ranking",
+      "key": "potted-plant-farm-shop-sale-volume",
+      "title": "直売所で売った鉢植えの花・植物の数",
+      "href": "/ranking/potted-plant-farm-shop-sale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-large-grower-count",
+      "kind": "ranking",
+      "key": "potted-plant-large-grower-count",
+      "title": "鉢植えの花・植物の出荷が多い農家の数",
+      "href": "/ranking/potted-plant-large-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-shipping-organization-count",
+      "kind": "ranking",
+      "key": "potted-plant-shipping-organization-count",
+      "title": "鉢植えの花・植物の出荷をする組織の数",
+      "href": "/ranking/potted-plant-shipping-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-plant-wholesale-price",
+      "title": "卸売市場での鉢植えの花・植物1鉢の価格",
+      "href": "/ranking/potted-plant-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-wholesale-value",
+      "kind": "ranking",
+      "key": "potted-plant-wholesale-value",
+      "title": "卸売市場の鉢植えの花・植物の取引額",
+      "href": "/ranking/potted-plant-wholesale-value",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-plant-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-plant-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えの花・植物の数",
+      "href": "/ranking/potted-plant-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-poinsettia-wholesale-price",
+      "kind": "ranking",
+      "key": "potted-poinsettia-wholesale-price",
+      "title": "卸売市場での鉢植えのポインセチア1鉢の価格",
+      "href": "/ranking/potted-poinsettia-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-poinsettia-wholesale-volume",
+      "kind": "ranking",
+      "key": "potted-poinsettia-wholesale-volume",
+      "title": "卸売市場で売られた鉢植えのポインセチアの数",
+      "href": "/ranking/potted-poinsettia-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:potted-pothos-price",
@@ -9426,6 +9730,14 @@
       "published": true
     },
     {
+      "id": "ranking:prefectural-natural-park-visitors",
+      "kind": "ranking",
+      "key": "prefectural-natural-park-visitors",
+      "title": "県立自然公園の年間利用者数",
+      "href": "/ranking/prefectural-natural-park-visitors",
+      "published": false
+    },
+    {
       "id": "ranking:prefectural-nature-park-area",
       "kind": "ranking",
       "key": "prefectural-nature-park-area",
@@ -9672,6 +9984,14 @@
       "title": "妊娠の届出数",
       "href": "/ranking/pregnancy-notification-count",
       "published": true
+    },
+    {
+      "id": "ranking:pregnant-women-checkup-recipients",
+      "kind": "ranking",
+      "key": "pregnant-women-checkup-recipients",
+      "title": "市町村の健診を受けた妊婦の数",
+      "href": "/ranking/pregnant-women-checkup-recipients",
+      "published": false
     },
     {
       "id": "ranking:premium-gasoline-price",
@@ -11610,6 +11930,38 @@
       "published": true
     },
     {
+      "id": "ranking:private-non-wooden-factory-warehouse-stock-floor-area",
+      "kind": "ranking",
+      "key": "private-non-wooden-factory-warehouse-stock-floor-area",
+      "title": "木造以外の工場・倉庫の延べ床面積",
+      "href": "/ranking/private-non-wooden-factory-warehouse-stock-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:private-non-wooden-office-shop-stock-floor-area",
+      "kind": "ranking",
+      "key": "private-non-wooden-office-shop-stock-floor-area",
+      "title": "木造以外の事務所・店舗の延べ床面積",
+      "href": "/ranking/private-non-wooden-office-shop-stock-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:private-nonresidential-building-built-before-1951-floor-area",
+      "kind": "ranking",
+      "key": "private-nonresidential-building-built-before-1951-floor-area",
+      "title": "戦前から戦後すぐに建った民間の住宅以外の建物の延べ床面積",
+      "href": "/ranking/private-nonresidential-building-built-before-1951-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:private-nonresidential-building-stock-floor-area",
+      "kind": "ranking",
+      "key": "private-nonresidential-building-stock-floor-area",
+      "title": "住宅以外の民間の建物の延べ床面積",
+      "href": "/ranking/private-nonresidential-building-stock-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:private-nursing-vocational-school-admission-fee",
       "kind": "ranking",
       "key": "private-nursing-vocational-school-admission-fee",
@@ -12104,6 +12456,14 @@
       "title": "専用水道給水人口",
       "href": "/ranking/private-waterworks-served-population",
       "published": true
+    },
+    {
+      "id": "ranking:private-wooden-nonresidential-building-stock-floor-area",
+      "kind": "ranking",
+      "key": "private-wooden-nonresidential-building-stock-floor-area",
+      "title": "住宅以外の民間の木造の建物の延べ床面積",
+      "href": "/ranking/private-wooden-nonresidential-building-stock-floor-area",
+      "published": false
     },
     {
       "id": "ranking:prize-site-avoidance-household-rate",
@@ -13562,6 +13922,54 @@
       "published": true
     },
     {
+      "id": "ranking:public-assistance-caseworker-5years-plus-count",
+      "kind": "ranking",
+      "key": "public-assistance-caseworker-5years-plus-count",
+      "title": "経験5年以上のケースワーカーの数",
+      "href": "/ranking/public-assistance-caseworker-5years-plus-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-caseworker-certified-count",
+      "kind": "ranking",
+      "key": "public-assistance-caseworker-certified-count",
+      "title": "社会福祉主事の資格があるケースワーカーの数",
+      "href": "/ranking/public-assistance-caseworker-certified-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-caseworker-count",
+      "kind": "ranking",
+      "key": "public-assistance-caseworker-count",
+      "title": "生活保護の担当職員（ケースワーカー）の数",
+      "href": "/ranking/public-assistance-caseworker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-caseworker-fill-rate",
+      "kind": "ranking",
+      "key": "public-assistance-caseworker-fill-rate",
+      "title": "生活保護の担当職員（ケースワーカー）の充足率",
+      "href": "/ranking/public-assistance-caseworker-fill-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-caseworker-standard-count",
+      "kind": "ranking",
+      "key": "public-assistance-caseworker-standard-count",
+      "title": "生活保護の担当職員（ケースワーカー）の標準数",
+      "href": "/ranking/public-assistance-caseworker-standard-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-assistance-caseworker-under1year-count",
+      "kind": "ranking",
+      "key": "public-assistance-caseworker-under1year-count",
+      "title": "経験1年未満のケースワーカーの数",
+      "href": "/ranking/public-assistance-caseworker-under1year-count",
+      "published": false
+    },
+    {
       "id": "ranking:public-assistance-education-beneficiaries-per-1000",
       "kind": "ranking",
       "key": "public-assistance-education-beneficiaries-per-1000",
@@ -13688,6 +14096,14 @@
       "title": "保護開始世帯数",
       "href": "/ranking/public-assistance-started-households-single-mother",
       "published": true
+    },
+    {
+      "id": "ranking:public-assistance-supervisor-count",
+      "kind": "ranking",
+      "key": "public-assistance-supervisor-count",
+      "title": "生活保護の査察指導員の数",
+      "href": "/ranking/public-assistance-supervisor-count",
+      "published": false
     },
     {
       "id": "ranking:public-athletics-stadium-count",

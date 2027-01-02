@@ -1070,6 +1070,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-burden-physical-fatigue",
+      "pageId": null,
+      "title": "子育ての体の疲れが負担の人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000007688996"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f6a28c768cf93019"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-burden-physical-fatigue",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "births-age-45-49",
       "pageId": "ranking:births-age-45-49",
       "title": "出生数",
@@ -1842,6 +1866,30 @@
       "themes": []
     },
     {
+      "metricKey": "chronic-childhood-disease-certificate-holders",
+      "pageId": null,
+      "title": "小児慢性特定疾患の受診券を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384210"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55cf3579989a91c8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chronic-childhood-disease-certificate-holders",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "clothing-specialty-shop-annual-sales",
       "pageId": "ranking:clothing-specialty-shop-annual-sales",
       "title": "衣料品専門店の年間商品販売額",
@@ -2483,6 +2531,78 @@
       "consumers": [
         {
           "pageId": "ranking:corporate-non-factory-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-gypsophila-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のかすみ草の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-gypsophila-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-lily-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のゆりの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-lily-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-sweet-pea-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のスイートピー1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-sweet-pea-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -4092,10 +4212,29 @@
           "cdTab": "120"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "a532bd5aede3c9a9"
+        "configHash": "38ecac7c1b86bc0f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10937,6 +11076,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-flour-production-volume",
+      "pageId": null,
+      "title": "米粉の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655720"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7503547ede2f56ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-flour-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-mutual-aid-premium-amount",
       "pageId": "ranking:rice-mutual-aid-premium-amount",
       "title": "水稲共済の掛金の総額",
@@ -12140,6 +12303,30 @@
       "themes": []
     },
     {
+      "metricKey": "specific-disease-multiple-sclerosis",
+      "pageId": null,
+      "title": "多発性硬化症で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-multiple-sclerosis",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sugar-price",
       "pageId": "ranking:sugar-price",
       "title": "砂糖の価格",
@@ -13206,10 +13393,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7ee3f6784ec4a6bb"
+        "configHash": "e36d5ac2edc9ea85"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13681,6 +13881,30 @@
       "consumers": [
         {
           "pageId": "ranking:weekday-breakfast-8-or-later-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wholesale-goods-inventory-value",
+      "pageId": null,
+      "title": "卸売業の商品の在庫額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002253704"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e59d012793b0ddf6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wholesale-goods-inventory-value",
           "kind": "ranking"
         }
       ],

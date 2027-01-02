@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600501",
+  "survey": "土地動態調査",
+  "files": {
+    "000030433919": {
+      "sha256": "f5c90e3574bcb229f37aa686d8aa31e18cb6af831944e0de0bbe3cad10078a42",
+      "table": "１ 法人の土地所有の状況_1-3_土地所在地（都道府県）別－資産区分別法人数・面積"
+    },
+    "000031428618": {
+      "sha256": "48e00a8de8ad00826dbfe914e382572c577a11080475e1f04a209397a8b7d5b4",
+      "table": "１ 法人の土地所有の状況_1-3_土地所在地（都道府県）別－資産区分別法人数・面積"
+    },
+    "000031608833": {
+      "sha256": "b756a67aa2545c57044b88578f541f77b09e303c7e38161fc0b0ad101fc0be19",
+      "table": "１ 法人の土地所有の状況_1-3_土地所在地（都道府県）別－資産区分別法人数・面積"
+    },
+    "000031704813": {
+      "sha256": "55cbc68ca9cc2f623699c084cc7cb799ccefa738b9203827aa47fa46def3c3f3",
+      "table": "１ 法人の土地所有の状況_1-3_土地所在地（都道府県）別－資産区分別法人数・面積"
+    }
+  },
+  "metrics": [
+    {
+      "key": "large-corporation-landowner-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000030433919",
+          "sheet": "h26-1-3",
+          "column": 3,
+          "header": "法人数/総数/土地所在地(都道府県)(47区分)"
+        },
+        {
+          "year": 2015,
+          "file": "000031428618",
+          "sheet": "h27-1-3",
+          "column": 3,
+          "header": "法人数/総数/土地所在地(都道府県)(47区分)"
+        },
+        {
+          "year": 2016,
+          "file": "000031608833",
+          "sheet": "h28-1-3",
+          "column": 3,
+          "header": "法人数/総数/土地所在地(都道府県)(47区分)"
+        },
+        {
+          "year": 2017,
+          "file": "000031704813",
+          "sheet": "h29-1-3",
+          "column": 3,
+          "header": "法人数/総数/土地所在地(都道府県)(47区分)"
+        }
+      ]
+    },
+    {
+      "key": "large-corporation-owned-land-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000030433919",
+          "sheet": "h26-1-3",
+          "column": 9,
+          "header": "面積/総数/未利用地"
+        },
+        {
+          "year": 2015,
+          "file": "000031428618",
+          "sheet": "h27-1-3",
+          "column": 9,
+          "header": "面積/総数/未利用地"
+        },
+        {
+          "year": 2016,
+          "file": "000031608833",
+          "sheet": "h28-1-3",
+          "column": 9,
+          "header": "面積/総数/未利用地"
+        },
+        {
+          "year": 2017,
+          "file": "000031704813",
+          "sheet": "h29-1-3",
+          "column": 9,
+          "header": "面積/総数/未利用地"
+        }
+      ]
+    },
+    {
+      "key": "large-corporation-unused-land-owner-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000030433919",
+          "sheet": "h26-1-3",
+          "column": 4,
+          "header": "法人数/総数/未利用地"
+        },
+        {
+          "year": 2015,
+          "file": "000031428618",
+          "sheet": "h27-1-3",
+          "column": 4,
+          "header": "法人数/総数/未利用地"
+        },
+        {
+          "year": 2016,
+          "file": "000031608833",
+          "sheet": "h28-1-3",
+          "column": 4,
+          "header": "法人数/総数/未利用地"
+        },
+        {
+          "year": 2017,
+          "file": "000031704813",
+          "sheet": "h29-1-3",
+          "column": 4,
+          "header": "法人数/総数/未利用地"
+        }
+      ]
+    },
+    {
+      "key": "large-corporation-unused-land-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000030433919",
+          "sheet": "h26-1-3",
+          "column": 10,
+          "header": "面積/総数/未利用地"
+        },
+        {
+          "year": 2015,
+          "file": "000031428618",
+          "sheet": "h27-1-3",
+          "column": 10,
+          "header": "面積/総数/未利用地"
+        },
+        {
+          "year": 2016,
+          "file": "000031608833",
+          "sheet": "h28-1-3",
+          "column": 10,
+          "header": "面積/総数/未利用地"
+        },
+        {
+          "year": 2017,
+          "file": "000031704813",
+          "sheet": "h29-1-3",
+          "column": 10,
+          "header": "面積/総数/未利用地"
+        }
+      ]
+    },
+    {
+      "key": "large-corporation-inventory-land-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000030433919",
+          "sheet": "h26-1-3",
+          "column": 13,
+          "header": "面積/棚卸資産/未利用地"
+        },
+        {
+          "year": 2015,
+          "file": "000031428618",
+          "sheet": "h27-1-3",
+          "column": 13,
+          "header": "面積/棚卸資産/未利用地"
+        },
+        {
+          "year": 2016,
+          "file": "000031608833",
+          "sheet": "h28-1-3",
+          "column": 13,
+          "header": "面積/棚卸資産/未利用地"
+        },
+        {
+          "year": 2017,
+          "file": "000031704813",
+          "sheet": "h29-1-3",
+          "column": 13,
+          "header": "面積/棚卸資産/未利用地"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "本社の敷地の所有状況別の法人数と割合 (1-5表)",
+      "reason": "本社の所在地で数えていて、県内の土地の利用を表さない"
+    },
+    {
+      "what": "事業用資産・販売用の土地の法人数と、それぞれの未利用地",
+      "reason": "事業用資産は全体の約98%を占めて総数とほぼ同じ。残りは資産の種類と未利用の掛け合わせになる"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "大きな法人が使っていない土地の面積が広い都道府県は？",
+      "rankingKey": "large-corporation-unused-land-area"
+    },
+    {
+      "question": "県内に土地を持つ大きな法人の数が多い都道府県は？",
+      "rankingKey": "large-corporation-landowner-count"
+    },
+    {
+      "question": "大きな法人が所有する土地の面積が広い都道府県は？",
+      "rankingKey": "large-corporation-owned-land-area"
+    }
+  ]
+}

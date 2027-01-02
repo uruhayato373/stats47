@@ -2,6 +2,54 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-age-25-29-calendar-year",
+      "pageId": null,
+      "title": "25〜29歳の女性の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384119"
+        },
+        "fetcherKey": "manual",
+        "configHash": "22b7ff57abc05362"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-age-25-29-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "abortion-count-pregnancy-20-21weeks-calendar-year",
+      "pageId": null,
+      "title": "妊娠20〜21週の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384120"
+        },
+        "fetcherKey": "manual",
+        "configHash": "efc753db8a4d122a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-pregnancy-20-21weeks-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-private-sales",
       "pageId": "ranking:agriculture-forestry-private-sales",
       "title": "売上金額",
@@ -1727,10 +1775,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c62bc685242b1b48"
+        "configHash": "a1040ecf956622f2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3368,6 +3430,30 @@
       "themes": [
         "occupation-salary"
       ]
+    },
+    {
+      "metricKey": "day-labor-job-openings-person-days",
+      "pageId": null,
+      "title": "日雇い求人の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340309"
+        },
+        "fetcherKey": "manual",
+        "configHash": "adbee0cbc3890512"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:day-labor-job-openings-person-days",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "daytime-nighttime-population-ratio-age-20-24",
@@ -5256,6 +5342,30 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-species-catch-gizzard-shad",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishing-boat-angling-operator-count",
+      "pageId": null,
+      "title": "遊漁船業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951719"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa109f224595ecf9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-operator-count",
           "kind": "ranking"
         }
       ],
@@ -11023,10 +11133,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "07ae70f3c5eb5cce"
+        "configHash": "48a54c0f0bad3e54"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11073,6 +11196,54 @@
       "consumers": [
         {
           "pageId": "ranking:mothers-age-at-childbirth",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-lung-cancer-screening-rate",
+      "pageId": null,
+      "title": "市町村の肺がん検診の受診率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-lung-cancer-screening-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "newly-opened-establishment-share-over-3-years",
+      "pageId": null,
+      "title": "約3年間に新しくできた事業所の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000296018"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ef364c2318f3681"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:newly-opened-establishment-share-over-3-years",
           "kind": "ranking"
         }
       ],

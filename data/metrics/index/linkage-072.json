@@ -1003,10 +1003,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "035e69729ed20369"
+        "configHash": "98fd9ef08c1497b3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1377,10 +1390,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5d8233ef5d5c1d66"
+        "configHash": "c364f965c31a032a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1393,6 +1419,30 @@
         },
         {
           "pageId": "ranking:bicycle-retail-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-toddler-ear-infection",
+      "pageId": null,
+      "title": "1歳半までの1年間に中耳炎などで通院した子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516371"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f2b9440a86f179d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-ear-infection",
           "kind": "ranking"
         }
       ],
@@ -4681,10 +4731,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "f0eed314987a0227"
+        "configHash": "512e9e42fb6e1069"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5684,6 +5753,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-rockfish-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったメバル類の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-rockfish-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "flood-damaged-business-worker-count",
       "pageId": "ranking:flood-damaged-business-worker-count",
       "title": "水害で被災した事業所で働く人の数",
@@ -6173,6 +6266,30 @@
       "consumers": [
         {
           "pageId": "ranking:forestry-cooperative-final-felling-log-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-shipment-to-processor-volume",
+      "pageId": null,
+      "title": "農協や業者が加工業者へ出荷した果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397776"
+        },
+        "fetcherKey": "manual",
+        "configHash": "421de752295c7079"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-shipment-to-processor-volume",
           "kind": "ranking"
         }
       ],
@@ -8972,10 +9089,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fab1e12f8a547c56"
+        "configHash": "8995fc330e83cb70"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13110,10 +13240,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "174a5483e541c07e"
+        "configHash": "75092a6712624f14"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15412,6 +15555,30 @@
       "consumers": [
         {
           "pageId": "ranking:psychiatric-hospital-inpatients-per-nurse-per-day",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-caseworker-count",
+      "pageId": null,
+      "title": "生活保護の担当職員（ケースワーカー）の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626540"
+        },
+        "fetcherKey": "manual",
+        "configHash": "380b1ed7e729742a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-caseworker-count",
           "kind": "ranking"
         }
       ],
@@ -17965,6 +18132,30 @@
       "themes": []
     },
     {
+      "metricKey": "silk-cocoon-harvest-volume",
+      "pageId": null,
+      "title": "繭の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145475"
+        },
+        "fetcherKey": "manual",
+        "configHash": "08799bb905df5510"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:silk-cocoon-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-father-households",
       "pageId": "ranking:single-father-households",
       "title": "父子世帯数",
@@ -18691,6 +18882,54 @@
         },
         {
           "pageId": "ranking:soybean-contract-work-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-buerger-disease",
+      "pageId": null,
+      "title": "ビュルガー病（バージャー病）で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-buerger-disease",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-scleroderma-myositis",
+      "pageId": null,
+      "title": "強皮症・皮膚筋炎・多発性筋炎で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-scleroderma-myositis",
           "kind": "ranking"
         }
       ],
@@ -20625,6 +20864,30 @@
       "consumers": [
         {
           "pageId": "ranking:transport-equipment-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "urban-rural-exchange-program-municipality-share",
+      "pageId": null,
+      "title": "都市と農山漁村の交流の事業を行う市町村の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006103520"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7425b05b23429532"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:urban-rural-exchange-program-municipality-share",
           "kind": "ranking"
         }
       ],

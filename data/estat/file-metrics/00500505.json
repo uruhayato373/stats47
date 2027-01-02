@@ -1,0 +1,1804 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500505",
+  "survey": "特産農作物の生産実績調査",
+  "files": {
+    "000001692938": {
+      "sha256": "fbf157e1353d1aa855969931f12b377da883d5f9a2db656e363b5c92ed4339e1",
+      "table": "工芸作物の作付面積及び生産量_1_えごま"
+    },
+    "000001692939": {
+      "sha256": "0874ad3ed89b23f8014eeec77c5256323dd7c6a35fe33029ffd4cb39467f4815",
+      "table": "工芸作物の作付面積及び生産量_1_ごま"
+    },
+    "000001692941": {
+      "sha256": "c652908f1fb379a230d9110ad5d9f000d03c91f2b5ed388a504077c44bdef4a4",
+      "table": "工芸作物の作付面積及び生産量_1_ひまわり"
+    },
+    "000001692945": {
+      "sha256": "fd83cb4a4fa7a378abc1f641b4306c1e7b1f1aff6cb1006bba0066c1a5fe830a",
+      "table": "工芸作物の作付面積及び生産量_1_藍"
+    },
+    "000001692958": {
+      "sha256": "4d0eff45d99f92ad99871995df441917d84dcab628e97ce026a27f16f4e77217",
+      "table": "豆類の作付面積及び生産量_2_ささげ_都道府県別生産状況"
+    },
+    "000001692966": {
+      "sha256": "e477ac35f2c652ff6315bf94663df3fa44f0365f0f1042b4afc5db333e2ef040",
+      "table": "こんにゃくいもの品種別、栽培方法別、年生別生産実績_4_品種別生産状況_あかぎおおだま"
+    },
+    "000001692967": {
+      "sha256": "9e5442f6e72000b1815688278b342f6b5c161ac996912e87053bffe19a7310c4",
+      "table": "こんにゃくいもの品種別、栽培方法別、年生別生産実績_4_品種別生産状況_在来種"
+    },
+    "000001692972": {
+      "sha256": "a6958384ff4bc910975aa529d1f84b322f72bc3316b1e68d089754d38069ff79",
+      "table": "緑茶の栽培面積_5_都道府県別栽培面積"
+    },
+    "000001692973": {
+      "sha256": "a562064ba5f52647c13011df42c551bc6b7401855e87170e3ec1fa3cbab48fce",
+      "table": "緑茶の栽培面積_5_品種別栽培面積"
+    },
+    "000001692974": {
+      "sha256": "5fcdca0a82e247697d2bc37965fd43502d3ce85f57c6834dd1d366730cbb62d5",
+      "table": "6_かんしょの品種別、都道府県別作付面積"
+    },
+    "000001692977": {
+      "sha256": "4c3a9b88734e1383348f3c072c0f136452ff6c0f3ddc8d42c4770bdefa168b2d",
+      "table": "ばれいしょの品種別、都道府県別作付面積_7_春秋計"
+    },
+    "000001692978": {
+      "sha256": "ef56f0fc185ca4d0d114662542465cc491554c255b97268295e1d99649bca20d",
+      "table": "い草の作付面積及び生産量_8_都道府県別生産状況"
+    },
+    "000002224343": {
+      "sha256": "fd493483311769e05dca5c1ac0447680eddc4d3169f457ad06014484d08bbef8",
+      "table": "特産農作物の生産実績_1-5_工芸作物の作付面積及び生産量_油料及び香料作物_えごま"
+    },
+    "000002224344": {
+      "sha256": "a99854c02ccfe4614dd91816975faa35a0e22721f077235cfa49e1f4629fdd45",
+      "table": "特産農作物の生産実績_1-6_工芸作物の作付面積及び生産量_油料及び香料作物_ごま"
+    },
+    "000002224346": {
+      "sha256": "4c7f2802f5169bf935649bb573b45c381aed4c78df71cdb122dddeb633a23995",
+      "table": "特産農作物の生産実績_1-8_工芸作物の作付面積及び生産量_油料及び香料作物_ひまわり"
+    },
+    "000002224350": {
+      "sha256": "ac02873fd4cf348ef75d1f6c1ad2ff70a301f3df5992abc4fe60d2769071f733",
+      "table": "特産農作物の生産実績_1-12_工芸作物の作付面積及び生産量_染料作物_藍"
+    },
+    "000002224372": {
+      "sha256": "a1e70e9816417c1e8ce4afbe93a09d6e743162127073764976d6b50604372c00",
+      "table": "特産農作物の生産実績_2-5_豆類の作付面積及び生産量_ささげ_都道府県別生産状況"
+    },
+    "000002224380": {
+      "sha256": "8be1c96233b04b28e069afb23c3a6b94eac23553a5deec6e6a63a6b77c79fbec",
+      "table": "特産農作物の生産実績_4-2_こんにゃくいもの品種別、栽培方法別、年生別生産実績_品種別生産状況_あかぎおおだま"
+    },
+    "000002224381": {
+      "sha256": "56b264f342b91fc9101ab663a77952bb04bf31d187034c3cff3642ac3b708b2d",
+      "table": "特産農作物の生産実績_4-2_こんにゃくいもの品種別、栽培方法別、年生別生産実績_品種別生産状況_在来種"
+    },
+    "000002224386": {
+      "sha256": "f061cb490bb47789e42519c754b21865370d3fc0585da975c05a9217775a781c",
+      "table": "特産農作物の生産実績_5-1_緑茶の栽培面積_都道府県別栽培面積"
+    },
+    "000002224388": {
+      "sha256": "fe0afe82300394f8a50fb2402065bdeff6928feb0c3b773c5758d040fc8f9b7e",
+      "table": "特産農作物の生産実績_6_かんしょの品種別、都道府県別作付面積"
+    },
+    "000002224391": {
+      "sha256": "c6eb4d9f005460f9249a552751b819b39044af1a1c7aa1eec2d1c0bd54b07d68",
+      "table": "特産農作物の生産実績_7-3_ばれいしょの品種別、都道府県別作付面積_春秋計"
+    },
+    "000002224392": {
+      "sha256": "66da22fd1949922a76f07424c54b6070057c11b048e8dec6a603576a29706cb4",
+      "table": "特産農作物の生産実績_8-1_い草の作付面積及び生産量_都道府県別生産状況"
+    },
+    "000006098749": {
+      "sha256": "25b521d1f7345b2b7f6822610eae94a018f4f30a75d75aa9bb2fe347d4bcdc4d",
+      "table": "統計表_1-2-5-1_特産農作物の生産実績_豆類の品種別作付面積及び生産量_ささげ_全品種計"
+    },
+    "000006098758": {
+      "sha256": "8a841485f8ed0a2a827e5c08b16a4388692bf3209fb2fe28fb9af0c5b63f94e2",
+      "table": "統計表_1-4-2-3_特産農作物の生産実績_こんにゃくいもの品種別、栽培方法別、年生別生産実績_こんにゃくいも_品種別生産実績 在来種"
+    },
+    "000006098759": {
+      "sha256": "35c4363088e617d1d0e9d8f2a9f376daab8294e2f7a19fe4cd4529e02f90a992",
+      "table": "統計表_1-4-2-4_特産農作物の生産実績_こんにゃくいもの品種別、栽培方法別、年生別生産実績_こんにゃくいも_品種別生産実績 あかぎおおだま"
+    },
+    "000006098761": {
+      "sha256": "e6697af6394947bc8a1353fa929d829c65dd27c6b7b4bd29395e8951759d4bf5",
+      "table": "統計表_1-5-1_特産農作物の生産実績_緑茶の優良品種園及び在来品種園面積_品種園別栽培面積"
+    },
+    "000006098762": {
+      "sha256": "72182f7639c0b065f6d0e1f5ed289008b9dffc5f7e45ad2aafebd7530be5ef07",
+      "table": "統計表_1-5-2_特産農作物の生産実績_緑茶の優良品種園及び在来品種園面積_都府県における緑茶の優良品種別栽培面積(平成15年)"
+    },
+    "000006098763": {
+      "sha256": "0cafb89877289c475b6f55ce93b668acdb0054b66be7b254100059c9b87a8625",
+      "table": "統計表_1-6_特産農作物の生産実績_かんしょの品種別、都道府県別作付面積"
+    },
+    "000006098766": {
+      "sha256": "365ddcb02e1aec41fdbcb95407e4cd2860c04dbf3fd7421d2bd026e1d1ee5d7a",
+      "table": "統計表_1-7-3_特産農作物の生産実績_ばれいしょの品種別、都道府県別作付面積_春秋計"
+    },
+    "000006098767": {
+      "sha256": "03fea6c3945c0e648d12b71802a13a1c73174a663f98c4e997d6c790a9fd6a72",
+      "table": "統計表_1-8-1_特産農作物の生産実績_い草の品種別生産実績_都道府県別生産実績（総計）"
+    },
+    "000006099083": {
+      "sha256": "7669450b247d7818cf006189a34b3c909f44d1f5a913eea71f7936b885277550",
+      "table": "統計表_1-1-5_特産農作物の生産実績_工芸作物の作付面積及び生産量_えごま"
+    },
+    "000006099084": {
+      "sha256": "d83b91abe3a0d1012ecdfe20b7cac8ea31c658b952591258f905c424a0bcd5cf",
+      "table": "統計表_1-1-6_特産農作物の生産実績_工芸作物の作付面積及び生産量_ごま"
+    },
+    "000006099086": {
+      "sha256": "a426b9abaefa743e0d14c9a8f967f8e99bcf4b062d31d9db708fd46517b248d2",
+      "table": "統計表_1-1-8_特産農作物の生産実績_工芸作物の作付面積及び生産量_ひまわり"
+    },
+    "000006099112": {
+      "sha256": "553a8fae3c39b3aee60648fd0bdcdc454a7589b46760a4f07777b91b7ecab4b1",
+      "table": "統計表_1-4-2-2_特産農作物の生産実績_こんにゃくいもの品種別、栽培方法別、年生別生産状況_こんにゃくいも_品種別生産状況 あかぎおおだま"
+    },
+    "000006099113": {
+      "sha256": "fcfdf71558b793d4063dbb4ff7f7b002a91f5f617bffd01ef9019c8d1ad809db",
+      "table": "統計表_1-4-2-3_特産農作物の生産実績_こんにゃくいもの品種別、栽培方法別、年生別生産状況_こんにゃくいも_品種別生産状況 在来種"
+    },
+    "000006099118": {
+      "sha256": "25e31c2cbd712eff45da9a11d6eb74a3787a84b6ac8ce5ccecb75c7800a76402",
+      "table": "統計表_1-5-1_特産農作物の生産実績_緑茶の栽培面積_都道府県別栽培面積"
+    },
+    "000006099119": {
+      "sha256": "c44ee656356ce1d478cc686e6f6606ff57b0698a5f6cada3ff0d20f7ed46a876",
+      "table": "統計表_1-5-2_特産農作物の生産実績_緑茶の栽培面積_品種別栽培面積"
+    },
+    "000006099120": {
+      "sha256": "485c539e0732493ebe684f199d81a47d7df907874d2de1bc955119a856ab075b",
+      "table": "統計表_1-6_特産農作物の生産実績_かんしょの品種別、都道府県別作付面積"
+    },
+    "000006099123": {
+      "sha256": "05715304e83d27e062dbe396930c7b467371d395360afae9c504355f7cb555c9",
+      "table": "統計表_1-7-3_特産農作物の生産実績_ばれいしょの品種別、都道府県別作付面積_春秋計"
+    },
+    "000006099124": {
+      "sha256": "181ac48ee0344cf0c0e9ab057becab4cfbaeca1f56c85cae13397cd52cd2ad3b",
+      "table": "統計表_1-8-1_特産農作物の生産実績_い草の品種別生産実績_都道府県別生産状況"
+    },
+    "000006270150": {
+      "sha256": "3fa1bfcf2464faf6957b703edc9f19b9a49a09680fb6bc5bbc2e0af75b0db699",
+      "table": "統計表_1-2-5_特産農作物の生産実績_豆類の品種別作付面積及び生産量_ささげ"
+    },
+    "000006270157": {
+      "sha256": "c9d3511545d2212ec780e287135e971be7004c46cba89f9edbbcd697fbc8b6e1",
+      "table": "統計表_1-4-2-3_特産農作物の生産実績_こんにゃくいも_品種別生産実績_在来種"
+    },
+    "000006270158": {
+      "sha256": "2e72ceb7effb6c53a0fcd903fcfe6e1213e45ecfde8f88c8db2f4c74af1a23a6",
+      "table": "統計表_1-4-2-4_特産農作物の生産実績_こんにゃくいも_品種別生産実績_あかぎおおだま"
+    },
+    "000006270161": {
+      "sha256": "8b3074e37a565048376c26fe180aaf83c87eb56cdf6bb585cffb637be0aca183",
+      "table": "統計表_1-5-2_特産農作物の生産実績_緑茶の優良品種園及び在来品種園面積_都府県における緑茶の優良品種別栽培面積(平成14年)"
+    },
+    "000006270162": {
+      "sha256": "61ad8c53d7dcb84d6ef25b3b49a1d65b1adfdf74e9f768bb6dd919a1b4cb5b85",
+      "table": "統計表_1-6_特産農作物の生産実績_かんしょの品種別、都道府県別作付面積(14年産)"
+    },
+    "000006270165": {
+      "sha256": "5a160f8ea2ce3c8048814408d3ca2365b6e768a9c536341c503faa5e9c95efd8",
+      "table": "統計表_1-7-3_特産農作物の生産実績_ばれいしょの品種別、都道府県別作付面積（14年産）_春秋計"
+    },
+    "000006270166": {
+      "sha256": "8e882300df3797f5288d78a1c4f39df98ccddd56d2593217c9b18c55caba38ef",
+      "table": "統計表_1-8-1_特産農作物の生産実績_い草の品種別生産実績_都道府県別生産実績（総計）"
+    },
+    "000007519095": {
+      "sha256": "ad90cb8b8f86f8554e7666b2fa2bee9ad84d0ea900d92692c8384b8ea856c528",
+      "table": "特産農作物の生産実績_1-1-4_工芸作物の作付面積及び生産量_えごま"
+    },
+    "000007519096": {
+      "sha256": "79c490448310c54172672c13031a6a5a47a2ce9b3b7b61d7d4b3d45e793d60f2",
+      "table": "特産農作物の生産実績_1-1-5_工芸作物の作付面積及び生産量_ごま"
+    },
+    "000007519098": {
+      "sha256": "d0234364892f195891873b60b8559ca1baa9ce51b410a8fa48ee26d5e0cc2fb3",
+      "table": "特産農作物の生産実績_1-1-7_工芸作物の作付面積及び生産量_ひまわり"
+    },
+    "000007519102": {
+      "sha256": "8987c42c96b09ef504905d48ba39b17a7d232b9146750bc4b44304ea00c7d5ff",
+      "table": "特産農作物の生産実績_1-1-11_工芸作物の作付面積及び生産量_藍"
+    },
+    "000007519132": {
+      "sha256": "0369ef07639dff7bd540fea0ab0c843df2e4267d763a3914e534b2d03b220e3d",
+      "table": "特産農作物の生産実績_1-2-5-1_豆類の作付面積及び生産量_ささげ_都道府県別生産状況"
+    },
+    "000007519140": {
+      "sha256": "9eac57bf369ee58984ae68a6ea369066cf16dd0be94a95f7247e7849284e5968",
+      "table": "特産農作物の生産実績_1-4-2_こんにゃくいもの品種別、栽培方法別、年生別生産実績_品種別内訳生産状況_あかぎおおだま"
+    },
+    "000007519146": {
+      "sha256": "bb5f74d7755cddd580772f9c53a167681590f60e835bf42290a1758ba0e0ec4d",
+      "table": "特産農作物の生産実績_1-5-1_緑茶の栽培面積_都道府県別栽培面積"
+    },
+    "000007519147": {
+      "sha256": "9763fdf857331becc52ff2092b56e78be47731d7eac13d33936f6b7919cdce52",
+      "table": "特産農作物の生産実績_1-5-2_緑茶の栽培面積_品種別栽培面積"
+    },
+    "000007519148": {
+      "sha256": "5be1851cd66a5ee89ebffab9977d8157ef846f9b52803be9b0b1541e4c86ab70",
+      "table": "特産農作物の生産実績_1-6_かんしょの品種別、都道府県別作付面積"
+    },
+    "000007519151": {
+      "sha256": "1f390b95221e5942f3a8a3938545c7b1db461970f3bcdd7136dd44afb489af92",
+      "table": "特産農作物の生産実績_1-7-3_ばれいしょの品種別、都道府県別作付面積_春秋計"
+    },
+    "000007519152": {
+      "sha256": "efd3c2a2f3d1b6c9c25a3780f9e539c72d558c3c0f883f5e57d708e0b49608ac",
+      "table": "特産農作物の生産実績_1-8-1_い草の作付面積及び生産量_都道府県別生産状況"
+    }
+  },
+  "metrics": [
+    {
+      "key": "potato-danshaku-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "男爵薯"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "男爵薯"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "男爵薯"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "男爵薯"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "男爵薯"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "(3)春秋計/男爵薯"
+        }
+      ]
+    },
+    {
+      "key": "potato-may-queen-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "メークイン"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "メークイン"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "メークイン"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "メークイン"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "メークイン"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "(3)春秋計/メークイン"
+        }
+      ]
+    },
+    {
+      "key": "potato-toyoshiro-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "トヨシロ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "トヨシロ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "トヨシロ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "トヨシロ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "トヨシロ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "(3)春秋計/トヨシロ"
+        }
+      ]
+    },
+    {
+      "key": "potato-nishiyutaka-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "ニシユタカ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "ニシユタカ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "ニシユタカ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "ニシユタカ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "ニシユタカ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(3)春秋計/ニシユタカ"
+        }
+      ]
+    },
+    {
+      "key": "potato-kitaakari-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "キタアカリ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "キタアカリ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "キタアカリ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "キタアカリ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "キタアカリ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(3)春秋計/キタアカリ"
+        }
+      ]
+    },
+    {
+      "key": "potato-dejima-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "デジマ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "デジマ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "デジマ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "デジマ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "デジマ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "(3)春秋計/デジマ"
+        }
+      ]
+    },
+    {
+      "key": "potato-waseshiro-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "ワセシロ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "ワセシロ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "ワセシロ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "ワセシロ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "ワセシロ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "(3)春秋計/ワセシロ"
+        }
+      ]
+    },
+    {
+      "key": "potato-norin-1-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270165",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "農林1号"
+        },
+        {
+          "year": 2003,
+          "file": "000006098766",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "農林1号"
+        },
+        {
+          "year": 2004,
+          "file": "000006099123",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "農林1号"
+        },
+        {
+          "year": 2005,
+          "file": "000001692977",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "農林1号"
+        },
+        {
+          "year": 2006,
+          "file": "000002224391",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "農林1号"
+        },
+        {
+          "year": 2007,
+          "file": "000007519151",
+          "sheet": "Sheet1",
+          "column": 15,
+          "header": "(3)春秋計/農林1号"
+        }
+      ]
+    },
+    {
+      "key": "sweet-potato-beniazuma-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.0678,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270162",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ベニアズマ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098763",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ベニアズマ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099120",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ベニアズマ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692974",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ベニアズマ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224388",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ベニアズマ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519148",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "6かんしょの品種別、都道府県別作付面積/ベニアズマ"
+        }
+      ]
+    },
+    {
+      "key": "sweet-potato-kokei-14-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.404,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270162",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "高系14号/計"
+        },
+        {
+          "year": 2003,
+          "file": "000006098763",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "高系14号/計"
+        },
+        {
+          "year": 2004,
+          "file": "000006099120",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "高系14号/計"
+        },
+        {
+          "year": 2005,
+          "file": "000001692974",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "高系14号計"
+        },
+        {
+          "year": 2006,
+          "file": "000002224388",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "高系14号計"
+        },
+        {
+          "year": 2007,
+          "file": "000007519148",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "6かんしょの品種別、都道府県別作付面積/高系14号/計"
+        }
+      ]
+    },
+    {
+      "key": "sweet-potato-beniaka-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270162",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "紅赤(金時)/ベニサツマ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098763",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "紅赤(金時)/ベニサツマ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099120",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "紅赤(金時)/ベニサツマ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692974",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "紅赤(金時)/ベニサツマ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224388",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "紅赤(金時)/ベニサツマ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519148",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "6かんしょの品種別、都道府県別作付面積/紅赤(金時)/ベニサツマ"
+        }
+      ]
+    },
+    {
+      "key": "sweet-potato-koganesengan-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001692974",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "コガネセンガン/ベニサツマ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224388",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "コガネセンガン/ベニサツマ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519148",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "6かんしょの品種別、都道府県別作付面積/コガネセンガン/ベニサツマ"
+        }
+      ]
+    },
+    {
+      "key": "sweet-potato-norin-1-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270162",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "農林1号/ベニサツマ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098763",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "農林1号/ベニサツマ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099120",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "農林1号/ベニサツマ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692974",
+          "sheet": "Sheet1",
+          "column": 15,
+          "header": "農林1号/ベニサツマ"
+        },
+        {
+          "year": 2006,
+          "file": "000002224388",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "農林1号/ベニサツマ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519148",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "6かんしょの品種別、都道府県別作付面積/農林1号/ベニサツマ"
+        }
+      ]
+    },
+    {
+      "key": "tea-yabukita-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "やぶ/きた"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "やぶ/きた"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "やぶ/きた"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "優良品種/やぶきた"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "(2)品種別栽培面積/優良品種/やぶ/きた"
+        }
+      ]
+    },
+    {
+      "key": "tea-yutakamidori-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ゆたか/みどり"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "ゆたか/みどり"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "ゆたか/みどり"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "優良品種/ゆたかみどり"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "(2)品種別栽培面積/優良品種/ゆたか/みどり"
+        }
+      ]
+    },
+    {
+      "key": "tea-okumidori-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "おく/みどり"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "おく/みどり"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "おく/みどり"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "優良品種/おくみどり"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(2)品種別栽培面積/優良品種/おく/みどり"
+        }
+      ]
+    },
+    {
+      "key": "tea-saemidori-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "さえ/みどり"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "さえ/みどり"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "さえ/みどり"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "優良品種/さえみどり"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "(2)品種別栽培面積/優良品種/さえ/みどり"
+        }
+      ]
+    },
+    {
+      "key": "tea-sayamakaori-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "さやま/かおり"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "さやま/かおり"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "さやま/かおり"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "優良品種/さやまかおり"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "(2)品種別栽培面積/優良品種/さやま/かおり"
+        }
+      ]
+    },
+    {
+      "key": "tea-kanayamidori-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "かなや/みどり"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "かなや/みどり"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "かなや/みどり"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "優良品種/かなやみどり"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "(2)品種別栽培面積/優良品種/かなや/みどり"
+        }
+      ]
+    },
+    {
+      "key": "tea-asatsuyu-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270161",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "あさ/つゆ"
+        },
+        {
+          "year": 2003,
+          "file": "000006098762",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "あさ/つゆ"
+        },
+        {
+          "year": 2004,
+          "file": "000006099119",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "あさ/つゆ"
+        },
+        {
+          "year": 2005,
+          "file": "000001692973",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "優良品種/あさつゆ"
+        },
+        {
+          "year": 2007,
+          "file": "000007519147",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(2)品種別栽培面積/優良品種/あさ/つゆ"
+        }
+      ]
+    },
+    {
+      "key": "tea-native-variety-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006098761",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "在来種/品種園"
+        },
+        {
+          "year": 2004,
+          "file": "000006099118",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "在来種/品種園"
+        },
+        {
+          "year": 2005,
+          "file": "000001692972",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "在来種"
+        },
+        {
+          "year": 2006,
+          "file": "000002224386",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "在来種"
+        },
+        {
+          "year": 2007,
+          "file": "000007519146",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "在来種/品種園"
+        }
+      ]
+    },
+    {
+      "key": "konjac-akagiodama-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 2.02,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270158",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098759",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099112",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692966",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224380",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)/(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519140",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        }
+      ]
+    },
+    {
+      "key": "konjac-native-variety-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270157",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098758",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099113",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692967",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224381",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "栽培面積(ha)/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "perilla-seed-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.404,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006099083",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692938",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224343",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519095",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "perilla-seed-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.111,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006099083",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692938",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224343",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519095",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        }
+      ]
+    },
+    {
+      "key": "sesame-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006099084",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692939",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224344",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519096",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "sesame-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.101,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006099084",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692939",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224344",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519096",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        }
+      ]
+    },
+    {
+      "key": "sunflower-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006099086",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692941",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224346",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519098",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "sunflower-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.0101,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006099086",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692941",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224346",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519098",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        }
+      ]
+    },
+    {
+      "key": "indigo-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 0.101,
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001692945",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224350",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519102",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "栽培面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "indigo-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001692945",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224350",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519102",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量/(t)"
+        }
+      ]
+    },
+    {
+      "key": "cowpea-cultivated-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270150",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098749",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692958",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224372",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519132",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "作付面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "rush-prefecture-report-planted-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3.64,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270166",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098767",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099124",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692978",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224392",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "作付面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519152",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "作付面積/(ha)"
+        }
+      ]
+    },
+    {
+      "key": "rush-prefecture-report-harvest-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 42.4,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000006270166",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2003,
+          "file": "000006098767",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収獲量(t)"
+        },
+        {
+          "year": 2004,
+          "file": "000006099124",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収獲量(t)"
+        },
+        {
+          "year": 2005,
+          "file": "000001692978",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2006,
+          "file": "000002224392",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "収穫量(t)"
+        },
+        {
+          "year": 2007,
+          "file": "000007519152",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "収穫量/(t)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "小豆・落花生・いんげんの県別の作付面積と収穫量",
+      "reason": "国の作物統計の指標と同じ内容で、こちらの表では北海道の値が読み取れない"
+    },
+    {
+      "what": "小豆・落花生・いんげん・えんどう・ささげ・そらまめ・なたね・い草の品種別の面積",
+      "reason": "県ごとに違う品種名が書かれていて、県どうしを比べられない"
+    },
+    {
+      "what": "なたねの作付面積と収穫量",
+      "reason": "最も多い北海道の値が表の並びの違いで読み取れず、順位が誤る"
+    },
+    {
+      "what": "えんどう・そらまめの乾いた豆の面積",
+      "reason": "作る県が年ごとに5〜10県と変わり、北海道の値が読み取れない年がある"
+    },
+    {
+      "what": "こんにゃくいもの合計の面積・収穫量",
+      "reason": "国の作物統計の指標と同じ内容で、値が一致しないため年を足していない"
+    },
+    {
+      "what": "こんにゃくいもの栽培方法別・年生別の面積、はるなくろ・その他の品種",
+      "reason": "品種と栽培方法と年数の掛け合わせになり、作る県も少ない"
+    },
+    {
+      "what": "緑茶の合計面積",
+      "reason": "国の作物統計の茶の栽培面積と同じ内容"
+    },
+    {
+      "what": "緑茶の優良品種園・その他の品種・品種化率",
+      "reason": "「優良品種」の範囲が一般の読者に伝わらず、作る県の少ない品種は県差が読めない"
+    },
+    {
+      "what": "鳴門金時など高系14号の枝変わりごとの面積",
+      "reason": "2006年に徳島県の数え方が変わり、全国計が4分の1になっている"
+    },
+    {
+      "what": "じゃがいもの春植え・秋植え別の品種、早掘りの面積",
+      "reason": "季節と品種の掛け合わせになり、春秋の合計だけを採った"
+    },
+    {
+      "what": "しその栽培面積",
+      "reason": "地域特産野菜の調査の指標と同じ内容で、2006年は北海道が油用と葉用の2行に分かれる"
+    },
+    {
+      "what": "菊いも・レッドキャベツ",
+      "reason": "作る県が5県前後で、面積も数haしか無い"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "男爵いもの作付面積が広い都道府県は？",
+      "rankingKey": "potato-danshaku-planted-area"
+    },
+    {
+      "question": "コガネセンガンの作付面積が広い都道府県は？",
+      "rankingKey": "sweet-potato-koganesengan-planted-area"
+    },
+    {
+      "question": "在来種のこんにゃくいもの栽培面積が広い都道府県は？",
+      "rankingKey": "konjac-native-variety-cultivated-area"
+    }
+  ]
+}

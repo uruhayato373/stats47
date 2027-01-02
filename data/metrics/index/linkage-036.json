@@ -5937,6 +5937,30 @@
       "themes": []
     },
     {
+      "metricKey": "fitness-club-instructor-count",
+      "pageId": null,
+      "title": "フィットネスクラブの指導員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229270"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1d8958462a58edf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fitness-club-instructor-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "flower-main-farm-entity-count",
       "pageId": "ranking:flower-main-farm-entity-count",
       "title": "花や花木づくりが稼ぎ頭の農業経営体の数",
@@ -10941,6 +10965,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-lung-cancer-screening-recipients",
+      "pageId": null,
+      "title": "市町村の肺がん検診の受診者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-lung-cancer-screening-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-like-facility-visitors",
       "pageId": "ranking:museum-like-facility-visitors",
       "title": "博物館類似施設の入館者数",
@@ -13165,10 +13213,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a09f5d8776d7eb36"
+        "configHash": "21e24775b56a10c2"
       },
       "dependencies": [],
       "normalizationDependencies": [

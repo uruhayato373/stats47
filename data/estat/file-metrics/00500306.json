@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500306",
+  "survey": "米穀の流通・消費等動態調査",
+  "files": {
+    "000001304793": {
+      "sha256": "98530d4a571ad3598627fccf213a58578ad66c105fe24f4a4fe28a4f81ae2a0b",
+      "table": "平成17米穀年度都道府県別統計表_もち米_消費高"
+    },
+    "000001304794": {
+      "sha256": "69c20226c2bea41dca141573daa550f9f185ac18c4e82fb010139ffedabb63ea",
+      "table": "平成17米穀年度都道府県別統計表_もち米_販売高"
+    },
+    "000001304797": {
+      "sha256": "94bc6187fb4310733f59c60161e1f8c444178411b7de19cd3cc766ea73ca8a96",
+      "table": "平成17米穀年度都道府県別統計表_うるち米・もち米合計_供給高"
+    },
+    "000001304798": {
+      "sha256": "ec312db19bdaede0dc6ea5ef9f76ac954ce67b2abb86024add63240c1e95fcb5",
+      "table": "平成17米穀年度都道府県別統計表_うるち米・もち米合計_消費高"
+    },
+    "000001304799": {
+      "sha256": "031bb699539e12c022ec92dce7b482695e511e29b35839451cf7b92e0a9b07ea",
+      "table": "平成17米穀年度都道府県別統計表_うるち米・もち米合計_販売高"
+    },
+    "000001304800": {
+      "sha256": "620636ce866cea1f6b4f07f7ddd60d5b2592bf19386f4666a68c1e3e27d9eab1",
+      "table": "平成17米穀年度都道府県別統計表_うるち米・もち米合計_月末現在高"
+    },
+    "000001304801": {
+      "sha256": "43f6075e87d8bf8bcc8ae24af083b6cdbf2f7f3a47f531c695a594fb0f0a5401",
+      "table": "平成17米穀年度都道府県別統計表_うるち米・もち米合計_一人当り消費量"
+    },
+    "000002562915": {
+      "sha256": "899d96045f01781a06d3b5303318b4fe19816bcd2b1662a187055dac521ed9f5",
+      "table": "平成18米穀年度都道府県別統計表_もち米_消費高"
+    },
+    "000002562916": {
+      "sha256": "7077e3c13220773fea9d6a26badc3b6318fc0248d5fcad69ab0faff9e77cfdf1",
+      "table": "平成18米穀年度都道府県別統計表_もち米_販売高"
+    },
+    "000002562919": {
+      "sha256": "bc6f60aefc1a0a076d5625fc80869fe99d0832538afadd76f369e1af13ec8a49",
+      "table": "平成18米穀年度都道府県別統計表_うるち米・もち米合計_供給高"
+    },
+    "000002562920": {
+      "sha256": "8b7adab3d3b65928eb5eedbc78c12d6f3ff8e7a054085480a00b50f7de244120",
+      "table": "平成18米穀年度都道府県別統計表_うるち米・もち米合計_消費高"
+    },
+    "000002562921": {
+      "sha256": "68137b358be5ae19c9c77674d14d89d66f278827dacf25aeb9e8954a0c97565d",
+      "table": "平成18米穀年度都道府県別統計表_うるち米・もち米合計_販売高"
+    },
+    "000002562922": {
+      "sha256": "4db5690f58effce5416e41c6eae710754ef923833c839df6ad7fc72c23577222",
+      "table": "平成18米穀年度都道府県別統計表_うるち米・もち米合計_月末現在高"
+    },
+    "000002562923": {
+      "sha256": "7782aacdf555ff598fc518531aa3183ca9f497f5dc3f731c9b5ba6a41711226b",
+      "table": "平成18米穀年度都道府県別統計表_うるち米・もち米合計_一人当り消費量"
+    },
+    "000002563005": {
+      "sha256": "8ff5b13b51f7243204182ede5ab9ebb190e861888c68082c2c9db4b42620f919",
+      "table": "平成19米穀年度都道府県別統計表_もち米_消費高"
+    },
+    "000002563006": {
+      "sha256": "20be7e9868ccbb82f38ab6ade84c86311eaee0bb3f3f47cc93024b928194827b",
+      "table": "平成19米穀年度都道府県別統計表_もち米_販売高"
+    },
+    "000002563009": {
+      "sha256": "c6bb2065cc27a993fb7d0e9a6084830cee418f92ef8d2200c4bb200b8577330d",
+      "table": "平成19米穀年度都道府県別統計表_うるち米・もち米合計_供給高"
+    },
+    "000002563010": {
+      "sha256": "eef2d8c73babf2e234c59f6fab6d04a4e61b645913e2eaea959c7a40a76d2ec7",
+      "table": "平成19米穀年度都道府県別統計表_うるち米・もち米合計_消費高"
+    },
+    "000002563011": {
+      "sha256": "51c1b40400b16c2696c966448d786cb31129af98c5a1742f353e9fa32504e875",
+      "table": "平成19米穀年度都道府県別統計表_うるち米・もち米合計_販売高"
+    },
+    "000002563012": {
+      "sha256": "59e76850fa2caf06a4233d0196bbe9d93ffc81da3627b3a681c435288d0df898",
+      "table": "平成19米穀年度都道府県別統計表_うるち米・もち米合計_月末現在高"
+    },
+    "000002563013": {
+      "sha256": "ec591cf767fb56227a20fa074cc0f37e5274acef470c8c8c2e9644330418acce",
+      "table": "平成19米穀年度都道府県別統計表_うるち米・もち米合計_一人当り消費量"
+    },
+    "000002563092": {
+      "sha256": "c7f6d288e9ade0d323ca88b1cab56b91e1dc354c8e870d50f3a38790d88a9e67",
+      "table": "平成20米穀年度都道府県別統計表_もち米_消費量"
+    },
+    "000002563093": {
+      "sha256": "f002a4986419b4884cc79984c4d87c0ada701cba6ddbbac929c50eeed2302868",
+      "table": "平成20米穀年度都道府県別統計表_もち米_販売量"
+    },
+    "000002563095": {
+      "sha256": "3c9698b83b2d42573c72d1cb254e7c8c08e3b9a5dce27692ddae54c7dbefd890",
+      "table": "平成20米穀年度都道府県別統計表_うるち米・もち米合計_供給量"
+    },
+    "000002563096": {
+      "sha256": "41ef98a104e130289a7165d39c2a42b976c7555728f336c62d63b133d4048981",
+      "table": "平成20米穀年度都道府県別統計表_うるち米・もち米合計_消費量"
+    },
+    "000002563097": {
+      "sha256": "643d13bf39d45d2c6a8e2f8f79a8f95e481a74f32b1ba900bca0c40c0e8987f0",
+      "table": "平成20米穀年度都道府県別統計表_うるち米・もち米合計_販売量"
+    },
+    "000002563098": {
+      "sha256": "b23a934e83c2b3c1aac1488967059e84de388b320f1e137e01c1497b9dcf8e9a",
+      "table": "平成20米穀年度都道府県別統計表_うるち米・もち米合計_年度末現在高"
+    },
+    "000006266672": {
+      "sha256": "fb433cfd9fcc154d8e1245619a8d723a0111e0f0733396e107a03614a482bffe",
+      "table": "平成１５米穀年度都道府県別統計表_2_もち米_消費高"
+    },
+    "000006266673": {
+      "sha256": "6ab842d2227d8a18e0c29a56eab93322f85a33d2c64fa2a2947ef179f4125c63",
+      "table": "平成１５米穀年度都道府県別統計表_2_もち米_販売高"
+    },
+    "000006266676": {
+      "sha256": "7b90339a94faecaf6507470b7a90b0ef3c8c371b3bf3f2315d16e0997936fa61",
+      "table": "平成１５米穀年度都道府県別統計表_3_うるち米・もち米合計_供給高"
+    },
+    "000006266677": {
+      "sha256": "74feef301ff2eb567c34a18ab13ad7392f7f86c211b28b6dcba700b339f2bfc4",
+      "table": "平成１５米穀年度都道府県別統計表_3_うるち米・もち米合計_消費高"
+    },
+    "000006266678": {
+      "sha256": "2639a9dd274daa38bb5d44b81934ccb85ba1ddb39f77b3a2b045699b370e19e6",
+      "table": "平成１５米穀年度都道府県別統計表_3_うるち米・もち米合計_販売高"
+    },
+    "000006266679": {
+      "sha256": "33ce80d72a38f35a63f5b6e3381244f4fd62fbf05cc7712ed8862d367f1bb296",
+      "table": "平成１５米穀年度都道府県別統計表_3_うるち米・もち米合計_月末現在高"
+    },
+    "000006266680": {
+      "sha256": "72a36f6b650d1a2e43619da1d3ed420628dbb83e8f501bea1c8cf14c2e44ccfd",
+      "table": "平成１５米穀年度都道府県別統計表_3_うるち米・もち米合計_一人当り消費量"
+    }
+  },
+  "metrics": [
+    {
+      "key": "rice-farm-person-monthly-rice-consumption",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266680",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "3.うるち米・もち米合計/項目名:一人当り消費量/<=====当年産=====>/1人当り/飯用"
+        },
+        {
+          "year": 2005,
+          "file": "000001304801",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "項目名:一人当り消費量/<=====当年産=====>/1人当り/飯用"
+        },
+        {
+          "year": 2006,
+          "file": "000002562923",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "項目名:一人当り消費量/<=====当年産=====>/1人当り/飯用"
+        },
+        {
+          "year": 2007,
+          "file": "000002563013",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "項目名:一人当り消費/<=====当年産=====>/1人当り/飯用/(グラム)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-sales-through-coop-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001304799",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "<=====当年販売高=====>/農協等売"
+        },
+        {
+          "year": 2006,
+          "file": "000002562921",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "<=====当年販売高=====>/農協等売"
+        },
+        {
+          "year": 2007,
+          "file": "000002563011",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "<=====当年販売高=====>/農協等売"
+        },
+        {
+          "year": 2008,
+          "file": "000002563097",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "当年度/JA等販売委託"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-direct-sales-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000001304799",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "<=====当年販売高=====>/農協等以外売無償"
+        },
+        {
+          "year": 2006,
+          "file": "000002562921",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "<=====当年販売高=====>/農協等以外売無償"
+        },
+        {
+          "year": 2007,
+          "file": "000002563011",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "<=====当年販売高=====>/農協等以外売無償"
+        },
+        {
+          "year": 2008,
+          "file": "000002563097",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "当年度/有償販売"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-free-transfer-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266678",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "3.うるち米・もち米合計/項目名:販売高/<=====当年販売高=====>/無償"
+        },
+        {
+          "year": 2005,
+          "file": "000001304799",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:販売高/<=====当年販売高=====>/農協等以外売無償"
+        },
+        {
+          "year": 2006,
+          "file": "000002562921",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:販売高/<=====当年販売高=====>/農協等以外売無償"
+        },
+        {
+          "year": 2007,
+          "file": "000002563011",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:販売高/<=====当年販売高=====>/農協等以外売無償"
+        },
+        {
+          "year": 2008,
+          "file": "000002563097",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "当年度/無償譲渡"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-food-consumption-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266677",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "3.うるち米・もち米合計/飯用"
+        },
+        {
+          "year": 2005,
+          "file": "000001304798",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "飯用"
+        },
+        {
+          "year": 2006,
+          "file": "000002562920",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "飯用"
+        },
+        {
+          "year": 2007,
+          "file": "000002563010",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "飯用"
+        },
+        {
+          "year": 2008,
+          "file": "000002563096",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "飯用"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-seed-use-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266677",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "3.うるち米・もち米合計/項目名:消費高/種子用"
+        },
+        {
+          "year": 2005,
+          "file": "000001304798",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:消費高/種子用"
+        },
+        {
+          "year": 2006,
+          "file": "000002562920",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:消費高/種子用"
+        },
+        {
+          "year": 2007,
+          "file": "000002563010",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:消費高/種子用"
+        },
+        {
+          "year": 2008,
+          "file": "000002563096",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "種子用"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-purchase-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266676",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "3.うるち米・もち米合計/項目名:供給高/<=購入高=>/計"
+        },
+        {
+          "year": 2005,
+          "file": "000001304797",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:供給高/<=購入高=>/計"
+        },
+        {
+          "year": 2006,
+          "file": "000002562919",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:供給高/<=購入高=>/計"
+        },
+        {
+          "year": 2007,
+          "file": "000002563009",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "項目名:供給高/<=購入高=>/計"
+        },
+        {
+          "year": 2008,
+          "file": "000002563095",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "購入量/計"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-october-end-stock-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266679",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "3.うるち米・もち米合計/項目名:月末現在高/<=当年産=>/計"
+        },
+        {
+          "year": 2005,
+          "file": "000001304800",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "項目名:月末現在高/<=当年産=>/計"
+        },
+        {
+          "year": 2006,
+          "file": "000002562922",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "項目名:月末現在高/<=当年産=>/計"
+        },
+        {
+          "year": 2007,
+          "file": "000002563012",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "項目名:月末現在高/<=当年産=>/計"
+        },
+        {
+          "year": 2008,
+          "file": "000002563098",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "当年度/計"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-glutinous-sales-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266673",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "項目名:販売高/<=====当年販売高=====>/計(A)"
+        },
+        {
+          "year": 2005,
+          "file": "000001304794",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "項目名:販売高/<=====当年販売高=====>/計(A)"
+        },
+        {
+          "year": 2006,
+          "file": "000002562916",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "項目名:販売高/<=====当年販売高=====>/計(A)"
+        },
+        {
+          "year": 2007,
+          "file": "000002563006",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "項目名:販売高/<=====当年販売高=====>/計(A)"
+        },
+        {
+          "year": 2008,
+          "file": "000002563093",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "当年度/計(A)"
+        }
+      ]
+    },
+    {
+      "key": "rice-farm-glutinous-food-consumption-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006266672",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "飯用"
+        },
+        {
+          "year": 2005,
+          "file": "000001304793",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "飯用"
+        },
+        {
+          "year": 2006,
+          "file": "000002562915",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "飯用"
+        },
+        {
+          "year": 2007,
+          "file": "000002563005",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "飯用"
+        },
+        {
+          "year": 2008,
+          "file": "000002563092",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "飯用"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "月別の表 (供給・販売・消費・在庫)",
+      "reason": "月と区分の掛け合わせになり、年の合計を採った"
+    },
+    {
+      "what": "うるち米だけの年計",
+      "reason": "うるち米ともち米の合計とほとんど同じ値になる"
+    },
+    {
+      "what": "脱穀量・供給の合計・その他の供給",
+      "reason": "脱穀量は米の収穫量とほぼ同じ内容で、残りは在庫を合わせるための計算上の量"
+    },
+    {
+      "what": "飼料用・加工用・その他の消費",
+      "reason": "量がごくわずかで、標本の推計では県差が読めない"
+    },
+    {
+      "what": "新米だけの在庫、農家の自給消費",
+      "reason": "在庫と食べた量の内数"
+    },
+    {
+      "what": "2004年の農協と農協以外への販売",
+      "reason": "計画流通米の区分で、2005年からの区分と同じか確かめられない"
+    },
+    {
+      "what": "前の年との差と比、前の年の値",
+      "reason": "増減の値。前の年の値は前の回の表と同じ"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "米農家の人が1か月に食べる米の量が多い都道府県は？",
+      "rankingKey": "rice-farm-person-monthly-rice-consumption"
+    },
+    {
+      "question": "農家が無償で譲った米の量が多い都道府県は？",
+      "rankingKey": "rice-farm-free-transfer-volume"
+    },
+    {
+      "question": "農家が買い入れた米の量が多い都道府県は？",
+      "rankingKey": "rice-farm-purchase-volume"
+    }
+  ]
+}

@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-pregnancy-16-19weeks-calendar-year",
+      "pageId": null,
+      "title": "妊娠16〜19週の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384120"
+        },
+        "fetcherKey": "manual",
+        "configHash": "efc753db8a4d122a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-pregnancy-16-19weeks-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "air-freshener-consumption-expenditure",
       "pageId": "ranking:air-freshener-consumption-expenditure",
       "title": "芳香・消臭剤消費支出額",
@@ -916,6 +940,30 @@
       "consumers": [
         {
           "pageId": "ranking:beverage-tobacco-worker-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-father-never-cooks",
+      "pageId": null,
+      "title": "赤ちゃんのいる家庭で食事をまったく作らない父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-never-cooks",
           "kind": "ranking"
         }
       ],
@@ -3099,6 +3147,54 @@
       "consumers": [
         {
           "pageId": "ranking:cpi-change-rate-excl-fresh-food",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-flower-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-flower-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-tulip-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のチューリップ1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-tulip-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -5900,6 +5996,30 @@
       "themes": []
     },
     {
+      "metricKey": "infant-health-checkup-recipients",
+      "pageId": null,
+      "title": "市町村の健診を受けた乳児の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384229"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1e00fb930cdb9a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:infant-health-checkup-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "inflow-population-within-prefecture-female",
       "pageId": "ranking:inflow-population-within-prefecture-female",
       "title": "流入人口",
@@ -5926,6 +6046,30 @@
       "consumers": [
         {
           "pageId": "ranking:inflow-population-within-prefecture-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "inspected-brown-rice-volume",
+      "pageId": null,
+      "title": "検査を受けた米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722663"
+        },
+        "fetcherKey": "manual",
+        "configHash": "197d49ed3405b85c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-brown-rice-volume",
           "kind": "ranking"
         }
       ],

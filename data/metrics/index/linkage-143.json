@@ -1050,10 +1050,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "38b7eeda09602195"
+        "configHash": "64282838f8b041bb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6593,6 +6606,30 @@
       "themes": []
     },
     {
+      "metricKey": "intercity-trips-by-residents",
+      "pageId": null,
+      "title": "県外へ旅行や出張をした県民の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193111"
+        },
+        "fetcherKey": "manual",
+        "configHash": "26d22394da1b7d7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-trips-by-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "japanese-film-admissions",
       "pageId": "ranking:japanese-film-admissions",
       "title": "日本映画の入場者数",
@@ -10682,6 +10719,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-plant-large-grower-count",
+      "pageId": null,
+      "title": "鉢植えの花・植物の出荷が多い農家の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398091"
+        },
+        "fetcherKey": "manual",
+        "configHash": "621c6fb935a94aa4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-large-grower-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prescription-drug-retail-goods-seller-count",
       "pageId": "ranking:prescription-drug-retail-goods-seller-count",
       "title": "医療用医薬品を売る店の数",
@@ -10776,10 +10837,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c3489d71671ed350"
+        "configHash": "15f2066d9221111a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11857,6 +11931,30 @@
       "consumers": [
         {
           "pageId": "ranking:rental-housing-business-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "research-testing-analysis-industry-sales-amount",
+      "pageId": null,
+      "title": "研究開発支援検査分析業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232330"
+        },
+        "fetcherKey": "manual",
+        "configHash": "753775b71a7b14c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:research-testing-analysis-industry-sales-amount",
           "kind": "ranking"
         }
       ],

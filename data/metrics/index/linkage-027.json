@@ -1667,6 +1667,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-toddler-walks",
+      "pageId": null,
+      "title": "1歳半の子の遊びがお散歩の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516356"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55748a67a9ff5f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-walks",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "borrowed-cultivated-land-share",
       "pageId": "ranking:borrowed-cultivated-land-share",
       "title": "耕地のうち借りている割合",
@@ -4772,6 +4796,30 @@
       "themes": []
     },
     {
+      "metricKey": "dried-hiyamugi-production-volume",
+      "pageId": null,
+      "title": "乾めんのひやむぎの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655723"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f55988893ea382fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-hiyamugi-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "electrical-work-establishment-count",
       "pageId": "ranking:electrical-work-establishment-count",
       "title": "電気工事業の事業所数",
@@ -5406,10 +5454,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0fd64eafaa85ea9c"
+        "configHash": "6260872103690de2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6486,6 +6553,30 @@
       "consumers": [
         {
           "pageId": "ranking:frozen-seafood-food-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garden-tree-deciduous-broadleaf-production-count",
+      "pageId": null,
+      "title": "庭木や緑化樹の落葉広葉樹の生産本数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008283769"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0c682b332a5810e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garden-tree-deciduous-broadleaf-production-count",
           "kind": "ranking"
         }
       ],
@@ -11592,6 +11683,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-functional-training-participants",
+      "pageId": null,
+      "title": "市町村の機能訓練を受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384241"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7d4287ffe2c13b5a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-functional-training-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "never-married-population-female-age-20-24",
       "pageId": null,
       "title": "未婚人口",
@@ -13306,6 +13421,30 @@
       "consumers": [
         {
           "pageId": "ranking:private-outdoor-tennis-court-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-caseworker-fill-rate",
+      "pageId": null,
+      "title": "生活保護の担当職員（ケースワーカー）の充足率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626540"
+        },
+        "fetcherKey": "manual",
+        "configHash": "380b1ed7e729742a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-caseworker-fill-rate",
           "kind": "ranking"
         }
       ],
@@ -17731,6 +17870,30 @@
       "consumers": [
         {
           "pageId": "ranking:union-health-insurance-visit-rate-insured",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-shipment-to-processor-volume",
+      "pageId": null,
+      "title": "農協や業者が加工業者へ出荷した野菜の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397761"
+        },
+        "fetcherKey": "manual",
+        "configHash": "15f12fc646da7459"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-shipment-to-processor-volume",
           "kind": "ranking"
         }
       ],

@@ -330,6 +330,14 @@
       "published": true
     },
     {
+      "id": "ranking:game-software-sales",
+      "kind": "ranking",
+      "key": "game-software-sales",
+      "title": "ゲームソフトの年間売上高",
+      "href": "/ranking/game-software-sales",
+      "published": false
+    },
+    {
       "id": "ranking:game-trap-capture-share",
       "kind": "ranking",
       "key": "game-trap-capture-share",
@@ -440,6 +448,78 @@
       "title": "園芸用植物消費支出額",
       "href": "/ranking/garden-plants-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:garden-tree-area-per-producer",
+      "kind": "ranking",
+      "key": "garden-tree-area-per-producer",
+      "title": "庭木や緑化樹の生産者1戸当たりの栽培面積",
+      "href": "/ranking/garden-tree-area-per-producer",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-conifer-production-count",
+      "kind": "ranking",
+      "key": "garden-tree-conifer-production-count",
+      "title": "庭木や緑化樹の針葉樹の生産本数",
+      "href": "/ranking/garden-tree-conifer-production-count",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-corporate-producer-count",
+      "kind": "ranking",
+      "key": "garden-tree-corporate-producer-count",
+      "title": "庭木や緑化樹を生産する会社の数",
+      "href": "/ranking/garden-tree-corporate-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-cultivation-area",
+      "kind": "ranking",
+      "key": "garden-tree-cultivation-area",
+      "title": "庭木や緑化樹の栽培面積",
+      "href": "/ranking/garden-tree-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-deciduous-broadleaf-production-count",
+      "kind": "ranking",
+      "key": "garden-tree-deciduous-broadleaf-production-count",
+      "title": "庭木や緑化樹の落葉広葉樹の生産本数",
+      "href": "/ranking/garden-tree-deciduous-broadleaf-production-count",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-evergreen-broadleaf-production-count",
+      "kind": "ranking",
+      "key": "garden-tree-evergreen-broadleaf-production-count",
+      "title": "庭木や緑化樹の常緑広葉樹の生産本数",
+      "href": "/ranking/garden-tree-evergreen-broadleaf-production-count",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-producer-count",
+      "kind": "ranking",
+      "key": "garden-tree-producer-count",
+      "title": "庭木や緑化樹を生産する農家などの数",
+      "href": "/ranking/garden-tree-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-production-count",
+      "kind": "ranking",
+      "key": "garden-tree-production-count",
+      "title": "庭木や緑化樹の生産本数",
+      "href": "/ranking/garden-tree-production-count",
+      "published": false
+    },
+    {
+      "id": "ranking:garden-tree-shrub-production-count",
+      "kind": "ranking",
+      "key": "garden-tree-shrub-production-count",
+      "title": "庭木や緑化樹の低木の生産本数",
+      "href": "/ranking/garden-tree-shrub-production-count",
+      "published": false
     },
     {
       "id": "ranking:gardener-daily-wage-fee",
@@ -2834,6 +2914,62 @@
       "published": true
     },
     {
+      "id": "ranking:general-warehouse-floor-area",
+      "kind": "ranking",
+      "key": "general-warehouse-floor-area",
+      "title": "普通倉庫の床面積",
+      "href": "/ranking/general-warehouse-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:general-warehouse-stored-beverage-weight",
+      "kind": "ranking",
+      "key": "general-warehouse-stored-beverage-weight",
+      "title": "普通倉庫に預けられている飲料の量",
+      "href": "/ranking/general-warehouse-stored-beverage-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:general-warehouse-stored-electrical-machinery-weight",
+      "kind": "ranking",
+      "key": "general-warehouse-stored-electrical-machinery-weight",
+      "title": "普通倉庫に預けられている電気機械の量",
+      "href": "/ranking/general-warehouse-stored-electrical-machinery-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:general-warehouse-stored-goods-weight",
+      "kind": "ranking",
+      "key": "general-warehouse-stored-goods-weight",
+      "title": "普通倉庫に預けられている荷物の量",
+      "href": "/ranking/general-warehouse-stored-goods-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:general-warehouse-stored-paper-pulp-weight",
+      "kind": "ranking",
+      "key": "general-warehouse-stored-paper-pulp-weight",
+      "title": "普通倉庫に預けられている紙・パルプの量",
+      "href": "/ranking/general-warehouse-stored-paper-pulp-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:general-warehouse-stored-rice-weight",
+      "kind": "ranking",
+      "key": "general-warehouse-stored-rice-weight",
+      "title": "普通倉庫に預けられている米の量",
+      "href": "/ranking/general-warehouse-stored-rice-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:general-warehouse-stored-steel-weight",
+      "kind": "ranking",
+      "key": "general-warehouse-stored-steel-weight",
+      "title": "普通倉庫に預けられている鉄鋼の量",
+      "href": "/ranking/general-warehouse-stored-steel-weight",
+      "published": false
+    },
+    {
       "id": "ranking:general-waste-disposal-sales",
       "kind": "ranking",
       "key": "general-waste-disposal-sales",
@@ -3634,6 +3770,14 @@
       "published": true
     },
     {
+      "id": "ranking:glass-greenhouse-facility-area",
+      "kind": "ranking",
+      "key": "glass-greenhouse-facility-area",
+      "title": "園芸用ガラス室の設置面積",
+      "href": "/ranking/glass-greenhouse-facility-area",
+      "published": false
+    },
+    {
       "id": "ranking:glass-manufacturing-employee-count",
       "kind": "ranking",
       "key": "glass-manufacturing-employee-count",
@@ -3778,6 +3922,22 @@
       "published": true
     },
     {
+      "id": "ranking:golf-course-annual-sales-survey",
+      "kind": "ranking",
+      "key": "golf-course-annual-sales-survey",
+      "title": "特定サービス産業実態調査のゴルフ場の年間売上高",
+      "href": "/ranking/golf-course-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:golf-course-annual-users-survey",
+      "kind": "ranking",
+      "key": "golf-course-annual-users-survey",
+      "title": "ゴルフ場の年間利用者数",
+      "href": "/ranking/golf-course-annual-users-survey",
+      "published": false
+    },
+    {
       "id": "ranking:golf-course-business-sales",
       "kind": "ranking",
       "key": "golf-course-business-sales",
@@ -3802,12 +3962,36 @@
       "published": true
     },
     {
+      "id": "ranking:golf-course-employee-count-survey",
+      "kind": "ranking",
+      "key": "golf-course-employee-count-survey",
+      "title": "ゴルフ場の従業者数",
+      "href": "/ranking/golf-course-employee-count-survey",
+      "published": false
+    },
+    {
       "id": "ranking:golf-course-green-fee",
       "kind": "ranking",
       "key": "golf-course-green-fee",
       "title": "ゴルフ場のプレー料金",
       "href": "/ranking/golf-course-green-fee",
       "published": true
+    },
+    {
+      "id": "ranking:golf-course-hole-count",
+      "kind": "ranking",
+      "key": "golf-course-hole-count",
+      "title": "ゴルフ場のホール数",
+      "href": "/ranking/golf-course-hole-count",
+      "published": false
+    },
+    {
+      "id": "ranking:golf-course-member-count",
+      "kind": "ranking",
+      "key": "golf-course-member-count",
+      "title": "ゴルフ場の会員数",
+      "href": "/ranking/golf-course-member-count",
+      "published": false
     },
     {
       "id": "ranking:golf-course-public",
@@ -3906,12 +4090,36 @@
       "published": true
     },
     {
+      "id": "ranking:golf-range-annual-sales-survey",
+      "kind": "ranking",
+      "key": "golf-range-annual-sales-survey",
+      "title": "特定サービス産業実態調査のゴルフ練習場の年間売上高",
+      "href": "/ranking/golf-range-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:golf-range-annual-users-survey",
+      "kind": "ranking",
+      "key": "golf-range-annual-users-survey",
+      "title": "ゴルフ練習場の年間利用者数",
+      "href": "/ranking/golf-range-annual-users-survey",
+      "published": false
+    },
+    {
       "id": "ranking:golf-range-ball-fee",
       "kind": "ranking",
       "key": "golf-range-ball-fee",
       "title": "ゴルフ練習場のボール代",
       "href": "/ranking/golf-range-ball-fee",
       "published": true
+    },
+    {
+      "id": "ranking:golf-range-booth-count",
+      "kind": "ranking",
+      "key": "golf-range-booth-count",
+      "title": "ゴルフ練習場の打席数",
+      "href": "/ranking/golf-range-booth-count",
+      "published": false
     },
     {
       "id": "ranking:golf-range-business-sales",
@@ -3938,12 +4146,28 @@
       "published": true
     },
     {
+      "id": "ranking:golf-range-site-area",
+      "kind": "ranking",
+      "key": "golf-range-site-area",
+      "title": "ゴルフ練習場の敷地面積",
+      "href": "/ranking/golf-range-site-area",
+      "published": false
+    },
+    {
       "id": "ranking:golf-range-users",
       "kind": "ranking",
       "key": "golf-range-users",
       "title": "ゴルフ練習場の利用者数",
       "href": "/ranking/golf-range-users",
       "published": true
+    },
+    {
+      "id": "ranking:gonorrhea-patients",
+      "kind": "ranking",
+      "key": "gonorrhea-patients",
+      "title": "淋病の患者数",
+      "href": "/ranking/gonorrhea-patients",
+      "published": false
     },
     {
       "id": "ranking:good-self-rated-health-rate-6plus",
@@ -3984,6 +4208,22 @@
       "title": "物品のレンタル・リース業の事業所数",
       "href": "/ranking/goods-rental-leasing-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:goods-rental-leasing-industry-employee-count",
+      "kind": "ranking",
+      "key": "goods-rental-leasing-industry-employee-count",
+      "title": "リース・レンタル業の従業者数",
+      "href": "/ranking/goods-rental-leasing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-rental-leasing-industry-sales-amount",
+      "kind": "ranking",
+      "key": "goods-rental-leasing-industry-sales-amount",
+      "title": "リース・レンタル業の年間売上高",
+      "href": "/ranking/goods-rental-leasing-industry-sales-amount",
+      "published": false
     },
     {
       "id": "ranking:goods-services-expense-municipal",
@@ -4104,6 +4344,14 @@
       "title": "議員・首長や管理職の公務員の人数",
       "href": "/ranking/government-manager-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:government-rice-purchase-volume",
+      "kind": "ranking",
+      "key": "government-rice-purchase-volume",
+      "title": "国が備蓄のために買い入れた米の量",
+      "href": "/ranking/government-rice-purchase-volume",
+      "published": false
     },
     {
       "id": "ranking:governor-mayor-office-civic-class-count",
@@ -5090,12 +5338,132 @@
       "published": true
     },
     {
+      "id": "ranking:greenhouse-asparagus-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-asparagus-cultivation-area",
+      "title": "ハウスで育てるアスパラガスの栽培面積",
+      "href": "/ranking/greenhouse-asparagus-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-bell-pepper-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-bell-pepper-cultivation-area",
+      "title": "ハウスで育てるピーマンの栽培面積",
+      "href": "/ranking/greenhouse-bell-pepper-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-carnation-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-carnation-cultivation-area",
+      "title": "ハウスで育てるカーネーションの栽培面積",
+      "href": "/ranking/greenhouse-carnation-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-celery-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-celery-cultivation-area",
+      "title": "ハウスで育てるセロリの栽培面積",
+      "href": "/ranking/greenhouse-celery-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-cherry-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-cherry-cultivation-area",
+      "title": "ハウスで育てるさくらんぼの栽培面積",
+      "href": "/ranking/greenhouse-cherry-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-cherry-tomato-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-cherry-tomato-cultivation-area",
+      "title": "ハウスで育てるミニトマトの栽培面積",
+      "href": "/ranking/greenhouse-cherry-tomato-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-chinese-chive-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-chinese-chive-cultivation-area",
+      "title": "ハウスで育てるにらの栽培面積",
+      "href": "/ranking/greenhouse-chinese-chive-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-chrysanthemum-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-chrysanthemum-cultivation-area",
+      "title": "ハウスで育てるきくの栽培面積",
+      "href": "/ranking/greenhouse-chrysanthemum-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-common-melon-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-common-melon-cultivation-area",
+      "title": "ハウスで育てる一般メロンの栽培面積",
+      "href": "/ranking/greenhouse-common-melon-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-cucumber-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-cucumber-cultivation-area",
+      "title": "ハウスで育てるきゅうりの栽培面積",
+      "href": "/ranking/greenhouse-cucumber-cultivation-area",
+      "published": false
+    },
+    {
       "id": "ranking:greenhouse-damaged-share",
       "kind": "ranking",
       "key": "greenhouse-damaged-share",
       "title": "被害を受けた園芸施設の棟数の割合",
       "href": "/ranking/greenhouse-damaged-share",
       "published": true
+    },
+    {
+      "id": "ranking:greenhouse-eggplant-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-eggplant-cultivation-area",
+      "title": "ハウスで育てるなすの栽培面積",
+      "href": "/ranking/greenhouse-eggplant-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-facility-area",
+      "kind": "ranking",
+      "key": "greenhouse-facility-area",
+      "title": "園芸用ガラス室・ハウスの設置面積",
+      "href": "/ranking/greenhouse-facility-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-facility-farm-count",
+      "kind": "ranking",
+      "key": "greenhouse-facility-farm-count",
+      "title": "ガラス室やハウスで栽培する農家の数",
+      "href": "/ranking/greenhouse-facility-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-fig-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-fig-cultivation-area",
+      "title": "ハウスで育てるいちじくの栽培面積",
+      "href": "/ranking/greenhouse-fig-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-flower-facility-area",
+      "kind": "ranking",
+      "key": "greenhouse-flower-facility-area",
+      "title": "花を育てるガラス室・ハウスの面積",
+      "href": "/ranking/greenhouse-flower-facility-area",
+      "published": false
     },
     {
       "id": "ranking:greenhouse-flower-planted-area",
@@ -5114,12 +5482,28 @@
       "published": true
     },
     {
+      "id": "ranking:greenhouse-fruit-facility-area",
+      "kind": "ranking",
+      "key": "greenhouse-fruit-facility-area",
+      "title": "果物を育てるガラス室・ハウスの面積",
+      "href": "/ranking/greenhouse-fruit-facility-area",
+      "published": false
+    },
+    {
       "id": "ranking:greenhouse-fruit-farm-entity-count",
       "kind": "ranking",
       "key": "greenhouse-fruit-farm-entity-count",
       "title": "ハウスで果樹を栽培する農業経営体の数",
       "href": "/ranking/greenhouse-fruit-farm-entity-count",
       "published": true
+    },
+    {
+      "id": "ranking:greenhouse-garland-chrysanthemum-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-garland-chrysanthemum-cultivation-area",
+      "title": "ハウスで育てる春菊の栽培面積",
+      "href": "/ranking/greenhouse-garland-chrysanthemum-cultivation-area",
+      "published": false
     },
     {
       "id": "ranking:greenhouse-gas-calculated-emissions",
@@ -5136,6 +5520,46 @@
       "title": "温室効果ガス算定排出量",
       "href": "/ranking/greenhouse-gas-calculated-emissions-share",
       "published": true
+    },
+    {
+      "id": "ranking:greenhouse-grape-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-grape-cultivation-area",
+      "title": "ハウスで育てるぶどうの栽培面積",
+      "href": "/ranking/greenhouse-grape-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-green-bean-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-green-bean-cultivation-area",
+      "title": "ハウスで育てるさやいんげんの栽培面積",
+      "href": "/ranking/greenhouse-green-bean-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-green-onion-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-green-onion-cultivation-area",
+      "title": "ハウスで育てるねぎの栽培面積",
+      "href": "/ranking/greenhouse-green-onion-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-gypsophila-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-gypsophila-cultivation-area",
+      "title": "ハウスで育てるかすみ草の栽培面積",
+      "href": "/ranking/greenhouse-gypsophila-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-heated-facility-area",
+      "kind": "ranking",
+      "key": "greenhouse-heated-facility-area",
+      "title": "暖房設備のあるガラス室・ハウスの面積",
+      "href": "/ranking/greenhouse-heated-facility-area",
+      "published": false
     },
     {
       "id": "ranking:greenhouse-installation-glass-area",
@@ -5434,12 +5858,148 @@
       "published": true
     },
     {
+      "id": "ranking:greenhouse-lettuce-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-lettuce-cultivation-area",
+      "title": "ハウスで育てるレタスの栽培面積",
+      "href": "/ranking/greenhouse-lettuce-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-lily-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-lily-cultivation-area",
+      "title": "ハウスで育てるゆりの栽培面積",
+      "href": "/ranking/greenhouse-lily-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-lisianthus-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-lisianthus-cultivation-area",
+      "title": "ハウスで育てるトルコギキョウの栽培面積",
+      "href": "/ranking/greenhouse-lisianthus-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-loquat-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-loquat-cultivation-area",
+      "title": "ハウスで育てるびわの栽培面積",
+      "href": "/ranking/greenhouse-loquat-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-mandarin-orange-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-mandarin-orange-cultivation-area",
+      "title": "ハウスで育てるみかんの栽培面積",
+      "href": "/ranking/greenhouse-mandarin-orange-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-netted-melon-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-netted-melon-cultivation-area",
+      "title": "温室メロンの栽培面積",
+      "href": "/ranking/greenhouse-netted-melon-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-peach-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-peach-cultivation-area",
+      "title": "ハウスで育てるももの栽培面積",
+      "href": "/ranking/greenhouse-peach-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-pear-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-pear-cultivation-area",
+      "title": "ハウスで育てるなしの栽培面積",
+      "href": "/ranking/greenhouse-pear-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-persimmon-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-persimmon-cultivation-area",
+      "title": "ハウスで育てるかきの栽培面積",
+      "href": "/ranking/greenhouse-persimmon-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-potted-flower-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-potted-flower-cultivation-area",
+      "title": "ハウスで育てる鉢植えの花・植物の栽培面積",
+      "href": "/ranking/greenhouse-potted-flower-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-rose-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-rose-cultivation-area",
+      "title": "ハウスで育てるばらの栽培面積",
+      "href": "/ranking/greenhouse-rose-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-snow-pea-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-snow-pea-cultivation-area",
+      "title": "ハウスで育てるさやえんどうの栽培面積",
+      "href": "/ranking/greenhouse-snow-pea-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-spinach-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-spinach-cultivation-area",
+      "title": "ハウスで育てるほうれん草の栽培面積",
+      "href": "/ranking/greenhouse-spinach-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-stock-flower-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-stock-flower-cultivation-area",
+      "title": "ハウスで育てるストックの栽培面積",
+      "href": "/ranking/greenhouse-stock-flower-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-strawberry-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-strawberry-cultivation-area",
+      "title": "ハウスで育てるいちごの栽培面積",
+      "href": "/ranking/greenhouse-strawberry-cultivation-area",
+      "published": false
+    },
+    {
+      "id": "ranking:greenhouse-tomato-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-tomato-cultivation-area",
+      "title": "ハウスで育てるトマトの栽培面積",
+      "href": "/ranking/greenhouse-tomato-cultivation-area",
+      "published": false
+    },
+    {
       "id": "ranking:greenhouse-vegetable-cooperative-corporation-count",
       "kind": "ranking",
       "key": "greenhouse-vegetable-cooperative-corporation-count",
       "title": "施設野菜の農事組合法人の数",
       "href": "/ranking/greenhouse-vegetable-cooperative-corporation-count",
       "published": true
+    },
+    {
+      "id": "ranking:greenhouse-vegetable-facility-area",
+      "kind": "ranking",
+      "key": "greenhouse-vegetable-facility-area",
+      "title": "野菜を育てるガラス室・ハウスの面積",
+      "href": "/ranking/greenhouse-vegetable-facility-area",
+      "published": false
     },
     {
       "id": "ranking:greenhouse-vegetable-farm-entity-count",
@@ -5464,6 +6024,14 @@
       "title": "施設野菜の作付面積",
       "href": "/ranking/greenhouse-vegetable-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:greenhouse-watermelon-cultivation-area",
+      "kind": "ranking",
+      "key": "greenhouse-watermelon-cultivation-area",
+      "title": "ハウスで育てるすいかの栽培面積",
+      "href": "/ranking/greenhouse-watermelon-cultivation-area",
+      "published": false
     },
     {
       "id": "ranking:greenway-area",

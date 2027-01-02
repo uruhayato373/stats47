@@ -1140,6 +1140,30 @@
       "themes": []
     },
     {
+      "metricKey": "boiled-soba-production-volume",
+      "pageId": null,
+      "title": "ゆでそばの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655722"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e8dce8586545b843"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:boiled-soba-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boiler-operator-count",
       "pageId": "ranking:boiler-operator-count",
       "title": "ボイラー・オペレーターの人数",
@@ -9272,6 +9296,30 @@
       "themes": []
     },
     {
+      "metricKey": "intercity-rail-access-car-drop-off-share",
+      "pageId": null,
+      "title": "新幹線や特急の駅まで車で送ってもらう人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031561771"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28a5b5c5bf9c30dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-access-car-drop-off-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-usage-rate-10plus",
       "pageId": "ranking:internet-usage-rate-10plus",
       "title": "インターネットの利用行動者率",
@@ -12477,10 +12525,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ac2fe117ed88571c"
+        "configHash": "b9ea4773fee4289e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14907,6 +14968,54 @@
       "consumers": [
         {
           "pageId": "ranking:pulp-paper-manufacturing-cash-wages",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rail-travel-time-to-tokyo",
+      "pageId": null,
+      "title": "鉄道で東京へ行くのにかかる時間",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193140"
+        },
+        "fetcherKey": "manual",
+        "configHash": "abd3f912995e465d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rail-travel-time-to-tokyo",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-land-small-development-area",
+      "pageId": null,
+      "title": "小規模な開発で造成した住宅用地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008955824"
+        },
+        "fetcherKey": "manual",
+        "configHash": "89ff7acfac27005a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-small-development-area",
           "kind": "ranking"
         }
       ],

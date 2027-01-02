@@ -106,6 +106,102 @@
       "published": true
     },
     {
+      "id": "ranking:abortion-count-age-20-24-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-age-20-24-calendar-year",
+      "title": "20〜24歳の女性の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-age-20-24-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-age-25-29-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-age-25-29-calendar-year",
+      "title": "25〜29歳の女性の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-age-25-29-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-age-30-34-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-age-30-34-calendar-year",
+      "title": "30〜34歳の女性の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-age-30-34-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-age-35-39-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-age-35-39-calendar-year",
+      "title": "35〜39歳の女性の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-age-35-39-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-age-40-44-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-age-40-44-calendar-year",
+      "title": "40〜44歳の女性の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-age-40-44-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-age-under20-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-age-under20-calendar-year",
+      "title": "20歳未満の女性の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-age-under20-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-calendar-year",
+      "title": "人工妊娠中絶の1〜12月の件数",
+      "href": "/ranking/abortion-count-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-pregnancy-12-15weeks-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-pregnancy-12-15weeks-calendar-year",
+      "title": "妊娠12〜15週の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-pregnancy-12-15weeks-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-pregnancy-16-19weeks-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-pregnancy-16-19weeks-calendar-year",
+      "title": "妊娠16〜19週の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-pregnancy-16-19weeks-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-pregnancy-20-21weeks-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-pregnancy-20-21weeks-calendar-year",
+      "title": "妊娠20〜21週の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-pregnancy-20-21weeks-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-pregnancy-7weeks-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-pregnancy-7weeks-calendar-year",
+      "title": "妊娠7週以前の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-pregnancy-7weeks-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-pregnancy-8-11weeks-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-count-pregnancy-8-11weeks-calendar-year",
+      "title": "妊娠8〜11週の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-pregnancy-8-11weeks-calendar-year",
+      "published": false
+    },
+    {
       "id": "ranking:abortion-count-under20",
       "kind": "ranking",
       "key": "abortion-count-under20",
@@ -120,6 +216,14 @@
       "title": "人工妊娠中絶実施率",
       "href": "/ranking/abortion-rate",
       "published": true
+    },
+    {
+      "id": "ranking:abortion-rate-women-15-49-calendar-year",
+      "kind": "ranking",
+      "key": "abortion-rate-women-15-49-calendar-year",
+      "title": "人工妊娠中絶の実施率",
+      "href": "/ranking/abortion-rate-women-15-49-calendar-year",
+      "published": false
     },
     {
       "id": "ranking:above-guided-housing-standard-households-single-65-over",
@@ -1026,6 +1130,22 @@
       "published": true
     },
     {
+      "id": "ranking:advertising-industry-survey-employee-count",
+      "kind": "ranking",
+      "key": "advertising-industry-survey-employee-count",
+      "title": "特定サービス産業実態調査の広告業の従業者数",
+      "href": "/ranking/advertising-industry-survey-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:advertising-industry-survey-sales-amount",
+      "kind": "ranking",
+      "key": "advertising-industry-survey-sales-amount",
+      "title": "特定サービス産業実態調査の広告業の年間売上高",
+      "href": "/ranking/advertising-industry-survey-sales-amount",
+      "published": false
+    },
+    {
       "id": "ranking:advertising-production-company-headquarters-count",
       "kind": "ranking",
       "key": "advertising-production-company-headquarters-count",
@@ -1818,6 +1938,14 @@
       "published": false
     },
     {
+      "id": "ranking:agricultural-plastic-waste-volume",
+      "kind": "ranking",
+      "key": "agricultural-plastic-waste-volume",
+      "title": "農業で出た使用済みプラスチックの量",
+      "href": "/ranking/agricultural-plastic-waste-volume",
+      "published": false
+    },
+    {
       "id": "ranking:agricultural-poison-sales-count",
       "kind": "ranking",
       "key": "agricultural-poison-sales-count",
@@ -1882,6 +2010,22 @@
       "published": true
     },
     {
+      "id": "ranking:agricultural-zone-abandoned-farmland-area",
+      "kind": "ranking",
+      "key": "agricultural-zone-abandoned-farmland-area",
+      "title": "農業用に指定された区域の耕作放棄地の面積",
+      "href": "/ranking/agricultural-zone-abandoned-farmland-area",
+      "published": false
+    },
+    {
+      "id": "ranking:agricultural-zone-abandoned-farmland-rate",
+      "kind": "ranking",
+      "key": "agricultural-zone-abandoned-farmland-rate",
+      "title": "農業用に指定された区域の耕作放棄地の割合",
+      "href": "/ranking/agricultural-zone-abandoned-farmland-rate",
+      "published": false
+    },
+    {
       "id": "ranking:agricultural-zone-farmland-area",
       "kind": "ranking",
       "key": "agricultural-zone-farmland-area",
@@ -1904,6 +2048,22 @@
       "title": "農業用に指定された区域の田の面積",
       "href": "/ranking/agricultural-zone-paddy-area",
       "published": true
+    },
+    {
+      "id": "ranking:agricultural-zone-pasture-area",
+      "kind": "ranking",
+      "key": "agricultural-zone-pasture-area",
+      "title": "農業用に指定された区域の採草放牧地の面積",
+      "href": "/ranking/agricultural-zone-pasture-area",
+      "published": false
+    },
+    {
+      "id": "ranking:agricultural-zone-total-land-area",
+      "kind": "ranking",
+      "key": "agricultural-zone-total-land-area",
+      "title": "農業用に指定された区域の農用地の面積",
+      "href": "/ranking/agricultural-zone-total-land-area",
+      "published": false
     },
     {
       "id": "ranking:agricultural-zone-upland-area",
@@ -2754,6 +2914,14 @@
       "published": true
     },
     {
+      "id": "ranking:amebic-dysentery-patients",
+      "kind": "ranking",
+      "key": "amebic-dysentery-patients",
+      "title": "アメーバ性赤痢の患者数",
+      "href": "/ranking/amebic-dysentery-patients",
+      "published": false
+    },
+    {
       "id": "ranking:amusement-attendant-count",
       "kind": "ranking",
       "key": "amusement-attendant-count",
@@ -2864,6 +3032,30 @@
       "title": "遊園地で働く人の数",
       "href": "/ranking/amusement-park-workers",
       "published": true
+    },
+    {
+      "id": "ranking:amusement-theme-park-count-survey",
+      "kind": "ranking",
+      "key": "amusement-theme-park-count-survey",
+      "title": "遊園地・テーマパークの数",
+      "href": "/ranking/amusement-theme-park-count-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:amusement-theme-park-sales-survey",
+      "kind": "ranking",
+      "key": "amusement-theme-park-sales-survey",
+      "title": "遊園地・テーマパークの年間売上高",
+      "href": "/ranking/amusement-theme-park-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:amusement-theme-park-visitor-count-survey",
+      "kind": "ranking",
+      "key": "amusement-theme-park-visitor-count-survey",
+      "title": "遊園地・テーマパークの年間入場者数",
+      "href": "/ranking/amusement-theme-park-visitor-count-survey",
+      "published": false
     },
     {
       "id": "ranking:amyotrophic-lateral-sclerosis-recipient-count",

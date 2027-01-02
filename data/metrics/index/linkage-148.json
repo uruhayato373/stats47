@@ -2250,6 +2250,30 @@
       "themes": []
     },
     {
+      "metricKey": "culture-center-annual-sales-survey",
+      "pageId": null,
+      "title": "カルチャーセンターの年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229275"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9e4a5ff314ff3662"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:culture-center-annual-sales-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cut-flower-grower-count",
       "pageId": "ranking:cut-flower-grower-count",
       "title": "切り花を栽培する農家の数",
@@ -5975,6 +5999,30 @@
         },
         {
           "pageId": "ranking:grape-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-cherry-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるさくらんぼの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719379"
+        },
+        "fetcherKey": "manual",
+        "configHash": "66ecc10de0e77d28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-cherry-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -12882,6 +12930,30 @@
       "consumers": [
         {
           "pageId": "ranking:regular-employee-income-5m-yen-plus-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "regular-employee-new-job-openings",
+      "pageId": null,
+      "title": "正社員の新規求人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340310"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bae065a1f478b674"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:regular-employee-new-job-openings",
           "kind": "ranking"
         }
       ],

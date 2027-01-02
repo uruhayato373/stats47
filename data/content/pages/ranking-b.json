@@ -930,6 +930,14 @@
       "published": true
     },
     {
+      "id": "ranking:bcg-vaccination-count",
+      "kind": "ranking",
+      "key": "bcg-vaccination-count",
+      "title": "BCGの接種を受けた人の数",
+      "href": "/ranking/bcg-vaccination-count",
+      "published": false
+    },
+    {
       "id": "ranking:bean-paste-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "bean-paste-manufacturing-industry-employee-count",
@@ -1170,12 +1178,52 @@
       "published": true
     },
     {
+      "id": "ranking:bedding-plant-large-grower-count",
+      "kind": "ranking",
+      "key": "bedding-plant-large-grower-count",
+      "title": "花壇用の苗の出荷が多い農家の数",
+      "href": "/ranking/bedding-plant-large-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-shipping-organization-count",
+      "kind": "ranking",
+      "key": "bedding-plant-shipping-organization-count",
+      "title": "花壇用の苗の出荷をする組織の数",
+      "href": "/ranking/bedding-plant-shipping-organization-count",
+      "published": false
+    },
+    {
       "id": "ranking:bedding-plant-total-shipment",
       "kind": "ranking",
       "key": "bedding-plant-total-shipment",
       "title": "花壇用の苗ものの出荷量",
       "href": "/ranking/bedding-plant-total-shipment",
       "published": true
+    },
+    {
+      "id": "ranking:bedding-plant-wholesale-price",
+      "kind": "ranking",
+      "key": "bedding-plant-wholesale-price",
+      "title": "卸売市場での花壇用の苗1本の価格",
+      "href": "/ranking/bedding-plant-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-wholesale-value",
+      "kind": "ranking",
+      "key": "bedding-plant-wholesale-value",
+      "title": "卸売市場の花壇用の苗の取引額",
+      "href": "/ranking/bedding-plant-wholesale-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-wholesale-volume",
+      "kind": "ranking",
+      "key": "bedding-plant-wholesale-volume",
+      "title": "卸売市場で売られた花壇用の苗の数",
+      "href": "/ranking/bedding-plant-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:bedding-retail-goods-seller-count",
@@ -1248,6 +1296,14 @@
       "title": "寝具の卸売事業所で働く人の数",
       "href": "/ranking/bedding-wholesale-workers",
       "published": true
+    },
+    {
+      "id": "ranking:bedridden-home-visit-guidance-persons",
+      "kind": "ranking",
+      "key": "bedridden-home-visit-guidance-persons",
+      "title": "訪問指導を受けた寝たきりの人の数",
+      "href": "/ranking/bedridden-home-visit-guidance-persons",
+      "published": false
     },
     {
       "id": "ranking:bedridden-person-count",
@@ -2186,6 +2242,318 @@
       "published": true
     },
     {
+      "id": "ranking:birth-cohort-age3-active",
+      "kind": "ranking",
+      "key": "birth-cohort-age3-active",
+      "title": "性格が活発な3歳半の子の割合",
+      "href": "/ranking/birth-cohort-age3-active",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-age3-cautious",
+      "kind": "ranking",
+      "key": "birth-cohort-age3-cautious",
+      "title": "性格が慎重な3歳半の子の割合",
+      "href": "/ranking/birth-cohort-age3-cautious",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-age3-own-pace",
+      "kind": "ranking",
+      "key": "birth-cohort-age3-own-pace",
+      "title": "性格がマイペースな3歳半の子の割合",
+      "href": "/ranking/birth-cohort-age3-own-pace",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-age3-playful",
+      "kind": "ranking",
+      "key": "birth-cohort-age3-playful",
+      "title": "性格がお調子者の3歳半の子の割合",
+      "href": "/ranking/birth-cohort-age3-playful",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-age4-tooth-decay",
+      "kind": "ranking",
+      "key": "birth-cohort-age4-tooth-decay",
+      "title": "4歳半までの1年間に虫歯で受診した子の割合",
+      "href": "/ranking/birth-cohort-age4-tooth-decay",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-age5-tooth-decay",
+      "kind": "ranking",
+      "key": "birth-cohort-age5-tooth-decay",
+      "title": "5歳半までの1年間に虫歯で受診した子の割合",
+      "href": "/ranking/birth-cohort-age5-tooth-decay",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-age8-nasal-allergy",
+      "kind": "ranking",
+      "key": "birth-cohort-age8-nasal-allergy",
+      "title": "8歳までの1年間に鼻炎や結膜炎のアレルギーで受診した子の割合",
+      "href": "/ranking/birth-cohort-age8-nasal-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-burden-expenses",
+      "kind": "ranking",
+      "key": "birth-cohort-burden-expenses",
+      "title": "子育ての出費がかさむことが負担の人の割合",
+      "href": "/ranking/birth-cohort-burden-expenses",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-burden-no-free-time",
+      "kind": "ranking",
+      "key": "birth-cohort-burden-no-free-time",
+      "title": "子育てで自由な時間が持てないことが負担の人の割合",
+      "href": "/ranking/birth-cohort-burden-no-free-time",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-burden-no-nearby-doctor",
+      "kind": "ranking",
+      "key": "birth-cohort-burden-no-nearby-doctor",
+      "title": "子どもの急病時に近くに医者がいないことが悩みの人の割合",
+      "href": "/ranking/birth-cohort-burden-no-nearby-doctor",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-burden-not-enough-time-with-child",
+      "kind": "ranking",
+      "key": "birth-cohort-burden-not-enough-time-with-child",
+      "title": "子どもと過ごす時間が足りないことが悩みの人の割合",
+      "href": "/ranking/birth-cohort-burden-not-enough-time-with-child",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-burden-physical-fatigue",
+      "kind": "ranking",
+      "key": "birth-cohort-burden-physical-fatigue",
+      "title": "子育ての体の疲れが負担の人の割合",
+      "href": "/ranking/birth-cohort-burden-physical-fatigue",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-cost-heavy-burden",
+      "kind": "ranking",
+      "key": "birth-cohort-cost-heavy-burden",
+      "title": "子育ての費用が大変な負担と感じる人の割合",
+      "href": "/ranking/birth-cohort-cost-heavy-burden",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-cost-no-burden",
+      "kind": "ranking",
+      "key": "birth-cohort-cost-no-burden",
+      "title": "子育ての費用を負担に思わない人の割合",
+      "href": "/ranking/birth-cohort-cost-no-burden",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-bathes-always",
+      "kind": "ranking",
+      "key": "birth-cohort-father-bathes-always",
+      "title": "赤ちゃんをいつもお風呂に入れる父親の割合",
+      "href": "/ranking/birth-cohort-father-bathes-always",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-diapers-always",
+      "kind": "ranking",
+      "key": "birth-cohort-father-diapers-always",
+      "title": "赤ちゃんのおむつをいつも替える父親の割合",
+      "href": "/ranking/birth-cohort-father-diapers-always",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-holiday-with-family",
+      "kind": "ranking",
+      "key": "birth-cohort-father-holiday-with-family",
+      "title": "休日を家族と過ごすことが多い父親の割合",
+      "href": "/ranking/birth-cohort-father-holiday-with-family",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-never-cleans",
+      "kind": "ranking",
+      "key": "birth-cohort-father-never-cleans",
+      "title": "赤ちゃんのいる家庭で部屋の掃除をまったくしない父親の割合",
+      "href": "/ranking/birth-cohort-father-never-cleans",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-never-cooks",
+      "kind": "ranking",
+      "key": "birth-cohort-father-never-cooks",
+      "title": "赤ちゃんのいる家庭で食事をまったく作らない父親の割合",
+      "href": "/ranking/birth-cohort-father-never-cooks",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-never-does-laundry",
+      "kind": "ranking",
+      "key": "birth-cohort-father-never-does-laundry",
+      "title": "赤ちゃんのいる家庭で洗濯をまったくしない父親の割合",
+      "href": "/ranking/birth-cohort-father-never-does-laundry",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-never-washes-dishes",
+      "kind": "ranking",
+      "key": "birth-cohort-father-never-washes-dishes",
+      "title": "赤ちゃんのいる家庭で食事の後片づけをまったくしない父親の割合",
+      "href": "/ranking/birth-cohort-father-never-washes-dishes",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-plays-always",
+      "kind": "ranking",
+      "key": "birth-cohort-father-plays-always",
+      "title": "赤ちゃんの相手をいつもする父親の割合",
+      "href": "/ranking/birth-cohort-father-plays-always",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-shopping-always",
+      "kind": "ranking",
+      "key": "birth-cohort-father-shopping-always",
+      "title": "赤ちゃんのいる家庭でいつも買い物をする父親の割合",
+      "href": "/ranking/birth-cohort-father-shopping-always",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-takes-out-garbage-always",
+      "kind": "ranking",
+      "key": "birth-cohort-father-takes-out-garbage-always",
+      "title": "赤ちゃんのいる家庭でいつもゴミ出しをする父親の割合",
+      "href": "/ranking/birth-cohort-father-takes-out-garbage-always",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-father-walks-always",
+      "kind": "ranking",
+      "key": "birth-cohort-father-walks-always",
+      "title": "赤ちゃんをいつも散歩に連れ出す父親の割合",
+      "href": "/ranking/birth-cohort-father-walks-always",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-hugs-often",
+      "kind": "ranking",
+      "key": "birth-cohort-hugs-often",
+      "title": "赤ちゃんをよく抱っこするよう心がける人の割合",
+      "href": "/ranking/birth-cohort-hugs-often",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-made-friends-through-child",
+      "kind": "ranking",
+      "key": "birth-cohort-made-friends-through-child",
+      "title": "子どもを通して友人が増えた人の割合",
+      "href": "/ranking/birth-cohort-made-friends-through-child",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-no-childrearing-worry",
+      "kind": "ranking",
+      "key": "birth-cohort-no-childrearing-worry",
+      "title": "赤ちゃんの子育てに不安や悩みがほとんどない人の割合",
+      "href": "/ranking/birth-cohort-no-childrearing-worry",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-outdoor-air",
+      "kind": "ranking",
+      "key": "birth-cohort-outdoor-air",
+      "title": "赤ちゃんに外気浴をさせるよう心がける人の割合",
+      "href": "/ranking/birth-cohort-outdoor-air",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-asthma",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-asthma",
+      "title": "1歳半までの1年間にぜんそくで通院した子の割合",
+      "href": "/ranking/birth-cohort-toddler-asthma",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-atopic-dermatitis",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-atopic-dermatitis",
+      "title": "1歳半までの1年間にアトピーや湿疹で通院した子の割合",
+      "href": "/ranking/birth-cohort-toddler-atopic-dermatitis",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-ear-infection",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-ear-infection",
+      "title": "1歳半までの1年間に中耳炎などで通院した子の割合",
+      "href": "/ranking/birth-cohort-toddler-ear-infection",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-hospitalized",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-hospitalized",
+      "title": "1歳半までの1年間に入院した子の割合",
+      "href": "/ranking/birth-cohort-toddler-hospitalized",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-picture-books",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-picture-books",
+      "title": "1歳半の子の遊びが絵本やお話の割合",
+      "href": "/ranking/birth-cohort-toddler-picture-books",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-sand-water-play",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-sand-water-play",
+      "title": "1歳半の子の遊びが砂遊びや水遊びの割合",
+      "href": "/ranking/birth-cohort-toddler-sand-water-play",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-slides-playground",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-slides-playground",
+      "title": "1歳半の子の遊びがすべり台など外の遊具の割合",
+      "href": "/ranking/birth-cohort-toddler-slides-playground",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-songs-dance",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-songs-dance",
+      "title": "1歳半の子の遊びが歌や踊りの割合",
+      "href": "/ranking/birth-cohort-toddler-songs-dance",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-tv-video",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-tv-video",
+      "title": "1歳半の子の遊びがテレビやビデオの割合",
+      "href": "/ranking/birth-cohort-toddler-tv-video",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-cohort-toddler-walks",
+      "kind": "ranking",
+      "key": "birth-cohort-toddler-walks",
+      "title": "1歳半の子の遊びがお散歩の割合",
+      "href": "/ranking/birth-cohort-toddler-walks",
+      "published": false
+    },
+    {
       "id": "ranking:birth-rate-japanese-father-foreign-mother",
       "kind": "ranking",
       "key": "birth-rate-japanese-father-foreign-mother",
@@ -2842,6 +3210,14 @@
       "published": true
     },
     {
+      "id": "ranking:boiled-soba-production-volume",
+      "kind": "ranking",
+      "key": "boiled-soba-production-volume",
+      "title": "ゆでそばの生産量",
+      "href": "/ranking/boiled-soba-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:boiled-udon-former-spec-2-price",
       "kind": "ranking",
       "key": "boiled-udon-former-spec-2-price",
@@ -2872,6 +3248,14 @@
       "title": "ゆでうどんの価格",
       "href": "/ranking/boiled-udon-price",
       "published": true
+    },
+    {
+      "id": "ranking:boiled-udon-production-volume",
+      "kind": "ranking",
+      "key": "boiled-udon-production-volume",
+      "title": "ゆでうどんの生産量",
+      "href": "/ranking/boiled-udon-production-volume",
+      "published": false
     },
     {
       "id": "ranking:boiler-engine-manufacturing-employee-count",
@@ -3450,6 +3834,22 @@
       "published": true
     },
     {
+      "id": "ranking:bowling-alley-annual-sales-survey",
+      "kind": "ranking",
+      "key": "bowling-alley-annual-sales-survey",
+      "title": "特定サービス産業実態調査のボウリング場の年間売上高",
+      "href": "/ranking/bowling-alley-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:bowling-alley-annual-users-survey",
+      "kind": "ranking",
+      "key": "bowling-alley-annual-users-survey",
+      "title": "ボウリング場の年間利用者数",
+      "href": "/ranking/bowling-alley-annual-users-survey",
+      "published": false
+    },
+    {
       "id": "ranking:bowling-alley-business-sales",
       "kind": "ranking",
       "key": "bowling-alley-business-sales",
@@ -3488,6 +3888,14 @@
       "title": "ボウリング場の利用者数",
       "href": "/ranking/bowling-alley-users",
       "published": true
+    },
+    {
+      "id": "ranking:bowling-annual-game-count",
+      "kind": "ranking",
+      "key": "bowling-annual-game-count",
+      "title": "ボウリングの年間ゲーム数",
+      "href": "/ranking/bowling-annual-game-count",
+      "published": false
     },
     {
       "id": "ranking:bowling-game-fee",
@@ -3696,6 +4104,14 @@
       "title": "パン消費量",
       "href": "/ranking/bread-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:bread-factory-count",
+      "kind": "ranking",
+      "key": "bread-factory-count",
+      "title": "パン工場の数",
+      "href": "/ranking/bread-factory-count",
+      "published": false
     },
     {
       "id": "ranking:bread-factory-establishments",
@@ -5042,6 +5458,14 @@
       "published": true
     },
     {
+      "id": "ranking:bumblebee-pollination-greenhouse-area",
+      "kind": "ranking",
+      "key": "bumblebee-pollination-greenhouse-area",
+      "title": "マルハナバチで受粉するハウス野菜の面積",
+      "href": "/ranking/bumblebee-pollination-greenhouse-area",
+      "published": false
+    },
+    {
       "id": "ranking:bunaharitake-mushroom-production-volume",
       "kind": "ranking",
       "key": "bunaharitake-mushroom-production-volume",
@@ -5512,6 +5936,14 @@
       "title": "事業税",
       "href": "/ranking/business-tax",
       "published": true
+    },
+    {
+      "id": "ranking:business-type-changed-establishment-count",
+      "kind": "ranking",
+      "key": "business-type-changed-establishment-count",
+      "title": "事業の内容を変えた事業所の数",
+      "href": "/ranking/business-type-changed-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:butane-gas-retail-goods-seller-count",

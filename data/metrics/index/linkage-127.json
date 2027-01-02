@@ -1853,6 +1853,30 @@
       "themes": []
     },
     {
+      "metricKey": "child-protection-council-needs-support-child-count",
+      "pageId": null,
+      "title": "支援の必要な子ども（要支援児童）の登録数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028819122"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4ac5c14d5d4fc760"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-protection-council-needs-support-child-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cinema-female-worker-rate",
       "pageId": "ranking:cinema-female-worker-rate",
       "title": "映画館で働く人のうち女性の割合",
@@ -2642,6 +2666,30 @@
         },
         {
           "pageId": "ranking:credit-card-installment-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "crushed-stone-sales-value-by-producers",
+      "pageId": null,
+      "title": "砕石の事業所が出荷した砕石の金額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-sales-value-by-producers",
           "kind": "ranking"
         }
       ],
@@ -5475,6 +5523,30 @@
         },
         {
           "pageId": "ranking:general-hospital-count-emergency-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "glass-greenhouse-facility-area",
+      "pageId": null,
+      "title": "園芸用ガラス室の設置面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719350"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e9e4f19ed4258935"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:glass-greenhouse-facility-area",
           "kind": "ranking"
         }
       ],
@@ -11083,6 +11155,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-plant-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えの花・植物1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "power-water-use-fee-revenue-prefecture",
       "pageId": "ranking:power-water-use-fee-revenue-prefecture",
       "title": "発電水利使用料収入",
@@ -12863,6 +12959,30 @@
       "consumers": [
         {
           "pageId": "ranking:regular-employee-telework-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-land-development-area",
+      "pageId": null,
+      "title": "造成が終わった住宅用地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008955824"
+        },
+        "fetcherKey": "manual",
+        "configHash": "89ff7acfac27005a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-development-area",
           "kind": "ranking"
         }
       ],
@@ -15269,6 +15389,30 @@
       "consumers": [
         {
           "pageId": "ranking:transport-equipment-wholesale-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tunnel-cultivation-area",
+      "pageId": null,
+      "title": "トンネル栽培の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719382"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f72f5de7600cf61a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tunnel-cultivation-area",
           "kind": "ranking"
         }
       ],

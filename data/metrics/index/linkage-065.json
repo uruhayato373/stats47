@@ -66,6 +66,30 @@
       "themes": []
     },
     {
+      "metricKey": "agricultural-plastic-waste-volume",
+      "pageId": null,
+      "title": "農業で出た使用済みプラスチックの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719391"
+        },
+        "fetcherKey": "manual",
+        "configHash": "80963273b1e64756"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agricultural-plastic-waste-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-working-population-male",
       "pageId": "ranking:agricultural-working-population-male",
       "title": "男性・販売農家の農業就業人口",
@@ -1351,6 +1375,30 @@
       "consumers": [
         {
           "pageId": "ranking:child-heart-disease-rate-junior-high",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-protection-council-coordinator-staff-count",
+      "pageId": null,
+      "title": "子どもの見守りを調整する市町村の職員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028818313"
+        },
+        "fetcherKey": "manual",
+        "configHash": "86a6451c2343fd87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-protection-council-coordinator-staff-count",
           "kind": "ranking"
         }
       ],
@@ -4240,10 +4288,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "189dae217be56a98"
+        "configHash": "2b2fbd3b0b413cd4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5287,6 +5348,30 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-worker-75plus-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishing-boat-angling-catch-volume",
+      "pageId": null,
+      "title": "遊漁船の客が釣った魚の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951719"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa109f224595ecf9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-catch-volume",
           "kind": "ranking"
         }
       ],
@@ -12311,6 +12396,30 @@
       "themes": []
     },
     {
+      "metricKey": "perilla-seed-cultivated-area",
+      "pageId": null,
+      "title": "えごまの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519095"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0ced523c80132197"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:perilla-seed-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "persimmon-jiro-shipment-volume",
       "pageId": "ranking:persimmon-jiro-shipment-volume",
       "title": "次郎柿の出荷量",
@@ -13769,6 +13878,30 @@
       "themes": []
     },
     {
+      "metricKey": "rain-shelter-facility-area",
+      "pageId": null,
+      "title": "雨よけ施設の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719380"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0c49750165eabb64"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rain-shelter-facility-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "relaxation-avg-time-female",
       "pageId": "ranking:relaxation-avg-time-female",
       "title": "休養・くつろぎの平均時間",
@@ -14193,6 +14326,30 @@
         "cultural-participation",
         "daily-time-use"
       ]
+    },
+    {
+      "metricKey": "rice-business-registration-count",
+      "pageId": null,
+      "title": "米の出荷・販売の届け出をした事業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722760"
+        },
+        "fetcherKey": "manual",
+        "configHash": "987ab94f5875607a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-business-registration-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "sanitation-expenditure-ratio-pref-finance",
@@ -16041,6 +16198,30 @@
       "consumers": [
         {
           "pageId": "ranking:structural-reinforcement-renovation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "theater-hall-employee-count-survey",
+      "pageId": null,
+      "title": "劇場・貸しホールの従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229324"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f336590fa0435fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:theater-hall-employee-count-survey",
           "kind": "ranking"
         }
       ],

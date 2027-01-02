@@ -2436,6 +2436,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-chrysanthemum-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のきくの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-chrysanthemum-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "damaged-detached-dwelling-rate",
       "pageId": "ranking:damaged-detached-dwelling-rate",
       "title": "腐朽・破損のある一戸建て住宅の割合",
@@ -8035,6 +8059,30 @@
       "themes": []
     },
     {
+      "metricKey": "golf-course-employee-count-survey",
+      "pageId": null,
+      "title": "ゴルフ場の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229309"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e6077bf1c94086a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-course-employee-count-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gpp-agriculture",
       "pageId": "ranking:gpp-agriculture",
       "title": "県内総生産額",
@@ -9121,6 +9169,30 @@
         },
         {
           "pageId": "ranking:inland-water-transport-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intractable-disease-study-session-participants",
+      "pageId": null,
+      "title": "難病の患者と家族の学習会に参加した延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384190"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c61c8ed65f062a0d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intractable-disease-study-session-participants",
           "kind": "ranking"
         }
       ],

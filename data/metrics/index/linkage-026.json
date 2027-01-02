@@ -1563,6 +1563,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-made-friends-through-child",
+      "pageId": null,
+      "title": "子どもを通して友人が増えた人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000008537801"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4c131943a9f110f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-made-friends-through-child",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bread-retail-store-sales",
       "pageId": "ranking:bread-retail-store-sales",
       "title": "仕入れて売るパン屋の年間販売額",
@@ -2665,6 +2689,30 @@
         },
         {
           "pageId": "ranking:cpi-change-rate-furniture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-alstroemeria-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のアルストロメリアの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-alstroemeria-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -4744,6 +4792,30 @@
       "themes": []
     },
     {
+      "metricKey": "farmland-sale-reason-farm-debt-count",
+      "pageId": null,
+      "title": "農業の借金を整理するために売られた農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1fb5f51ce9154a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-reason-farm-debt-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishery-species-catch-japanese-horse-mackerel",
       "pageId": "ranking:fishery-species-catch-japanese-horse-mackerel",
       "title": "マアジ漁獲量",
@@ -5503,6 +5575,30 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-species-catch-olive-flounder",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishing-boat-angling-righteye-flounder-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったカレイ類の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-righteye-flounder-catch",
           "kind": "ranking"
         }
       ],
@@ -6835,10 +6931,33 @@
           "cdTab": "0520"
         },
         "ops": {
-          "valueScale": 0.000001
+          "valueScale": 0.000001,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "6200ab123a4377f1"
+        "configHash": "1f604cad20fdd6b4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8878,6 +8997,54 @@
       "consumers": [
         {
           "pageId": "ranking:matsutake-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "meal-facility-guidance-count",
+      "pageId": null,
+      "title": "給食施設への管理指導を受けた延べ施設数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384177"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d4fd9db31ae24d2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:meal-facility-guidance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mechanical-design-industry-survey-sales-amount",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の機械設計業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232328"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8c0fb228f88a8023"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mechanical-design-industry-survey-sales-amount",
           "kind": "ranking"
         }
       ],
@@ -13719,6 +13886,30 @@
       "themes": []
     },
     {
+      "metricKey": "specific-disease-parkinsons-disease",
+      "pageId": null,
+      "title": "パーキンソン病で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-parkinsons-disease",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "squid-shiokara-processing-plant-count",
       "pageId": "ranking:squid-shiokara-processing-plant-count",
       "title": "いかの塩辛をつくる加工場の数",
@@ -14298,10 +14489,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f24f38bb039cbffa"
+        "configHash": "2078470f5efbb788"
       },
       "dependencies": [],
       "normalizationDependencies": [

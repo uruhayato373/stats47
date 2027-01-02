@@ -2152,10 +2152,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "da42128dff04fa7e"
+        "configHash": "6b84c89fd257481a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5924,6 +5937,30 @@
       "themes": []
     },
     {
+      "metricKey": "exhibition-display-industry-employee-count",
+      "pageId": null,
+      "title": "ディスプレイ業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232326"
+        },
+        "fetcherKey": "manual",
+        "configHash": "38a40c52ded0734d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:exhibition-display-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "exterior-wall-painting-fee",
       "pageId": "ranking:exterior-wall-painting-fee",
       "title": "外壁塗装費",
@@ -6060,10 +6097,29 @@
           "cdTab": "120"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5082650cdb5f744f"
+        "configHash": "2e0c482afe7c4769"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6564,6 +6620,30 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-onshore-work-female-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-weather-damage-amount",
+      "pageId": null,
+      "title": "風や雪などの災害による森林の被害額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359827"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6c589a2e81de2535"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-weather-damage-amount",
           "kind": "ranking"
         }
       ],
@@ -7991,6 +8071,30 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-government-service-producers-services",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-center-laboratory-test-count",
+      "pageId": null,
+      "title": "保健所の試験検査の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384198"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f61fef4e27b53645"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-center-laboratory-test-count",
           "kind": "ranking"
         }
       ],
@@ -14104,8 +14208,29 @@
           "cdCat01": "100",
           "cdTab": "180"
         },
-        "derived": false,
-        "configHash": "837c44725467a7f1"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "94e5a49b1681970e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14976,6 +15101,30 @@
         },
         {
           "pageId": "ranking:population-age-70-74",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-cyclamen-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのシクラメンの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cyclamen-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -19934,6 +20083,30 @@
       "consumers": [
         {
           "pageId": "ranking:waste-treatment-soot-dust-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wedding-hall-count-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の結婚式場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229280"
+        },
+        "fetcherKey": "manual",
+        "configHash": "68172ed7305489c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wedding-hall-count-survey",
           "kind": "ranking"
         }
       ],

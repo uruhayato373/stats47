@@ -3561,6 +3561,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-gerbera-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のガーベラ1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-gerbera-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dairy-grazing-farm-share",
       "pageId": "ranking:dairy-grazing-farm-share",
       "title": "放牧をしている酪農家の割合",
@@ -6709,6 +6733,54 @@
       "consumers": [
         {
           "pageId": "ranking:general-management-expense-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-peach-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるももの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002569252"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4959c1a348f4f69a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-peach-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-tomato-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるトマトの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-tomato-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -14514,6 +14586,30 @@
       "themes": []
     },
     {
+      "metricKey": "specific-disease-crohns-disease",
+      "pageId": null,
+      "title": "クローン病で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-crohns-disease",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "spinal-disorder-average-length-of-stay",
       "pageId": "ranking:spinal-disorder-average-length-of-stay",
       "title": "背骨（脊柱）の病気の平均在院日数",
@@ -14987,6 +15083,30 @@
       "themes": []
     },
     {
+      "metricKey": "tennis-facility-court-count",
+      "pageId": null,
+      "title": "テニス場のコート数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229312"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c367051bb7554dde"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tennis-facility-court-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tertiary-industry-workers-age-15-64-female",
       "pageId": "ranking:tertiary-industry-workers-age-15-64-female",
       "title": "15～64歳・女性の第3次産業就業者数",
@@ -15176,6 +15296,30 @@
       "consumers": [
         {
           "pageId": "ranking:two-row-barley-crop-situation-index",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-shipment-to-direct-sale-volume",
+      "pageId": null,
+      "title": "農協や業者が消費者に直接売った野菜の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397761"
+        },
+        "fetcherKey": "manual",
+        "configHash": "15f12fc646da7459"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-shipment-to-direct-sale-volume",
           "kind": "ranking"
         }
       ],
@@ -15453,10 +15597,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "158f24abb93c8a5c"
+        "configHash": "81068181c37dd250"
       },
       "dependencies": [],
       "normalizationDependencies": [

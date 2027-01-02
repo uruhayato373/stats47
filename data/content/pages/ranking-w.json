@@ -1162,12 +1162,28 @@
       "published": true
     },
     {
+      "id": "ranking:wedding-chapel-style-count",
+      "kind": "ranking",
+      "key": "wedding-chapel-style-count",
+      "title": "キリスト教式の結婚式の件数",
+      "href": "/ranking/wedding-chapel-style-count",
+      "published": false
+    },
+    {
       "id": "ranking:wedding-expense-consumption-expenditure",
       "kind": "ranking",
       "key": "wedding-expense-consumption-expenditure",
       "title": "婚礼関係費消費支出額",
       "href": "/ranking/wedding-expense-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:wedding-hall-annual-sales-survey",
+      "kind": "ranking",
+      "key": "wedding-hall-annual-sales-survey",
+      "title": "特定サービス産業実態調査の結婚式場の年間売上高",
+      "href": "/ranking/wedding-hall-annual-sales-survey",
+      "published": false
     },
     {
       "id": "ranking:wedding-hall-business-establishments",
@@ -1194,6 +1210,22 @@
       "published": true
     },
     {
+      "id": "ranking:wedding-hall-count-survey",
+      "kind": "ranking",
+      "key": "wedding-hall-count-survey",
+      "title": "特定サービス産業実態調査の結婚式場の数",
+      "href": "/ranking/wedding-hall-count-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:wedding-hall-employee-count-survey",
+      "kind": "ranking",
+      "key": "wedding-hall-employee-count-survey",
+      "title": "特定サービス産業実態調査の結婚式場で働く人の数",
+      "href": "/ranking/wedding-hall-employee-count-survey",
+      "published": false
+    },
+    {
       "id": "ranking:wedding-hall-fee",
       "kind": "ranking",
       "key": "wedding-hall-fee",
@@ -1218,6 +1250,14 @@
       "published": true
     },
     {
+      "id": "ranking:wedding-reception-venue-count",
+      "kind": "ranking",
+      "key": "wedding-reception-venue-count",
+      "title": "披露宴ができる宴会場の数",
+      "href": "/ranking/wedding-reception-venue-count",
+      "published": false
+    },
+    {
       "id": "ranking:wedding-receptions-handled-count",
       "kind": "ranking",
       "key": "wedding-receptions-handled-count",
@@ -1232,6 +1272,14 @@
       "title": "結婚指輪の価格",
       "href": "/ranking/wedding-ring-pair-price",
       "published": true
+    },
+    {
+      "id": "ranking:wedding-shinto-style-count",
+      "kind": "ranking",
+      "key": "wedding-shinto-style-count",
+      "title": "神前式の結婚式の件数",
+      "href": "/ranking/wedding-shinto-style-count",
+      "published": false
     },
     {
       "id": "ranking:wedgwood-coffee-cup-price",
@@ -1442,6 +1490,22 @@
       "published": true
     },
     {
+      "id": "ranking:welfare-office-commissioned-doctor-count",
+      "kind": "ranking",
+      "key": "welfare-office-commissioned-doctor-count",
+      "title": "福祉事務所の嘱託医の数",
+      "href": "/ranking/welfare-office-commissioned-doctor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-office-count",
+      "kind": "ranking",
+      "key": "welfare-office-count",
+      "title": "福祉事務所の数",
+      "href": "/ranking/welfare-office-count",
+      "published": false
+    },
+    {
       "id": "ranking:welfare-office-intellectual-disability-consultations",
       "kind": "ranking",
       "key": "welfare-office-intellectual-disability-consultations",
@@ -1472,6 +1536,22 @@
       "title": "福祉事務所生活保護申請件数",
       "href": "/ranking/welfare-office-public-assistance-applications-per-1000-households",
       "published": true
+    },
+    {
+      "id": "ranking:welfare-office-public-health-nurse-count",
+      "kind": "ranking",
+      "key": "welfare-office-public-health-nurse-count",
+      "title": "福祉事務所の専任の保健師の数",
+      "href": "/ranking/welfare-office-public-health-nurse-count",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-office-staff-count",
+      "kind": "ranking",
+      "key": "welfare-office-staff-count",
+      "title": "福祉事務所の職員数",
+      "href": "/ranking/welfare-office-staff-count",
+      "published": false
     },
     {
       "id": "ranking:welfare-pension-payment-annual-amount",
@@ -2080,6 +2160,14 @@
       "title": "卸売業事業所数",
       "href": "/ranking/wholesale-establishments",
       "published": true
+    },
+    {
+      "id": "ranking:wholesale-goods-inventory-value",
+      "kind": "ranking",
+      "key": "wholesale-goods-inventory-value",
+      "title": "卸売業の商品の在庫額",
+      "href": "/ranking/wholesale-goods-inventory-value",
+      "published": false
     },
     {
       "id": "ranking:wholesale-inventory-value",
@@ -2738,6 +2826,14 @@
       "published": true
     },
     {
+      "id": "ranking:wild-silkworm-farm-household-count",
+      "kind": "ranking",
+      "key": "wild-silkworm-farm-household-count",
+      "title": "天蚕を育てる農家の数",
+      "href": "/ranking/wild-silkworm-farm-household-count",
+      "published": false
+    },
+    {
       "id": "ranking:wild-taranome-production",
       "kind": "ranking",
       "key": "wild-taranome-production",
@@ -2784,6 +2880,30 @@
       "title": "天然の乾ぜんまいの生産量",
       "href": "/ranking/wild-zenmai-production",
       "published": true
+    },
+    {
+      "id": "ranking:wildland-fire-burned-area",
+      "kind": "ranking",
+      "key": "wildland-fire-burned-area",
+      "title": "林野火災で焼けた面積",
+      "href": "/ranking/wildland-fire-burned-area",
+      "published": false
+    },
+    {
+      "id": "ranking:wildland-fire-count",
+      "kind": "ranking",
+      "key": "wildland-fire-count",
+      "title": "林野火災の件数",
+      "href": "/ranking/wildland-fire-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wildland-fire-damage-amount",
+      "kind": "ranking",
+      "key": "wildland-fire-damage-amount",
+      "title": "林野火災の損害額",
+      "href": "/ranking/wildland-fire-damage-amount",
+      "published": false
     },
     {
       "id": "ranking:wind-power-capacity",
@@ -4432,6 +4552,14 @@
       "title": "着工住宅に占める木造の割合",
       "href": "/ranking/wooden-housing-starts-share",
       "published": true
+    },
+    {
+      "id": "ranking:wooden-housing-stock-floor-area",
+      "kind": "ranking",
+      "key": "wooden-housing-stock-floor-area",
+      "title": "木造住宅の延べ床面積",
+      "href": "/ranking/wooden-housing-stock-floor-area",
+      "published": false
     },
     {
       "id": "ranking:wooden-share-of-apartment-dwellings",

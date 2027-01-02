@@ -306,6 +306,22 @@
       "published": true
     },
     {
+      "id": "ranking:hand-stretched-somen-production-volume",
+      "kind": "ranking",
+      "key": "hand-stretched-somen-production-volume",
+      "title": "手延べそうめんの生産量",
+      "href": "/ranking/hand-stretched-somen-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:hand-stretched-udon-production-volume",
+      "kind": "ranking",
+      "key": "hand-stretched-udon-production-volume",
+      "title": "手延べうどんの生産量",
+      "href": "/ranking/hand-stretched-udon-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:handbag-consumption-expenditure",
       "kind": "ranking",
       "key": "handbag-consumption-expenditure",
@@ -706,6 +722,30 @@
       "published": true
     },
     {
+      "id": "ranking:health-center-full-time-staff-count",
+      "kind": "ranking",
+      "key": "health-center-full-time-staff-count",
+      "title": "保健所と市町村の保健部門で働く常勤職員の数",
+      "href": "/ranking/health-center-full-time-staff-count",
+      "published": false
+    },
+    {
+      "id": "ranking:health-center-laboratory-test-count",
+      "kind": "ranking",
+      "key": "health-center-laboratory-test-count",
+      "title": "保健所の試験検査の件数",
+      "href": "/ranking/health-center-laboratory-test-count",
+      "published": false
+    },
+    {
+      "id": "ranking:health-center-non-regular-staff-person-days",
+      "kind": "ranking",
+      "key": "health-center-non-regular-staff-person-days",
+      "title": "保健所や市町村で活動した非常勤職員の延べ人数",
+      "href": "/ranking/health-center-non-regular-staff-person-days",
+      "published": false
+    },
+    {
       "id": "ranking:health-checkup-blood-pressure-medication-rate",
       "kind": "ranking",
       "key": "health-checkup-blood-pressure-medication-rate",
@@ -856,6 +896,22 @@
       "title": "生活習慣病健康診断受診延人員（都道府県別）",
       "href": "/ranking/health-checkup-recipients",
       "published": true
+    },
+    {
+      "id": "ranking:health-checkup-recipients-18months",
+      "kind": "ranking",
+      "key": "health-checkup-recipients-18months",
+      "title": "1歳6か月児健診を受けた子どもの数",
+      "href": "/ranking/health-checkup-recipients-18months",
+      "published": false
+    },
+    {
+      "id": "ranking:health-checkup-recipients-age3",
+      "kind": "ranking",
+      "key": "health-checkup-recipients-age3",
+      "title": "3歳児健診を受けた子どもの数",
+      "href": "/ranking/health-checkup-recipients-age3",
+      "published": false
     },
     {
       "id": "ranking:health-checkup-recipients-health-center",
@@ -1040,6 +1096,14 @@
       "title": "保健医療費",
       "href": "/ranking/health-medical-expenditure-total",
       "published": true
+    },
+    {
+      "id": "ranking:health-notebook-issued-count",
+      "kind": "ranking",
+      "key": "health-notebook-issued-count",
+      "title": "健康手帳の交付件数",
+      "href": "/ranking/health-notebook-issued-count",
+      "published": false
     },
     {
       "id": "ranking:health-physical-education-expense-municipal",
@@ -4474,6 +4538,22 @@
       "published": true
     },
     {
+      "id": "ranking:home-visit-dental-checkup-persons",
+      "kind": "ranking",
+      "key": "home-visit-dental-checkup-persons",
+      "title": "訪問による歯科検診・保健指導を受けた人の数",
+      "href": "/ranking/home-visit-dental-checkup-persons",
+      "published": false
+    },
+    {
+      "id": "ranking:home-visit-guidance-staff-person-days",
+      "kind": "ranking",
+      "key": "home-visit-guidance-staff-person-days",
+      "title": "訪問指導にあたった職員の延べ人数",
+      "href": "/ranking/home-visit-guidance-staff-person-days",
+      "published": false
+    },
+    {
       "id": "ranking:home-visit-medical-clinic-count",
       "kind": "ranking",
       "key": "home-visit-medical-clinic-count",
@@ -4520,6 +4600,22 @@
       "title": "家庭内で無線LANを利用する世帯の割合",
       "href": "/ranking/home-wireless-lan-household-rate",
       "published": true
+    },
+    {
+      "id": "ranking:homeless-count",
+      "kind": "ranking",
+      "key": "homeless-count",
+      "title": "ホームレスの数",
+      "href": "/ranking/homeless-count",
+      "published": false
+    },
+    {
+      "id": "ranking:homeless-count-women",
+      "kind": "ranking",
+      "key": "homeless-count-women",
+      "title": "女性のホームレスの数",
+      "href": "/ranking/homeless-count-women",
+      "published": false
     },
     {
       "id": "ranking:homemaking-lesson-consumption-expenditure",
@@ -4760,6 +4856,14 @@
       "title": "殺人事件で検察が受理した人員",
       "href": "/ranking/homicide-suspect-received-count",
       "published": true
+    },
+    {
+      "id": "ranking:honeybee-pollination-greenhouse-area",
+      "kind": "ranking",
+      "key": "honeybee-pollination-greenhouse-area",
+      "title": "ミツバチで受粉するハウス野菜の面積",
+      "href": "/ranking/honeybee-pollination-greenhouse-area",
+      "published": false
     },
     {
       "id": "ranking:hong-kong-guest-nights",
@@ -7314,6 +7418,22 @@
       "published": true
     },
     {
+      "id": "ranking:housing-stock-built-before-1951-floor-area",
+      "kind": "ranking",
+      "key": "housing-stock-built-before-1951-floor-area",
+      "title": "戦前から戦後すぐに建った住宅の延べ床面積",
+      "href": "/ranking/housing-stock-built-before-1951-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:housing-stock-floor-area",
+      "kind": "ranking",
+      "key": "housing-stock-floor-area",
+      "title": "住宅の延べ床面積",
+      "href": "/ranking/housing-stock-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:housing-work-started-value",
       "kind": "ranking",
       "key": "housing-work-started-value",
@@ -7544,6 +7664,30 @@
       "title": "工場の排ガスの塩化水素の測定件数",
       "href": "/ranking/hydrogen-chloride-measurement-inspection-count",
       "published": true
+    },
+    {
+      "id": "ranking:hydroponic-facility-area",
+      "kind": "ranking",
+      "key": "hydroponic-facility-area",
+      "title": "養液栽培の施設の面積",
+      "href": "/ranking/hydroponic-facility-area",
+      "published": false
+    },
+    {
+      "id": "ranking:hygiene-education-participants",
+      "kind": "ranking",
+      "key": "hygiene-education-participants",
+      "title": "保健所の衛生教育に参加した延べ人数",
+      "href": "/ranking/hygiene-education-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:hygiene-education-sessions",
+      "kind": "ranking",
+      "key": "hygiene-education-sessions",
+      "title": "保健所の衛生教育の開催回数",
+      "href": "/ranking/hygiene-education-sessions",
+      "published": false
     },
     {
       "id": "ranking:hyogu-mounting-shop-establishments",

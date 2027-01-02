@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600690",
+  "survey": "幹線鉄道旅客流動実態調査",
+  "files": {
+    "000031054715": {
+      "sha256": "572591d7db78f3b0baf057d47fe980758c6f66d4b00b9f95f70cf6e75e6976ed",
+      "table": "単純集計"
+    },
+    "000031561675": {
+      "sha256": "dab1252bdb89d33fe806bc9a487d7c321185af367487d4d44819118a51833d29",
+      "table": "平成２７年度 片道･往復別都道府県間相互発着表"
+    },
+    "000031561733": {
+      "sha256": "13667dbd65202fd88b58605e089df0265c614cec4728642eea0e28c9311e3935",
+      "table": "平成２７年度 単純集計"
+    },
+    "000031561771": {
+      "sha256": "36d479255a4b8be72f88d19117177fa6a0909a099418d365e548c4a62f5a7c87",
+      "table": "平成２７年度 アクセス・イグレス別交通機関比率"
+    }
+  },
+  "metrics": [
+    {
+      "key": "intercity-rail-passengers-by-residence",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scales": [
+        {
+          "through": 2010,
+          "factor": 0.001
+        }
+      ],
+      "points": [
+        {
+          "year": 2010,
+          "file": "000031054715",
+          "sheet": "居住地",
+          "column": 3,
+          "header": "年/平休年"
+        },
+        {
+          "year": 2015,
+          "file": "000031561733",
+          "sheet": "居住地",
+          "column": 5,
+          "header": "居住地(都道府県別)利用者数集計(H27年度)/平休年(千人)"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-departing-passengers",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031561675",
+          "sheet": "片道 平休年拡大",
+          "column": 50,
+          "header": "都道府県間相互発着表(片道平休年拡大値)・H27/(単位:千人)/合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-access-walk-bicycle-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031561771",
+          "sheet": "出発地別アクセス交通手段構成比（平成２７年度）",
+          "block": 2,
+          "column": 2,
+          "header": "出発地別アクセス交通手段構成比(平休年)(平成27年度)/徒歩・自転車等"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-access-car-drop-off-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031561771",
+          "sheet": "出発地別アクセス交通手段構成比（平成２７年度）",
+          "block": 2,
+          "column": 3,
+          "header": "出発地別アクセス交通手段構成比(平休年)(平成27年度)/乗用車(送迎)"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-access-car-park-and-ride-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031561771",
+          "sheet": "出発地別アクセス交通手段構成比（平成２７年度）",
+          "block": 2,
+          "column": 4,
+          "header": "出発地別アクセス交通手段構成比(平休年)(平成27年度)/乗用車(駐車場利用)"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-access-taxi-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031561771",
+          "sheet": "出発地別アクセス交通手段構成比（平成２７年度）",
+          "block": 2,
+          "column": 6,
+          "header": "出発地別アクセス交通手段構成比(平休年)(平成27年度)/タクシー・ハイヤー"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-access-city-bus-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031561771",
+          "sheet": "出発地別アクセス交通手段構成比（平成２７年度）",
+          "block": 2,
+          "column": 7,
+          "header": "出発地別アクセス交通手段構成比(平休年)(平成27年度)/市内バス"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "都道府県どうしの発着の人数 (47×47の行列) と三大都市圏との発着",
+      "reason": "出発地と目的地の組み合わせの表で、県ごとの1つの値にならない。出発地の合計を採った"
+    },
+    {
+      "what": "2010年の駅までの交通手段の割合",
+      "reason": "2015年に貸切バスなどの区分が加わり、分け方が変わっていて比べられない"
+    },
+    {
+      "what": "到着地からの交通手段の割合、平日・休日だけの値",
+      "reason": "年間の値では出発地からの割合とほぼ同じ数になる。平日・休日は年間の値の内訳"
+    },
+    {
+      "what": "レンタカー・高速バス・航空機・船・貸切バス・その他の割合",
+      "reason": "多くの県で数%に満たず、回答の少なさで順位が揺れる"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "新幹線や特急を利用した県民が多い都道府県は？",
+      "rankingKey": "intercity-rail-passengers-by-residence"
+    },
+    {
+      "question": "新幹線や特急の駅まで歩きや自転車で行く人の割合が高い都道府県は？",
+      "rankingKey": "intercity-rail-access-walk-bicycle-share"
+    },
+    {
+      "question": "新幹線や特急の駅まで車で行き駐車する人の割合が高い都道府県は？",
+      "rankingKey": "intercity-rail-access-car-park-and-ride-share"
+    }
+  ]
+}

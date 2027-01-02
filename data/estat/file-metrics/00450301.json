@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450301",
+  "survey": "福祉事務所現況調査",
+  "files": {
+    "000008222008": {
+      "sha256": "c70c24eb43d884f0c5ce547bd929a164cabb9b3d97f99b3e8bf6fa8ee48923b8",
+      "table": "2-1_職員数（総数）、職種・都道府県－指定都市－中核市別"
+    }
+  },
+  "metrics": [
+    {
+      "key": "welfare-office-staff-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222008",
+          "sheet": "第２－１表",
+          "column": 4,
+          "header": "総数"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "福祉事務所数・現業員・査察指導員など",
+      "reason": "2016年の同じ内容とまとめて 00450304 の下書きに置いた"
+    },
+    {
+      "what": "就労支援・レセプト点検の外部委託の有無",
+      "reason": "事務の委託のしかたで県の比較として題が伝わりにくい"
+    },
+    {
+      "what": "管内の人口規模別の福祉事務所数・職種別の職員数・郡部と市部の別",
+      "reason": "総数を採用し、細かい内訳は1県あたりの数が少ない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "福祉事務所の職員が多い都道府県は？",
+      "rankingKey": "welfare-office-staff-count"
+    }
+  ]
+}

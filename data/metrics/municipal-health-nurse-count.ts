@@ -20,6 +20,17 @@ export const municipalHealthNurseCount: MetricConfig = {
   "surveyId": "regional-health-promotion-report",
   "supplementalSources": [
     {
+      "years": [1997, 1998],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "厚生労働省「地域保健事業報告（保健所運営報告）」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450030",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2021
       ],
@@ -52,8 +63,7 @@ export const municipalHealthNurseCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2022
+    "years": [1997, 1998, 2020, 2021, 2022]
   },
   "yearFormat": "fiscal",
   "visualization": {

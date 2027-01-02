@@ -2193,6 +2193,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-toddler-picture-books",
+      "pageId": null,
+      "title": "1歳半の子の遊びが絵本やお話の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516356"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55748a67a9ff5f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-picture-books",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "branch-establishment-share-manufacturing",
       "pageId": "ranking:branch-establishment-share-manufacturing",
       "title": "製造業の事業所に占める支店・支所の割合",
@@ -6362,6 +6386,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-catch-per-customer",
+      "pageId": null,
+      "title": "遊漁船の客1人1回当たりの釣った量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951719"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa109f224595ecf9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-catch-per-customer",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishing-boat-port-calls",
       "pageId": "ranking:fishing-boat-port-calls",
       "title": "漁船の入港隻数",
@@ -7501,6 +7549,78 @@
       "consumers": [
         {
           "pageId": "ranking:granola-cereal-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-common-melon-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てる一般メロンの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-common-melon-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-lily-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるゆりの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719378"
+        },
+        "fetcherKey": "manual",
+        "configHash": "97d55a9c3cd3fd97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-lily-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-stock-flower-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるストックの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719378"
+        },
+        "fetcherKey": "manual",
+        "configHash": "97d55a9c3cd3fd97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-stock-flower-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -12956,6 +13076,30 @@
       "themes": []
     },
     {
+      "metricKey": "non-wooden-housing-stock-floor-area",
+      "pageId": null,
+      "title": "木造以外の住宅の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757153"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b7ecfbe8a24fb3f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-wooden-housing-stock-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nursing-welfare-facility-count-per-100k-65plus",
       "pageId": "ranking:nursing-welfare-facility-count-per-100k-65plus",
       "title": "介護老人福祉施設数",
@@ -16084,6 +16228,30 @@
       "themes": []
     },
     {
+      "metricKey": "specific-disease-ulcerative-colitis",
+      "pageId": null,
+      "title": "潰瘍性大腸炎で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-ulcerative-colitis",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sports-annual-days-hiking",
       "pageId": "ranking:sports-annual-days-hiking",
       "title": "登山・ハイキングをする人の山歩きの年間日数",
@@ -16948,10 +17116,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4a345cde29a50075"
+        "configHash": "b9429080b25026bb"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18025,10 +18206,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c5962fb25a269a3d"
+        "configHash": "7f29b9fe797ca3c5"
       },
       "dependencies": [],
       "normalizationDependencies": [],

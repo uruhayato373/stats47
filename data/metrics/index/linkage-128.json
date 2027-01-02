@@ -5422,6 +5422,30 @@
       "themes": []
     },
     {
+      "metricKey": "fruit-shipping-dealer-count",
+      "pageId": null,
+      "title": "果物の産地の集荷業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145049"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1169c648c835e653"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-shipping-dealer-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "garland-chrysanthemum-wholesale-market-shipment-volume",
       "pageId": "ranking:garland-chrysanthemum-wholesale-market-shipment-volume",
       "title": "しゅんぎくの市場出荷量",
@@ -12580,6 +12604,30 @@
         },
         {
           "pageId": "ranking:population-age-40-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-plant-farm-shop-sale-volume",
+      "pageId": null,
+      "title": "直売所で売った鉢植えの花・植物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398163"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a89d3dd7320dfae6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-farm-shop-sale-volume",
           "kind": "ranking"
         }
       ],

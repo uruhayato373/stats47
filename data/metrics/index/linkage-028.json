@@ -1019,6 +1019,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-age4-tooth-decay",
+      "pageId": null,
+      "title": "4歳半までの1年間に虫歯で受診した子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002405369"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3cd8c61ebbdb8259"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-age4-tooth-decay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "branch-establishment-share-accommodation-food",
       "pageId": "ranking:branch-establishment-share-accommodation-food",
       "title": "宿泊業・飲食サービス業の事業所に占める支店・支所の割合",
@@ -2448,6 +2472,30 @@
       "themes": []
     },
     {
+      "metricKey": "cinema-annual-sales-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の映画館の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229306"
+        },
+        "fetcherKey": "manual",
+        "configHash": "417903ec40246937"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cinema-annual-sales-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "commuter-households-elderly-and-preschooler-left",
       "pageId": "ranking:commuter-households-elderly-and-preschooler-left",
       "title": "通勤・通学で高齢者と未就学児が残る世帯数",
@@ -2876,6 +2924,30 @@
       "themes": []
     },
     {
+      "metricKey": "crushed-stone-diesel-consumption",
+      "pageId": null,
+      "title": "砕石の生産で使う軽油の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-diesel-consumption",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cultivated-warabi-shipment-volume",
       "pageId": "ranking:cultivated-warabi-shipment-volume",
       "title": "栽培わらびの出荷量",
@@ -2975,6 +3047,30 @@
       "consumers": [
         {
           "pageId": "ranking:cultivated-warabi-shipment-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-alstroemeria-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のアルストロメリア1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-alstroemeria-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -5296,10 +5392,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "8c2eaa6badbaaa48"
+        "configHash": "ee6d2fcd15aaf1f6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7966,6 +8081,30 @@
       "consumers": [
         {
           "pageId": "ranking:go-shogi-salon-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "golf-course-hole-count",
+      "pageId": null,
+      "title": "ゴルフ場のホール数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229309"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e6077bf1c94086a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-course-hole-count",
           "kind": "ranking"
         }
       ],
@@ -11476,10 +11615,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b40aba0771931584"
+        "configHash": "2eeffdeb09f94bda"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18084,10 +18236,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "753f56b17f11affe"
+        "configHash": "c8851857c905902a"
       },
       "dependencies": [],
       "normalizationDependencies": [

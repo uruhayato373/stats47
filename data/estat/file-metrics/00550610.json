@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00550610",
+  "survey": "生コンクリート流通統計調査",
+  "files": {
+    "000031823738": {
+      "sha256": "55d1d01285a19674ac223e8603a8fe75ab27515fef7ce2208332c67eb8f7c8ec",
+      "table": "平成30年 生コンクリート統計年報_調査結果"
+    },
+    "000031823743": {
+      "sha256": "ab451e3e71049906262038878239088dbcd4258a55f4cad0e405d323a2dfd72b",
+      "table": "平成29年 生コンクリート統計年報_調査結果"
+    }
+  },
+  "metrics": [
+    {
+      "key": "ready-mixed-concrete-plant-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031823743",
+          "sheet": "７",
+          "column": 1,
+          "header": "プラント/合計"
+        },
+        {
+          "year": 2018,
+          "file": "000031823738",
+          "sheet": "７",
+          "column": 1,
+          "header": "プラント/合計"
+        }
+      ]
+    },
+    {
+      "key": "ready-mixed-concrete-mixer-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031823743",
+          "sheet": "７",
+          "column": 2,
+          "header": "ミキサ/合計"
+        },
+        {
+          "year": 2018,
+          "file": "000031823738",
+          "sheet": "７",
+          "column": 2,
+          "header": "ミキサ/合計"
+        }
+      ]
+    },
+    {
+      "key": "ready-mixed-concrete-monthly-capacity",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2017,
+          "file": "000031823743",
+          "sheet": "６",
+          "column": 1,
+          "header": "ミキサ容量別月産能力/合計"
+        },
+        {
+          "year": 2018,
+          "file": "000031823738",
+          "sheet": "６",
+          "column": 1,
+          "header": "ミキサ容量別月産能力/合計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "2007〜2016年の製造設備・ミキサの数と生産能力",
+      "reason": "集計方法の見直しで2017年末の全国の数が前年より約2割増えており (1725基から2082基)、前の年と比べられない"
+    },
+    {
+      "what": "四半期ごとの調査結果 (出荷数量・原材料・従業者数・稼働率)",
+      "reason": "四半期や月の値だけで年の値が表に無い。月別の出荷数量は県が表ごとに分かれている"
+    },
+    {
+      "what": "年ごとの原材料の消費量 (セメント・砂利・砂・砕石など)",
+      "reason": "7枚のシートに6〜7道県ずつ分かれていて、1つの表から47県の値が取れない"
+    },
+    {
+      "what": "ミキサの型と容量別の設備数・生産能力",
+      "reason": "型と容量の掛け合わせで、専門的で題が伝わらない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "生コンクリートの生産能力が大きい都道府県は？",
+      "rankingKey": "ready-mixed-concrete-monthly-capacity"
+    },
+    {
+      "question": "生コンクリートの製造設備の数が多い都道府県は？",
+      "rankingKey": "ready-mixed-concrete-plant-count"
+    },
+    {
+      "question": "生コンクリートを練るミキサの数が多い都道府県は？",
+      "rankingKey": "ready-mixed-concrete-mixer-count"
+    }
+  ]
+}

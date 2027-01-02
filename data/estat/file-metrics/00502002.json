@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00502002",
+  "survey": "遊漁採捕量調査",
+  "files": {
+    "000002951719": {
+      "sha256": "549997556522fd636675f405d2a2d3edff8c1ce767483a01d6a35a28f0b1f8fa",
+      "table": "統計表_1_総括表"
+    },
+    "000002951730": {
+      "sha256": "3428b1d46639b8a6d6727376218725657588440cdd930b82dc3a38c0147b4443",
+      "table": "参考表_1_≪参考表≫_都道府県別魚種別遊漁採捕量"
+    }
+  },
+  "metrics": [
+    {
+      "key": "fishing-boat-angling-operator-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951719",
+          "sheet": "25",
+          "column": 4,
+          "header": "業者数/業者"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-customer-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951719",
+          "sheet": "25",
+          "column": 6,
+          "header": "1総括表/延べ遊漁者数/漁労体数/千人"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-customers-per-operator",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951719",
+          "sheet": "25",
+          "column": 7,
+          "header": "1総括表/1業者当たり遊漁者数/漁労体数/人"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-trips-per-operator",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951719",
+          "sheet": "25",
+          "column": 5,
+          "header": "1総括表/1業者当たり年間案内隻数/漁獲量/隻・日"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-catch-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951719",
+          "sheet": "25",
+          "column": 8,
+          "header": "1総括表/遊漁採捕量/漁獲量/t"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-catch-per-customer",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951719",
+          "sheet": "25",
+          "column": 10,
+          "header": "1総括表/遊漁者1人1回当たり採捕量/漁獲量/kg"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-horse-mackerel-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 7,
+          "header": "1都道府県別魚種別遊漁採捕量/まあじ"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-mackerel-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 9,
+          "header": "1都道府県別魚種別遊漁採捕量/さば類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-yellowtail-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 10,
+          "header": "1都道府県別魚種別遊漁採捕量/ぶり類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-tuna-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 6,
+          "header": "1都道府県別魚種別遊漁採捕量/まぐろ類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-red-seabream-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 20,
+          "header": "1都道府県別魚種別遊漁採捕量/単位:t/まだい"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-flounder-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 11,
+          "header": "1都道府県別魚種別遊漁採捕量/ひらめ"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-righteye-flounder-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 12,
+          "header": "1都道府県別魚種別遊漁採捕量/かれい類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-rockfish-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 15,
+          "header": "1都道府県別魚種別遊漁採捕量/めばる類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-scorpionfish-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 14,
+          "header": "1都道府県別魚種別遊漁採捕量/かさご類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-grunt-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 27,
+          "header": "1都道府県別魚種別遊漁採捕量/単位:t/いさき"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-cod-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 34,
+          "header": "1都道府県別魚種別遊漁採捕量/単位:t/たら類"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-japanese-flying-squid-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 39,
+          "header": "1都道府県別魚種別遊漁採捕量/単位:t/するめいか"
+        }
+      ]
+    },
+    {
+      "key": "fishing-boat-angling-largehead-hairtail-catch",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000002951730",
+          "sheet": "25",
+          "column": 19,
+          "header": "1都道府県別魚種別遊漁採捕量/単位:t/たちうお"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "業者の客の数・案内隻数の規模別の業者数・遊漁者数・採捕量",
+      "reason": "規模の区分と項目の掛け合わせで、題だけでは意味が伝わらない"
+    },
+    {
+      "what": "月別の案内隻数・遊漁者数・採捕量",
+      "reason": "月の区分で分けた値で、県の順位は年間の値とほぼ同じになる"
+    },
+    {
+      "what": "1人1回当たりの魚種別の採捕量",
+      "reason": "多くの県で0.1kgに満たず、丸めで順位が決まる"
+    },
+    {
+      "what": "1業者当たりの採捕量",
+      "reason": "採捕量と客の数から決まる業者の規模の値で、1人当たりの値を採った"
+    },
+    {
+      "what": "採捕量の少ない魚種 (いしだい・おこぜ・はぜ・さけ・ます類など) と「その他」",
+      "reason": "0でない県が少ないか、中身が読み取れない"
+    },
+    {
+      "what": "大海区別の値",
+      "reason": "県の値でない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "遊漁船で釣りをした人が多い都道府県は？",
+      "rankingKey": "fishing-boat-angling-customer-count"
+    },
+    {
+      "question": "遊漁船業者の数が多い都道府県は？",
+      "rankingKey": "fishing-boat-angling-operator-count"
+    },
+    {
+      "question": "遊漁船の客が釣ったマアジの量が多い都道府県は？",
+      "rankingKey": "fishing-boat-angling-horse-mackerel-catch"
+    }
+  ]
+}

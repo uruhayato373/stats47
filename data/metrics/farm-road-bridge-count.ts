@@ -24,6 +24,17 @@ export const farmRoadBridgeCount: MetricConfig = {
   "surveyId": "farm-road-survey",
   "supplementalSources": [
     {
+      "years": [2007, 2008, 2009],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「農業資源調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2022
       ],
@@ -137,16 +148,7 @@ export const farmRoadBridgeCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2022,
-      2023,
-      2024
-    ]
+    "years": [2007, 2008, 2009, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024]
   },
   "yearFormat": "calendar",
   "visualization": {

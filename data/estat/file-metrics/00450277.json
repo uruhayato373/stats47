@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450277",
+  "survey": "子どもを守る地域ネットワーク等調査",
+  "files": {
+    "000028818313": {
+      "sha256": "e4690fb46fd7d3b6abc810d93d49459cd1ef12ee4772341974cdb9af564404bf",
+      "table": "第11表 要保護児童対策調整機関の職員数（平成25年４月１日）－職員の割合，都道府県別×正規職員－正規職員以外×専任職員－兼任職員"
+    },
+    "000028819122": {
+      "sha256": "c9620593bfb7b8339b1a43299714d3640d1da60fb5ac502e436002fde71292a0",
+      "table": "第25表 地域協議会登録ケース数（平成24年度末）－登録ケース数の割合，都道府県別×要保護児童ケース（うち児童虐待、非行、不登校・いじめ、その他）－要支援児童ケース－特定妊婦ケース別"
+    },
+    "000028831188": {
+      "sha256": "df1c560f8c0637f0cae1b51c971f1eb0913a04eea9df0b1a4379c037ca76b0f0",
+      "table": "第46表 訪問率（平成24年度中に乳児家庭全戸訪問事業で訪問した家庭数／平成24年度中の出生数），都道府県別"
+    },
+    "000028831457": {
+      "sha256": "f149f89ff7667aadb7c9230a43b207ee09f6e2c2d17ad9b5bc4a96444dee5327",
+      "table": "第56表 乳児家庭全戸訪問事業の実施により何らかの支援が必要とされた家庭の数－市町村の割合（平成24年度中に何らかの支援が必要とされた対象者（家庭）数／平成24年度中に実際に訪問した対象者（家庭）数）－都道府県別"
+    },
+    "000028831604": {
+      "sha256": "6b00890ced1236e63287c8ad094934898dedfc6917c7b1133305c2d119b659c7",
+      "table": "第61表 市町村数（平成25年４月１日）－市町村の割合，都道府県別×養育支援訪問事業実施の有無別×無の場合の理由（複数回答）別"
+    },
+    "000028831964": {
+      "sha256": "bb99c2c285da46db6d3cddbc0214fb74b2fe326ccb496fd6d3488d53610c13bd",
+      "table": "第73表 養育支援訪問事業で訪問した家庭数（平成24年度）（実家庭数）－うち特定妊婦の数（平成24年度）－市町村の割合，都道府県別"
+    }
+  },
+  "metrics": [
+    {
+      "key": "child-protection-council-case-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028819122",
+          "sheet": "第25表",
+          "column": 1,
+          "header": "地域協議会登録ケース数"
+        }
+      ]
+    },
+    {
+      "key": "child-protection-council-abuse-case-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028819122",
+          "sheet": "第25表",
+          "column": 2,
+          "header": "要保護児童/児童虐待"
+        }
+      ]
+    },
+    {
+      "key": "child-protection-council-needs-support-child-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028819122",
+          "sheet": "第25表",
+          "column": 7,
+          "header": "要支援児童数"
+        }
+      ]
+    },
+    {
+      "key": "child-protection-council-specified-pregnant-women-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028819122",
+          "sheet": "第25表",
+          "column": 8,
+          "header": "特定妊婦"
+        }
+      ]
+    },
+    {
+      "key": "child-protection-council-coordinator-staff-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000028818313",
+          "sheet": "第11表",
+          "column": 9,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "child-protection-council-coordinator-fulltime-staff-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000028818313",
+          "sheet": "第11表",
+          "column": 7,
+          "header": "合計/専任職員"
+        }
+      ]
+    },
+    {
+      "key": "newborn-home-visit-program-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028831188",
+          "sheet": "第46表",
+          "block": 1,
+          "column": 2,
+          "header": "訪問した家庭数と出生率に占める訪問率"
+        }
+      ]
+    },
+    {
+      "key": "newborn-home-visit-program-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028831188",
+          "sheet": "第46表",
+          "column": 2,
+          "header": "訪問した家庭数と出生率に占める訪問率"
+        }
+      ]
+    },
+    {
+      "key": "newborn-home-visit-support-needed-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028831457",
+          "sheet": "第56表",
+          "column": 1,
+          "header": "何らかの支援が必要とされた家庭数"
+        }
+      ]
+    },
+    {
+      "key": "child-rearing-support-visit-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000028831964",
+          "sheet": "第73表",
+          "column": 1,
+          "header": "養育支援訪問事業で訪問した家庭数"
+        }
+      ]
+    },
+    {
+      "key": "child-rearing-support-visit-municipality-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "points": [
+        {
+          "year": 2013,
+          "file": "000028831604",
+          "sheet": "第61表",
+          "block": 1,
+          "column": 2,
+          "header": "養育支援訪問事業を実施"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "協議会の開催回数・構成機関・調整機関の置き場所・運営の課題などの内訳",
+      "reason": "市町村の数の内訳で、県の市町村の数に左右され題が伝わりにくい"
+    },
+    {
+      "what": "非行・不登校・いじめなどのケース登録数",
+      "reason": "全国で数千件と少なく、市町村ごとの登録の考え方の違いで順位が揺れる"
+    },
+    {
+      "what": "支援が必要とされた家庭のうち養育支援訪問事業で対応した数、養育支援訪問の特定妊婦の数",
+      "reason": "訪問を受けた家庭の数の内訳で、総数を採用した"
+    },
+    {
+      "what": "養育支援訪問の延べ訪問回数",
+      "reason": "表の上段・下段の単位の書き方が中身と合わず、何の値かを確かめられない"
+    },
+    {
+      "what": "訪問事業を行わない理由・訪問者の職種・研修の有無など",
+      "reason": "市町村の数の内訳で、県によっては数市町村しかなく順位が揺れる"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "赤ちゃんのいる家庭への全戸訪問の訪問率が高い都道府県は？",
+      "rankingKey": "newborn-home-visit-program-rate"
+    },
+    {
+      "question": "見守りの必要な子どものケース登録数が多い都道府県は？",
+      "rankingKey": "child-protection-council-case-count"
+    },
+    {
+      "question": "出産前から支援の必要な妊婦（特定妊婦）の登録数が多い都道府県は？",
+      "rankingKey": "child-protection-council-specified-pregnant-women-count"
+    }
+  ]
+}

@@ -1444,10 +1444,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4736751d36e180d2"
+        "configHash": "b880a1f9a120b960"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6408,10 +6421,35 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "71e736fa05979f8d"
+        "configHash": "59e7256cd956ec8f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8431,6 +8469,30 @@
       "themes": []
     },
     {
+      "metricKey": "general-warehouse-stored-goods-weight",
+      "pageId": null,
+      "title": "普通倉庫に預けられている荷物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "39fa7f8093862a3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-warehouse-stored-goods-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-physical-education-expense-municipal",
       "pageId": "ranking:health-physical-education-expense-municipal",
       "title": "保健体育費",
@@ -8512,6 +8574,30 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-graduate-job-placement-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "honeybee-pollination-greenhouse-area",
+      "pageId": null,
+      "title": "ミツバチで受粉するハウス野菜の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002569262"
+        },
+        "fetcherKey": "manual",
+        "configHash": "202e9f1a9953b02d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:honeybee-pollination-greenhouse-area",
           "kind": "ranking"
         }
       ],
@@ -11038,6 +11124,30 @@
       "consumers": [
         {
           "pageId": "ranking:motor-vehicle-wholesale-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-bedridden-prevention-education-sessions",
+      "pageId": null,
+      "title": "寝たきり予防の健康教育の開催回数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384247"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa5f18d5292fccc8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-bedridden-prevention-education-sessions",
           "kind": "ranking"
         }
       ],

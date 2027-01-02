@@ -932,6 +932,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-burden-expenses",
+      "pageId": null,
+      "title": "子育ての出費がかさむことが負担の人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000008537779"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5c196ba59a96ddac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-burden-expenses",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boarding-house-revenue",
       "pageId": "ranking:boarding-house-revenue",
       "title": "下宿業の収入額",
@@ -1546,6 +1570,30 @@
       "consumers": [
         {
           "pageId": "ranking:child-dental-caries-rate-junior-high",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-rearing-support-visit-household-count",
+      "pageId": null,
+      "title": "養育支援訪問を受けた家庭の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028831964"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ecf66fb11a78bff4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-rearing-support-visit-household-count",
           "kind": "ranking"
         }
       ],
@@ -3094,6 +3142,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-scaffold",
+      "pageId": null,
+      "title": "とび工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-scaffold",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "contract-production-farm-entity-count",
       "pageId": "ranking:contract-production-farm-entity-count",
       "title": "契約生産をする農業経営体の数",
@@ -4515,10 +4587,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "84fee4efe9e6230c"
+        "configHash": "90e90de1cd1d3ce2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6364,6 +6455,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-mackerel-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったサバ類の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-mackerel-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fitness-club-workers",
       "pageId": "ranking:fitness-club-workers",
       "title": "フィットネスクラブ・スポーツジムで働く人の数",
@@ -6898,6 +7013,30 @@
       "themes": []
     },
     {
+      "metricKey": "fruit-shipment-to-wholesale-market-volume",
+      "pageId": null,
+      "title": "農協や業者が卸売市場へ出荷した果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397776"
+        },
+        "fetcherKey": "manual",
+        "configHash": "421de752295c7079"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-shipment-to-wholesale-market-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "garbage-total-output",
       "pageId": "ranking:garbage-total-output",
       "title": "ごみ総排出量",
@@ -7299,8 +7438,23 @@
           "cdCat01": "120",
           "cdTab": "0870"
         },
-        "derived": false,
-        "configHash": "f295dc65d314c8b0"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c121c81e728038e1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9730,6 +9884,30 @@
         },
         {
           "pageId": "ranking:insurance-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intercity-rail-passengers-by-residence",
+      "pageId": null,
+      "title": "新幹線や特急を利用した県民の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031561733"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e0372a77747d97e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-passengers-by-residence",
           "kind": "ranking"
         }
       ],
@@ -13672,6 +13850,30 @@
       "consumers": [
         {
           "pageId": "ranking:private-karate-aikido-hall-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-non-wooden-factory-warehouse-stock-floor-area",
+      "pageId": null,
+      "title": "木造以外の工場・倉庫の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ffbf407b85eabfd6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-non-wooden-factory-warehouse-stock-floor-area",
           "kind": "ranking"
         }
       ],
@@ -18560,6 +18762,30 @@
         },
         {
           "pageId": "ranking:urbanization-control-area-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-organized-shipment-volume",
+      "pageId": null,
+      "title": "農協や組合が集めて出荷した野菜の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145001"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fa417c4b9b64067"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-organized-shipment-volume",
           "kind": "ranking"
         }
       ],

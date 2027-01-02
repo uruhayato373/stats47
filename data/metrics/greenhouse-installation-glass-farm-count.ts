@@ -25,12 +25,21 @@ export const greenhouseInstallationGlassFarmCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2003],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「園芸施設共済統計表」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "years": [
-      2005,
-      2007,
-      2009
-    ]
+    "years": [2003, 2005, 2007, 2009]
   },
   "yearFormat": "fiscal",
   "visualization": {

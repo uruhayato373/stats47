@@ -10008,6 +10008,30 @@
       "themes": []
     },
     {
+      "metricKey": "golf-course-member-count",
+      "pageId": null,
+      "title": "ゴルフ場の会員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229309"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e6077bf1c94086a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-course-member-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "grape-campbell-early-shipment-volume",
       "pageId": "ranking:grape-campbell-early-shipment-volume",
       "title": "キャンベルアーリー(ぶどう)の出荷量",
@@ -11287,6 +11311,30 @@
       "consumers": [
         {
           "pageId": "ranking:livestock-mutual-aid-medical-payout-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "local-government-medical-building-floor-area",
+      "pageId": null,
+      "title": "自治体が持つ医療施設の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757156"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14d9579557156438"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-government-medical-building-floor-area",
           "kind": "ranking"
         }
       ],
@@ -18732,10 +18780,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7d1d41e7e0562dc8"
+        "configHash": "47be96fba6a85c5a"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -1709,6 +1709,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-foliage-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り葉の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-foliage-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dairy-breed-slaughter-count",
       "pageId": "ranking:dairy-breed-slaughter-count",
       "title": "乳牛のと畜頭数",
@@ -4143,6 +4167,30 @@
       ]
     },
     {
+      "metricKey": "environmental-measurement-industry-employee-count",
+      "pageId": null,
+      "title": "環境計量証明業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232324"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aef8092c880c075f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:environmental-measurement-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "family-register-staff-count",
       "pageId": "ranking:family-register-staff-count",
       "title": "戸籍事務を担当する職員の数",
@@ -6555,6 +6603,30 @@
       "consumers": [
         {
           "pageId": "ranking:forestry-cooperative-female-officer-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forestry-daily-wage-fixed-pay",
+      "pageId": null,
+      "title": "定額制で林業の仕事をする人の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-fixed-pay",
           "kind": "ranking"
         }
       ],
@@ -12779,6 +12851,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-farm-seed-use-volume",
+      "pageId": null,
+      "title": "農家が種もみに使った米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563096"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3c7cb157d6d1f752"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-seed-use-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rubber-belt-hose-industrial-rubber-manufacturing-employee-count",
       "pageId": "ranking:rubber-belt-hose-industrial-rubber-manufacturing-employee-count",
       "title": "ゴムベルト・ゴムホース・工業用ゴム製品製造業の従業者数",
@@ -14775,6 +14871,30 @@
       "consumers": [
         {
           "pageId": "ranking:travel-excluding-commute-avg-time-male-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "typhoid-fever-patients",
+      "pageId": null,
+      "title": "腸チフスの患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412855"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f1cbb8ace5793ccf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:typhoid-fever-patients",
           "kind": "ranking"
         }
       ],

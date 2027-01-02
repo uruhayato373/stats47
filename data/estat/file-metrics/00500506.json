@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500506",
+  "survey": "蚕業に関する調査",
+  "files": {
+    "000001216535": {
+      "sha256": "5c0d861079e216ffdc371f28cc08f878cb3e9a4c941a665c48032d4f8950c1cc",
+      "table": "項目別統計表_3_養蚕_特殊用途用繭の生産状況、天蚕繭の生産状況"
+    },
+    "000001216542": {
+      "sha256": "23c401b39b770ef07dc742ea1ad0dccdec2658bbef202b18ac8ab4b7bc6e55c4",
+      "table": "都府県別年次別関連統計表_6_都府県別養蚕概況_平成18年度養蚕概況"
+    },
+    "000001216563": {
+      "sha256": "1416f1a969eeadb643d0e33eb82e1e8ba67c3f78ca33b38f643bbc77dbd4e10a",
+      "table": "都府県別年次別関連統計表_6_都府県別養蚕概況_平成17年度養蚕概況"
+    },
+    "000002216838": {
+      "sha256": "6947bf07b75218205deb0f1bea4d232c15f8abe57ce0c9dfdb11b075f4a40e12",
+      "table": "都府県別年次別関連統計表_3-1-1_都府県別養蚕概況_平成１９年度養蚕概況"
+    },
+    "000002657553": {
+      "sha256": "7c71da3e00868ca56f11aa7eb9a04aa2ec72a884b49f82fb28465956e5cb0d9a",
+      "table": "項目別統計表_2-6_養蚕_天蚕繭の生産状況"
+    },
+    "000002657564": {
+      "sha256": "4e0d8754849d3f58626a203d428c98e2d408b36c449c87f487cf393b8dacf23e",
+      "table": "都道府県別年次別関連統計表_1-1_都府県別養蚕概況_平成２０年度養蚕概況"
+    },
+    "000002657565": {
+      "sha256": "4aa1d082583bb8c32c4bb39ed694308a15d7f172a11278c72b9a47e9ccf6ea71",
+      "table": "都道府県別年次別関連統計表_1-2_都府県別養蚕概況_養蚕農家数"
+    },
+    "000006714143": {
+      "sha256": "f4669f057928d308d21c8ba1e8696f4decea5835e0ad6c87bab8573dc4d070e8",
+      "table": "関連主要統計_1_平成16年度都道府県別養蚕概況"
+    },
+    "000006714144": {
+      "sha256": "b01f282ccfbcd3f7193dc4eb9c0cc515f0d33e120a4fb21c55eabccd0e13949a",
+      "table": "関連主要統計_2-1_都道府県別養蚕概況の推移_養蚕農家数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "silkworm-farm-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 1995,
+          "file": "000006714144",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "平成/7年"
+        },
+        {
+          "year": 1996,
+          "file": "000006714144",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "平成/8年"
+        },
+        {
+          "year": 1997,
+          "file": "000006714144",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成/9年"
+        },
+        {
+          "year": 1998,
+          "file": "000006714144",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成/10年"
+        },
+        {
+          "year": 1999,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 2,
+          "header": "平成/11年"
+        },
+        {
+          "year": 2000,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 3,
+          "header": "平成/12年"
+        },
+        {
+          "year": 2001,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 4,
+          "header": "平成/13年"
+        },
+        {
+          "year": 2002,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 5,
+          "header": "平成/14年"
+        },
+        {
+          "year": 2003,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 6,
+          "header": "平成/15年"
+        },
+        {
+          "year": 2004,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 7,
+          "header": "平成/16年"
+        },
+        {
+          "year": 2005,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 8,
+          "header": "平成/17年"
+        },
+        {
+          "year": 2006,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 9,
+          "header": "平成/18年"
+        },
+        {
+          "year": 2007,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 10,
+          "header": "平成/19年"
+        },
+        {
+          "year": 2008,
+          "file": "000002657565",
+          "sheet": "(2)養蚕農家",
+          "column": 11,
+          "header": "(単位:戸)/平成/20年"
+        }
+      ]
+    },
+    {
+      "key": "cocoon-harvest-per-silkworm-farm",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006714143",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "一戸当たり/収繭量/(kg)"
+        },
+        {
+          "year": 2005,
+          "file": "000001216563",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "一戸当たり/収繭量/(kg)"
+        },
+        {
+          "year": 2006,
+          "file": "000001216542",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "一戸当たり/収繭量/(kg)"
+        },
+        {
+          "year": 2007,
+          "file": "000002216838",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "一戸当たり/収繭量(kg)"
+        },
+        {
+          "year": 2008,
+          "file": "000002657564",
+          "sheet": "(1)養蚕概況 (x)",
+          "column": 12,
+          "header": "一戸当たり/収繭量/(kg)"
+        }
+      ]
+    },
+    {
+      "key": "mulberry-field-area-per-silkworm-farm",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000006714143",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "一戸当たり/桑栽培/面積(a)"
+        },
+        {
+          "year": 2005,
+          "file": "000001216563",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "一戸当たり/桑栽培/面積(a)"
+        },
+        {
+          "year": 2006,
+          "file": "000001216542",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "一戸当たり/桑園/面積(a)"
+        },
+        {
+          "year": 2007,
+          "file": "000002216838",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "一戸当たり/桑園面積(a)"
+        },
+        {
+          "year": 2008,
+          "file": "000002657564",
+          "sheet": "(1)養蚕概況 (x)",
+          "column": 9,
+          "header": "一戸当たり/桑園/面積(a)"
+        }
+      ]
+    },
+    {
+      "key": "wild-silkworm-farm-household-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000001216535",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "飼育農/家戸数"
+        },
+        {
+          "year": 2008,
+          "file": "000002657553",
+          "sheet": "(6)天蚕繭 (x)",
+          "column": 4,
+          "header": "飼育農/家戸数"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "稚蚕の人工飼料育の普及率",
+      "reason": "割合が100%を超える県が毎回あり、養蚕が無くなった県も混ざるため、値の意味が定まらない"
+    },
+    {
+      "what": "桑園面積・掃立卵量 (飼育数量)・収繭量",
+      "reason": "2004年までは繭生産統計の長い年の表に同じ題材があり、そちらの指標に使った"
+    },
+    {
+      "what": "桑園の使用面積・新植や転換の面積",
+      "reason": "桑畑の使い方の事務的な内訳で、題だけでは意味が伝わらない"
+    },
+    {
+      "what": "蚕期別 (春・夏・秋) の農家数・飼育数量・収繭量",
+      "reason": "季節の区分で分けた値で、年間の値と順位がほぼ同じになる"
+    },
+    {
+      "what": "稚蚕共同飼育所・稚蚕の飼育形態・年間飼育回数別の戸数",
+      "reason": "飼育の方法の事務的な内訳で、県ごとに0〜数か所しか無い"
+    },
+    {
+      "what": "桑収穫機・自動飼育機械",
+      "reason": "持つ農家が全国で数十戸しか無い"
+    },
+    {
+      "what": "特殊用途用繭・蚕品種別の飼育箱数",
+      "reason": "載っている県が10〜15しか無く、品種名では意味が伝わらない"
+    },
+    {
+      "what": "天蚕の飼育量・収繭量",
+      "reason": "0でない県が6〜8しか無く、数戸の農家の出来で決まる"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "養蚕農家が多い都道府県は？",
+      "rankingKey": "silkworm-farm-household-count"
+    },
+    {
+      "question": "養蚕農家1戸当たりの繭の生産量が多い都道府県は？",
+      "rankingKey": "cocoon-harvest-per-silkworm-farm"
+    },
+    {
+      "question": "養蚕農家1戸当たりの桑畑の面積が広い都道府県は？",
+      "rankingKey": "mulberry-field-area-per-silkworm-farm"
+    }
+  ]
+}

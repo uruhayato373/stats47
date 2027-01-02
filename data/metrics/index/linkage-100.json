@@ -1624,10 +1624,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7959bde130e90b1c"
+        "configHash": "b368d69dacece8f2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -1718,6 +1731,30 @@
       "consumers": [
         {
           "pageId": "ranking:blood-pressure-monitor-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "bowling-annual-game-count",
+      "pageId": null,
+      "title": "ボウリングの年間ゲーム数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229315"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7e0f29888b7ea38b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bowling-annual-game-count",
           "kind": "ranking"
         }
       ],
@@ -4533,10 +4570,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c7a44853863cb1c0"
+        "configHash": "658e474580154bde"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4570,10 +4626,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "4eaa8351ebc88926"
+        "configHash": "6c3d483f926fa998"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4607,10 +4682,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c1fa28f7b14bb258"
+        "configHash": "6af02db971ee271e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7137,6 +7231,30 @@
       "themes": [
         "public-assistance"
       ]
+    },
+    {
+      "metricKey": "housing-stock-built-before-1951-floor-area",
+      "pageId": null,
+      "title": "戦前から戦後すぐに建った住宅の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757153"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b7ecfbe8a24fb3f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:housing-stock-built-before-1951-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "imported-necktie-price",
@@ -19037,10 +19155,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ee285d3619077b59"
+        "configHash": "6a63f31a301b0841"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -2110,10 +2110,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8158fe73bcac1708"
+        "configHash": "908be83761ac66a2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4720,6 +4733,30 @@
       "themes": []
     },
     {
+      "metricKey": "forest-insurance-payout",
+      "pageId": null,
+      "title": "森林保険で支払われた保険金",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359811"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dd651c3db782572c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-insurance-payout",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forestry-cooperative-pulpwood-sales-volume",
       "pageId": "ranking:forestry-cooperative-pulpwood-sales-volume",
       "title": "森林組合のパルプ用材などの販売量",
@@ -5403,8 +5440,23 @@
           "cdCat01": "110",
           "cdTab": "0880"
         },
-        "derived": false,
-        "configHash": "8e127b038e82de2a"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7ea35178efba7e33"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7236,10 +7288,23 @@
                 "cdCat03": "010000000"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2e409558448a540b"
+        "configHash": "b6ddd1ee6856832d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7970,10 +8035,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "37dc32a587096844"
+        "configHash": "ea8ebbd9a5f90802"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9248,10 +9326,23 @@
                 "cdTab": "703-2021"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4be9d2aa7e5a0681"
+        "configHash": "4eb65876c31adaad"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13049,6 +13140,30 @@
       "themes": []
     },
     {
+      "metricKey": "residential-land-private-development-area",
+      "pageId": null,
+      "title": "民間の発注で造成した住宅用地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008955824"
+        },
+        "fetcherKey": "manual",
+        "configHash": "89ff7acfac27005a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-private-development-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-pesticide-cost-per-10a",
       "pageId": "ranking:rice-pesticide-cost-per-10a",
       "title": "米作りの10a当たり農薬費",
@@ -15118,6 +15233,30 @@
       "consumers": [
         {
           "pageId": "ranking:secondary-education-school-lower-classes-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "silkworm-farm-household-count",
+      "pageId": null,
+      "title": "養蚕農家の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657565"
+        },
+        "fetcherKey": "manual",
+        "configHash": "480e12924f498331"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:silkworm-farm-household-count",
           "kind": "ranking"
         }
       ],

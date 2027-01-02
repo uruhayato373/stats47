@@ -2098,6 +2098,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-father-walks-always",
+      "pageId": null,
+      "title": "赤ちゃんをいつも散歩に連れ出す父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-walks-always",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "births-age-40-44",
       "pageId": "ranking:births-age-40-44",
       "title": "出生数",
@@ -4850,10 +4874,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "3628ee2869b354eb"
+        "configHash": "4a6d66760f09b3d1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6231,6 +6274,54 @@
       "themes": []
     },
     {
+      "metricKey": "general-warehouse-stored-steel-weight",
+      "pageId": null,
+      "title": "普通倉庫に預けられている鉄鋼の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "39fa7f8093862a3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-warehouse-stored-steel-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-cherry-tomato-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるミニトマトの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-cherry-tomato-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "greenhouse-insurance-coverage-per-area",
       "pageId": "ranking:greenhouse-insurance-coverage-per-area",
       "title": "ハウス・温室1a当たりの共済の補償額",
@@ -6261,6 +6352,30 @@
       "consumers": [
         {
           "pageId": "ranking:greenhouse-insurance-coverage-per-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-vegetable-facility-area",
+      "pageId": null,
+      "title": "野菜を育てるガラス室・ハウスの面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719367"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7464bf48bdfe303b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-vegetable-facility-area",
           "kind": "ranking"
         }
       ],
@@ -7089,6 +7204,30 @@
         },
         {
           "pageId": "ranking:hpv-vaccination-third-dose-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "indigo-harvest-volume",
+      "pageId": null,
+      "title": "藍の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519102"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eac89f8df4c713cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:indigo-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -8111,10 +8250,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "17cdb13909877684"
+        "configHash": "919190b55c42921a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10628,10 +10780,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0afa62884cf62003"
+        "configHash": "4205de9611757cb5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13955,10 +14126,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bc5aa3ed7e9ab2fc"
+        "configHash": "96e3fbf1d36f8536"
       },
       "dependencies": [],
       "normalizationDependencies": [

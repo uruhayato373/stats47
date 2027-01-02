@@ -5852,6 +5852,30 @@
       "themes": []
     },
     {
+      "metricKey": "greenhouse-green-bean-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるさやいんげんの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-green-bean-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-graduates-non-regular-employment-share",
       "pageId": "ranking:high-school-graduates-non-regular-employment-share",
       "title": "高校卒業後に正社員でない形で就職する人の割合",
@@ -7099,6 +7123,30 @@
       "consumers": [
         {
           "pageId": "ranking:induction-cooker-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "inspected-wheat-volume",
+      "pageId": null,
+      "title": "検査を受けた小麦の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722670"
+        },
+        "fetcherKey": "manual",
+        "configHash": "79f559e13f47f834"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-wheat-volume",
           "kind": "ranking"
         }
       ],
@@ -12453,6 +12501,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-orchid-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えの洋ランの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-orchid-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-employees-company",
       "pageId": "ranking:private-employees-company",
       "title": "従業者数",
@@ -14915,10 +14987,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0d0a2b2442b0f117"
+        "configHash": "4d91f178c4f2aecb"
       },
       "dependencies": [],
       "normalizationDependencies": [

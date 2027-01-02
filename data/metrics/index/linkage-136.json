@@ -1546,10 +1546,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c1e0f5c78aeee01e"
+        "configHash": "adbdd7539a020650"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -4107,6 +4120,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-carnation-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のカーネーション1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-carnation-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "daikon-radish-price",
       "pageId": "ranking:daikon-radish-price",
       "title": "だいこんの価格",
@@ -5909,10 +5946,29 @@
           "cdTab": "100"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "2d7cd4ebc68dc450"
+        "configHash": "2f19534de680b656"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12472,6 +12528,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-breast-cancer-screening-rate",
+      "pageId": null,
+      "title": "市町村の乳がん検診の受診率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-breast-cancer-screening-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-like-facility-screening-count",
       "pageId": "ranking:museum-like-facility-screening-count",
       "title": "博物館類似施設の映写会の開催件数",
@@ -13828,6 +13908,54 @@
       "themes": [
         "ports"
       ]
+    },
+    {
+      "metricKey": "potted-orchid-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えの洋ラン1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-orchid-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-plant-wholesale-value",
+      "pageId": null,
+      "title": "卸売市場の鉢植えの花・植物の取引額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-plant-wholesale-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "prefectural-public-building-floor-area",

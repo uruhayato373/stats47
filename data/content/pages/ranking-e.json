@@ -706,6 +706,78 @@
       "published": true
     },
     {
+      "id": "ranking:education-farm-council-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-council-municipality-count",
+      "title": "教育ファームを進める協議会をつくった市区町村の数",
+      "href": "/ranking/education-farm-council-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-farmer-introduction-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-farmer-introduction-municipality-count",
+      "title": "教育ファームの受け入れ農家を紹介する市区町村の数",
+      "href": "/ranking/education-farm-farmer-introduction-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-farmer-run-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-farmer-run-municipality-count",
+      "title": "農家や漁業者が教育ファームに取り組む市区町村の数",
+      "href": "/ranking/education-farm-farmer-run-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-financial-support-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-financial-support-municipality-count",
+      "title": "教育ファームにお金の支援をする市区町村の数",
+      "href": "/ranking/education-farm-financial-support-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-municipality-count",
+      "title": "教育ファームに取り組む市区町村の数",
+      "href": "/ranking/education-farm-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-municipality-run-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-municipality-run-municipality-count",
+      "title": "市区町村や教育委員会が教育ファームに取り組む市区町村の数",
+      "href": "/ranking/education-farm-municipality-run-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-other-group-run-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-other-group-run-municipality-count",
+      "title": "民間団体などが教育ファームに取り組む市区町村の数",
+      "href": "/ranking/education-farm-other-group-run-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-plan-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-plan-municipality-count",
+      "title": "教育ファームを進める計画を作った市区町村の数",
+      "href": "/ranking/education-farm-plan-municipality-count",
+      "published": false
+    },
+    {
+      "id": "ranking:education-farm-school-run-municipality-count",
+      "kind": "ranking",
+      "key": "education-farm-school-run-municipality-count",
+      "title": "学校などの教育機関が教育ファームに取り組む市区町村の数",
+      "href": "/ranking/education-farm-school-run-municipality-count",
+      "published": false
+    },
+    {
       "id": "ranking:education-general-affairs-expense-prefecture",
       "kind": "ranking",
       "key": "education-general-affairs-expense-prefecture",
@@ -1042,6 +1114,14 @@
       "published": true
     },
     {
+      "id": "ranking:ehec-infection-patients",
+      "kind": "ranking",
+      "key": "ehec-infection-patients",
+      "title": "腸管出血性大腸菌（O157など）感染症の患者数",
+      "href": "/ranking/ehec-infection-patients",
+      "published": false
+    },
+    {
       "id": "ranking:elderly-75plus-far-from-medical-household-ratio",
       "kind": "ranking",
       "key": "elderly-75plus-far-from-medical-household-ratio",
@@ -1370,6 +1450,14 @@
       "published": true
     },
     {
+      "id": "ranking:elderly-home-visit-guidance-persons",
+      "kind": "ranking",
+      "key": "elderly-home-visit-guidance-persons",
+      "title": "保健師などの訪問指導を受けた人の数",
+      "href": "/ranking/elderly-home-visit-guidance-persons",
+      "published": false
+    },
+    {
       "id": "ranking:elderly-household-detail",
       "kind": "ranking",
       "key": "elderly-household-detail",
@@ -1432,6 +1520,14 @@
       "title": "老人医療受給件数",
       "href": "/ranking/elderly-medical-benefit-case-count-treatment",
       "published": true
+    },
+    {
+      "id": "ranking:elderly-medical-care-certificate-holders",
+      "kind": "ranking",
+      "key": "elderly-medical-care-certificate-holders",
+      "title": "老人医療の受給者証を持つ人の数",
+      "href": "/ranking/elderly-medical-care-certificate-holders",
+      "published": false
     },
     {
       "id": "ranking:elderly-medical-expense-treatment",
@@ -6402,6 +6498,22 @@
       "published": true
     },
     {
+      "id": "ranking:environmental-measurement-industry-employee-count",
+      "kind": "ranking",
+      "key": "environmental-measurement-industry-employee-count",
+      "title": "環境計量証明業の従業者数",
+      "href": "/ranking/environmental-measurement-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:environmental-measurement-industry-sales-amount",
+      "kind": "ranking",
+      "key": "environmental-measurement-industry-sales-amount",
+      "title": "環境計量証明業の年間売上高",
+      "href": "/ranking/environmental-measurement-industry-sales-amount",
+      "published": false
+    },
+    {
       "id": "ranking:environmental-pollution-measurement-sales",
       "kind": "ranking",
       "key": "environmental-pollution-measurement-sales",
@@ -6818,6 +6930,30 @@
       "published": true
     },
     {
+      "id": "ranking:esthetic-salon-annual-sales-survey",
+      "kind": "ranking",
+      "key": "esthetic-salon-annual-sales-survey",
+      "title": "特定サービス産業実態調査のエステサロンの年間売上高",
+      "href": "/ranking/esthetic-salon-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:esthetic-salon-count-survey",
+      "kind": "ranking",
+      "key": "esthetic-salon-count-survey",
+      "title": "特定サービス産業実態調査のエステサロンの数",
+      "href": "/ranking/esthetic-salon-count-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:esthetic-salon-employee-count-survey",
+      "kind": "ranking",
+      "key": "esthetic-salon-employee-count-survey",
+      "title": "特定サービス産業実態調査のエステサロンで働く人の数",
+      "href": "/ranking/esthetic-salon-employee-count-survey",
+      "published": false
+    },
+    {
       "id": "ranking:esthetic-salon-establishments",
       "kind": "ranking",
       "key": "esthetic-salon-establishments",
@@ -6944,6 +7080,30 @@
       "title": "会社などの役員の平均年齢",
       "href": "/ranking/executive-average-age",
       "published": true
+    },
+    {
+      "id": "ranking:exercise-guidance-persons",
+      "kind": "ranking",
+      "key": "exercise-guidance-persons",
+      "title": "保健所や市町村の運動指導を受けた延べ人数",
+      "href": "/ranking/exercise-guidance-persons",
+      "published": false
+    },
+    {
+      "id": "ranking:exhibition-display-industry-employee-count",
+      "kind": "ranking",
+      "key": "exhibition-display-industry-employee-count",
+      "title": "ディスプレイ業の従業者数",
+      "href": "/ranking/exhibition-display-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:exhibition-display-industry-sales-amount",
+      "kind": "ranking",
+      "key": "exhibition-display-industry-sales-amount",
+      "title": "ディスプレイ業の年間売上高",
+      "href": "/ranking/exhibition-display-industry-sales-amount",
+      "published": false
     },
     {
       "id": "ranking:expenditure-other-than-actual-worker-households",

@@ -1,0 +1,2065 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00550040",
+  "survey": "特定サービス産業実態調査",
+  "files": {
+    "000002229250": {
+      "sha256": "cba91a4bf4c8ed4446f20d56c8cf70a3dd58b5a21e9b04068335b50808a01e0f",
+      "table": "01 物品賃貸業_3_統計表データ"
+    },
+    "000002229255": {
+      "sha256": "22fb71b3d36f96ad2c1328a0a6750a834f012e84781c557ca49ae579ceb88499",
+      "table": "02 情報サービス業_3_統計表データ"
+    },
+    "000002229265": {
+      "sha256": "742687d24f34ef58d04c0bd0219c8000a3b40dd04f4a80c12f09d1e559997cdf",
+      "table": "16 葬儀業_3_統計表データ"
+    },
+    "000002229270": {
+      "sha256": "b5cf6c1b09a2e8df9c8fee65d363d48e8e3c8c9dc17822bd387866ea1c6d2cd6",
+      "table": "19 フィットネスクラブ_3_統計表データ"
+    },
+    "000002229275": {
+      "sha256": "cf1a687424dc6030375cae59d9f89cef30e8f3ffc151d8a5a0a178b71fa004fc",
+      "table": "23 カルチャーセンター_3_統計表データ"
+    },
+    "000002229280": {
+      "sha256": "bc2d1120c946701aadc9e20bed95ee3ba62693c31c13d01b3bd275ffe85d1141",
+      "table": "26 結婚式場業_3_統計表データ"
+    },
+    "000002229285": {
+      "sha256": "273bac4bec02b19c1db57ba981d35e2529db2152e9a01a849d82dc8a1b8a7771",
+      "table": "27 外国語会話教室_3_統計表データ"
+    },
+    "000002229300": {
+      "sha256": "cc3061a6192975ea0d15cf0d4fa3f93bfee3d466d874777adb3ff7efb5fb854a",
+      "table": "01 物品賃貸業_2_データ"
+    },
+    "000002229303": {
+      "sha256": "0e2331ec0fb4e704a7e5b46ed7490d5ecc78bb0432ab3c2bcb55b30e4854ba89",
+      "table": "02 情報サービス業_2_データ"
+    },
+    "000002229306": {
+      "sha256": "1892b78df7aa6b67a665bbf5cb48f43b2585f710a71dce00896e68be2380f687",
+      "table": "08 映画館_2_データ"
+    },
+    "000002229309": {
+      "sha256": "b45e4dbac7b138f82c8e5a55a7970bf68146225f3ab771036f9747b0b47a743b",
+      "table": "09 ゴルフ場_2_データ"
+    },
+    "000002229312": {
+      "sha256": "18768e2ded1e9101717f3e5f75ef890a26c50b7bf767dfa88f21ba3e5de35e1e",
+      "table": "12 テニス場（テニス練習場を含む。）_2_データ"
+    },
+    "000002229315": {
+      "sha256": "c00c29ade4133a6048147044c0f04eefefc26f533c495c907cb39e10ac4c74dc",
+      "table": "13 ボウリング場_2_データ"
+    },
+    "000002229318": {
+      "sha256": "7abb366b3e414a871aa97a74cce5ba08792b2aadd05f28895567603f4c3aa004",
+      "table": "18 遊園地・テーマパーク_2_データ"
+    },
+    "000002229321": {
+      "sha256": "4b64292bfb378dff177e5ad2a5b08941fd40d534ab22317dd6f6ff98e45855cd",
+      "table": "20 ゴルフ練習場_2_データ"
+    },
+    "000002229324": {
+      "sha256": "ca5757942c2bab8b44282b3b447f9e8634fb42526ff782e429ec7348a914cc5a",
+      "table": "24 劇場（貸しホールを含む。）_2_データ"
+    },
+    "000002232316": {
+      "sha256": "d596e2822e9a69f4fe41b9bda4bf8d667e7ffc8f85280de2a87ed4abe03adc1f",
+      "table": "02 情報サービス業_2_データ"
+    },
+    "000002232318": {
+      "sha256": "cdb32c468f5455d4907c8e3b4298a9509ae8b1fef23275fbff1e4c114c53b43c",
+      "table": "03 広告業_2_データ"
+    },
+    "000002232322": {
+      "sha256": "ebd71ec0834acd8bdeefe8f3a47dd64359ee17a184cd0e7bd3f34dd5d8d33b9b",
+      "table": "06 デザイン業_2_データ"
+    },
+    "000002232324": {
+      "sha256": "5c7f08709499564927eb24d3fcb7370f8bd351e50c548c24d5bda7f30a3b24e5",
+      "table": "10 環境計量証明業_2_データ"
+    },
+    "000002232326": {
+      "sha256": "681c85a1be3bbf4bfb5c1944bf2a33a5d98cb1cef2f55901a9b77a3b94d0838b",
+      "table": "14 ディスプレイ業_2_データ"
+    },
+    "000002232328": {
+      "sha256": "4763d88e771bc06a29e5f1f3b42d31f62f592c20afec5f2450ec778a25549ecc",
+      "table": "15 機械設計業_2_データ"
+    },
+    "000002232330": {
+      "sha256": "140dd6e9a329fbf4677ba971447196993f7ebc42722b9a00a7f702d793783708",
+      "table": "25 研究開発支援検査分析業_2_データ"
+    },
+    "000002232332": {
+      "sha256": "57893abe2731e2965045fce49d3cd2154ca357141e00cb65e5f9b1c1b136024b",
+      "table": "29 テレマーケティング業_2_データ"
+    },
+    "000002232359": {
+      "sha256": "b850863f44647cc026d3f6758b7254e49f58767b87ca7eeac6ac32d7d8292ce5",
+      "table": "02 情報サービス業_2_データ"
+    },
+    "000002232363": {
+      "sha256": "274b1eedc638d82037696f01d0654ea8319e41b9e4b2f3b10ddf8fb123e38542",
+      "table": "16 葬儀業_2_データ"
+    },
+    "000002232365": {
+      "sha256": "b4e136b01c443843b17e8114651502175f4863a5537096cccc958fa422591699",
+      "table": "19 フィットネスクラブ_2_データ"
+    },
+    "000002232367": {
+      "sha256": "b5f133d12ceb413395e4e6d6e946a03edffec7d8b8611ca9bdfad58f701eed26",
+      "table": "23 カルチャーセンター_2_データ"
+    },
+    "000002232369": {
+      "sha256": "88724e8d5f2f045dd2d648aabfdd7491003018de6e9fea37c6a363db0867c5e4",
+      "table": "26 結婚式場業_2_データ"
+    },
+    "000002232373": {
+      "sha256": "c45d2f55c9ff016b98435e69ff15b076aa74cd010ec1b42ec64d3123508c7dc2",
+      "table": "30 エステティック業_2_データ"
+    },
+    "000002232403": {
+      "sha256": "00be03519eaba4ff0efc6215dd74f062b4f142319a52601ecba951fc4a17293a",
+      "table": "02 情報サービス業_2_データ"
+    },
+    "000002232421": {
+      "sha256": "bd99323a43735ee538ec5ef9905ae99f21f5d18b4850ef7c82bfcb6294494ba4",
+      "table": "主要統計表_1_01 物品賃貸業"
+    },
+    "000002232423": {
+      "sha256": "aca2f158472cc929106c06068645d11f0f3044500e1e4eff29737f27e739f7f3",
+      "table": "主要統計表_3_03 広告業"
+    },
+    "000002232425": {
+      "sha256": "da386cc6ea09dbe484f56bd9eb7abc174f3dff8689be8ae98eb2ffe488a3d40a",
+      "table": "主要統計表_5_06 デザイン業"
+    },
+    "000002232426": {
+      "sha256": "4b2adf60034db6b0a403abd379c93ece8ca33929708dcba98c30faa9661b5764",
+      "table": "主要統計表_6_10 環境計量証明業"
+    },
+    "000002232427": {
+      "sha256": "ba61609f8fa15dabb02b135c644c987f1a22279ab7317a842ac80a6bab63c1b2",
+      "table": "主要統計表_7_14 ディスプレイ業"
+    },
+    "000002232428": {
+      "sha256": "66aa69d91779a1545442e379b87bda4213f5d3718a6bb82599faea3ec0688b11",
+      "table": "主要統計表_8_15 機械設計業"
+    },
+    "000002232429": {
+      "sha256": "60dc2e94fd737ede8a40cb00a744cb7f10eaa5ece5a77ee468909ac7725a62a9",
+      "table": "主要統計表_9_25 研究開発支援検査分析業"
+    },
+    "000002232430": {
+      "sha256": "50a02487449aa0a51211c603f8428558afe165549b2654f9a0f674927ec6bf4f",
+      "table": "主要統計表_10_29 テレマーケティング業"
+    },
+    "000002233037": {
+      "sha256": "12de5f7fa5e1910609843a829133cda5a9ae4579488932e963b37c2b7ad9a81b",
+      "table": "08 映画館_3_2001年統計票"
+    },
+    "000002233041": {
+      "sha256": "f1d3f7385a565d9b45cbab0b2df56d4e7ed328177c4926f9e73f9ad035f6b7aa",
+      "table": "09 ゴルフ場_3_2001年統計票"
+    },
+    "000002233049": {
+      "sha256": "7a4408be141c21ee4188474221b314305fef116336e02a57641d55d2fab35864",
+      "table": "12 テニス場_4_1999年統計表"
+    },
+    "000002233055": {
+      "sha256": "22635c77a67131258b78af83df91c3bbcbef9344886370c4d3fefdf01fa47f2f",
+      "table": "13 ボウリング場_3_2001年統計票"
+    },
+    "000002233062": {
+      "sha256": "d3f007c534b3ff0bfa3d66a5c9e2d9e3d63691e7e5a2358d089052d7af3ba6d8",
+      "table": "15 機械設計業_3_1999年統計表"
+    },
+    "000002233071": {
+      "sha256": "be14d9b0165d5242043d1345a53b3678548e0c8cab652d4b23f6b0cf280d3361",
+      "table": "18 遊園地・テーマパーク_3_2001年統計票"
+    },
+    "000002233080": {
+      "sha256": "7ae2accb05ce798ba3cb58a4c7e7e81b57a3c2a0d491a0ace834fa7becf49375",
+      "table": "20 ゴルフ練習場_4_1999年統計表"
+    },
+    "000002233091": {
+      "sha256": "cc15ba8b754845443b2d227dc2ba98610e9337713926c4f5495fcb561ee1dcc0",
+      "table": "24 劇場(貸しホールを含む)_3_2001年統計票"
+    },
+    "000002233109": {
+      "sha256": "5f06f92e581834a94bd947a2199600ef7a024e4e2113864b7b0aea4e349a6353",
+      "table": "29 テレマーケティング業_3_1999年統計表"
+    },
+    "000008656174": {
+      "sha256": "d8ed881af670cf68d4e2096b6882e7c0c77744193f5e15a965394aa751f1be8f",
+      "table": "16自動車賃貸業_3_統計表データ"
+    }
+  },
+  "metrics": [
+    {
+      "key": "information-service-industry-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002232403",
+          "sheet": "県別総括表",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2002,
+          "file": "000002232359",
+          "sheet": "県別第１表",
+          "column": 6,
+          "header": "就業者数(人)/従業者数(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232316",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229303",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229255",
+          "sheet": "Ⅱ－２表",
+          "column": 6,
+          "header": "【目次へ戻る】/就業者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "information-service-industry-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002232403",
+          "sheet": "県別総括表",
+          "column": 7,
+          "header": "事業所数、従業者数及び年間売上高/年間売上高/従業者数/(百万円)"
+        },
+        {
+          "year": 2002,
+          "file": "000002232359",
+          "sheet": "県別第１表",
+          "column": 7,
+          "header": "年間売上高(百万円)/従業者数(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232316",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229303",
+          "sheet": "都道府県別１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229255",
+          "sheet": "Ⅱ－２表",
+          "column": 7,
+          "header": "【目次へ戻る】/年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "goods-rental-leasing-industry-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232421",
+          "sheet": "県別事業所数等",
+          "column": 5,
+          "header": "事業所数、従業者数、年間売上高及びリース年間契約高/事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229300",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229250",
+          "sheet": "Ⅱ－２表",
+          "column": 6,
+          "header": "【目次へ戻る】/就業者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "goods-rental-leasing-industry-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232421",
+          "sheet": "県別事業所数等",
+          "column": 6,
+          "header": "事業所数、従業者数、年間売上高及びリース年間契約高/年間売上高(百万円)/従業者数/計/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229300",
+          "sheet": "都道府県別１表",
+          "column": 7,
+          "header": "年間売上高(百万円)/計/(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229250",
+          "sheet": "Ⅱ－２表",
+          "column": 7,
+          "header": "【目次へ戻る】/年間売上高(百万円)/計/(人)"
+        }
+      ]
+    },
+    {
+      "key": "advertising-industry-survey-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別事業所数等",
+          "column": 5,
+          "header": "都道府県別、事業所数、従業者数及び年間売上高/事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "advertising-industry-survey-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別事業所数等",
+          "column": 6,
+          "header": "都道府県別、事業所数、従業者数及び年間売上高/事業所数/年間売上高/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "design-industry-survey-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232425",
+          "sheet": "県別事業所数等",
+          "column": 5,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232322",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "design-industry-survey-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232425",
+          "sheet": "県別事業所数等",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/年間売上高/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232322",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "environmental-measurement-industry-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232426",
+          "sheet": "都道府県別年間売上高",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232324",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "就業者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "environmental-measurement-industry-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232426",
+          "sheet": "都道府県別年間売上高",
+          "column": 7,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/年間売上高/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232324",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "exhibition-display-industry-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232427",
+          "sheet": "県別・事業所数",
+          "column": 5,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/事業所/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232326",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "exhibition-display-industry-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232427",
+          "sheet": "県別・事業所数",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/年間売上高/事業所/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232326",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "mechanical-design-industry-survey-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233062",
+          "sheet": "都道府県",
+          "column": 5,
+          "header": "--------------事業所数----------------/従業者数/(人)"
+        },
+        {
+          "year": 2000,
+          "file": "000002232428",
+          "sheet": "県別事業所数等",
+          "column": 5,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/事業所/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232328",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "mechanical-design-industry-survey-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233062",
+          "sheet": "都道府県",
+          "column": 6,
+          "header": "--------------事業所数----------------/年間売上高/(百万円)"
+        },
+        {
+          "year": 2000,
+          "file": "000002232428",
+          "sheet": "県別事業所数等",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/年間売上高/事業所/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232328",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "research-testing-analysis-industry-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232429",
+          "sheet": "県別・事業所数",
+          "column": 5,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/事業所/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232330",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "就業者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "research-testing-analysis-industry-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232429",
+          "sheet": "県別・事業所数",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/年間売上高/事業所/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232330",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "telemarketing-industry-employee-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233109",
+          "sheet": "都道府県",
+          "column": 5,
+          "header": "-----事業所数-----/従業者数/(人)"
+        },
+        {
+          "year": 2000,
+          "file": "000002232430",
+          "sheet": "県別事業所数等",
+          "column": 5,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/従業者数/事業所/(人)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232332",
+          "sheet": "都道府県別第１表",
+          "column": 6,
+          "header": "事業所数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "telemarketing-industry-sales-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233109",
+          "sheet": "都道府県",
+          "column": 6,
+          "header": "-----事業所数-----/年間売上高/(百万円)"
+        },
+        {
+          "year": 2000,
+          "file": "000002232430",
+          "sheet": "県別事業所数等",
+          "column": 6,
+          "header": "事業所数、従業者数及び年間売上高/事業所数/年間売上高/事業所/(百万円)"
+        },
+        {
+          "year": 2003,
+          "file": "000002232332",
+          "sheet": "都道府県別第１表",
+          "column": 7,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "leasing-annual-contract-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232421",
+          "sheet": "県別リース物件別",
+          "column": 2,
+          "header": "計/年間契約高"
+        },
+        {
+          "year": 2004,
+          "file": "000002229300",
+          "sheet": "都道府県別１表",
+          "column": 11,
+          "header": "リース年間契約高/(百万円)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229250",
+          "sheet": "Ⅱ－２表",
+          "column": 11,
+          "header": "【目次へ戻る】/リース年間契約高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "game-software-sales",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002232403",
+          "sheet": "県別業務種類別",
+          "column": 7,
+          "header": "業務種類別の年間売上高/合計/ソフトウェアプロダクツ/ゲーム/ソフト/(百万円)"
+        },
+        {
+          "year": 2002,
+          "file": "000002232359",
+          "sheet": "県別第２表",
+          "column": 7,
+          "header": "ソフトウエアプロダクツ/ゲームソフト"
+        },
+        {
+          "year": 2003,
+          "file": "000002232316",
+          "sheet": "都道府県別第２表",
+          "column": 7,
+          "header": "業務種類別/ソフトウェアプロダクツ/ゲームソフト/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229303",
+          "sheet": "都道府県別２表",
+          "column": 7,
+          "header": "業務種類別/ソフトウェアプロダクツ/ゲームソフト/年間売上高/(百万円)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229255",
+          "sheet": "Ⅱ－１０表",
+          "column": 7,
+          "header": "【目次へ戻る】/業務種類別/ソフトウェアプロダクツ/ゲームソフト/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "newspaper-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 3,
+          "header": "業務種類別年間売上高/新聞広告/年間売上高"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 3,
+          "header": "業務種類別年間売上高(百万円)/新聞広告"
+        }
+      ]
+    },
+    {
+      "key": "magazine-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 4,
+          "header": "都道府県別、/業務種類別年間売上高/雑誌広告/年間売上高"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 4,
+          "header": "業務種類別年間売上高(百万円)/雑誌広告"
+        }
+      ]
+    },
+    {
+      "key": "television-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 5,
+          "header": "都道府県別、/業務種類別年間売上高/テレビ広告/年間売上高"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 5,
+          "header": "業務種類別年間売上高(百万円)/テレビ広告"
+        }
+      ]
+    },
+    {
+      "key": "radio-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 6,
+          "header": "都道府県別、/業務種類別年間売上高/ラジオ広告/年間売上高"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 6,
+          "header": "業務種類別年間売上高(百万円)/ラジオ広告"
+        }
+      ]
+    },
+    {
+      "key": "outdoor-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 7,
+          "header": "業務種類別売上高/業務種類別年間売上高/屋外広告/年間売上高"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 7,
+          "header": "業務種類別年間売上高(百万円)/屋外広告"
+        }
+      ]
+    },
+    {
+      "key": "transit-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 8,
+          "header": "業務種類別売上高/業務種類別年間売上高/交通広告/年間売上高"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 8,
+          "header": "業務種類別年間売上高(百万円)/交通広告"
+        }
+      ]
+    },
+    {
+      "key": "flyer-direct-mail-advertising-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002232423",
+          "sheet": "県別業務種類別",
+          "column": 9,
+          "header": "業務種類別売上高/業務種類別年間売上高/交通広告/折り込み・/ダイレクトメール"
+        },
+        {
+          "year": 2003,
+          "file": "000002232318",
+          "sheet": "都道府県別第２表",
+          "column": 9,
+          "header": "業務種類別年間売上高(百万円)/折込み・ダイレクトメール"
+        }
+      ]
+    },
+    {
+      "key": "car-lease-contract-amount",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656174",
+          "sheet": "県別１",
+          "column": 14,
+          "header": "別統計表/リース年間契約高、1事業所当たり、1人当たりの年間売上高及び年間契約高/リース年間契約高/レンタル/G/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "leased-car-fleet-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000008656174",
+          "sheet": "県別１１",
+          "column": 6,
+          "header": "自動車保有台数(台)/リース/自動車保有台数"
+        }
+      ]
+    },
+    {
+      "key": "cinema-screen-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233037",
+          "sheet": "県別",
+          "column": 2,
+          "header": "第1表事業所数、従業者数、年間売上高及び入場者数/事業所数/スクリーン(映画館)数"
+        },
+        {
+          "year": 2004,
+          "file": "000002229306",
+          "sheet": "都道府県別１表",
+          "column": 2,
+          "header": "事業所数/スクリーン(映画館)数"
+        }
+      ]
+    },
+    {
+      "key": "cinema-seat-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002229306",
+          "sheet": "都道府県別５表",
+          "column": 3,
+          "header": "座席数計/スクリーン(映画館)数"
+        }
+      ]
+    },
+    {
+      "key": "cinema-annual-admissions-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233037",
+          "sheet": "県別",
+          "column": 6,
+          "header": "第1表事業所数、従業者数、年間売上高及び入場者数/年間入場者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229306",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "年間延べ入場者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "cinema-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233037",
+          "sheet": "県別",
+          "column": 5,
+          "header": "第1表事業所数、従業者数、年間売上高及び入場者数/年間売上高/(百万円)/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229306",
+          "sheet": "都道府県別１表",
+          "column": 5,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "golf-course-annual-users-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233041",
+          "sheet": "県別",
+          "column": 5,
+          "header": "第1表ゴルフ場数、従業者数、年間売上高、1ゴルフ場当たりの従業者数と年間売上高及び従業者1人当たりの年間売上高/ゴルフ場数/延利用者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229309",
+          "sheet": "都道府県別１表",
+          "column": 5,
+          "header": "年間延べ利用者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "golf-course-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233041",
+          "sheet": "県別",
+          "column": 4,
+          "header": "第1表ゴルフ場数、従業者数、年間売上高、1ゴルフ場当たりの従業者数と年間売上高及び従業者1人当たりの年間売上高/ゴルフ場数/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229309",
+          "sheet": "都道府県別１表",
+          "column": 4,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "golf-course-member-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233041",
+          "sheet": "県別",
+          "column": 6,
+          "header": "第1表ゴルフ場数、従業者数、年間売上高、1ゴルフ場当たりの従業者数と年間売上高及び従業者1人当たりの年間売上高/ゴルフ場数/会員数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229309",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "会員数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "golf-course-hole-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233041",
+          "sheet": "県別",
+          "column": 7,
+          "header": "第1表ゴルフ場数、従業者数、年間売上高、1ゴルフ場当たりの従業者数と年間売上高及び従業者1人当たりの年間売上高/ゴルフ場数/ホール数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229309",
+          "sheet": "都道府県別１表",
+          "column": 7,
+          "header": "ホール数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "golf-course-employee-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233041",
+          "sheet": "県別",
+          "column": 3,
+          "header": "第1表ゴルフ場数、従業者数、年間売上高、1ゴルフ場当たりの従業者数と年間売上高及び従業者1人当たりの年間売上高/ゴルフ場数/従業者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229309",
+          "sheet": "都道府県別１表",
+          "column": 3,
+          "header": "就業者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "bowling-alley-annual-users-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233055",
+          "sheet": "県別",
+          "column": 5,
+          "header": "第1表就業者数、年間売上高、年間利用者数及び年間ゲーム数/ボウリング場/年間利用者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229315",
+          "sheet": "都道府県別１表",
+          "column": 5,
+          "header": "年間延べ利用者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "bowling-annual-game-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233055",
+          "sheet": "県別",
+          "column": 6,
+          "header": "第1表就業者数、年間売上高、年間利用者数及び年間ゲーム数/ボウリング場/年間ゲーム数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229315",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "年間ゲーム数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "bowling-alley-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233055",
+          "sheet": "県別",
+          "column": 4,
+          "header": "第1表就業者数、年間売上高、年間利用者数及び年間ゲーム数/ボウリング場/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229315",
+          "sheet": "都道府県別１表",
+          "column": 4,
+          "header": "年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "amusement-theme-park-visitor-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233071",
+          "sheet": "県別",
+          "column": 6,
+          "header": "第1表遊園地・テーマパーク数、従業者数、年間売上高及び年間利用者数/遊園地・テーマ/パークの/年間延利用者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229318",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "年間延べ入場者数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "amusement-theme-park-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233071",
+          "sheet": "県別",
+          "column": 5,
+          "header": "第1表遊園地・テーマパーク数、従業者数、年間売上高及び年間利用者数/遊園地・テーマ/パークの/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229318",
+          "sheet": "都道府県別１表",
+          "column": 5,
+          "header": "遊園地・テーマパークの年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "amusement-theme-park-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233071",
+          "sheet": "県別",
+          "column": 1,
+          "header": "遊園地・テーマ/パーク数"
+        },
+        {
+          "year": 2004,
+          "file": "000002229318",
+          "sheet": "都道府県別１表",
+          "column": 1,
+          "header": "遊園地・テーマパーク数"
+        }
+      ]
+    },
+    {
+      "key": "theater-hall-employee-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233091",
+          "sheet": "県別",
+          "column": 3,
+          "header": "第1表劇場数、従業者数、年間売上高演劇公演日数及び演劇用賃貸日数/従業者数/(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229324",
+          "sheet": "都道府県別１表",
+          "column": 3,
+          "header": "劇場数/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "theater-hall-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233091",
+          "sheet": "県別",
+          "column": 4,
+          "header": "第1表劇場数、従業者数、年間売上高演劇公演日数及び演劇用賃貸日数/事業所全体の/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229324",
+          "sheet": "都道府県別１表",
+          "column": 4,
+          "header": "計/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "theater-own-play-performance-days",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233091",
+          "sheet": "県別",
+          "column": 7,
+          "header": "第1表劇場数、従業者数、年間売上高演劇公演日数及び演劇用賃貸日数/演劇公演日数/の年間売上高/(日)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229324",
+          "sheet": "都道府県別４表",
+          "column": 3,
+          "header": "施設の年間使用日数/自主公演、提携公演/演劇用/使用日数"
+        }
+      ]
+    },
+    {
+      "key": "theater-rental-play-days",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002233091",
+          "sheet": "県別",
+          "column": 8,
+          "header": "第1表劇場数、従業者数、年間売上高演劇公演日数及び演劇用賃貸日数/演劇用賃貸日数/の年間売上高/(日)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229324",
+          "sheet": "都道府県別４表",
+          "column": 7,
+          "header": "施設の年間使用日数/賃貸日数/演劇用/使用日数"
+        }
+      ]
+    },
+    {
+      "key": "tennis-facility-annual-users",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scales": [
+        {
+          "through": 1999,
+          "factor": 1000
+        }
+      ],
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233049",
+          "sheet": "都道府県別",
+          "column": 4,
+          "header": "テニス場編/年間/延利用者数/(千人)"
+        }
+      ]
+    },
+    {
+      "key": "tennis-facility-court-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233049",
+          "sheet": "都道府県別",
+          "column": 6,
+          "header": "テニス場編/占有/コート数/(面)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229312",
+          "sheet": "都道府県別１表",
+          "column": 7,
+          "header": "コート数/テニス場部門の年間売上高/(面)"
+        }
+      ]
+    },
+    {
+      "key": "tennis-facility-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233049",
+          "sheet": "都道府県別",
+          "column": 3,
+          "header": "テニス場編/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229312",
+          "sheet": "都道府県別１表",
+          "column": 5,
+          "header": "事業所全体の年間売上高/テニス場部門の年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "golf-range-annual-users-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scales": [
+        {
+          "through": 1999,
+          "factor": 1000
+        }
+      ],
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233080",
+          "sheet": "都道府県別",
+          "column": 4,
+          "header": "ゴルフ練習場編/年間延利用者数/(千人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229321",
+          "sheet": "都道府県別１表",
+          "column": 6,
+          "header": "年間延べ利用者数/ゴルフ練習場部門/(人)"
+        }
+      ]
+    },
+    {
+      "key": "golf-range-booth-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233080",
+          "sheet": "都道府県別",
+          "column": 6,
+          "header": "ゴルフ練習場編/練習打席数/(千m2)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229321",
+          "sheet": "都道府県別１表",
+          "column": 8,
+          "header": "練習打席数/ゴルフ練習場部門/(m2)"
+        }
+      ]
+    },
+    {
+      "key": "golf-range-site-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scales": [
+        {
+          "through": 1999,
+          "factor": 1000
+        }
+      ],
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233080",
+          "sheet": "都道府県別",
+          "column": 5,
+          "header": "ゴルフ練習場編/占有敷地面積/(千m2)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229321",
+          "sheet": "都道府県別１表",
+          "column": 7,
+          "header": "ゴルフ練習場の占有敷地面積/ゴルフ練習場部門/(m2)"
+        }
+      ]
+    },
+    {
+      "key": "golf-range-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000002233080",
+          "sheet": "都道府県別",
+          "column": 3,
+          "header": "ゴルフ練習場編/年間売上高/(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002229321",
+          "sheet": "都道府県別１表",
+          "column": 5,
+          "header": "事業所全体の年間売上高/ゴルフ練習場部門/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "fitness-club-annual-users-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232365",
+          "sheet": "県別",
+          "column": 9,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/年間延利用者数(人)/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229270",
+          "sheet": "Ⅱ－１表",
+          "column": 9,
+          "header": "【目次へ戻る】/年間延べ利用者数/従業者数/支社/(人)"
+        }
+      ]
+    },
+    {
+      "key": "fitness-club-member-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232365",
+          "sheet": "県別",
+          "column": 10,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/個人会員数(人)/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229270",
+          "sheet": "Ⅱ－１表",
+          "column": 10,
+          "header": "【目次へ戻る】/個人会員数/従業者数/支社/(人)"
+        }
+      ]
+    },
+    {
+      "key": "fitness-club-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232365",
+          "sheet": "県別",
+          "column": 7,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/フィットネスクラブ業務の年間売上高(百万円)/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229270",
+          "sheet": "Ⅱ－１表",
+          "column": 7,
+          "header": "【目次へ戻る】/フィットネスクラブ業務の年間売上高/従業者数/支社/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "fitness-club-instructor-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232365",
+          "sheet": "県別",
+          "column": 8,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/指導員数(人)/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229270",
+          "sheet": "Ⅱ－１表",
+          "column": 8,
+          "header": "【目次へ戻る】/指導員数/従業者数/支社/(人)"
+        }
+      ]
+    },
+    {
+      "key": "fitness-club-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232365",
+          "sheet": "県別",
+          "column": 1,
+          "header": "事業所数/計"
+        },
+        {
+          "year": 2005,
+          "file": "000002229270",
+          "sheet": "Ⅱ－１表",
+          "column": 1,
+          "header": "【目次へ戻る】/計"
+        }
+      ]
+    },
+    {
+      "key": "fitness-club-with-pool-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229270",
+          "sheet": "Ⅱ－８表",
+          "column": 2,
+          "header": "【目次へ戻る】/保有施設別事業所数/プール"
+        }
+      ]
+    },
+    {
+      "key": "culture-center-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232367",
+          "sheet": "県別",
+          "column": 1,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/事業所数"
+        },
+        {
+          "year": 2005,
+          "file": "000002229275",
+          "sheet": "Ⅱ－１表",
+          "column": 1,
+          "header": "【目次へ戻る】/計"
+        }
+      ]
+    },
+    {
+      "key": "culture-center-enrolled-student-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232367",
+          "sheet": "県別",
+          "column": 5,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/事業所数/受講者数/(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229275",
+          "sheet": "Ⅱ－１表",
+          "column": 5,
+          "header": "【目次へ戻る】/計/受講者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "culture-center-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232367",
+          "sheet": "県別",
+          "column": 4,
+          "header": "事業所数、就業者数、従業者数及び年間売上高/事業所数/年間売上高/(百万円)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229275",
+          "sheet": "Ⅱ－１表",
+          "column": 4,
+          "header": "【目次へ戻る】/計/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "culture-center-course-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229275",
+          "sheet": "Ⅱ－６表",
+          "column": 2,
+          "header": "【目次へ戻る】/事業所数/計/講座数/(講座)"
+        }
+      ]
+    },
+    {
+      "key": "wedding-hall-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232369",
+          "sheet": "都道府県",
+          "column": 1,
+          "header": "事業所数"
+        },
+        {
+          "year": 2005,
+          "file": "000002229280",
+          "sheet": "Ⅱ－１表",
+          "column": 1,
+          "header": "【目次へ戻る】/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "wedding-hall-employee-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232369",
+          "sheet": "都道府県",
+          "column": 3,
+          "header": "従業者数/(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229280",
+          "sheet": "Ⅱ－１表",
+          "column": 3,
+          "header": "【目次へ戻る】/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "wedding-hall-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232369",
+          "sheet": "都道府県",
+          "column": 4,
+          "header": "結婚式場業務/従業者数/の年間売上高/(百万円)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229280",
+          "sheet": "Ⅱ－１表",
+          "column": 4,
+          "header": "【目次へ戻る】/結婚式場業務の年間売上高/従業者数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "wedding-reception-venue-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229280",
+          "sheet": "Ⅱ－１４表",
+          "column": 1,
+          "header": "【目次へ戻る】/披露宴可能な宴会場数"
+        }
+      ]
+    },
+    {
+      "key": "wedding-chapel-style-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229280",
+          "sheet": "Ⅱ－１２表",
+          "column": 6,
+          "header": "【目次へ戻る】/挙式場別/キリスト教式/件数"
+        }
+      ]
+    },
+    {
+      "key": "wedding-shinto-style-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229280",
+          "sheet": "Ⅱ－１２表",
+          "column": 4,
+          "header": "【目次へ戻る】/挙式場別/神前式/件数"
+        }
+      ]
+    },
+    {
+      "key": "funeral-company-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232363",
+          "sheet": "県別",
+          "column": 1,
+          "header": "事業所数"
+        },
+        {
+          "year": 2005,
+          "file": "000002229265",
+          "sheet": "Ⅱ－１表",
+          "column": 1,
+          "header": "【目次へ戻る】/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "funeral-company-employee-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232363",
+          "sheet": "県別",
+          "column": 3,
+          "header": "事業所数/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229265",
+          "sheet": "Ⅱ－１表",
+          "column": 3,
+          "header": "【目次へ戻る】/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "funeral-company-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232363",
+          "sheet": "県別",
+          "column": 4,
+          "header": "年間売上高(百万円)/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229265",
+          "sheet": "Ⅱ－１表",
+          "column": 4,
+          "header": "【目次へ戻る】/年間売上高/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "funeral-company-handled-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232363",
+          "sheet": "県別",
+          "column": 5,
+          "header": "年間取扱件数(件)/従業者数(人)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229265",
+          "sheet": "Ⅱ－１表",
+          "column": 5,
+          "header": "【目次へ戻る】/年間取扱件数/(件)"
+        }
+      ]
+    },
+    {
+      "key": "funeral-sales-per-funeral",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232363",
+          "sheet": "県別",
+          "column": 12,
+          "header": "葬儀1件当たり売上高(万円)/従業者1人当たり(万円)"
+        },
+        {
+          "year": 2005,
+          "file": "000002229265",
+          "sheet": "Ⅱ－１表",
+          "column": 12,
+          "header": "葬儀業/葬儀1件当たり/売上高/(万円)"
+        }
+      ]
+    },
+    {
+      "key": "foreign-language-classroom-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229285",
+          "sheet": "Ⅱ－２",
+          "column": 1,
+          "header": "教室数"
+        }
+      ]
+    },
+    {
+      "key": "foreign-language-classroom-student-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002229285",
+          "sheet": "Ⅱ－２",
+          "column": 2,
+          "header": "外国語会話教室/【目次へ戻る】/受講生数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "esthetic-salon-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232373",
+          "sheet": "県別",
+          "column": 1,
+          "header": "計"
+        }
+      ]
+    },
+    {
+      "key": "esthetic-salon-employee-count-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232373",
+          "sheet": "県別",
+          "column": 3,
+          "header": "事業所数、従業者数及び年間売上高/計/従業者数/(人)"
+        }
+      ]
+    },
+    {
+      "key": "esthetic-salon-annual-sales-survey",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002232373",
+          "sheet": "県別",
+          "column": 4,
+          "header": "事業所数、従業者数及び年間売上高/年間売上高/従業者数/(百万円)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "テニス場の年間利用者数の2004年の値",
+      "reason": "コートの貸し出しの利用者だけを数えていて、1999年の値と数え方が違う"
+    },
+    {
+      "what": "2008年の機械修理・電気機器の修理・ネットサービス・レンタカー・スポーツ用品や衣装などのレンタルの表",
+      "reason": "同じ項目の既存の指標は2009年の全国の値が3割から3倍ほど大きく、調べる範囲が変わっていて値がつながらない。つながる自動車のリース契約高と保有台数だけ年を足した"
+    },
+    {
+      "what": "情報サービス業の業務の種類別の売上高 (情報処理・受注ソフトウェア開発・システムの運用受託など)",
+      "reason": "2007年から業種の区分が変わり、既存の指標と3割以上違ってつながらない。合計とゲームソフトだけを採った"
+    },
+    {
+      "what": "情報サービス業の2000年の値",
+      "reason": "翌年に全国の売上高が約28%増えており、値がつながることを確かめられない"
+    },
+    {
+      "what": "デザイン・環境測定・機械設計の業務の種類別の売上高",
+      "reason": "既存の指標の2009年以降の値と2倍以上の差があるか、区分が違ってつながらない"
+    },
+    {
+      "what": "販売促進・催事の広告の売上高 (2000・2003年)",
+      "reason": "既存の指標の2009年の値が約4割大きく、つながることを確かめられない"
+    },
+    {
+      "what": "リース・レンタルの物件別・契約先の産業別の金額",
+      "reason": "既存の指標は機械の種類ごとに分けた業種の値で、物品賃貸業全体を数えるこの表とは範囲が違う"
+    },
+    {
+      "what": "映画館の洋画・邦画・アニメ別の入場者数 (2004年)",
+      "reason": "アニメを洋画・邦画と別に数えていて、既存の日本映画・外国映画の入場者数と区分が違う"
+    },
+    {
+      "what": "カルチャーセンターの受講者数を既存の指標に足すこと",
+      "reason": "2009年の値が約2倍で、値がつながることを確かめられない。別の指標にした"
+    },
+    {
+      "what": "外国語会話教室の企業数・従業者数・売上高 (2005年)",
+      "reason": "企業の所在地の県で数えていて、ほかの県の教室の分も入る。教室のある県で数えた教室数と受講生数だけを採った"
+    },
+    {
+      "what": "1事業所・1人当たりの売上高、営業費用、年間売上高や従業者の規模別、雇用形態・男女・年代別、料金の階級別の表",
+      "reason": "合計から分かる割り算か、区分の細かい内訳で、掛け合わせると題が伝わらない"
+    }
+  ]
+}

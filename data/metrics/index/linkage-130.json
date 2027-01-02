@@ -1682,10 +1682,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "a7a4c64128e4b95e"
+        "configHash": "1d75eddda3be5c08"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8847,6 +8860,30 @@
       ]
     },
     {
+      "metricKey": "intercity-rail-access-taxi-share",
+      "pageId": null,
+      "title": "新幹線や特急の駅までタクシーで行く人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031561771"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28a5b5c5bf9c30dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-access-taxi-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-device-price-complaint-household-rate",
       "pageId": "ranking:internet-device-price-complaint-household-rate",
       "title": "パソコンなどの機器が高いと感じる世帯の割合",
@@ -10802,6 +10839,30 @@
       "themes": []
     },
     {
+      "metricKey": "limited-company-count-establishment-census",
+      "pageId": null,
+      "title": "有限会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000290228"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2387dd7bd1315ce2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:limited-company-count-establishment-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "male-average-weekly-working-hours",
       "pageId": "ranking:male-average-weekly-working-hours",
       "title": "男性の1週間の平均労働時間",
@@ -11993,10 +12054,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2000,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e0e1621c16ea2637"
+        "configHash": "8fa255cb11f78156"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15689,6 +15764,30 @@
         },
         {
           "pageId": "ranking:quasi-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "raw-soba-production-volume",
+      "pageId": null,
+      "title": "生そばの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655722"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e8dce8586545b843"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:raw-soba-production-volume",
           "kind": "ranking"
         }
       ],

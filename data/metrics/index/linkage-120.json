@@ -1169,6 +1169,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-burden-no-free-time",
+      "pageId": null,
+      "title": "子育てで自由な時間が持てないことが負担の人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000008537779"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5c196ba59a96ddac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-burden-no-free-time",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "black-soybean-planted-area",
       "pageId": "ranking:black-soybean-planted-area",
       "title": "黒大豆の作付面積",
@@ -4266,6 +4290,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-all",
+      "pageId": null,
+      "title": "屋外で働く建設労働者の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-all",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "correctional-facility-inmates",
       "pageId": "ranking:correctional-facility-inmates",
       "title": "刑務所などの収容者数",
@@ -4908,6 +4956,30 @@
       "themes": []
     },
     {
+      "metricKey": "dried-chinese-noodle-production-volume",
+      "pageId": null,
+      "title": "乾めんの中華めんの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655723"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f55988893ea382fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-chinese-noodle-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dust-facility-establishment-count",
       "pageId": "ranking:dust-facility-establishment-count",
       "title": "粉じん発生施設がある工場・事業場の数",
@@ -4936,6 +5008,30 @@
       "consumers": [
         {
           "pageId": "ranking:dust-facility-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-farm-municipality-count",
+      "pageId": null,
+      "title": "教育ファームに取り組む市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-municipality-count",
           "kind": "ranking"
         }
       ],

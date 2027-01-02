@@ -5241,10 +5241,29 @@
           "cdTab": "120"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "afdfb3447bb68847"
+        "configHash": "6415feb200f51921"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6067,6 +6086,54 @@
         },
         {
           "pageId": "ranking:foreign-population-france",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-insurance-damage-area",
+      "pageId": null,
+      "title": "森林保険の支払い対象となった被害の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359811"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dd651c3db782572c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-insurance-damage-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-organized-shipment-volume",
+      "pageId": null,
+      "title": "農協や組合が集めて出荷した果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145049"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1169c648c835e653"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-organized-shipment-volume",
           "kind": "ranking"
         }
       ],
@@ -7715,6 +7782,30 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "greenhouse-facility-farm-count",
+      "pageId": null,
+      "title": "ガラス室やハウスで栽培する農家の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b9d87889994aa504"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-facility-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "hardware-store-workers",
@@ -11909,10 +12000,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "edbaca6ce978d307"
+        "configHash": "132eed56b72a2391"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14093,10 +14198,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "1ab1f14c3143fe77"
+        "configHash": "5479131a741bd4c5"
       },
       "dependencies": [],
       "normalizationDependencies": [

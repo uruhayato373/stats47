@@ -2405,10 +2405,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "53cf20b253663279"
+        "configHash": "25a1bf40d5f5e403"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3782,10 +3795,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "16b97f8ccc4d11af"
+        "configHash": "588ab9d285274901"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3798,6 +3824,30 @@
         },
         {
           "pageId": "ranking:cosmetics-wholesale-goods-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "crushed-stone-plant-capacity",
+      "pageId": null,
+      "title": "砕石の生産設備の能力",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-plant-capacity",
           "kind": "ranking"
         }
       ],
@@ -5943,10 +5993,35 @@
           "cdTab": "100"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "013633b00ca24bfb"
+        "configHash": "15991e7a6ec298c1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9118,6 +9193,30 @@
       "themes": []
     },
     {
+      "metricKey": "influenza-notified-patients",
+      "pageId": null,
+      "title": "届け出られたインフルエンザの患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412857"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7b77bbd275c00715"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:influenza-notified-patients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "integrated-school-affairs-system-rate-high-school",
       "pageId": "ranking:integrated-school-affairs-system-rate-high-school",
       "title": "統合型校務支援システムの割合",
@@ -11156,6 +11255,30 @@
       "consumers": [
         {
           "pageId": "ranking:multiple-birth-delivery-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-stomach-cancer-screening-recipients",
+      "pageId": null,
+      "title": "市町村の胃がん検診の受診者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-stomach-cancer-screening-recipients",
           "kind": "ranking"
         }
       ],
@@ -15934,6 +16057,30 @@
         },
         {
           "pageId": "ranking:retail-stores-per",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-farm-direct-sales-volume",
+      "pageId": null,
+      "title": "農家が農協を通さずに売った米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563097"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1422766106f162d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-direct-sales-volume",
           "kind": "ranking"
         }
       ],

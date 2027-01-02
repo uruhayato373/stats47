@@ -1,0 +1,1071 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450092",
+  "survey": "屋外労働者職種別賃金調査",
+  "files": {
+    "000001257513": {
+      "sha256": "f8e36f2d0a6d7a646da654329280bd4a8750308a05c73839e2c20a3ad439e239",
+      "table": "2_職種、都道府県別１日平均きまって支給する現金給与額、労働日数、労働時間数及び労働者数"
+    },
+    "000001257524": {
+      "sha256": "18f244e41477af8111d82ab0bcf82f7b6db1f9bf821f766f9f7dfc44c6afb8eb",
+      "table": "2_職種、都道府県別１日平均きまって支給する現金給与額、労働日数、労働時間数及び労働者数"
+    },
+    "000001257535": {
+      "sha256": "ce81257fc51016304cb38449fe0d7babb83a7cc6b3d35dfe0aec5b78c9311520",
+      "table": "2_職種、都道府県別１日平均きまって支給する現金給与額、労働日数、労働時間数及び労働者数"
+    },
+    "000001257574": {
+      "sha256": "5276462c2adb1aeba27d59fb3eb8698fc9c83d418c2bf19de1f78f6683360564",
+      "table": "2_職種、都道府県別１日平均きまって支給する現金給与額、労働日数、労働時間数及び労働者数"
+    },
+    "000001257583": {
+      "sha256": "f353d25822013a07dabec0c7934a015e675497c7d22bd884eb181ecbd0d2b2c2",
+      "table": "2_職種、都道府県別１日平均きまって支給する現金給与額、労働日数、労働時間数及び労働者数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "construction-daily-wage-all",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 1,
+          "header": "調査職種計/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 1,
+          "header": "調査職種計/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 1,
+          "header": "調査職種計/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 1,
+          "header": "調査職種計/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 1,
+          "header": "調査職種計/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-navvy",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 5,
+          "header": "土工/Navvy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 5,
+          "header": "土工/Navvy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 5,
+          "header": "土工/Navvy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 5,
+          "header": "土工/Navvy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 5,
+          "header": "土工/Navvy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-light",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 13,
+          "header": "軽作業員(計)/Labourer,heavy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 13,
+          "header": "軽作業員(計)/Labourer,heavy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 13,
+          "header": "軽作業員(計)/Labourer,heavy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 13,
+          "header": "軽作業員(計)/Labourer,heavy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 13,
+          "header": "軽作業員(計)/Labourer,heavy/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-light-male",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 17,
+          "header": "軽作業員(計)/TotalforLabourer,light/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 17,
+          "header": "軽作業員(計)/TotalforLabourer,light/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 17,
+          "header": "軽作業員(計)/TotalforLabourer,light/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 17,
+          "header": "軽作業員(計)/TotalforLabourer,light/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 17,
+          "header": "軽作業員(計)/TotalforLabourer,light/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-light-female",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 21,
+          "header": "軽作業員(男)/Labourer,light(male)/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 21,
+          "header": "軽作業員(男)/Labourer,light(male)/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 21,
+          "header": "軽作業員(男)/Labourer,light(male)/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 21,
+          "header": "軽作業員(男)/Labourer,light(male)/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 21,
+          "header": "軽作業員(男)/Labourer,light(male)/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-skilled-all",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-2",
+          "column": 1,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 1,
+          "column": 1,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 1,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 1,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 1,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-carpenter",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-2",
+          "column": 5,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 1,
+          "column": 5,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 5,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 5,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 5,
+          "header": "技能職種計/Technicaloccupationscovered/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-scaffold",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-2",
+          "column": 9,
+          "header": "大工/Carpenter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 1,
+          "column": 9,
+          "header": "大工/Carpenter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 9,
+          "header": "大工/Carpenter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 9,
+          "header": "大工/Carpenter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 9,
+          "header": "大工/Carpenter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-plasterer",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-2",
+          "column": 17,
+          "header": "石工/Mason/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 1,
+          "column": 17,
+          "header": "石工/Mason/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 17,
+          "header": "石工/Mason/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 17,
+          "header": "石工/Mason/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 17,
+          "header": "石工/Mason/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-electrician",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-2",
+          "column": 21,
+          "header": "電気工/Electrician/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 1,
+          "column": 21,
+          "header": "電気工/Electrician/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 21,
+          "header": "電気工/Electrician/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 21,
+          "header": "電気工/Electrician/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 1,
+          "column": 21,
+          "header": "電気工/Electrician/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-plumber",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-3",
+          "column": 1,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 2,
+          "column": 1,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 1,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 1,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 1,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-painter",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-3",
+          "column": 5,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 2,
+          "column": 5,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 5,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 5,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 5,
+          "header": "配管工/Plumber/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-truck-driver",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-3",
+          "column": 9,
+          "header": "塗装工/Painter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 2,
+          "column": 9,
+          "header": "塗装工/Painter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 9,
+          "header": "塗装工/Painter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 9,
+          "header": "塗装工/Painter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 9,
+          "header": "塗装工/Painter/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-machine-operator",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-3",
+          "column": 21,
+          "header": "機械運転工/Machineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 2,
+          "column": 21,
+          "header": "機械運転工/Machineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 21,
+          "header": "機械運転工/Machineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 21,
+          "header": "機械運転工/Machineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 2,
+          "column": 21,
+          "header": "機械運転工/Machineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-rebar",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-4",
+          "column": 1,
+          "header": "鉄筋工/Steelworker/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 3,
+          "column": 1,
+          "header": "鉄筋工/Steelworker/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 1,
+          "header": "鉄筋工/Steelworker/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 1,
+          "header": "鉄筋工/Steelworker/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 1,
+          "header": "鉄筋工/Steelworker/1人1/日平均/現金/給与額/Avg.daily/earnings/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-chipper",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-4",
+          "column": 17,
+          "header": "タイル張工・れんが積工/Tilesetter,Bricklayer/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 3,
+          "column": 17,
+          "header": "タイル張工・れんが積工/Tilesetter,Bricklayer/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 17,
+          "header": "タイル張工・れんが積工/Tilesetter,Bricklayer/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 17,
+          "header": "タイル張工・れんが積工/Tilesetter,Bricklayer/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 17,
+          "header": "タイル張工・れんが積工/Tilesetter,Bricklayer/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-formwork",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-4",
+          "column": 21,
+          "header": "型枠工/Formbuilder/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 3,
+          "column": 21,
+          "header": "型枠工/Formbuilder/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 21,
+          "header": "型枠工/Formbuilder/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 21,
+          "header": "型枠工/Formbuilder/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 3,
+          "column": 21,
+          "header": "型枠工/Formbuilder/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-roofer",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-5",
+          "column": 5,
+          "header": "建具工/Joiner/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 4,
+          "column": 5,
+          "header": "建具工/Joiner/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 5,
+          "header": "建具工/Joiner/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 5,
+          "header": "建具工/Joiner/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 5,
+          "header": "建具工/Joiner/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-foreman",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-5",
+          "column": 17,
+          "header": "ボーリング工/Boringmachineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 4,
+          "column": 17,
+          "header": "ボーリング工/Boringmachineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 17,
+          "header": "ボーリング工/Boringmachineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 17,
+          "header": "ボーリング工/Boringmachineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 17,
+          "header": "ボーリング工/Boringmachineoperator/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-wage-apprentice",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-5",
+          "column": 21,
+          "header": "各種見習/Apprentice/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "block": 4,
+          "column": 21,
+          "header": "各種見習/Apprentice/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 21,
+          "header": "各種見習/Apprentice/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 21,
+          "header": "各種見習/Apprentice/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "block": 4,
+          "column": 21,
+          "header": "各種見習/Apprentice/1人1/日平均/現金/給与額/Avg.daily/earnings/perday/円/Yen"
+        }
+      ]
+    },
+    {
+      "key": "construction-monthly-work-days",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 2,
+          "header": "調査職種計/Alloccupationscovered/1人1/月平均/実労働/日数/Avg.days/worked/permonth/日/Days"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 2,
+          "header": "調査職種計/Alloccupationscovered/1人1/月平均/実労働/日数/Avg.days/worked/permonth/日/Days"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 2,
+          "header": "調査職種計/Alloccupationscovered/1人1/月平均/実労働/日数/Avg.days/worked/permonth/日/Days"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 2,
+          "header": "調査職種計/Alloccupationscovered/1人1/月平均/実労働/日数/Avg.days/worked/permonth/日/Days"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 2,
+          "header": "調査職種計/Alloccupationscovered/1人1/月平均/実労働/日数/Avg.days/worked/permonth/日/Days"
+        }
+      ]
+    },
+    {
+      "key": "construction-daily-work-hours",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000001257583",
+          "sheet": "5-1",
+          "column": 3,
+          "header": "調査職種計/Alloccupationscovered/1人1/日平均/実労働/時間数/Avg.hours/worked/perday/時間/Hours"
+        },
+        {
+          "year": 2001,
+          "file": "000001257574",
+          "sheet": "第２表",
+          "column": 3,
+          "header": "調査職種計/Alloccupationscovered/1人1/日平均/実労働/時間数/Avg.hours/worked/perday/時間/Hours"
+        },
+        {
+          "year": 2002,
+          "file": "000001257535",
+          "sheet": "建設２表",
+          "column": 3,
+          "header": "調査職種計/Alloccupationscovered/1人1/日平均/実労働/時間数/Avg.hours/worked/perday/時間/Hours"
+        },
+        {
+          "year": 2003,
+          "file": "000001257524",
+          "sheet": "建設２表",
+          "column": 3,
+          "header": "調査職種計/Alloccupationscovered/1人1/日平均/実労働/時間数/Avg.hours/worked/perday/時間/Hours"
+        },
+        {
+          "year": 2004,
+          "file": "000001257513",
+          "sheet": "建設２表",
+          "column": 3,
+          "header": "調査職種計/Alloccupationscovered/1人1/日平均/実労働/時間数/Avg.hours/worked/perday/時間/Hours"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "港湾運送業の職種別の賃金",
+      "reason": "調べているのは東京・大阪など7つの港で、県の値ではない"
+    },
+    {
+      "what": "石工・掘削発破工・潜函土工の賃金",
+      "reason": "値のある県が年によって5〜20県前後しかなく、標本も小さい"
+    },
+    {
+      "what": "職種別の推計労働者数",
+      "reason": "抽出した事業所からの推計を十人単位に丸めた値で、職種の人数は国勢調査の既存の指標がある"
+    },
+    {
+      "what": "職種別の労働日数・労働時間",
+      "reason": "職種による違いが小さく県の順位が揺れるため、全職種の計を採用した"
+    },
+    {
+      "what": "重作業員・板金工・溶接工・鉄骨工・タイル張工・れんが積工・建具工・ボーリング工の日給",
+      "reason": "前の年との順位の相関が0.6を下回る年が2回以上あり、標本が小さいため県の順位が揺れる"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "大工の日給が高い都道府県は？",
+      "rankingKey": "construction-daily-wage-carpenter"
+    },
+    {
+      "question": "屋外で働く建設労働者の日給が高い都道府県は？",
+      "rankingKey": "construction-daily-wage-all"
+    },
+    {
+      "question": "とび工の日給が高い都道府県は？",
+      "rankingKey": "construction-daily-wage-scaffold"
+    }
+  ]
+}

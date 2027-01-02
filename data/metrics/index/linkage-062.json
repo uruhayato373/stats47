@@ -2,6 +2,54 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-calendar-year",
+      "pageId": null,
+      "title": "人工妊娠中絶の1〜12月の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384124"
+        },
+        "fetcherKey": "manual",
+        "configHash": "da40d61f0fca5c06"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "agricultural-zone-abandoned-farmland-area",
+      "pageId": null,
+      "title": "農業用に指定された区域の耕作放棄地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000012884579"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0041522446091f87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agricultural-zone-abandoned-farmland-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "annual-income-decile-5-6-all-households",
       "pageId": "ranking:annual-income-decile-5-6-all-households",
       "title": "年間収入十分位階級（V・VI）",
@@ -373,6 +421,54 @@
       "consumers": [
         {
           "pageId": "ranking:bailing-mushroom-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-hugs-often",
+      "pageId": null,
+      "title": "赤ちゃんをよく抱っこするよう心がける人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517322"
+        },
+        "fetcherKey": "manual",
+        "configHash": "69baa171505f8344"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-hugs-often",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-toddler-hospitalized",
+      "pageId": null,
+      "title": "1歳半までの1年間に入院した子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516371"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f2b9440a86f179d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-hospitalized",
           "kind": "ranking"
         }
       ],
@@ -4372,10 +4468,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7b6d69b8a0c8fdcb"
+        "configHash": "0e85bf0ee154e609"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6659,6 +6768,30 @@
         },
         {
           "pageId": "ranking:furniture-fittings-tatami-store-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-persimmon-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるかきの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719379"
+        },
+        "fetcherKey": "manual",
+        "configHash": "66ecc10de0e77d28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-persimmon-cultivation-area",
           "kind": "ranking"
         }
       ],

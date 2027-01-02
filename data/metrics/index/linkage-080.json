@@ -2871,6 +2871,30 @@
       "themes": []
     },
     {
+      "metricKey": "companies-selling-online-to-consumers-count",
+      "pageId": null,
+      "title": "ネットで消費者と取引する会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000292734"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a8cbbf8f730a87ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:companies-selling-online-to-consumers-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "construction-machinery-wholesale-establishments",
       "pageId": "ranking:construction-machinery-wholesale-establishments",
       "title": "建設機械・鉱山機械の卸売事業所の数",
@@ -11605,10 +11629,24 @@
                 "cdTab": "330"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「地域保健事業報告（保健所運営報告）」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450030"
+              },
+              "yearSuffix": "年度"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ba63cda3800818fa"
+        "configHash": "0ba48dbfc9ae9506"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12398,6 +12436,30 @@
       "consumers": [
         {
           "pageId": "ranking:outflow-population-within-prefecture-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parttime-monthly-active-job-openings-temporary-annual-total",
+      "pageId": null,
+      "title": "パートタイム月間有効求人数（臨時）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340307"
+        },
+        "fetcherKey": "manual",
+        "configHash": "44e044f1bf1474d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-monthly-active-job-openings-temporary-annual-total",
           "kind": "ranking"
         }
       ],
@@ -13407,10 +13469,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b69e8b4be66982cc"
+        "configHash": "2703a2ff865d69be"
       },
       "dependencies": [],
       "normalizationDependencies": [

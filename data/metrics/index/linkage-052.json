@@ -4750,6 +4750,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-small-chrysanthemum-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花の小ぎくの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-small-chrysanthemum-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cyclamen-potted-shipment",
       "pageId": "ranking:cyclamen-potted-shipment",
       "title": "鉢植えのシクラメンの出荷量",
@@ -7662,6 +7686,30 @@
         },
         {
           "pageId": "ranking:fresh-seafood-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-collection-point-count",
+      "pageId": null,
+      "title": "果物の集荷場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398031"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2917b24bd9dbd092"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-collection-point-count",
           "kind": "ranking"
         }
       ],
@@ -10686,10 +10734,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c9796cc5383db73a"
+        "configHash": "515eb389c88b6a3c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19279,10 +19340,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "86d226c56284d144"
+        "configHash": "f9140e55eef2405c"
       },
       "dependencies": [],
       "normalizationDependencies": [],

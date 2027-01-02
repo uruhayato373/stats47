@@ -4035,6 +4035,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-branch-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り枝の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-branch-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dairy-cattle-head-count-census",
       "pageId": "ranking:dairy-cattle-head-count-census",
       "title": "農業経営体が飼う乳牛の頭数",
@@ -4148,6 +4172,30 @@
         },
         {
           "pageId": "ranking:dairy-cattle-head-count-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "day-labor-placement-person-days",
+      "pageId": null,
+      "title": "日雇いで働いた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340309"
+        },
+        "fetcherKey": "manual",
+        "configHash": "adbee0cbc3890512"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:day-labor-placement-person-days",
           "kind": "ranking"
         }
       ],
@@ -6044,10 +6092,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "bec3bcdecdeefa1d"
+        "configHash": "d6fb01e057f96a03"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12404,6 +12471,30 @@
       "themes": []
     },
     {
+      "metricKey": "potato-may-queen-planted-area",
+      "pageId": null,
+      "title": "メークインの作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519151"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1a1e9c9750a39bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potato-may-queen-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefecture-subsidized-construction-project-cost",
       "pageId": "ranking:prefecture-subsidized-construction-project-cost",
       "title": "国の補助を受ける建設事業の費用",
@@ -18249,10 +18340,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "679b6546025672bd"
+        "configHash": "2d84c016c8e810e9"
       },
       "dependencies": [],
       "normalizationDependencies": [],

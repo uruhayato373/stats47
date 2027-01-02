@@ -1445,6 +1445,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-no-childrearing-worry",
+      "pageId": null,
+      "title": "赤ちゃんの子育てに不安や悩みがほとんどない人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517378"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b21e8c8cbd58cbcf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-no-childrearing-worry",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boat-seine-fishery-output-value",
       "pageId": "ranking:boat-seine-fishery-output-value",
       "title": "船びき網(ひき回し網)の漁業産出額",
@@ -2722,6 +2746,54 @@
       "consumers": [
         {
           "pageId": "ranking:corporate-building-with-basement-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "crushed-stone-production-weight",
+      "pageId": null,
+      "title": "砕石の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-rose-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のばら1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-rose-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -5481,10 +5553,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "53ce6e1f39321524"
+        "configHash": "90c62d919963e8a6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13972,10 +14063,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "79ac8bfd4e535f9e"
+        "configHash": "1ab03c77ed33bc22"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15892,6 +15996,30 @@
       "consumers": [
         {
           "pageId": "ranking:usual-workers-mainly-working-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-shipping-ja-count",
+      "pageId": null,
+      "title": "野菜の集出荷をする農協の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145001"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fa417c4b9b64067"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-shipping-ja-count",
           "kind": "ranking"
         }
       ],

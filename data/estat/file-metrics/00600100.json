@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600100",
+  "survey": "倉庫統計季報",
+  "files": {
+    "000031416340": {
+      "sha256": "91db9263c69ac5f32eec2b7a17c2753af647fd0da5cf4bf997dae84c11b814fb",
+      "table": "倉庫統計季報 2012年 4月～6月号"
+    },
+    "000031416375": {
+      "sha256": "c2ca8da80bc06f01b18162e2eccdb38348653a8996a3fea383aa7fd85c6cfafc",
+      "table": "倉庫統計季報 2013年 1月～3月号"
+    }
+  },
+  "metrics": [
+    {
+      "key": "general-warehouse-floor-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "１．倉庫利用状況",
+          "column": 2,
+          "header": "1~3類倉庫/所管面積/千m2"
+        }
+      ]
+    },
+    {
+      "key": "silo-tank-warehouse-capacity",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "１．倉庫利用状況",
+          "block": 1,
+          "column": 2,
+          "header": "貯蔵槽倉庫/所管容積/千m3"
+        }
+      ]
+    },
+    {
+      "key": "general-warehouse-stored-goods-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "４．１～３類倉庫保管残高 (３月分) ",
+          "column": 5,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "general-warehouse-stored-rice-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "４．１～３類倉庫保管残高 (３月分) ",
+          "column": 6,
+          "header": "米"
+        }
+      ]
+    },
+    {
+      "key": "general-warehouse-stored-beverage-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "４．１～３類倉庫保管残高 (３月分) ",
+          "column": 38,
+          "header": "飲料"
+        }
+      ]
+    },
+    {
+      "key": "general-warehouse-stored-steel-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "４．１～３類倉庫保管残高 (３月分) ",
+          "column": 18,
+          "header": "鉄鋼"
+        }
+      ]
+    },
+    {
+      "key": "general-warehouse-stored-paper-pulp-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "４．１～３類倉庫保管残高 (３月分) ",
+          "column": 31,
+          "header": "紙・パルプ"
+        }
+      ]
+    },
+    {
+      "key": "general-warehouse-stored-electrical-machinery-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2013,
+          "file": "000031416375",
+          "sheet": "４．１～３類倉庫保管残高 (３月分) ",
+          "column": 21,
+          "header": "電気機械"
+        }
+      ]
+    },
+    {
+      "key": "cold-storage-stored-goods-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031416340",
+          "sheet": "５．冷蔵倉庫　県別・品目別入庫・残高（６月分）",
+          "column": 3,
+          "header": "合計/残高/トン数"
+        }
+      ]
+    },
+    {
+      "key": "cold-storage-stored-frozen-seafood-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031416340",
+          "sheet": "５．冷蔵倉庫　県別・品目別入庫・残高（６月分）",
+          "column": 7,
+          "header": "冷凍水産物/残高/トン数"
+        }
+      ]
+    },
+    {
+      "key": "cold-storage-stored-livestock-product-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031416340",
+          "sheet": "５．冷蔵倉庫　県別・品目別入庫・残高（６月分）",
+          "column": 13,
+          "header": "畜産物/残高/トン数"
+        }
+      ]
+    },
+    {
+      "key": "cold-storage-stored-farm-product-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031416340",
+          "sheet": "５．冷蔵倉庫　県別・品目別入庫・残高（６月分）",
+          "column": 17,
+          "header": "農産物/残高/トン数"
+        }
+      ]
+    },
+    {
+      "key": "cold-storage-stored-frozen-food-weight",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031416340",
+          "sheet": "５．冷蔵倉庫　県別・品目別入庫・残高（６月分）",
+          "column": 21,
+          "header": "冷凍食品/残高/トン数"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "月ごとの入庫量・保管残高、ほかの四半期の値",
+      "reason": "年の合計が表に無い。多くの回で東北などの県が0になるか、床面積が前後の約100分の1で載っているため、そろっている2013年3月末 (冷蔵倉庫は2012年6月末) だけを採った"
+    },
+    {
+      "what": "在貨面積・自家面積・空面積、建屋・野積・危険品・水面倉庫",
+      "reason": "床面積の内訳の細かい区分か、値のある県が少ない"
+    },
+    {
+      "what": "ほかの保管品目 (麦・豆・化学薬品・合成樹脂・織物・雑品など)",
+      "reason": "量が小さい県が多く順位が揺れるか、「その他」のように中身が伝わらない"
+    },
+    {
+      "what": "倉庫証券の発行高・流通高",
+      "reason": "倉庫業の事務処理の数で、県の姿が伝わらない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "普通倉庫の床面積が広い都道府県は？",
+      "rankingKey": "general-warehouse-floor-area"
+    },
+    {
+      "question": "普通倉庫に預けられている飲料の量が多い都道府県は？",
+      "rankingKey": "general-warehouse-stored-beverage-weight"
+    },
+    {
+      "question": "冷蔵倉庫に預けられている食品などの量が多い都道府県は？",
+      "rankingKey": "cold-storage-stored-goods-weight"
+    }
+  ]
+}

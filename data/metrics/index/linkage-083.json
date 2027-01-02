@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-pregnancy-7weeks-calendar-year",
+      "pageId": null,
+      "title": "妊娠7週以前の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384120"
+        },
+        "fetcherKey": "manual",
+        "configHash": "efc753db8a4d122a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-pregnancy-7weeks-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "advertising-distributor-count",
       "pageId": "ranking:advertising-distributor-count",
       "title": "広告宣伝員の人数",
@@ -5050,10 +5074,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dad1246a8bdd937d"
+        "configHash": "901c07458497f6be"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6112,10 +6151,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c0bb482103f66120"
+        "configHash": "e154d9351804691e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6486,6 +6538,30 @@
       "themes": []
     },
     {
+      "metricKey": "gonorrhea-patients",
+      "pageId": null,
+      "title": "淋病の患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412846"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28dfe080d27bbeab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gonorrhea-patients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "green-pepper-consumption-quantity",
       "pageId": "ranking:green-pepper-consumption-quantity",
       "title": "ピーマン消費量",
@@ -6562,10 +6638,33 @@
           "cdTab": "0370"
         },
         "ops": {
-          "valueScale": 0.001
+          "valueScale": 0.001,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "fc98dae785c0cd62"
+        "configHash": "34f38d8ccb5a377f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7089,6 +7188,30 @@
       "consumers": [
         {
           "pageId": "ranking:hospital-pet-patient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "housing-stock-floor-area",
+      "pageId": null,
+      "title": "住宅の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757153"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b7ecfbe8a24fb3f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:housing-stock-floor-area",
           "kind": "ranking"
         }
       ],

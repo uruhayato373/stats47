@@ -547,6 +547,30 @@
       "themes": []
     },
     {
+      "metricKey": "bedding-plant-shipping-organization-count",
+      "pageId": null,
+      "title": "花壇用の苗の出荷をする組織の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398092"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5521742e4e7a6209"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bedding-plant-shipping-organization-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bottled-green-tea-former-spec-3-price",
       "pageId": "ranking:bottled-green-tea-former-spec-3-price",
       "title": "緑茶飲料の価格",
@@ -1622,6 +1646,30 @@
       "consumers": [
         {
           "pageId": "ranking:clinic-on-call-rotation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cocoon-harvest-per-silkworm-farm",
+      "pageId": null,
+      "title": "養蚕農家1戸当たりの繭の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657564"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ebb771431f0e1d76"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cocoon-harvest-per-silkworm-farm",
           "kind": "ranking"
         }
       ],
@@ -3495,6 +3543,30 @@
       ]
     },
     {
+      "metricKey": "esthetic-salon-employee-count-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査のエステサロンで働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232373"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b61e32d481191c4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:esthetic-salon-employee-count-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "face-cream-price",
       "pageId": "ranking:face-cream-price",
       "title": "化粧クリームの価格",
@@ -5236,6 +5308,30 @@
       "themes": []
     },
     {
+      "metricKey": "fruit-shipment-to-retail-store-volume",
+      "pageId": null,
+      "title": "農協や業者が小売店へ出荷した果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397776"
+        },
+        "fetcherKey": "manual",
+        "configHash": "421de752295c7079"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-shipment-to-retail-store-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "furniture-fittings-tatami-store-sales",
       "pageId": "ranking:furniture-fittings-tatami-store-sales",
       "title": "家具・建具・畳の店の年間販売額",
@@ -5454,6 +5550,30 @@
       "consumers": [
         {
           "pageId": "ranking:generic-drug-dispensing-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "golf-course-annual-users-survey",
+      "pageId": null,
+      "title": "ゴルフ場の年間利用者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229309"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e6077bf1c94086a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-course-annual-users-survey",
           "kind": "ranking"
         }
       ],
@@ -7920,6 +8040,30 @@
       "consumers": [
         {
           "pageId": "ranking:low-equivalized-income-children-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "manure-compost-production-volume",
+      "pageId": null,
+      "title": "家畜ふん堆肥などの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000004857277"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55788ac80f0dff2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:manure-compost-production-volume",
           "kind": "ranking"
         }
       ],
@@ -11857,6 +12001,30 @@
       "consumers": [
         {
           "pageId": "ranking:rice-barley-milling-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-cracker-production-volume",
+      "pageId": null,
+      "title": "せんべい・あられなど米菓の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655720"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7503547ede2f56ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-cracker-production-volume",
           "kind": "ranking"
         }
       ],

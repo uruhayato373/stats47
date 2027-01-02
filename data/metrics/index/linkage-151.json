@@ -1951,6 +1951,30 @@
       "themes": []
     },
     {
+      "metricKey": "bumblebee-pollination-greenhouse-area",
+      "pageId": null,
+      "title": "マルハナバチで受粉するハウス野菜の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719390"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dcecd3c289a34d39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bumblebee-pollination-greenhouse-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "burglary-robbery-arrestee-count",
       "pageId": "ranking:burglary-robbery-arrestee-count",
       "title": "侵入強盗の検挙人員",
@@ -5078,6 +5102,30 @@
       "themes": []
     },
     {
+      "metricKey": "culture-center-enrolled-student-count-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査のカルチャーセンターの受講者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229275"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9e4a5ff314ff3662"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:culture-center-enrolled-student-count-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "curry-rice-eating-out-price",
       "pageId": "ranking:curry-rice-eating-out-price",
       "title": "外食のカレーライスの価格",
@@ -5880,6 +5928,30 @@
       "themes": []
     },
     {
+      "metricKey": "disease-specific-nutrition-guidance-persons",
+      "pageId": null,
+      "title": "病気に合わせた栄養指導を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384141"
+        },
+        "fetcherKey": "manual",
+        "configHash": "411c4c588923cb53"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:disease-specific-nutrition-guidance-persons",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-single-person-households-female",
       "pageId": "ranking:elderly-single-person-households-female",
       "title": "60歳以上の者1人・女性の高齢単身世帯数",
@@ -6623,10 +6695,29 @@
           "cdTab": "120"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "278849d9ae4a4af2"
+        "configHash": "3b6eb577e9cc932c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9519,8 +9610,23 @@
           "cdCat01": "110",
           "cdTab": "0870"
         },
-        "derived": false,
-        "configHash": "19bc34126db04eb5"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8e07467f77544816"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9635,10 +9741,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b7e03a7f61466802"
+        "configHash": "d97a3c23885d9b8c"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10257,6 +10376,30 @@
       "consumers": [
         {
           "pageId": "ranking:housework-time-doers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hydroponic-facility-area",
+      "pageId": null,
+      "title": "養液栽培の施設の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719374"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ad5bd858075d2753"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hydroponic-facility-area",
           "kind": "ranking"
         }
       ],
@@ -13100,10 +13243,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cdaeb255acffc210"
+        "configHash": "63279981ffaba3b2"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14287,6 +14443,30 @@
       "consumers": [
         {
           "pageId": "ranking:measuring-optical-wholesale-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mechanical-design-industry-survey-employee-count",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の機械設計業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232328"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8c0fb228f88a8023"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mechanical-design-industry-survey-employee-count",
           "kind": "ranking"
         }
       ],
@@ -20608,10 +20788,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "585b8c385854e263"
+        "configHash": "04d59f247485f98f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -21643,10 +21836,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9482650cbec8215f"
+        "configHash": "52dbd01a2c0c2525"
       },
       "dependencies": [],
       "normalizationDependencies": [

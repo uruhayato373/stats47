@@ -296,6 +296,54 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-age3-cautious",
+      "pageId": null,
+      "title": "性格が慎重な3歳半の子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002513845"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c4698dfb422ba88e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-age3-cautious",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-cost-heavy-burden",
+      "pageId": null,
+      "title": "子育ての費用が大変な負担と感じる人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002405424"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c79b76e88da5b783"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-cost-heavy-burden",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "biscuit-dry-confectionery-producer-establishment-count",
       "pageId": "ranking:biscuit-dry-confectionery-producer-establishment-count",
       "title": "ビスケット類・干菓子の生産事業所数",
@@ -2355,6 +2403,30 @@
         },
         {
           "pageId": "ranking:coastal-shipping-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cold-storage-stored-frozen-seafood-weight",
+      "pageId": null,
+      "title": "冷蔵倉庫に預けられている冷凍の魚介類の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416340"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1e38522461f3b1ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cold-storage-stored-frozen-seafood-weight",
           "kind": "ranking"
         }
       ],
@@ -4805,10 +4877,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "85af373bf0cc4394"
+        "configHash": "174876dd87dc3a3a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5462,6 +5553,30 @@
       "consumers": [
         {
           "pageId": "ranking:foreign-population-italy",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-insurance-contract-area",
+      "pageId": null,
+      "title": "森林保険に入っている森林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359736"
+        },
+        "fetcherKey": "manual",
+        "configHash": "241f037be3215016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-insurance-contract-area",
           "kind": "ranking"
         }
       ],

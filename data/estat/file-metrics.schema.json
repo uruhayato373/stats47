@@ -1,0 +1,324 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "e-Stat に表計算ファイルでしか無い統計表から作る指標の台帳 (data/estat/file-metrics/<政府統計コード>.json)",
+  "description": "1 調査 1 ファイル。どの指標のどの年を、どのファイルのどのシート・列から読むかを持つ。値は持たない。packages/ops/src/open-data/ingest-estat-files.mjs が読む。",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "statCode",
+    "survey",
+    "files",
+    "metrics"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "statCode": {
+      "$ref": "#/definitions/statCode"
+    },
+    "survey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "files": {
+      "description": "statInfId → 原本。取り込みは SHA-256 が違えば止まる",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[0-9]{12}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "sha256",
+          "table"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "table": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "description": "e-Stat のダウンロードの fileKind。無ければ 0 (Excel)",
+            "enum": [
+              1,
+              4
+            ]
+          }
+        }
+      }
+    },
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "mode",
+          "dash",
+          "national"
+        ],
+        "anyOf": [
+          {
+            "required": [
+              "points"
+            ]
+          },
+          {
+            "required": [
+              "series"
+            ]
+          }
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "mode": {
+            "description": "new = 値の全部をファイルから作る / add-years = 公開中の指標に、e-Stat の表に無い年を足す",
+            "enum": [
+              "new",
+              "add-years"
+            ]
+          },
+          "dash": {
+            "description": "原表の「-」を 0 と読むか、値なしと読むか",
+            "enum": [
+              "zero",
+              "missing"
+            ]
+          },
+          "national": {
+            "description": "sum = 県の合計が原表の全国の行と一致しなければ止まる / none = 率・平均や全国の行が無い表",
+            "enum": [
+              "sum",
+              "none"
+            ]
+          },
+          "tolerance": {
+            "description": "sum のとき、丸めで許す差 (原表の単位)",
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "scale": {
+            "description": "原表の値に掛けて指標の単位にする倍率",
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "scales": {
+            "description": "途中の年まで単位が違うときの倍率。through の年までに当て、小さい年から並べる",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "through",
+                "factor"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "through": {
+                  "$ref": "#/definitions/year"
+                },
+                "factor": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          },
+          "points": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "year",
+                "file",
+                "sheet",
+                "header"
+              ],
+              "oneOf": [
+                {
+                  "required": [
+                    "column"
+                  ]
+                },
+                {
+                  "required": [
+                    "panels"
+                  ]
+                }
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "year": {
+                  "$ref": "#/definitions/year"
+                },
+                "file": {
+                  "type": "string",
+                  "pattern": "^[0-9]{12}$"
+                },
+                "sheet": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "block": {
+                  "description": "同じ県の並びが縦に繰り返す表で、何番目の並びか (0 始まり。0 なら書かない)",
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "column": {
+                  "description": "列の番号 (0 始まり)",
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "panels": {
+                  "description": "県の列が左右に繰り返し、1 県が複数の行を使う表。offset は県の列から値の列までの数、pick は 1 県の行の中で使う数値、total は原表の全国の値",
+                  "type": "object",
+                  "required": [
+                    "offset",
+                    "pick",
+                    "total"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "offset": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "pick": {
+                      "enum": [
+                        "first",
+                        "last"
+                      ]
+                    },
+                    "total": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "header": {
+                  "description": "列の見出し。違えば止まる",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "series": {
+            "description": "1 県 1 枚の累年統計",
+            "type": "object",
+            "required": [
+              "files",
+              "column",
+              "header",
+              "from",
+              "to"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "files": {
+                "type": "object",
+                "minProperties": 5,
+                "propertyNames": {
+                  "pattern": "^(0[1-9]|[1-3][0-9]|4[0-7])000$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "pattern": "^[0-9]{12}$"
+                }
+              },
+              "column": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "header": {
+                "type": "string"
+              },
+              "from": {
+                "$ref": "#/definitions/year"
+              },
+              "to": {
+                "$ref": "#/definitions/year"
+              },
+              "exclude": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/definitions/year"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "notAdopted": {
+      "description": "県別の値はあるが指標にしなかった題材と理由",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "what",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "what": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "readerQuestions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "description": "指標を公開するとき data/surveys/editorial の同じ調査へ写す「読者の問い」。公開前の指標は調査のページから指せないので、ここに置く",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "question",
+          "rankingKey"
+        ],
+        "properties": {
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rankingKey": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "statCode": {
+      "type": "string",
+      "pattern": "^[0-9]{8}$"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1868,
+      "maximum": 2100
+    }
+  }
+}

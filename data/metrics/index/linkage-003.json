@@ -2880,6 +2880,30 @@
       "themes": []
     },
     {
+      "metricKey": "education-farm-council-municipality-count",
+      "pageId": null,
+      "title": "教育ファームを進める協議会をつくった市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-council-municipality-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "education-support-center-count",
       "pageId": "ranking:education-support-center-count",
       "title": "不登校の子どもを支援する教育支援センターの数",
@@ -6109,6 +6133,30 @@
       "consumers": [
         {
           "pageId": "ranking:genitourinary-disease-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-asparagus-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるアスパラガスの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002569249"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a53931b7bb445cee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-asparagus-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -12366,10 +12414,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "da754ccd887afef8"
+        "configHash": "8e93d69397643454"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13975,10 +14036,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d43448ebf03b0acc"
+        "configHash": "d7e21a4186df2018"
       },
       "dependencies": [],
       "normalizationDependencies": [

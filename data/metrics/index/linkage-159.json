@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "amebic-dysentery-patients",
+      "pageId": null,
+      "title": "アメーバ性赤痢の患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412855"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f1cbb8ace5793ccf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:amebic-dysentery-patients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amusement-machine-part-producer-establishment-count",
       "pageId": "ranking:amusement-machine-part-producer-establishment-count",
       "title": "パチンコ台など娯楽用機械の部分品の生産事業所数",
@@ -2204,10 +2228,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ace07d57d7477cfc"
+        "configHash": "9478069bf5e42166"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3946,6 +3983,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-gentian-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のりんどうの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-gentian-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "debt-burden-limit-amount-prefecture",
       "pageId": "ranking:debt-burden-limit-amount-prefecture",
       "title": "将来の支払いを約束できる上限額（債務負担行為）",
@@ -4192,10 +4253,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d48cee7a66b36889"
+        "configHash": "b29072a4e87d8ac7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6104,10 +6178,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "548a54caf9e1129d"
+        "configHash": "aaf6f5f177e37c0e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6143,10 +6232,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "a33b2f242da349f7"
+        "configHash": "9a9e705218d58be9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6577,6 +6685,30 @@
       "consumers": [
         {
           "pageId": "ranking:flood-damage-class-a-river-national-section",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "food-silo-capacity",
+      "pageId": null,
+      "title": "麦などを保管する民間サイロの収容力",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722736"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3c44a186b5b40959"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:food-silo-capacity",
           "kind": "ranking"
         }
       ],
@@ -8699,6 +8831,30 @@
       "consumers": [
         {
           "pageId": "ranking:inland-cooperative-fish-eating-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intercity-rail-weekday-trips-by-residents",
+      "pageId": null,
+      "title": "平日1日に鉄道で県外へ移動した県民の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193109"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f7bc7c8fa6bedf5a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-weekday-trips-by-residents",
           "kind": "ranking"
         }
       ],
@@ -19389,6 +19545,30 @@
       "themes": []
     },
     {
+      "metricKey": "sunflower-harvest-volume",
+      "pageId": null,
+      "title": "ひまわりの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519098"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2ef0702992ceff3c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sunflower-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sweet-potato-agricultural-output-value",
       "pageId": "ranking:sweet-potato-agricultural-output-value",
       "title": "さつまいもの農業産出額",
@@ -20384,6 +20564,30 @@
       "consumers": [
         {
           "pageId": "ranking:university-graduates-undecided-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "urban-resident-farm-volunteer-municipality-share",
+      "pageId": null,
+      "title": "都市住民が農作業や植林のボランティアをする市町村の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006103525"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f364a8aefdbf63d1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:urban-resident-farm-volunteer-municipality-share",
           "kind": "ranking"
         }
       ],

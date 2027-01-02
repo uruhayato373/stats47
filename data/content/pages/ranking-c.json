@@ -4514,6 +4514,54 @@
       "published": true
     },
     {
+      "id": "ranking:child-protection-council-abuse-case-count",
+      "kind": "ranking",
+      "key": "child-protection-council-abuse-case-count",
+      "title": "児童虐待で見守られている子どもの登録数",
+      "href": "/ranking/child-protection-council-abuse-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:child-protection-council-case-count",
+      "kind": "ranking",
+      "key": "child-protection-council-case-count",
+      "title": "見守りの必要な子どものケース登録数",
+      "href": "/ranking/child-protection-council-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:child-protection-council-coordinator-fulltime-staff-count",
+      "kind": "ranking",
+      "key": "child-protection-council-coordinator-fulltime-staff-count",
+      "title": "子どもの見守りを専任で調整する市町村の職員数",
+      "href": "/ranking/child-protection-council-coordinator-fulltime-staff-count",
+      "published": false
+    },
+    {
+      "id": "ranking:child-protection-council-coordinator-staff-count",
+      "kind": "ranking",
+      "key": "child-protection-council-coordinator-staff-count",
+      "title": "子どもの見守りを調整する市町村の職員数",
+      "href": "/ranking/child-protection-council-coordinator-staff-count",
+      "published": false
+    },
+    {
+      "id": "ranking:child-protection-council-needs-support-child-count",
+      "kind": "ranking",
+      "key": "child-protection-council-needs-support-child-count",
+      "title": "支援の必要な子ども（要支援児童）の登録数",
+      "href": "/ranking/child-protection-council-needs-support-child-count",
+      "published": false
+    },
+    {
+      "id": "ranking:child-protection-council-specified-pregnant-women-count",
+      "kind": "ranking",
+      "key": "child-protection-council-specified-pregnant-women-count",
+      "title": "出産前から支援の必要な妊婦（特定妊婦）の登録数",
+      "href": "/ranking/child-protection-council-specified-pregnant-women-count",
+      "published": false
+    },
+    {
       "id": "ranking:child-protection-grant-prefecture",
       "kind": "ranking",
       "key": "child-protection-grant-prefecture",
@@ -4528,6 +4576,22 @@
       "title": "児童扶養手当受給者数",
       "href": "/ranking/child-rearing-allowance-recipients",
       "published": true
+    },
+    {
+      "id": "ranking:child-rearing-support-visit-household-count",
+      "kind": "ranking",
+      "key": "child-rearing-support-visit-household-count",
+      "title": "養育支援訪問を受けた家庭の数",
+      "href": "/ranking/child-rearing-support-visit-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:child-rearing-support-visit-municipality-rate",
+      "kind": "ranking",
+      "key": "child-rearing-support-visit-municipality-rate",
+      "title": "養育支援訪問を行う市町村の割合",
+      "href": "/ranking/child-rearing-support-visit-municipality-rate",
+      "published": false
     },
     {
       "id": "ranking:child-rearing-worry-person-count",
@@ -5578,6 +5642,14 @@
       "published": true
     },
     {
+      "id": "ranking:cholera-patients",
+      "kind": "ranking",
+      "key": "cholera-patients",
+      "title": "コレラの患者数",
+      "href": "/ranking/cholera-patients",
+      "published": false
+    },
+    {
       "id": "ranking:christian-believers-count",
       "kind": "ranking",
       "key": "christian-believers-count",
@@ -5600,6 +5672,14 @@
       "title": "キリスト教系の宗教教師の数",
       "href": "/ranking/christian-teacher-count",
       "published": true
+    },
+    {
+      "id": "ranking:chronic-childhood-disease-certificate-holders",
+      "kind": "ranking",
+      "key": "chronic-childhood-disease-certificate-holders",
+      "title": "小児慢性特定疾患の受診券を持つ人の数",
+      "href": "/ranking/chronic-childhood-disease-certificate-holders",
+      "published": false
     },
     {
       "id": "ranking:chronic-kidney-disease-death-count",
@@ -5752,6 +5832,22 @@
       "title": "映画館の鑑賞料金",
       "href": "/ranking/cinema-admission-fee",
       "published": true
+    },
+    {
+      "id": "ranking:cinema-annual-admissions-survey",
+      "kind": "ranking",
+      "key": "cinema-annual-admissions-survey",
+      "title": "特定サービス産業実態調査の映画館の年間入場者数",
+      "href": "/ranking/cinema-annual-admissions-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:cinema-annual-sales-survey",
+      "kind": "ranking",
+      "key": "cinema-annual-sales-survey",
+      "title": "特定サービス産業実態調査の映画館の年間売上高",
+      "href": "/ranking/cinema-annual-sales-survey",
+      "published": false
     },
     {
       "id": "ranking:cinema-complex-count",
@@ -7218,6 +7314,14 @@
       "published": true
     },
     {
+      "id": "ranking:closed-establishment-count-over-3-years",
+      "kind": "ranking",
+      "key": "closed-establishment-count-over-3-years",
+      "title": "約3年間になくなった事業所の数",
+      "href": "/ranking/closed-establishment-count-over-3-years",
+      "published": false
+    },
+    {
       "id": "ranking:closed-establishment-ratio-accommodation-food-2021",
       "kind": "ranking",
       "key": "closed-establishment-ratio-accommodation-food-2021",
@@ -7264,6 +7368,14 @@
       "title": "卸売業・小売業の廃業した事業所の割合",
       "href": "/ranking/closed-establishment-ratio-wholesale-retail-2021",
       "published": true
+    },
+    {
+      "id": "ranking:closed-establishment-share-over-3-years",
+      "kind": "ranking",
+      "key": "closed-establishment-share-over-3-years",
+      "title": "約3年間になくなった事業所の割合",
+      "href": "/ranking/closed-establishment-share-over-3-years",
+      "published": false
     },
     {
       "id": "ranking:clothes-dryer-household-ownership-rate",
@@ -7578,6 +7690,14 @@
       "published": true
     },
     {
+      "id": "ranking:cocoon-harvest-per-silkworm-farm",
+      "kind": "ranking",
+      "key": "cocoon-harvest-per-silkworm-farm",
+      "title": "養蚕農家1戸当たりの繭の生産量",
+      "href": "/ranking/cocoon-harvest-per-silkworm-farm",
+      "published": false
+    },
+    {
       "id": "ranking:cod-pollution-load",
       "kind": "ranking",
       "key": "cod-pollution-load",
@@ -7840,6 +7960,46 @@
       "title": "冷凍・冷蔵工場の数",
       "href": "/ranking/cold-storage-plant-count",
       "published": true
+    },
+    {
+      "id": "ranking:cold-storage-stored-farm-product-weight",
+      "kind": "ranking",
+      "key": "cold-storage-stored-farm-product-weight",
+      "title": "冷蔵倉庫に預けられている農産物の量",
+      "href": "/ranking/cold-storage-stored-farm-product-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:cold-storage-stored-frozen-food-weight",
+      "kind": "ranking",
+      "key": "cold-storage-stored-frozen-food-weight",
+      "title": "冷蔵倉庫に預けられている冷凍食品の量",
+      "href": "/ranking/cold-storage-stored-frozen-food-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:cold-storage-stored-frozen-seafood-weight",
+      "kind": "ranking",
+      "key": "cold-storage-stored-frozen-seafood-weight",
+      "title": "冷蔵倉庫に預けられている冷凍の魚介類の量",
+      "href": "/ranking/cold-storage-stored-frozen-seafood-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:cold-storage-stored-goods-weight",
+      "kind": "ranking",
+      "key": "cold-storage-stored-goods-weight",
+      "title": "冷蔵倉庫に預けられている食品などの量",
+      "href": "/ranking/cold-storage-stored-goods-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:cold-storage-stored-livestock-product-weight",
+      "kind": "ranking",
+      "key": "cold-storage-stored-livestock-product-weight",
+      "title": "冷蔵倉庫に預けられている肉などの畜産物の量",
+      "href": "/ranking/cold-storage-stored-livestock-product-weight",
+      "published": false
     },
     {
       "id": "ranking:cold-storage-warehouse-business-plant-count",
@@ -9866,6 +10026,46 @@
       "published": true
     },
     {
+      "id": "ranking:companies-absorbing-merger-count",
+      "kind": "ranking",
+      "key": "companies-absorbing-merger-count",
+      "title": "ほかの会社を吸収合併した会社の数",
+      "href": "/ranking/companies-absorbing-merger-count",
+      "published": false
+    },
+    {
+      "id": "ranking:companies-established-by-split-count",
+      "kind": "ranking",
+      "key": "companies-established-by-split-count",
+      "title": "分社・分割でできた会社の数",
+      "href": "/ranking/companies-established-by-split-count",
+      "published": false
+    },
+    {
+      "id": "ranking:companies-founded-before-1955-count",
+      "kind": "ranking",
+      "key": "companies-founded-before-1955-count",
+      "title": "昭和29年以前にできた会社の数",
+      "href": "/ranking/companies-founded-before-1955-count",
+      "published": false
+    },
+    {
+      "id": "ranking:companies-relocated-count",
+      "kind": "ranking",
+      "key": "companies-relocated-count",
+      "title": "移転した会社の数",
+      "href": "/ranking/companies-relocated-count",
+      "published": false
+    },
+    {
+      "id": "ranking:companies-selling-online-to-consumers-count",
+      "kind": "ranking",
+      "key": "companies-selling-online-to-consumers-count",
+      "title": "ネットで消費者と取引する会社の数",
+      "href": "/ranking/companies-selling-online-to-consumers-count",
+      "published": false
+    },
+    {
       "id": "ranking:companies-with-300-or-more-regular-employees",
       "kind": "ranking",
       "key": "companies-with-300-or-more-regular-employees",
@@ -9880,6 +10080,14 @@
       "title": "資本金1億円以上の会社の数",
       "href": "/ranking/companies-with-capital-100m-yen-or-more",
       "published": true
+    },
+    {
+      "id": "ranking:companies-with-electronic-commerce-count",
+      "kind": "ranking",
+      "key": "companies-with-electronic-commerce-count",
+      "title": "電子商取引をしている会社の数",
+      "href": "/ranking/companies-with-electronic-commerce-count",
+      "published": false
     },
     {
       "id": "ranking:companies-with-overseas-branches",
@@ -10032,6 +10240,14 @@
       "title": "会社が建築主の建物の着工床面積",
       "href": "/ranking/company-client-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:company-count-establishment-census",
+      "kind": "ranking",
+      "key": "company-count-establishment-census",
+      "title": "会社の数",
+      "href": "/ranking/company-count-establishment-census",
+      "published": false
     },
     {
       "id": "ranking:company-dormitory-single-residents",
@@ -11122,6 +11338,174 @@
       "published": true
     },
     {
+      "id": "ranking:construction-daily-wage-all",
+      "kind": "ranking",
+      "key": "construction-daily-wage-all",
+      "title": "屋外で働く建設労働者の日給",
+      "href": "/ranking/construction-daily-wage-all",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-apprentice",
+      "kind": "ranking",
+      "key": "construction-daily-wage-apprentice",
+      "title": "建設の見習いの日給",
+      "href": "/ranking/construction-daily-wage-apprentice",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-carpenter",
+      "kind": "ranking",
+      "key": "construction-daily-wage-carpenter",
+      "title": "大工の日給",
+      "href": "/ranking/construction-daily-wage-carpenter",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-chipper",
+      "kind": "ranking",
+      "key": "construction-daily-wage-chipper",
+      "title": "はつり工の日給",
+      "href": "/ranking/construction-daily-wage-chipper",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-electrician",
+      "kind": "ranking",
+      "key": "construction-daily-wage-electrician",
+      "title": "電気工の日給",
+      "href": "/ranking/construction-daily-wage-electrician",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-foreman",
+      "kind": "ranking",
+      "key": "construction-daily-wage-foreman",
+      "title": "建設現場の職長の日給",
+      "href": "/ranking/construction-daily-wage-foreman",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-formwork",
+      "kind": "ranking",
+      "key": "construction-daily-wage-formwork",
+      "title": "型枠工の日給",
+      "href": "/ranking/construction-daily-wage-formwork",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-light",
+      "kind": "ranking",
+      "key": "construction-daily-wage-light",
+      "title": "軽作業員の日給",
+      "href": "/ranking/construction-daily-wage-light",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-light-female",
+      "kind": "ranking",
+      "key": "construction-daily-wage-light-female",
+      "title": "女性の軽作業員の日給",
+      "href": "/ranking/construction-daily-wage-light-female",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-light-male",
+      "kind": "ranking",
+      "key": "construction-daily-wage-light-male",
+      "title": "男性の軽作業員の日給",
+      "href": "/ranking/construction-daily-wage-light-male",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-machine-operator",
+      "kind": "ranking",
+      "key": "construction-daily-wage-machine-operator",
+      "title": "建設機械の運転工の日給",
+      "href": "/ranking/construction-daily-wage-machine-operator",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-navvy",
+      "kind": "ranking",
+      "key": "construction-daily-wage-navvy",
+      "title": "土工の日給",
+      "href": "/ranking/construction-daily-wage-navvy",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-painter",
+      "kind": "ranking",
+      "key": "construction-daily-wage-painter",
+      "title": "塗装工の日給",
+      "href": "/ranking/construction-daily-wage-painter",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-plasterer",
+      "kind": "ranking",
+      "key": "construction-daily-wage-plasterer",
+      "title": "左官の日給",
+      "href": "/ranking/construction-daily-wage-plasterer",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-plumber",
+      "kind": "ranking",
+      "key": "construction-daily-wage-plumber",
+      "title": "配管工の日給",
+      "href": "/ranking/construction-daily-wage-plumber",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-rebar",
+      "kind": "ranking",
+      "key": "construction-daily-wage-rebar",
+      "title": "鉄筋工の日給",
+      "href": "/ranking/construction-daily-wage-rebar",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-roofer",
+      "kind": "ranking",
+      "key": "construction-daily-wage-roofer",
+      "title": "屋根ふき工の日給",
+      "href": "/ranking/construction-daily-wage-roofer",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-scaffold",
+      "kind": "ranking",
+      "key": "construction-daily-wage-scaffold",
+      "title": "とび工の日給",
+      "href": "/ranking/construction-daily-wage-scaffold",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-skilled-all",
+      "kind": "ranking",
+      "key": "construction-daily-wage-skilled-all",
+      "title": "建設の技能職の日給",
+      "href": "/ranking/construction-daily-wage-skilled-all",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-wage-truck-driver",
+      "kind": "ranking",
+      "key": "construction-daily-wage-truck-driver",
+      "title": "建設業のトラック運転者の日給",
+      "href": "/ranking/construction-daily-wage-truck-driver",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-daily-work-hours",
+      "kind": "ranking",
+      "key": "construction-daily-work-hours",
+      "title": "屋外で働く建設労働者の1日の労働時間",
+      "href": "/ranking/construction-daily-work-hours",
+      "published": false
+    },
+    {
       "id": "ranking:construction-employed-age30to54",
       "kind": "ranking",
       "key": "construction-employed-age30to54",
@@ -11328,6 +11712,14 @@
       "title": "建設・採掘従事者数",
       "href": "/ranking/construction-mining-workers-from2010",
       "published": true
+    },
+    {
+      "id": "ranking:construction-monthly-work-days",
+      "kind": "ranking",
+      "key": "construction-monthly-work-days",
+      "title": "屋外で働く建設労働者の月の労働日数",
+      "href": "/ranking/construction-monthly-work-days",
+      "published": false
     },
     {
       "id": "ranking:construction-national-subsidy-prefecture",
@@ -12922,6 +13314,14 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-landowner-local-headquarters-share",
+      "kind": "ranking",
+      "key": "corporate-landowner-local-headquarters-share",
+      "title": "県内に土地を持つ法人のうち県内に本社がある割合",
+      "href": "/ranking/corporate-landowner-local-headquarters-share",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-leased-building-floor-area",
       "kind": "ranking",
       "key": "corporate-leased-building-floor-area",
@@ -13704,6 +14104,14 @@
       "title": "新型コロナウイルス感染症による死亡者数",
       "href": "/ranking/covid19-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:cowpea-cultivated-area",
+      "kind": "ranking",
+      "key": "cowpea-cultivated-area",
+      "title": "ささげの作付面積",
+      "href": "/ranking/cowpea-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:cpa-office-establishments-census",
@@ -14570,6 +14978,38 @@
       "published": true
     },
     {
+      "id": "ranking:crushed-sand-production-weight",
+      "kind": "ranking",
+      "key": "crushed-sand-production-weight",
+      "title": "砕砂の生産量",
+      "href": "/ranking/crushed-sand-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-diesel-consumption",
+      "kind": "ranking",
+      "key": "crushed-stone-diesel-consumption",
+      "title": "砕石の生産で使う軽油の量",
+      "href": "/ranking/crushed-stone-diesel-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-for-concrete-production-weight",
+      "kind": "ranking",
+      "key": "crushed-stone-for-concrete-production-weight",
+      "title": "コンクリート用の砕石の生産量",
+      "href": "/ranking/crushed-stone-for-concrete-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-for-road-production-weight",
+      "kind": "ranking",
+      "key": "crushed-stone-for-road-production-weight",
+      "title": "道路用の砕石の生産量",
+      "href": "/ranking/crushed-stone-for-road-production-weight",
+      "published": false
+    },
+    {
       "id": "ranking:crushed-stone-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "crushed-stone-manufacturing-industry-employee-count",
@@ -14578,12 +15018,60 @@
       "published": true
     },
     {
+      "id": "ranking:crushed-stone-plant-capacity",
+      "kind": "ranking",
+      "key": "crushed-stone-plant-capacity",
+      "title": "砕石の生産設備の能力",
+      "href": "/ranking/crushed-stone-plant-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-plant-count",
+      "kind": "ranking",
+      "key": "crushed-stone-plant-count",
+      "title": "砕石を生産する事業所の数",
+      "href": "/ranking/crushed-stone-plant-count",
+      "published": false
+    },
+    {
       "id": "ranking:crushed-stone-producer-establishment-count",
       "kind": "ranking",
       "key": "crushed-stone-producer-establishment-count",
       "title": "砕石の生産事業所数",
       "href": "/ranking/crushed-stone-producer-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:crushed-stone-production-weight",
+      "kind": "ranking",
+      "key": "crushed-stone-production-weight",
+      "title": "砕石の生産量",
+      "href": "/ranking/crushed-stone-production-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-purchased-electricity",
+      "kind": "ranking",
+      "key": "crushed-stone-purchased-electricity",
+      "title": "砕石の生産で使う電力の量",
+      "href": "/ranking/crushed-stone-purchased-electricity",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-sales-value-by-producers",
+      "kind": "ranking",
+      "key": "crushed-stone-sales-value-by-producers",
+      "title": "砕石の事業所が出荷した砕石の金額",
+      "href": "/ranking/crushed-stone-sales-value-by-producers",
+      "published": false
+    },
+    {
+      "id": "ranking:crushed-stone-shipment-outside-prefecture-weight",
+      "kind": "ranking",
+      "key": "crushed-stone-shipment-outside-prefecture-weight",
+      "title": "県外へ出荷した砕石の量",
+      "href": "/ranking/crushed-stone-shipment-outside-prefecture-weight",
+      "published": false
     },
     {
       "id": "ranking:crushed-stone-shipment-value",
@@ -14898,12 +15386,44 @@
       "published": true
     },
     {
+      "id": "ranking:culture-center-annual-sales-survey",
+      "kind": "ranking",
+      "key": "culture-center-annual-sales-survey",
+      "title": "カルチャーセンターの年間売上高",
+      "href": "/ranking/culture-center-annual-sales-survey",
+      "published": false
+    },
+    {
       "id": "ranking:culture-center-class-sales",
       "kind": "ranking",
       "key": "culture-center-class-sales",
       "title": "カルチャーセンター講座の年間売上高",
       "href": "/ranking/culture-center-class-sales",
       "published": true
+    },
+    {
+      "id": "ranking:culture-center-count-survey",
+      "kind": "ranking",
+      "key": "culture-center-count-survey",
+      "title": "カルチャーセンターの数",
+      "href": "/ranking/culture-center-count-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:culture-center-course-count",
+      "kind": "ranking",
+      "key": "culture-center-course-count",
+      "title": "カルチャーセンターの講座数",
+      "href": "/ranking/culture-center-course-count",
+      "published": false
+    },
+    {
+      "id": "ranking:culture-center-enrolled-student-count-survey",
+      "kind": "ranking",
+      "key": "culture-center-enrolled-student-count-survey",
+      "title": "特定サービス産業実態調査のカルチャーセンターの受講者数",
+      "href": "/ranking/culture-center-enrolled-student-count-survey",
+      "published": false
     },
     {
       "id": "ranking:culture-center-student-count",
@@ -15218,6 +15738,22 @@
       "published": true
     },
     {
+      "id": "ranking:cut-alstroemeria-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-alstroemeria-wholesale-price",
+      "title": "卸売市場での切り花のアルストロメリア1本の価格",
+      "href": "/ranking/cut-alstroemeria-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-alstroemeria-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-alstroemeria-wholesale-volume",
+      "title": "卸売市場で売られた切り花のアルストロメリアの数",
+      "href": "/ranking/cut-alstroemeria-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-branch-agricultural-output-value",
       "kind": "ranking",
       "key": "cut-branch-agricultural-output-value",
@@ -15258,6 +15794,22 @@
       "published": true
     },
     {
+      "id": "ranking:cut-branch-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-branch-wholesale-price",
+      "title": "卸売市場での切り枝1本の価格",
+      "href": "/ranking/cut-branch-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-branch-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-branch-wholesale-volume",
+      "title": "卸売市場で売られた切り枝の数",
+      "href": "/ranking/cut-branch-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-burn-symptom-person-count",
       "kind": "ranking",
       "key": "cut-burn-symptom-person-count",
@@ -15274,12 +15826,44 @@
       "published": true
     },
     {
+      "id": "ranking:cut-carnation-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-carnation-wholesale-price",
+      "title": "卸売市場での切り花のカーネーション1本の価格",
+      "href": "/ranking/cut-carnation-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-carnation-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-carnation-wholesale-volume",
+      "title": "卸売市場で売られた切り花のカーネーションの数",
+      "href": "/ranking/cut-carnation-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-chrysanthemum-price",
       "kind": "ranking",
       "key": "cut-chrysanthemum-price",
       "title": "きく（切り花）の価格",
       "href": "/ranking/cut-chrysanthemum-price",
       "published": true
+    },
+    {
+      "id": "ranking:cut-chrysanthemum-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-chrysanthemum-wholesale-price",
+      "title": "卸売市場での切り花のきく1本の価格",
+      "href": "/ranking/cut-chrysanthemum-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-chrysanthemum-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-chrysanthemum-wholesale-volume",
+      "title": "卸売市場で売られた切り花のきくの数",
+      "href": "/ranking/cut-chrysanthemum-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:cut-flower-area",
@@ -15290,6 +15874,14 @@
       "published": true
     },
     {
+      "id": "ranking:cut-flower-direct-sale-volume",
+      "kind": "ranking",
+      "key": "cut-flower-direct-sale-volume",
+      "title": "消費者に直接売った切り花の数",
+      "href": "/ranking/cut-flower-direct-sale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-flower-farm-entity-count",
       "kind": "ranking",
       "key": "cut-flower-farm-entity-count",
@@ -15298,12 +15890,28 @@
       "published": true
     },
     {
+      "id": "ranking:cut-flower-farm-shop-sale-volume",
+      "kind": "ranking",
+      "key": "cut-flower-farm-shop-sale-volume",
+      "title": "直売所で売った切り花の数",
+      "href": "/ranking/cut-flower-farm-shop-sale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-flower-grower-count",
       "kind": "ranking",
       "key": "cut-flower-grower-count",
       "title": "切り花を栽培する農家の数",
       "href": "/ranking/cut-flower-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:cut-flower-large-grower-count",
+      "kind": "ranking",
+      "key": "cut-flower-large-grower-count",
+      "title": "切り花の出荷が多い農家の数",
+      "href": "/ranking/cut-flower-large-grower-count",
+      "published": false
     },
     {
       "id": "ranking:cut-flower-output-value",
@@ -15320,6 +15928,38 @@
       "title": "切り花の出荷量",
       "href": "/ranking/cut-flower-shipment",
       "published": true
+    },
+    {
+      "id": "ranking:cut-flower-shipping-organization-count",
+      "kind": "ranking",
+      "key": "cut-flower-shipping-organization-count",
+      "title": "切り花の出荷をする組織の数",
+      "href": "/ranking/cut-flower-shipping-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-flower-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-flower-wholesale-price",
+      "title": "卸売市場での切り花1本の価格",
+      "href": "/ranking/cut-flower-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-flower-wholesale-value",
+      "kind": "ranking",
+      "key": "cut-flower-wholesale-value",
+      "title": "卸売市場の切り花の取引額",
+      "href": "/ranking/cut-flower-wholesale-value",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-flower-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-flower-wholesale-volume",
+      "title": "卸売市場で売られた切り花の数",
+      "href": "/ranking/cut-flower-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:cut-flowers-consumption-expenditure",
@@ -15362,12 +16002,140 @@
       "published": true
     },
     {
+      "id": "ranking:cut-foliage-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-foliage-wholesale-price",
+      "title": "卸売市場での切り葉1本の価格",
+      "href": "/ranking/cut-foliage-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-foliage-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-foliage-wholesale-volume",
+      "title": "卸売市場で売られた切り葉の数",
+      "href": "/ranking/cut-foliage-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-freesia-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-freesia-wholesale-price",
+      "title": "卸売市場での切り花のフリージア1本の価格",
+      "href": "/ranking/cut-freesia-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-freesia-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-freesia-wholesale-volume",
+      "title": "卸売市場で売られた切り花のフリージアの数",
+      "href": "/ranking/cut-freesia-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-frozen-meat-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "cut-frozen-meat-manufacturing-industry-employee-count",
       "title": "部分肉・冷凍肉製造業の従業者数",
       "href": "/ranking/cut-frozen-meat-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:cut-gentian-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-gentian-wholesale-price",
+      "title": "卸売市場での切り花のりんどう1本の価格",
+      "href": "/ranking/cut-gentian-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-gentian-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-gentian-wholesale-volume",
+      "title": "卸売市場で売られた切り花のりんどうの数",
+      "href": "/ranking/cut-gentian-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-gerbera-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-gerbera-wholesale-price",
+      "title": "卸売市場での切り花のガーベラ1本の価格",
+      "href": "/ranking/cut-gerbera-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-gerbera-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-gerbera-wholesale-volume",
+      "title": "卸売市場で売られた切り花のガーベラの数",
+      "href": "/ranking/cut-gerbera-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-gypsophila-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-gypsophila-wholesale-price",
+      "title": "卸売市場での切り花のかすみ草1本の価格",
+      "href": "/ranking/cut-gypsophila-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-gypsophila-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-gypsophila-wholesale-volume",
+      "title": "卸売市場で売られた切り花のかすみ草の数",
+      "href": "/ranking/cut-gypsophila-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-lily-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-lily-wholesale-price",
+      "title": "卸売市場での切り花のゆり1本の価格",
+      "href": "/ranking/cut-lily-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-lily-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-lily-wholesale-volume",
+      "title": "卸売市場で売られた切り花のゆりの数",
+      "href": "/ranking/cut-lily-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-lisianthus-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-lisianthus-wholesale-price",
+      "title": "卸売市場での切り花のトルコギキョウ1本の価格",
+      "href": "/ranking/cut-lisianthus-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-lisianthus-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-lisianthus-wholesale-volume",
+      "title": "卸売市場で売られた切り花のトルコギキョウの数",
+      "href": "/ranking/cut-lisianthus-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-orchid-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-orchid-wholesale-price",
+      "title": "卸売市場での切り花の洋ラン1本の価格",
+      "href": "/ranking/cut-orchid-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-orchid-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-orchid-wholesale-volume",
+      "title": "卸売市場で売られた切り花の洋ランの数",
+      "href": "/ranking/cut-orchid-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:cut-pineapple-price",
@@ -15394,6 +16162,70 @@
       "published": true
     },
     {
+      "id": "ranking:cut-rose-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-rose-wholesale-price",
+      "title": "卸売市場での切り花のばら1本の価格",
+      "href": "/ranking/cut-rose-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-rose-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-rose-wholesale-volume",
+      "title": "卸売市場で売られた切り花のばらの数",
+      "href": "/ranking/cut-rose-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-small-chrysanthemum-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-small-chrysanthemum-wholesale-price",
+      "title": "卸売市場での切り花の小ぎく1本の価格",
+      "href": "/ranking/cut-small-chrysanthemum-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-small-chrysanthemum-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-small-chrysanthemum-wholesale-volume",
+      "title": "卸売市場で売られた切り花の小ぎくの数",
+      "href": "/ranking/cut-small-chrysanthemum-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-spray-chrysanthemum-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-spray-chrysanthemum-wholesale-price",
+      "title": "卸売市場での切り花のスプレーぎく1本の価格",
+      "href": "/ranking/cut-spray-chrysanthemum-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-standard-chrysanthemum-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-standard-chrysanthemum-wholesale-price",
+      "title": "卸売市場での切り花の輪ぎく1本の価格",
+      "href": "/ranking/cut-standard-chrysanthemum-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-statice-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-statice-wholesale-price",
+      "title": "卸売市場での切り花のスターチス1本の価格",
+      "href": "/ranking/cut-statice-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-statice-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-statice-wholesale-volume",
+      "title": "卸売市場で売られた切り花のスターチスの数",
+      "href": "/ranking/cut-statice-wholesale-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cut-steel-product-producer-establishment-count",
       "kind": "ranking",
       "key": "cut-steel-product-producer-establishment-count",
@@ -15408,6 +16240,54 @@
       "title": "鉄鋼の切断品の出荷額",
       "href": "/ranking/cut-steel-product-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:cut-stock-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-stock-wholesale-price",
+      "title": "卸売市場での切り花のストック1本の価格",
+      "href": "/ranking/cut-stock-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-stock-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-stock-wholesale-volume",
+      "title": "卸売市場で売られた切り花のストックの数",
+      "href": "/ranking/cut-stock-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-sweet-pea-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-sweet-pea-wholesale-price",
+      "title": "卸売市場での切り花のスイートピー1本の価格",
+      "href": "/ranking/cut-sweet-pea-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-sweet-pea-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-sweet-pea-wholesale-volume",
+      "title": "卸売市場で売られた切り花のスイートピーの数",
+      "href": "/ranking/cut-sweet-pea-wholesale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-tulip-wholesale-price",
+      "kind": "ranking",
+      "key": "cut-tulip-wholesale-price",
+      "title": "卸売市場での切り花のチューリップ1本の価格",
+      "href": "/ranking/cut-tulip-wholesale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:cut-tulip-wholesale-volume",
+      "kind": "ranking",
+      "key": "cut-tulip-wholesale-volume",
+      "title": "卸売市場で売られた切り花のチューリップの数",
+      "href": "/ranking/cut-tulip-wholesale-volume",
+      "published": false
     },
     {
       "id": "ranking:cut-vegetables-price",

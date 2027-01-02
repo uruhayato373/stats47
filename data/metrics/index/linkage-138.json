@@ -111,6 +111,30 @@
       "themes": []
     },
     {
+      "metricKey": "agricultural-zone-abandoned-farmland-rate",
+      "pageId": null,
+      "title": "農業用に指定された区域の耕作放棄地の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000012884579"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0041522446091f87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agricultural-zone-abandoned-farmland-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amusement-industry-revenue",
       "pageId": "ranking:amusement-industry-revenue",
       "title": "娯楽業の企業売上高",
@@ -2232,6 +2256,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-formwork",
+      "pageId": null,
+      "title": "型枠工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-formwork",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumer-price-difference-index-healthcare",
       "pageId": "ranking:consumer-price-difference-index-healthcare",
       "title": "消費者物価地域差指数",
@@ -3046,6 +3094,30 @@
         },
         {
           "pageId": "ranking:education-attainment-junior-college",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ehec-infection-patients",
+      "pageId": null,
+      "title": "腸管出血性大腸菌（O157など）感染症の患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412838"
+        },
+        "fetcherKey": "manual",
+        "configHash": "676ee0ab7fc857c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ehec-infection-patients",
           "kind": "ranking"
         }
       ],
@@ -5272,10 +5344,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bc76543755e5f406"
+        "configHash": "01e25a2b5af0c014"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13632,6 +13717,30 @@
       "consumers": [
         {
           "pageId": "ranking:somen-noodles-former-spec-2-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-opll",
+      "pageId": null,
+      "title": "後縦靱帯骨化症で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-opll",
           "kind": "ranking"
         }
       ],

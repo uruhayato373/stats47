@@ -26,9 +26,21 @@ export const agriculturalZoneFarmlandArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
+  "supplementalSources": [
+    {
+      "years": [2007],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「農業資源調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+  ],
   "years": {
-    "from": 2005,
-    "to": 2005
+    "years": [2005, 2007]
   },
   "yearFormat": "calendar",
   "visualization": {

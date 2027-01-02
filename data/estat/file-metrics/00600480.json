@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600480",
+  "survey": "法人建物調査",
+  "files": {
+    "000007376626": {
+      "sha256": "ff32afdad5235e6c972e18cfc77a77f166c03d2339b72d4ad578ea48a9d2f6b1",
+      "table": "付表"
+    }
+  },
+  "metrics": [
+    {
+      "key": "corporate-landowner-local-headquarters-share",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1998,
+          "file": "000007376626",
+          "sheet": "Ⅰ-３",
+          "block": 4,
+          "column": 3,
+          "header": "土地所有率(%)/平成10年"
+        },
+        {
+          "year": 2003,
+          "file": "000007376626",
+          "sheet": "Ⅰ-３",
+          "block": 4,
+          "column": 4,
+          "header": "土地所有率(%)/平成15年"
+        },
+        {
+          "year": 2008,
+          "file": "000007376626",
+          "sheet": "Ⅰ-３",
+          "block": 4,
+          "column": 5,
+          "header": "土地所有率(%)/平成20年"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "本社所在地別の土地所有法人数・土地所有率 (1993〜2008年)",
+      "reason": "本社の所在地で数えていて、県内の土地の利用を表さない"
+    },
+    {
+      "what": "土地所在地別の土地所有法人数 (2008年)",
+      "reason": "既存の「土地を所有する法人の数」に1998〜2013年の同じ内容がある"
+    },
+    {
+      "what": "土地所有率の増減ポイント",
+      "reason": "増減は順位にしない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "県内に本社がある法人の土地所有の割合が高い都道府県は？",
+      "rankingKey": "corporate-landowner-local-headquarters-share"
+    }
+  ]
+}

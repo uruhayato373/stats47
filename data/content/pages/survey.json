@@ -82,6 +82,14 @@
       "published": false
     },
     {
+      "id": "survey:agricultural-resources-survey",
+      "kind": "survey",
+      "key": "agricultural-resources-survey",
+      "title": "農業資源調査",
+      "href": "/survey/agricultural-resources-survey",
+      "published": false
+    },
+    {
       "id": "survey:agricultural-structure-survey",
       "kind": "survey",
       "key": "agricultural-structure-survey",
@@ -162,6 +170,14 @@
       "published": true
     },
     {
+      "id": "survey:building-stock-statistics",
+      "kind": "survey",
+      "key": "building-stock-statistics",
+      "title": "建築物ストック統計",
+      "href": "/survey/building-stock-statistics",
+      "published": false
+    },
+    {
       "id": "survey:buried-cultural-property-statistics",
       "kind": "survey",
       "key": "buried-cultural-property-statistics",
@@ -191,6 +207,14 @@
       "key": "certified-farmer-status",
       "title": "農業経営改善計画の営農類型別認定状況",
       "href": "/survey/certified-farmer-status",
+      "published": false
+    },
+    {
+      "id": "survey:child-protection-network-survey",
+      "kind": "survey",
+      "key": "child-protection-network-survey",
+      "title": "子どもを守る地域ネットワーク等調査",
+      "href": "/survey/child-protection-network-survey",
       "published": false
     },
     {
@@ -282,6 +306,14 @@
       "published": true
     },
     {
+      "id": "survey:corporate-building-survey",
+      "kind": "survey",
+      "key": "corporate-building-survey",
+      "title": "法人建物調査",
+      "href": "/survey/corporate-building-survey",
+      "published": false
+    },
+    {
       "id": "survey:corporate-land-building-survey",
       "kind": "survey",
       "key": "corporate-land-building-survey",
@@ -312,6 +344,14 @@
       "title": "作物統計調査",
       "href": "/survey/crop-statistics",
       "published": true
+    },
+    {
+      "id": "survey:crushed-stone-statistics",
+      "kind": "survey",
+      "key": "crushed-stone-statistics",
+      "title": "砕石等動態統計調査",
+      "href": "/survey/crushed-stone-statistics",
+      "published": false
     },
     {
       "id": "survey:cultural-property-designation-counts",
@@ -368,6 +408,22 @@
       "title": "経済構造実態調査",
       "href": "/survey/economic-structure-survey",
       "published": true
+    },
+    {
+      "id": "survey:education-farm-survey",
+      "kind": "survey",
+      "key": "education-farm-survey",
+      "title": "農林漁業体験学習の取組（教育ファーム）実態調査",
+      "href": "/survey/education-farm-survey",
+      "published": false
+    },
+    {
+      "id": "survey:elderly-health-project-report",
+      "kind": "survey",
+      "key": "elderly-health-project-report",
+      "title": "老人保健事業報告",
+      "href": "/survey/elderly-health-project-report",
+      "published": false
     },
     {
       "id": "survey:electric-power-survey-statistics",
@@ -562,12 +618,28 @@
       "published": false
     },
     {
+      "id": "survey:flower-wholesale-market-survey",
+      "kind": "survey",
+      "key": "flower-wholesale-market-survey",
+      "title": "花き卸売市場調査",
+      "href": "/survey/flower-wholesale-market-survey",
+      "published": false
+    },
+    {
       "id": "survey:food-poisoning-statistics",
       "kind": "survey",
       "key": "food-poisoning-statistics",
       "title": "食中毒統計調査",
       "href": "/survey/food-poisoning-statistics",
       "published": true
+    },
+    {
+      "id": "survey:food-supply-statistics-yearbook",
+      "kind": "survey",
+      "key": "food-supply-statistics-yearbook",
+      "title": "食糧統計年報",
+      "href": "/survey/food-supply-statistics-yearbook",
+      "published": false
     },
     {
       "id": "survey:foreign-residents-statistics",
@@ -618,6 +690,14 @@
       "published": true
     },
     {
+      "id": "survey:forestry-worker-wage-survey",
+      "kind": "survey",
+      "key": "forestry-worker-wage-survey",
+      "title": "林業労働者職種別賃金調査",
+      "href": "/survey/forestry-worker-wage-survey",
+      "published": false
+    },
+    {
       "id": "survey:freight-regional-flow-survey",
       "kind": "survey",
       "key": "freight-regional-flow-survey",
@@ -666,6 +746,14 @@
       "published": false
     },
     {
+      "id": "survey:greening-tree-production-survey",
+      "kind": "survey",
+      "key": "greening-tree-production-survey",
+      "title": "緑化樹木の生産状況調査",
+      "href": "/survey/greening-tree-production-survey",
+      "published": false
+    },
+    {
       "id": "survey:health-admin-report",
       "kind": "survey",
       "key": "health-admin-report",
@@ -711,6 +799,22 @@
       "key": "home-visit-nursing-expense-survey",
       "title": "訪問看護療養費実態調査",
       "href": "/survey/home-visit-nursing-expense-survey",
+      "published": false
+    },
+    {
+      "id": "survey:homeless-count-survey",
+      "kind": "survey",
+      "key": "homeless-count-survey",
+      "title": "ホームレスの実態に関する全国調査",
+      "href": "/survey/homeless-count-survey",
+      "published": false
+    },
+    {
+      "id": "survey:horticultural-facility-survey",
+      "kind": "survey",
+      "key": "horticultural-facility-survey",
+      "title": "園芸用施設及び農業用廃プラスチックに関する調査",
+      "href": "/survey/horticultural-facility-survey",
       "published": false
     },
     {
@@ -810,6 +914,14 @@
       "published": false
     },
     {
+      "id": "survey:infectious-disease-statistics-1998",
+      "kind": "survey",
+      "key": "infectious-disease-statistics-1998",
+      "title": "伝染病統計",
+      "href": "/survey/infectious-disease-statistics-1998",
+      "published": false
+    },
+    {
       "id": "survey:information-communications-industry-survey",
       "kind": "survey",
       "key": "information-communications-industry-survey",
@@ -824,6 +936,22 @@
       "title": "損害保険料率算出機構統計集",
       "href": "/survey/insurance-rate-org-statistics",
       "published": true
+    },
+    {
+      "id": "survey:intercity-passenger-flow-survey",
+      "kind": "survey",
+      "key": "intercity-passenger-flow-survey",
+      "title": "全国幹線旅客純流動調査",
+      "href": "/survey/intercity-passenger-flow-survey",
+      "published": false
+    },
+    {
+      "id": "survey:intercity-rail-passenger-survey",
+      "kind": "survey",
+      "key": "intercity-rail-passenger-survey",
+      "title": "幹線鉄道旅客流動実態調査",
+      "href": "/survey/intercity-rail-passenger-survey",
+      "published": false
     },
     {
       "id": "survey:japan-post-statistics",
@@ -888,6 +1016,22 @@
       "title": "労働組合基礎調査",
       "href": "/survey/labor-union-basic-survey",
       "published": true
+    },
+    {
+      "id": "survey:land-dynamics-survey",
+      "kind": "survey",
+      "key": "land-dynamics-survey",
+      "title": "土地動態調査",
+      "href": "/survey/land-dynamics-survey",
+      "published": false
+    },
+    {
+      "id": "survey:land-ownership-transfer-survey",
+      "kind": "survey",
+      "key": "land-ownership-transfer-survey",
+      "title": "土地保有移動調査",
+      "href": "/survey/land-ownership-transfer-survey",
+      "published": false
     },
     {
       "id": "survey:late-elderly-medical-annual-report",
@@ -1066,6 +1210,14 @@
       "published": false
     },
     {
+      "id": "survey:maternal-protection-statistics",
+      "kind": "survey",
+      "key": "maternal-protection-statistics",
+      "title": "母体保護統計報告",
+      "href": "/survey/maternal-protection-statistics",
+      "published": false
+    },
+    {
       "id": "survey:meat-inspection-survey",
       "kind": "survey",
       "key": "meat-inspection-survey",
@@ -1194,6 +1346,14 @@
       "published": true
     },
     {
+      "id": "survey:national-forest-insurance-statistics",
+      "kind": "survey",
+      "key": "national-forest-insurance-statistics",
+      "title": "森林国営保険事業統計書",
+      "href": "/survey/national-forest-insurance-statistics",
+      "published": false
+    },
+    {
       "id": "survey:national-forest-statistics",
       "kind": "survey",
       "key": "national-forest-statistics",
@@ -1208,6 +1368,14 @@
       "title": "国民健康保険事業年報",
       "href": "/survey/national-health-insurance-annual-report",
       "published": true
+    },
+    {
+      "id": "survey:national-health-insurance-clinic-report",
+      "kind": "survey",
+      "key": "national-health-insurance-clinic-report",
+      "title": "国民健康保険診療施設年報",
+      "href": "/survey/national-health-insurance-clinic-report",
+      "published": false
     },
     {
       "id": "survey:national-health-insurance-survey",
@@ -1298,6 +1466,14 @@
       "published": true
     },
     {
+      "id": "survey:newborn-longitudinal-survey-2001",
+      "kind": "survey",
+      "key": "newborn-longitudinal-survey-2001",
+      "title": "21世紀出生児縦断調査（平成13年出生児）",
+      "href": "/survey/newborn-longitudinal-survey-2001",
+      "published": false
+    },
+    {
       "id": "survey:noise-control-law-status-survey",
       "kind": "survey",
       "key": "noise-control-law-status-survey",
@@ -1328,6 +1504,14 @@
       "title": "温泉利用状況",
       "href": "/survey/onsen-usage-status",
       "published": true
+    },
+    {
+      "id": "survey:outdoor-worker-wage-survey",
+      "kind": "survey",
+      "key": "outdoor-worker-wage-survey",
+      "title": "屋外労働者職種別賃金調査",
+      "href": "/survey/outdoor-worker-wage-survey",
+      "published": false
     },
     {
       "id": "survey:passenger-regional-flow-survey",
@@ -1506,6 +1690,22 @@
       "published": true
     },
     {
+      "id": "survey:processed-grain-production-survey",
+      "kind": "survey",
+      "key": "processed-grain-production-survey",
+      "title": "米麦加工食品生産動態等統計調査",
+      "href": "/survey/processed-grain-production-survey",
+      "published": false
+    },
+    {
+      "id": "survey:produce-flower-shipping-organization-survey",
+      "kind": "survey",
+      "key": "produce-flower-shipping-organization-survey",
+      "title": "青果物・花き集出荷機構調査",
+      "href": "/survey/produce-flower-shipping-organization-survey",
+      "published": false
+    },
+    {
       "id": "survey:producer-rice-stock-survey",
       "kind": "survey",
       "key": "producer-rice-stock-survey",
@@ -1538,6 +1738,14 @@
       "published": true
     },
     {
+      "id": "survey:public-health-center-report",
+      "kind": "survey",
+      "key": "public-health-center-report",
+      "title": "地域保健事業報告（保健所運営報告）",
+      "href": "/survey/public-health-center-report",
+      "published": false
+    },
+    {
       "id": "survey:public-pension-enrollment-survey",
       "kind": "survey",
       "key": "public-pension-enrollment-survey",
@@ -1551,6 +1759,22 @@
       "key": "public-works-disaster-statistics",
       "title": "災害統計",
       "href": "/survey/public-works-disaster-statistics",
+      "published": false
+    },
+    {
+      "id": "survey:ready-mixed-concrete-statistics",
+      "kind": "survey",
+      "key": "ready-mixed-concrete-statistics",
+      "title": "生コンクリート流通統計調査",
+      "href": "/survey/ready-mixed-concrete-statistics",
+      "published": false
+    },
+    {
+      "id": "survey:recreational-fishing-catch-survey",
+      "kind": "survey",
+      "key": "recreational-fishing-catch-survey",
+      "title": "遊漁採捕量調査",
+      "href": "/survey/recreational-fishing-catch-survey",
       "published": false
     },
     {
@@ -1610,6 +1834,14 @@
       "published": true
     },
     {
+      "id": "survey:residential-land-completion-survey",
+      "kind": "survey",
+      "key": "residential-land-completion-survey",
+      "title": "住宅用地完成面積調査",
+      "href": "/survey/residential-land-completion-survey",
+      "published": false
+    },
+    {
       "id": "survey:retail-price-survey",
       "kind": "survey",
       "key": "retail-price-survey",
@@ -1626,12 +1858,28 @@
       "published": false
     },
     {
+      "id": "survey:rice-distribution-consumption-survey",
+      "kind": "survey",
+      "key": "rice-distribution-consumption-survey",
+      "title": "米穀の流通・消費等動態調査",
+      "href": "/survey/rice-distribution-consumption-survey",
+      "published": false
+    },
+    {
       "id": "survey:road-statistics",
       "kind": "survey",
       "key": "road-statistics",
       "title": "道路統計年報",
       "href": "/survey/road-statistics",
       "published": true
+    },
+    {
+      "id": "survey:rural-resources-environment-survey",
+      "kind": "survey",
+      "key": "rural-resources-environment-survey",
+      "title": "農業農村地域資源・環境総合調査",
+      "href": "/survey/rural-resources-environment-survey",
+      "published": false
     },
     {
       "id": "survey:school-basic-survey",
@@ -1682,6 +1930,14 @@
       "published": false
     },
     {
+      "id": "survey:sericulture-survey",
+      "kind": "survey",
+      "key": "sericulture-survey",
+      "title": "蚕業に関する調査",
+      "href": "/survey/sericulture-survey",
+      "published": false
+    },
+    {
       "id": "survey:service-industry-basic-survey",
       "kind": "survey",
       "key": "service-industry-basic-survey",
@@ -1704,6 +1960,14 @@
       "title": "下水道統計",
       "href": "/survey/sewerage-statistics",
       "published": true
+    },
+    {
+      "id": "survey:silk-cocoon-production-statistics",
+      "kind": "survey",
+      "key": "silk-cocoon-production-statistics",
+      "title": "繭生産統計",
+      "href": "/survey/silk-cocoon-production-statistics",
+      "published": false
     },
     {
       "id": "survey:sixth-industry-survey",
@@ -1759,6 +2023,14 @@
       "key": "special-fruit-production-survey",
       "title": "特産果樹生産動態等調査",
       "href": "/survey/special-fruit-production-survey",
+      "published": false
+    },
+    {
+      "id": "survey:specialty-crop-production-survey",
+      "kind": "survey",
+      "key": "specialty-crop-production-survey",
+      "title": "特産農作物の生産実績調査",
+      "href": "/survey/specialty-crop-production-survey",
       "published": false
     },
     {
@@ -1874,6 +2146,14 @@
       "published": true
     },
     {
+      "id": "survey:warehouse-statistics-quarterly",
+      "kind": "survey",
+      "key": "warehouse-statistics-quarterly",
+      "title": "倉庫統計季報",
+      "href": "/survey/warehouse-statistics-quarterly",
+      "published": false
+    },
+    {
       "id": "survey:waste-management-survey",
       "kind": "survey",
       "key": "waste-management-survey",
@@ -1928,6 +2208,22 @@
       "title": "福祉行政報告例",
       "href": "/survey/welfare-admin-report",
       "published": true
+    },
+    {
+      "id": "survey:welfare-office-staffing-survey",
+      "kind": "survey",
+      "key": "welfare-office-staffing-survey",
+      "title": "福祉事務所人員体制調査",
+      "href": "/survey/welfare-office-staffing-survey",
+      "published": false
+    },
+    {
+      "id": "survey:welfare-office-status-survey",
+      "kind": "survey",
+      "key": "welfare-office-status-survey",
+      "title": "福祉事務所現況調査",
+      "href": "/survey/welfare-office-status-survey",
+      "published": false
     },
     {
       "id": "survey:wildlife-resource-use-survey",

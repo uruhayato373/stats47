@@ -398,6 +398,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-age3-active",
+      "pageId": null,
+      "title": "性格が活発な3歳半の子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002513845"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c4698dfb422ba88e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-age3-active",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "black-olympia-grape-cultivated-area",
       "pageId": "ranking:black-olympia-grape-cultivated-area",
       "title": "ブラックオリンピア(ぶどう)の栽培面積",
@@ -3517,8 +3541,29 @@
           "cdCat02": "100",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "053b13591924c21e"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5309e6f0fa1549ab"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4989,6 +5034,30 @@
       "consumers": [
         {
           "pageId": "ranking:foreign-population-philippines",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forestry-daily-wage-all",
+      "pageId": null,
+      "title": "林業で働く人の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-all",
           "kind": "ranking"
         }
       ],
@@ -13597,6 +13666,30 @@
         },
         {
           "pageId": "ranking:sheets-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "silo-tank-warehouse-capacity",
+      "pageId": null,
+      "title": "穀物などを入れるサイロ型倉庫の容積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "39fa7f8093862a3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:silo-tank-warehouse-capacity",
           "kind": "ranking"
         }
       ],

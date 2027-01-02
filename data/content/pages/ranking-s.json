@@ -1730,6 +1730,14 @@
       "published": true
     },
     {
+      "id": "ranking:school-lunch-bread-production-volume",
+      "kind": "ranking",
+      "key": "school-lunch-bread-production-volume",
+      "title": "学校給食用のパンの生産量",
+      "href": "/ranking/school-lunch-bread-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:school-lunch-consumption-expenditure",
       "kind": "ranking",
       "key": "school-lunch-consumption-expenditure",
@@ -4474,6 +4482,14 @@
       "published": true
     },
     {
+      "id": "ranking:sesame-cultivated-area",
+      "kind": "ranking",
+      "key": "sesame-cultivated-area",
+      "title": "ごまの栽培面積",
+      "href": "/ranking/sesame-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:sesame-dressing-former-spec-price",
       "kind": "ranking",
       "key": "sesame-dressing-former-spec-price",
@@ -4488,6 +4504,14 @@
       "title": "ごまドレッシングの価格",
       "href": "/ranking/sesame-dressing-price",
       "published": true
+    },
+    {
+      "id": "ranking:sesame-harvest-volume",
+      "kind": "ranking",
+      "key": "sesame-harvest-volume",
+      "title": "ごまの収穫量",
+      "href": "/ranking/sesame-harvest-volume",
+      "published": false
     },
     {
       "id": "ranking:setogiants-grape-cultivated-area",
@@ -5096,6 +5120,14 @@
       "title": "貝類消費量",
       "href": "/ranking/shellfish-group-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:shigellosis-patients",
+      "kind": "ranking",
+      "key": "shigellosis-patients",
+      "title": "細菌性赤痢の患者数",
+      "href": "/ranking/shigellosis-patients",
+      "published": false
     },
     {
       "id": "ranking:shiho-chestnut-cultivated-area",
@@ -6114,6 +6146,14 @@
       "published": true
     },
     {
+      "id": "ranking:silk-cocoon-harvest-volume",
+      "kind": "ranking",
+      "key": "silk-cocoon-harvest-volume",
+      "title": "繭の生産量",
+      "href": "/ranking/silk-cocoon-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:silk-cocoon-mutual-aid-coverage-rate",
       "kind": "ranking",
       "key": "silk-cocoon-mutual-aid-coverage-rate",
@@ -6138,6 +6178,14 @@
       "published": true
     },
     {
+      "id": "ranking:silk-cocoon-yield-per-egg-box",
+      "kind": "ranking",
+      "key": "silk-cocoon-yield-per-egg-box",
+      "title": "カイコの卵1箱当たりの繭の収穫量",
+      "href": "/ranking/silk-cocoon-yield-per-egg-box",
+      "published": false
+    },
+    {
       "id": "ranking:silk-kimono-fabric-price",
       "kind": "ranking",
       "key": "silk-kimono-fabric-price",
@@ -6152,6 +6200,30 @@
       "title": "絹・レーヨンの織物業の従業者数",
       "href": "/ranking/silk-rayon-fabric-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:silkworm-egg-boxes-hatched",
+      "kind": "ranking",
+      "key": "silkworm-egg-boxes-hatched",
+      "title": "飼い始めたカイコの卵の量",
+      "href": "/ranking/silkworm-egg-boxes-hatched",
+      "published": false
+    },
+    {
+      "id": "ranking:silkworm-farm-household-count",
+      "kind": "ranking",
+      "key": "silkworm-farm-household-count",
+      "title": "養蚕農家の数",
+      "href": "/ranking/silkworm-farm-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:silo-tank-warehouse-capacity",
+      "kind": "ranking",
+      "key": "silo-tank-warehouse-capacity",
+      "title": "穀物などを入れるサイロ型倉庫の容積",
+      "href": "/ranking/silo-tank-warehouse-capacity",
+      "published": false
     },
     {
       "id": "ranking:silviculture-employee-count",
@@ -7962,6 +8034,14 @@
       "published": true
     },
     {
+      "id": "ranking:smoking-cessation-guidance-persons",
+      "kind": "ranking",
+      "key": "smoking-cessation-guidance-persons",
+      "title": "保健所や市町村の禁煙指導を受けた延べ人数",
+      "href": "/ranking/smoking-cessation-guidance-persons",
+      "published": false
+    },
+    {
       "id": "ranking:smoking-cessation-outpatient-hospital-count",
       "kind": "ranking",
       "key": "smoking-cessation-outpatient-hospital-count",
@@ -9498,6 +9578,14 @@
       "published": true
     },
     {
+      "id": "ranking:soy-sauce-factory-count",
+      "kind": "ranking",
+      "key": "soy-sauce-factory-count",
+      "title": "しょうゆ工場の数",
+      "href": "/ranking/soy-sauce-factory-count",
+      "published": false
+    },
+    {
       "id": "ranking:soy-sauce-former-spec-price",
       "kind": "ranking",
       "key": "soy-sauce-former-spec-price",
@@ -9528,6 +9616,14 @@
       "title": "しょうゆ・食用アミノ酸の生産事業所数",
       "href": "/ranking/soy-sauce-producer-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:soy-sauce-production-volume",
+      "kind": "ranking",
+      "key": "soy-sauce-production-volume",
+      "title": "しょうゆの生産量",
+      "href": "/ranking/soy-sauce-production-volume",
+      "published": false
     },
     {
       "id": "ranking:soy-sauce-shipment-value",
@@ -10488,6 +10584,150 @@
       "title": "職別工事業（大工・とび・左官など）の業者で働く人の数",
       "href": "/ranking/specialty-trade-construction-contractor-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:specific-disease-aplastic-anemia",
+      "kind": "ranking",
+      "key": "specific-disease-aplastic-anemia",
+      "title": "再生不良性貧血で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-aplastic-anemia",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-behcet-disease",
+      "kind": "ranking",
+      "key": "specific-disease-behcet-disease",
+      "title": "ベーチェット病で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-behcet-disease",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-buerger-disease",
+      "kind": "ranking",
+      "key": "specific-disease-buerger-disease",
+      "title": "ビュルガー病（バージャー病）で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-buerger-disease",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-certificate-holders",
+      "kind": "ranking",
+      "key": "specific-disease-certificate-holders",
+      "title": "特定疾患の医療受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-certificate-holders",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-crohns-disease",
+      "kind": "ranking",
+      "key": "specific-disease-crohns-disease",
+      "title": "クローン病で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-crohns-disease",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-dilated-cardiomyopathy",
+      "kind": "ranking",
+      "key": "specific-disease-dilated-cardiomyopathy",
+      "title": "特発性拡張型心筋症で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-dilated-cardiomyopathy",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-itp",
+      "kind": "ranking",
+      "key": "specific-disease-itp",
+      "title": "特発性血小板減少性紫斑病で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-itp",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-moyamoya-disease",
+      "kind": "ranking",
+      "key": "specific-disease-moyamoya-disease",
+      "title": "もやもや病（ウィリス動脈輪閉塞症）で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-moyamoya-disease",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-multiple-sclerosis",
+      "kind": "ranking",
+      "key": "specific-disease-multiple-sclerosis",
+      "title": "多発性硬化症で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-multiple-sclerosis",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-myasthenia-gravis",
+      "kind": "ranking",
+      "key": "specific-disease-myasthenia-gravis",
+      "title": "重症筋無力症で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-myasthenia-gravis",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-opll",
+      "kind": "ranking",
+      "key": "specific-disease-opll",
+      "title": "後縦靱帯骨化症で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-opll",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-parkinsons-disease",
+      "kind": "ranking",
+      "key": "specific-disease-parkinsons-disease",
+      "title": "パーキンソン病で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-parkinsons-disease",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-primary-biliary-cholangitis",
+      "kind": "ranking",
+      "key": "specific-disease-primary-biliary-cholangitis",
+      "title": "原発性胆汁性肝硬変（今の原発性胆汁性胆管炎）で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-primary-biliary-cholangitis",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-sarcoidosis",
+      "kind": "ranking",
+      "key": "specific-disease-sarcoidosis",
+      "title": "サルコイドーシスで特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-sarcoidosis",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-scleroderma-myositis",
+      "kind": "ranking",
+      "key": "specific-disease-scleroderma-myositis",
+      "title": "強皮症・皮膚筋炎・多発性筋炎で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-scleroderma-myositis",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-sle",
+      "kind": "ranking",
+      "key": "specific-disease-sle",
+      "title": "全身性エリテマトーデスで特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-sle",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-spinocerebellar-degeneration",
+      "kind": "ranking",
+      "key": "specific-disease-spinocerebellar-degeneration",
+      "title": "脊髄小脳変性症で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-spinocerebellar-degeneration",
+      "published": false
+    },
+    {
+      "id": "ranking:specific-disease-ulcerative-colitis",
+      "kind": "ranking",
+      "key": "specific-disease-ulcerative-colitis",
+      "title": "潰瘍性大腸炎で特定疾患の受給者証を持つ人の数",
+      "href": "/ranking/specific-disease-ulcerative-colitis",
+      "published": false
     },
     {
       "id": "ranking:specific-health-checkup-participation-rate",
@@ -12826,6 +13066,14 @@
       "published": true
     },
     {
+      "id": "ranking:steamed-chinese-noodle-production-volume",
+      "kind": "ranking",
+      "key": "steamed-chinese-noodle-production-volume",
+      "title": "焼きそば用など蒸した中華めんの生産量",
+      "href": "/ranking/steamed-chinese-noodle-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:steel-casting-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "steel-casting-manufacturing-industry-employee-count",
@@ -13144,6 +13392,22 @@
       "title": "無菌治療室の病床数",
       "href": "/ranking/sterile-treatment-room-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:sterilization-count-calendar-year",
+      "kind": "ranking",
+      "key": "sterilization-count-calendar-year",
+      "title": "不妊手術の1〜12月の件数",
+      "href": "/ranking/sterilization-count-calendar-year",
+      "published": false
+    },
+    {
+      "id": "ranking:sterilization-rate-15-49-calendar-year",
+      "kind": "ranking",
+      "key": "sterilization-rate-15-49-calendar-year",
+      "title": "不妊手術の実施率",
+      "href": "/ranking/sterilization-rate-15-49-calendar-year",
+      "published": false
     },
     {
       "id": "ranking:sterilization-surgery-count",
@@ -14706,6 +14970,22 @@
       "published": true
     },
     {
+      "id": "ranking:sunflower-cultivated-area",
+      "kind": "ranking",
+      "key": "sunflower-cultivated-area",
+      "title": "ひまわりの栽培面積",
+      "href": "/ranking/sunflower-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sunflower-harvest-volume",
+      "kind": "ranking",
+      "key": "sunflower-harvest-volume",
+      "title": "ひまわりの収穫量",
+      "href": "/ranking/sunflower-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:sunny-5hours-or-more-dwelling-rate",
       "kind": "ranking",
       "key": "sunny-5hours-or-more-dwelling-rate",
@@ -15034,6 +15314,14 @@
       "published": true
     },
     {
+      "id": "ranking:sweet-bun-production-volume",
+      "kind": "ranking",
+      "key": "sweet-bun-production-volume",
+      "title": "菓子パンの生産量",
+      "href": "/ranking/sweet-bun-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:sweet-bun-shipment-value",
       "kind": "ranking",
       "key": "sweet-bun-shipment-value",
@@ -15098,6 +15386,22 @@
       "published": true
     },
     {
+      "id": "ranking:sweet-potato-beniaka-planted-area",
+      "kind": "ranking",
+      "key": "sweet-potato-beniaka-planted-area",
+      "title": "紅赤(金時)の作付面積",
+      "href": "/ranking/sweet-potato-beniaka-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sweet-potato-beniazuma-planted-area",
+      "kind": "ranking",
+      "key": "sweet-potato-beniazuma-planted-area",
+      "title": "ベニアズマの作付面積",
+      "href": "/ranking/sweet-potato-beniazuma-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:sweet-potato-consumption-expenditure",
       "kind": "ranking",
       "key": "sweet-potato-consumption-expenditure",
@@ -15128,6 +15432,30 @@
       "title": "さつまいもの収穫量",
       "href": "/ranking/sweet-potato-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:sweet-potato-koganesengan-planted-area",
+      "kind": "ranking",
+      "key": "sweet-potato-koganesengan-planted-area",
+      "title": "コガネセンガンの作付面積",
+      "href": "/ranking/sweet-potato-koganesengan-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sweet-potato-kokei-14-planted-area",
+      "kind": "ranking",
+      "key": "sweet-potato-kokei-14-planted-area",
+      "title": "高系14号の作付面積",
+      "href": "/ranking/sweet-potato-kokei-14-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:sweet-potato-norin-1-planted-area",
+      "kind": "ranking",
+      "key": "sweet-potato-norin-1-planted-area",
+      "title": "さつまいも「農林1号」の作付面積",
+      "href": "/ranking/sweet-potato-norin-1-planted-area",
+      "published": false
     },
     {
       "id": "ranking:sweet-potato-planted-area",
@@ -15288,6 +15616,14 @@
       "title": "合成繊維の帆布製品の出荷額",
       "href": "/ranking/synthetic-canvas-product-shipment-value",
       "published": true
+    },
+    {
+      "id": "ranking:syphilis-patients",
+      "kind": "ranking",
+      "key": "syphilis-patients",
+      "title": "梅毒の患者数",
+      "href": "/ranking/syphilis-patients",
+      "published": false
     },
     {
       "id": "ranking:system-consultant-annual-income",

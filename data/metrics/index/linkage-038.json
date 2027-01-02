@@ -1107,10 +1107,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3a9284317a1dc520"
+        "configHash": "82eaaaa75e57051e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3064,6 +3078,30 @@
       "consumers": [
         {
           "pageId": "ranking:cooking-class-former-spec-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "corporate-landowner-local-headquarters-share",
+      "pageId": null,
+      "title": "県内に土地を持つ法人のうち県内に本社がある割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007376626"
+        },
+        "fetcherKey": "manual",
+        "configHash": "65394759562e11e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-landowner-local-headquarters-share",
           "kind": "ranking"
         }
       ],
@@ -10847,6 +10885,30 @@
       "themes": []
     },
     {
+      "metricKey": "mulch-cultivation-area",
+      "pageId": null,
+      "title": "マルチ栽培の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719386"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0cb5dba3e7559b76"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mulch-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-assistant-curator-count",
       "pageId": "ranking:museum-assistant-curator-count",
       "title": "博物館の学芸員補の人数",
@@ -14564,10 +14626,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bd7ccbaff699eb16"
+        "configHash": "83510e3b52ab4cf4"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15227,6 +15302,30 @@
       "consumers": [
         {
           "pageId": "ranking:residential-burglary-clearance-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-farm-october-end-stock-volume",
+      "pageId": null,
+      "title": "農家が持っている米の在庫",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563098"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5eb1d1e5148dc0fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-october-end-stock-volume",
           "kind": "ranking"
         }
       ],
@@ -18530,6 +18629,30 @@
       "consumers": [
         {
           "pageId": "ranking:tea-picked-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "telemarketing-industry-sales-amount",
+      "pageId": null,
+      "title": "テレマーケティング業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232332"
+        },
+        "fetcherKey": "manual",
+        "configHash": "19725051561aea38"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:telemarketing-industry-sales-amount",
           "kind": "ranking"
         }
       ],

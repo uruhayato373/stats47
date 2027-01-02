@@ -4127,6 +4127,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-flower-large-grower-count",
+      "pageId": null,
+      "title": "切り花の出荷が多い農家の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398084"
+        },
+        "fetcherKey": "manual",
+        "configHash": "86cd6d4b5c7018d6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-flower-large-grower-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "digital-camera-part-producer-establishment-count",
       "pageId": "ranking:digital-camera-part-producer-establishment-count",
       "title": "デジタルカメラの部分品の生産事業所数",
@@ -5010,6 +5034,30 @@
       "consumers": [
         {
           "pageId": "ranking:education-board-meeting-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-farm-other-group-run-municipality-count",
+      "pageId": null,
+      "title": "民間団体などが教育ファームに取り組む市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-other-group-run-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -7661,6 +7709,30 @@
       "themes": []
     },
     {
+      "metricKey": "greenhouse-heated-facility-area",
+      "pageId": null,
+      "title": "暖房設備のあるガラス室・ハウスの面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719371"
+        },
+        "fetcherKey": "manual",
+        "configHash": "cf5ef6459758a650"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-heated-facility-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-real-estate-h23",
       "pageId": "ranking:gross-prefectural-product-real-estate-h23",
       "title": "県内総生産額",
@@ -9478,6 +9550,30 @@
         },
         {
           "pageId": "ranking:inflow-population-within-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "information-service-industry-employee-count",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の情報サービス業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229255"
+        },
+        "fetcherKey": "manual",
+        "configHash": "01206bb151800abc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:information-service-industry-employee-count",
           "kind": "ranking"
         }
       ],
@@ -12672,6 +12768,30 @@
       "themes": []
     },
     {
+      "metricKey": "parents-class-participants",
+      "pageId": null,
+      "title": "両親学級・母親学級に参加した延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1c595a0eeb93dddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parents-class-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "parking-business-establishments",
       "pageId": "ranking:parking-business-establishments",
       "title": "駐車場業の事業所の数",
@@ -12914,6 +13034,30 @@
         },
         {
           "pageId": "ranking:parking-business-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parttime-new-job-openings-regular",
+      "pageId": null,
+      "title": "パートタイム新規求人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340307"
+        },
+        "fetcherKey": "manual",
+        "configHash": "44e044f1bf1474d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-new-job-openings-regular",
           "kind": "ranking"
         }
       ],
@@ -15233,6 +15377,30 @@
       "consumers": [
         {
           "pageId": "ranking:single-mother-households-age-25-34",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "smoking-cessation-guidance-persons",
+      "pageId": null,
+      "title": "保健所や市町村の禁煙指導を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384146"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4e03c02be97955ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:smoking-cessation-guidance-persons",
           "kind": "ranking"
         }
       ],

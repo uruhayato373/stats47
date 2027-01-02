@@ -1217,6 +1217,30 @@
       "themes": []
     },
     {
+      "metricKey": "bcg-vaccination-count",
+      "pageId": null,
+      "title": "BCGの接種を受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384196"
+        },
+        "fetcherKey": "manual",
+        "configHash": "51f89c6c0fc26b37"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bcg-vaccination-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bodywork-clinic-establishments",
       "pageId": "ranking:bodywork-clinic-establishments",
       "title": "鍼灸・整骨・整体などの施術所の数",
@@ -4228,6 +4252,30 @@
       "consumers": [
         {
           "pageId": "ranking:confectionery-retail-store-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-daily-wage-light-male",
+      "pageId": null,
+      "title": "男性の軽作業員の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-light-male",
           "kind": "ranking"
         }
       ],
@@ -9102,10 +9150,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "501ce0d8a6c4d81b"
+        "configHash": "d312a5023865a619"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9157,6 +9218,30 @@
       "consumers": [
         {
           "pageId": "ranking:furikake-former-spec-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garden-tree-shrub-production-count",
+      "pageId": null,
+      "title": "庭木や緑化樹の低木の生産本数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008283769"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0c682b332a5810e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garden-tree-shrub-production-count",
           "kind": "ranking"
         }
       ],
@@ -9634,6 +9719,30 @@
         },
         {
           "pageId": "ranking:glass-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-watermelon-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるすいかの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002569249"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a53931b7bb445cee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-watermelon-cultivation-area",
           "kind": "ranking"
         }
       ],

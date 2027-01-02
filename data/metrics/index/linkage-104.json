@@ -4564,16 +4564,59 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "dcde0c3ce2b6a68f"
+        "configHash": "90db0eda08160ca9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farmland-act-sale-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-sale-reason-side-job-count",
+      "pageId": null,
+      "title": "兼業を理由に売られた農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1fb5f51ce9154a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-reason-side-job-count",
           "kind": "ranking"
         }
       ],
@@ -4879,6 +4922,30 @@
         },
         {
           "pageId": "ranking:fresh-fruits-group-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "funeral-company-handled-count-survey",
+      "pageId": null,
+      "title": "葬儀会社が扱った葬儀の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229265"
+        },
+        "fetcherKey": "manual",
+        "configHash": "72a052f808bd476b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:funeral-company-handled-count-survey",
           "kind": "ranking"
         }
       ],
@@ -6510,6 +6577,30 @@
         },
         {
           "pageId": "ranking:industrial-crop-planted-area-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "inspected-barley-volume",
+      "pageId": null,
+      "title": "検査を受けた大麦の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722672"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d5ba7f47928a06ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-barley-volume",
           "kind": "ranking"
         }
       ],
@@ -10473,10 +10564,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d538f49dbd284348"
+        "configHash": "7a35fabb2755f144"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10489,6 +10593,30 @@
         },
         {
           "pageId": "ranking:purchased-confectionery-retail-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-plant-count",
+      "pageId": null,
+      "title": "生コンクリートの製造設備の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-plant-count",
           "kind": "ranking"
         }
       ],
@@ -12739,10 +12867,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e0d69ba9064172d4"
+        "configHash": "e034f2254c78f7be"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -5059,6 +5059,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-scorpionfish-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったカサゴ類の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-scorpionfish-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "food-drink-wholesale-group-establishments",
       "pageId": "ranking:food-drink-wholesale-group-establishments",
       "title": "飲食料品の卸売事業所の数",
@@ -5237,10 +5261,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "432d59fe1fd83631"
+        "configHash": "d3d9194893153ee3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5289,6 +5327,30 @@
       "consumers": [
         {
           "pageId": "ranking:food-poisoning-norovirus-patient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-snow-damage-amount",
+      "pageId": null,
+      "title": "雪害による森林の被害額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-snow-damage-amount",
           "kind": "ranking"
         }
       ],
@@ -5445,6 +5507,30 @@
       "consumers": [
         {
           "pageId": "ranking:forestry-cooperative-net-surplus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garden-tree-production-count",
+      "pageId": null,
+      "title": "庭木や緑化樹の生産本数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008283769"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0c682b332a5810e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garden-tree-production-count",
           "kind": "ranking"
         }
       ],
@@ -15818,6 +15904,30 @@
       "consumers": [
         {
           "pageId": "ranking:specialized-agri-cooperative-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-sarcoidosis",
+      "pageId": null,
+      "title": "サルコイドーシスで特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-sarcoidosis",
           "kind": "ranking"
         }
       ],

@@ -1149,6 +1149,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-father-takes-out-garbage-always",
+      "pageId": null,
+      "title": "赤ちゃんのいる家庭でいつもゴミ出しをする父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-takes-out-garbage-always",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "books-consumption-expenditure",
       "pageId": "ranking:books-consumption-expenditure",
       "title": "書籍消費支出額",
@@ -2587,6 +2611,30 @@
       "consumers": [
         {
           "pageId": "ranking:clinic-discharged-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cold-storage-stored-farm-product-weight",
+      "pageId": null,
+      "title": "冷蔵倉庫に預けられている農産物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416340"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1e38522461f3b1ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cold-storage-stored-farm-product-weight",
           "kind": "ranking"
         }
       ],
@@ -4068,6 +4116,30 @@
       "themes": []
     },
     {
+      "metricKey": "forest-drought-damage-area",
+      "pageId": null,
+      "title": "干害を受けた森林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-drought-damage-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forest-specialty-production-employee-count",
       "pageId": "ranking:forest-specialty-production-employee-count",
       "title": "薪・炭などの特用林産物（きのこの栽培を除く）の生産業の従業者数",
@@ -4528,10 +4600,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0fd6f1d8a27ced6b"
+        "configHash": "7c6ee86af2751d09"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7876,6 +7961,30 @@
       "consumers": [
         {
           "pageId": "ranking:inn-owner-manager-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "inspected-glutinous-rice-volume",
+      "pageId": null,
+      "title": "検査を受けたもち米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722663"
+        },
+        "fetcherKey": "manual",
+        "configHash": "197d49ed3405b85c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-glutinous-rice-volume",
           "kind": "ranking"
         }
       ],
@@ -11582,6 +11691,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-cervical-cancer-screening-rate",
+      "pageId": null,
+      "title": "市町村の子宮がん検診の受診率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-cervical-cancer-screening-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-price-regional-difference-index-public-utility-charges",
       "pageId": "ranking:national-price-regional-difference-index-public-utility-charges",
       "title": "全国物価地域差指数",
@@ -12716,6 +12849,30 @@
       "consumers": [
         {
           "pageId": "ranking:per-capita-kenmin-shotoku-h23",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pertussis-notified-patients",
+      "pageId": null,
+      "title": "届け出られた百日せきの患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412857"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7b77bbd275c00715"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pertussis-notified-patients",
           "kind": "ranking"
         }
       ],

@@ -1044,6 +1044,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-father-never-cleans",
+      "pageId": null,
+      "title": "赤ちゃんのいる家庭で部屋の掃除をまったくしない父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-never-cleans",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boiler-engine-manufacturing-establishment-count",
       "pageId": "ranking:boiler-engine-manufacturing-establishment-count",
       "title": "ボイラ・原動機製造業の事業所数",
@@ -1501,6 +1525,30 @@
         },
         {
           "pageId": "ranking:boiler-engine-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "bowling-alley-annual-sales-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査のボウリング場の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229315"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7e0f29888b7ea38b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bowling-alley-annual-sales-survey",
           "kind": "ranking"
         }
       ],
@@ -3306,6 +3354,30 @@
       "themes": []
     },
     {
+      "metricKey": "design-industry-survey-sales-amount",
+      "pageId": null,
+      "title": "特定サービス産業実態調査のデザイン業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232322"
+        },
+        "fetcherKey": "manual",
+        "configHash": "231d8e96d4142ae9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:design-industry-survey-sales-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "disposable-income-after-rent",
       "pageId": "ranking:disposable-income-after-rent",
       "title": "家賃差引の参考額（月額）",
@@ -4949,10 +5021,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "1984c4d7cf9a502c"
+        "configHash": "acbcf359e71a6072"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5027,10 +5118,35 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "9b14bbbc0a1a506f"
+        "configHash": "393933de9843f919"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6551,6 +6667,30 @@
       "consumers": [
         {
           "pageId": "ranking:fruit-tree-mutual-aid-premium-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "funeral-company-employee-count-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の葬儀会社で働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229265"
+        },
+        "fetcherKey": "manual",
+        "configHash": "72a052f808bd476b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:funeral-company-employee-count-survey",
           "kind": "ranking"
         }
       ],
@@ -12388,6 +12528,30 @@
       "themes": []
     },
     {
+      "metricKey": "research-testing-analysis-industry-employee-count",
+      "pageId": null,
+      "title": "研究開発支援検査分析業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232330"
+        },
+        "fetcherKey": "manual",
+        "configHash": "753775b71a7b14c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:research-testing-analysis-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-seedling-contract-area",
       "pageId": "ranking:rice-seedling-contract-area",
       "title": "育苗を請け負った水田の面積",
@@ -14438,10 +14602,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b77eb3b78df78d4c"
+        "configHash": "4aa4a455a179c4f0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15081,6 +15258,30 @@
       "consumers": [
         {
           "pageId": "ranking:vacuum-equipment-part-shipment-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "welfare-office-count",
+      "pageId": null,
+      "title": "福祉事務所の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626530"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d3f6be8e1e591259"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:welfare-office-count",
           "kind": "ranking"
         }
       ],

@@ -4124,6 +4124,54 @@
       "themes": []
     },
     {
+      "metricKey": "culture-center-course-count",
+      "pageId": null,
+      "title": "カルチャーセンターの講座数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229275"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9e4a5ff314ff3662"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:culture-center-course-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-gypsophila-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のかすみ草1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-gypsophila-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cut-steel-product-shipment-value",
       "pageId": "ranking:cut-steel-product-shipment-value",
       "title": "鉄鋼の切断品の出荷額",
@@ -5468,10 +5516,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "bb30756a40147b2d"
+        "configHash": "98ecbad5e02e40de"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7502,6 +7565,30 @@
       "themes": []
     },
     {
+      "metricKey": "greenhouse-chrysanthemum-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるきくの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719378"
+        },
+        "fetcherKey": "manual",
+        "configHash": "97d55a9c3cd3fd97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-chrysanthemum-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "greenhouse-insurance-household-count",
       "pageId": "ranking:greenhouse-insurance-household-count",
       "title": "園芸施設共済の加入戸数",
@@ -7524,14 +7611,63 @@
           "cdCat02": "100",
           "cdTab": "0310"
         },
-        "derived": false,
-        "configHash": "240a891282d96305"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f2be418627ee73fd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:greenhouse-insurance-household-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-lettuce-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるレタスの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-lettuce-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -10494,10 +10630,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d55b7da17d9ed46c"
+        "configHash": "a64ea4cfa711b520"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10650,10 +10799,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "59b31e372905997e"
+        "configHash": "a467d6e50d2aa802"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12546,6 +12708,30 @@
       "themes": []
     },
     {
+      "metricKey": "public-assistance-caseworker-standard-count",
+      "pageId": null,
+      "title": "生活保護の担当職員（ケースワーカー）の標準数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031626540"
+        },
+        "fetcherKey": "manual",
+        "configHash": "380b1ed7e729742a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-assistance-caseworker-standard-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pump-compressor-manufacturing-employee-count",
       "pageId": "ranking:pump-compressor-manufacturing-employee-count",
       "title": "ポンプ・圧縮機器製造業の従業者数",
@@ -13760,6 +13946,30 @@
       "consumers": [
         {
           "pageId": "ranking:residential-burglary-clearance-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-land-development-project-count",
+      "pageId": null,
+      "title": "住宅用地の造成工事の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008955824"
+        },
+        "fetcherKey": "manual",
+        "configHash": "89ff7acfac27005a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-development-project-count",
           "kind": "ranking"
         }
       ],
@@ -15936,10 +16146,25 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3348820ed64585d9"
+        "configHash": "2fa2fa077300a734"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16778,6 +17003,30 @@
         },
         {
           "pageId": "ranking:womens-socks-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wooden-housing-stock-floor-area",
+      "pageId": null,
+      "title": "木造住宅の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757153"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b7ecfbe8a24fb3f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wooden-housing-stock-floor-area",
           "kind": "ranking"
         }
       ],

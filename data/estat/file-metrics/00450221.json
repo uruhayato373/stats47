@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450221",
+  "survey": "労働市場年報",
+  "files": {
+    "000031340306": {
+      "sha256": "bc280e1f03637094ffa59d09f647c8ecf8826db5b896ad0adfea35f5d336ec6f",
+      "table": "長期時系列表_都道府県別一般職業紹介状況"
+    },
+    "000031340307": {
+      "sha256": "fc7336f238df1ee09ec456eacd186097bdf8ae27054c755316c36c575b5728e0",
+      "table": "長期時系列表_都道府県別パートタイム職業紹介状況"
+    },
+    "000031340309": {
+      "sha256": "d0eb50b668204d1ba8012ec48cf2f797519ea88a87dfe61ddf1b12daa8fe7312",
+      "table": "長期時系列表_都道府県別日雇職業紹介状況"
+    },
+    "000031340310": {
+      "sha256": "7b61bee76c4acd6a5bfb24840289539f2d6c62e8516ec520d62d723a86d7d8a3",
+      "table": "長期時系列表_都道府県別正社員職業紹介状況"
+    }
+  },
+  "metrics": [
+    {
+      "key": "new-job-openings-general-annual-total",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340306",
+          "sheet": "9表-4",
+          "column": 14,
+          "header": "一般職業紹介状況/26年度計/3月"
+        }
+      ]
+    },
+    {
+      "key": "parttime-new-job-openings-regular",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340307",
+          "sheet": "第11表-1",
+          "column": 5,
+          "header": "パートタイム職業紹介状況/新規求人数/26年度計"
+        }
+      ]
+    },
+    {
+      "key": "parttime-new-job-openings-temporary",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340307",
+          "sheet": "第11表-2",
+          "column": 5,
+          "header": "パートタイム職業紹介状況/新規求人数/26年度計"
+        }
+      ]
+    },
+    {
+      "key": "parttime-monthly-active-job-openings-regular-annual-total",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340307",
+          "sheet": "第11表-1",
+          "column": 7,
+          "header": "パートタイム職業紹介状況/月間有効求人数/26年度計"
+        }
+      ]
+    },
+    {
+      "key": "parttime-monthly-active-job-openings-temporary-annual-total",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340307",
+          "sheet": "第11表-2",
+          "column": 7,
+          "header": "パートタイム職業紹介状況/月間有効求人数/26年度計"
+        }
+      ]
+    },
+    {
+      "key": "regular-employee-new-job-openings",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340310",
+          "sheet": "14表-1　新規求人",
+          "column": 14,
+          "header": "正社員職業紹介状況/26年度計/3月"
+        }
+      ]
+    },
+    {
+      "key": "regular-employee-monthly-active-job-openings-annual-total",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340310",
+          "sheet": "14表-2　有効求人",
+          "column": 14,
+          "header": "正社員職業紹介状況/26年度計/3月"
+        }
+      ]
+    },
+    {
+      "key": "regular-employee-job-placements",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340310",
+          "sheet": "14表-3　就職",
+          "column": 14,
+          "header": "正社員職業紹介状況/26年度計/3月"
+        }
+      ]
+    },
+    {
+      "key": "day-labor-job-openings-person-days",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340309",
+          "sheet": "第13表",
+          "column": 5,
+          "header": "第13表都道府県別/期間求人延数/26年度計"
+        }
+      ]
+    },
+    {
+      "key": "day-labor-placement-person-days",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2014,
+          "file": "000031340309",
+          "sheet": "第13表",
+          "column": 9,
+          "header": "日雇職業紹介状況/就労延数/26年度計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "一般の新規求職・有効求職・就職・有効求人・充足、パートの求職・就職",
+      "reason": "既存の社会・人口統計体系の指標と同じ内容で、2014年度も入っている"
+    },
+    {
+      "what": "常用だけの一般の求人・求職・就職",
+      "reason": "一般の総数の9割以上を占め、総数とほぼ同じ並びになる"
+    },
+    {
+      "what": "日雇の求職者・就労実人員・不就労延数",
+      "reason": "特定の地域に集中し、働いた延べ人数と求人の延べ人数で代表できる"
+    },
+    {
+      "what": "正社員の充足数",
+      "reason": "就職件数とほぼ同じ値（全国 86.3万件と86.2万件）"
+    },
+    {
+      "what": "中高年齢者職業紹介状況のファイル",
+      "reason": "e-Stat に置かれているファイルの中身が日雇の第13表と同じで、中高年齢者の表が入っていない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "正社員の新規求人が多い都道府県は？",
+      "rankingKey": "regular-employee-new-job-openings"
+    },
+    {
+      "question": "新規求人数（一般）が多い都道府県は？",
+      "rankingKey": "new-job-openings-general-annual-total"
+    },
+    {
+      "question": "パートタイム月間有効求人数（常用）が多い都道府県は？",
+      "rankingKey": "parttime-monthly-active-job-openings-regular-annual-total"
+    }
+  ]
+}

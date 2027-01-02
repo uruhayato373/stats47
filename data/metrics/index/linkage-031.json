@@ -2562,6 +2562,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-flower-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-flower-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-lifestyle-diseases-male",
       "pageId": "ranking:deaths-lifestyle-diseases-male",
       "title": "生活習慣病による死亡者数",
@@ -2975,6 +2999,30 @@
       "consumers": [
         {
           "pageId": "ranking:electric-assist-bicycle-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-sale-reason-aging-count",
+      "pageId": null,
+      "title": "高齢化を理由に売られた農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1fb5f51ce9154a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-reason-aging-count",
           "kind": "ranking"
         }
       ],

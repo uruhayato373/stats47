@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450304",
+  "survey": "福祉事務所人員体制調査",
+  "files": {
+    "000008222007": {
+      "sha256": "b39d92350f9af543cf04aeda5210ec5c930ac31eb67a31339acc065223d18d58",
+      "table": "1_福祉事務所数、（郡部・市部）・管内人口階級・都道府県－指定都市－中核市別"
+    },
+    "000008222010": {
+      "sha256": "0597bc3a62fdcbb98e1adfd1c4f484a38a1b36faace9f401f83a44fd88a3e7fd",
+      "table": "3_生活保護法担当現業員の配置人員及び充足率、（郡部・市部）・都道府県－指定都市－中核市別"
+    },
+    "000008222011": {
+      "sha256": "afd27e1c2bde34690c3deea01a54055bbfdfa18ff84ec565a9e94217742716ab",
+      "table": "4_生活保護担当査察指導員数、（郡部・市部）・生活保護現業員の経験の有無・査察指導員としての経験年数・都道府県－指定都市－中核市別"
+    },
+    "000008222012": {
+      "sha256": "e8e2c881a3416ab8a3adc7ff84c782d171d6db8baf11a4041acb3c5b84963a7a",
+      "table": "5_生活保護担当現業員数、（郡部・市部）・生活保護現業員の経験年数・都道府県－指定都市－中核市別"
+    },
+    "000031626530": {
+      "sha256": "20e991e30387afc6e562b95d5734f4e4744862dc126f062cc3ba6695ac4f505e",
+      "table": "1-1_福祉事務所数、（総数・郡部・市部）・管内人口階級・都道府県－指定都市－中核市別"
+    },
+    "000031626540": {
+      "sha256": "767f0bf5214d5a3222cfb6301da5f1bb22aeb0f127982c9bece130bbff9aeeba",
+      "table": "4_生活保護担当現業員（常勤）の配置人員及び充足率、（総数・郡部・市部）・都道府県－指定都市－中核市別"
+    },
+    "000031626541": {
+      "sha256": "752a2d9d86b042494e47ca83579a7e17a752d1e47535eb56151efc40c9383a71",
+      "table": "5_生活保護担当現業員（常勤）に係る社会福祉主事任用資格数、（総数・郡部・市部）・資格種別・都道府県－指定都市－中核市別"
+    },
+    "000031626542": {
+      "sha256": "90abcdeca50add03dad1d879a6ddd9178533fde5349e7538413bdb4e05b326b4",
+      "table": "6_生活保護担当査察指導員数、（総数・郡部・市部）・生活保護現業員の経験の有無・査察指導員としての経験年数・都道府県－指定都市－中核市別"
+    },
+    "000031626543": {
+      "sha256": "98a6931735450811d722ee9642efaf00adb6e55ae1584932d81a3f2cf56b9901",
+      "table": "7_生活保護担当現業員(常勤）数、（総数・郡部・市部）・生活保護現業員（常勤）の経験年数・都道府県－指定都市－中核市別"
+    },
+    "000031626544": {
+      "sha256": "a11b33e0f22a5edeca96c9f5b30bc441f573386ecad64d267899931386885c16",
+      "table": "8_保健師配置数、（総数・郡部・市部）・専任・兼任・非常勤・都道府県－指定都市－中核市別"
+    },
+    "000031626545": {
+      "sha256": "a3f638dad79647ead4a96bcb98fa0b71b3e4ca2fce8086215e71ec27cac1ced4",
+      "table": "9_嘱託医配置数、（総数・郡部・市部）・一般・精神・都道府県－指定都市－中核市別"
+    }
+  },
+  "metrics": [
+    {
+      "key": "welfare-office-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222007",
+          "sheet": "第１表",
+          "column": 4,
+          "header": "総数"
+        },
+        {
+          "year": 2016,
+          "file": "000031626530",
+          "sheet": "表１－１",
+          "column": 2,
+          "header": "総数"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-caseworker-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222010",
+          "sheet": "第３表",
+          "column": 5,
+          "header": "総数/現員"
+        },
+        {
+          "year": 2016,
+          "file": "000031626540",
+          "sheet": "表４",
+          "column": 3,
+          "header": "総数/配置人員"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-caseworker-standard-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222010",
+          "sheet": "第３表",
+          "column": 4,
+          "header": "総数/配置標準数"
+        },
+        {
+          "year": 2016,
+          "file": "000031626540",
+          "sheet": "表４",
+          "column": 2,
+          "header": "総数/標準数"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-caseworker-fill-rate",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 100,
+      "scales": [
+        {
+          "through": 2009,
+          "factor": 1
+        }
+      ],
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222010",
+          "sheet": "第３表",
+          "column": 6,
+          "header": "総数/充足率(%)"
+        },
+        {
+          "year": 2016,
+          "file": "000031626540",
+          "sheet": "表４",
+          "column": 4,
+          "header": "総数/充足率"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-supervisor-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222011",
+          "sheet": "第４表",
+          "column": 4,
+          "header": "区分/生保担当/査察指導員数"
+        },
+        {
+          "year": 2016,
+          "file": "000031626542",
+          "sheet": "表６",
+          "column": 2,
+          "header": "総数/査察指導員数"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-caseworker-under1year-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222012",
+          "sheet": "第５表",
+          "column": 5,
+          "header": "総数/区分/1年未満"
+        },
+        {
+          "year": 2016,
+          "file": "000031626543",
+          "sheet": "表７",
+          "column": 3,
+          "header": "総数/1年未満"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-caseworker-5years-plus-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008222012",
+          "sheet": "第５表",
+          "column": 8,
+          "header": "総数/区分/5年以上"
+        },
+        {
+          "year": 2016,
+          "file": "000031626543",
+          "sheet": "表７",
+          "column": 6,
+          "header": "総数/5年以上"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-caseworker-certified-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000031626541",
+          "sheet": "表５",
+          "column": 3,
+          "header": "総数/主事総数"
+        }
+      ]
+    },
+    {
+      "key": "welfare-office-public-health-nurse-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000031626544",
+          "sheet": "表８",
+          "column": 2,
+          "header": "総数/専任"
+        }
+      ]
+    },
+    {
+      "key": "welfare-office-commissioned-doctor-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2016,
+          "file": "000031626545",
+          "sheet": "表９",
+          "column": 2,
+          "header": "総数/一般"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "管内の人口・世帯・被保護者の規模別の福祉事務所数",
+      "reason": "規模の区分ごとの数は県の市町村の大きさで決まり、総数を採用した"
+    },
+    {
+      "what": "職種・資格ごとの職員数の細かい内訳、郡部・市部の別",
+      "reason": "職種×専任兼任×資格の掛け合わせで題が伝わらず、1県あたり数人の区分が多い"
+    },
+    {
+      "what": "精神科の嘱託医、兼任・非常勤の保健師",
+      "reason": "主な区分（一般の嘱託医・専任の保健師）を採用した"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "生活保護のケースワーカーの充足率が高い都道府県は？",
+      "rankingKey": "public-assistance-caseworker-fill-rate"
+    },
+    {
+      "question": "福祉事務所の数が多い都道府県は？",
+      "rankingKey": "welfare-office-count"
+    },
+    {
+      "question": "経験5年以上のケースワーカーの数が多い都道府県は？",
+      "rankingKey": "public-assistance-caseworker-5years-plus-count"
+    }
+  ]
+}

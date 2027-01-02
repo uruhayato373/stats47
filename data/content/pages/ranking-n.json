@@ -618,12 +618,28 @@
       "published": true
     },
     {
+      "id": "ranking:national-government-building-floor-area",
+      "kind": "ranking",
+      "key": "national-government-building-floor-area",
+      "title": "国が持つ建物の延べ床面積",
+      "href": "/ranking/national-government-building-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:national-government-employed-persons",
       "kind": "ranking",
       "key": "national-government-employed-persons",
       "title": "国の役所などで働く人の数",
       "href": "/ranking/national-government-employed-persons",
       "published": true
+    },
+    {
+      "id": "ranking:national-government-office-building-floor-area",
+      "kind": "ranking",
+      "key": "national-government-office-building-floor-area",
+      "title": "国の庁舎など事務所の延べ床面積",
+      "href": "/ranking/national-government-office-building-floor-area",
+      "published": false
     },
     {
       "id": "ranking:national-health-insurance-agriculture-household-share",
@@ -680,6 +696,78 @@
       "title": "国民健康保険被保険者数",
       "href": "/ranking/national-health-insurance-enrollees-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-bed-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-bed-count",
+      "title": "国保直営の病院・診療所の病床数",
+      "href": "/ranking/national-health-insurance-facility-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-claim-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-claim-count",
+      "title": "国保直営の病院・診療所の診療件数",
+      "href": "/ranking/national-health-insurance-facility-claim-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-count",
+      "title": "国保直営の病院・診療所の数",
+      "href": "/ranking/national-health-insurance-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-dentist-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-dentist-count",
+      "title": "国保直営の病院・診療所の歯科医師数",
+      "href": "/ranking/national-health-insurance-facility-dentist-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-doctor-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-doctor-count",
+      "title": "国保直営の病院・診療所の医師数",
+      "href": "/ranking/national-health-insurance-facility-doctor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-medical-cost",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-medical-cost",
+      "title": "国保直営の病院・診療所の診療費",
+      "href": "/ranking/national-health-insurance-facility-medical-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-nurse-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-nurse-count",
+      "title": "国保直営の病院・診療所の看護師数",
+      "href": "/ranking/national-health-insurance-facility-nurse-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-pharmacist-count",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-pharmacist-count",
+      "title": "国保直営の病院・診療所の薬剤師数",
+      "href": "/ranking/national-health-insurance-facility-pharmacist-count",
+      "published": false
+    },
+    {
+      "id": "ranking:national-health-insurance-facility-treatment-days",
+      "kind": "ranking",
+      "key": "national-health-insurance-facility-treatment-days",
+      "title": "国保直営の病院・診療所の診療日数",
+      "href": "/ranking/national-health-insurance-facility-treatment-days",
+      "published": false
     },
     {
       "id": "ranking:national-health-insurance-income-per-insured",
@@ -1888,6 +1976,14 @@
       "title": "国公立病院の入院料",
       "href": "/ranking/national-public-hospital-stay-fee",
       "published": true
+    },
+    {
+      "id": "ranking:national-quasi-national-park-visitors",
+      "kind": "ranking",
+      "key": "national-quasi-national-park-visitors",
+      "title": "国立公園と国定公園の年間利用者数",
+      "href": "/ranking/national-quasi-national-park-visitors",
+      "published": false
     },
     {
       "id": "ranking:national-quasi-national-park-visits",
@@ -3442,6 +3538,14 @@
       "published": true
     },
     {
+      "id": "ranking:new-job-openings-general-annual-total",
+      "kind": "ranking",
+      "key": "new-job-openings-general-annual-total",
+      "title": "新規求人数（一般）",
+      "href": "/ranking/new-job-openings-general-annual-total",
+      "published": false
+    },
+    {
       "id": "ranking:new-job-reason-better-conditions-rate",
       "kind": "ranking",
       "key": "new-job-reason-better-conditions-rate",
@@ -3618,12 +3722,52 @@
       "published": true
     },
     {
+      "id": "ranking:newborn-home-visit-program-household-count",
+      "kind": "ranking",
+      "key": "newborn-home-visit-program-household-count",
+      "title": "全戸訪問で赤ちゃんのいる家庭を訪ねた数",
+      "href": "/ranking/newborn-home-visit-program-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:newborn-home-visit-program-rate",
+      "kind": "ranking",
+      "key": "newborn-home-visit-program-rate",
+      "title": "赤ちゃんのいる家庭への全戸訪問の訪問率",
+      "href": "/ranking/newborn-home-visit-program-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:newborn-home-visit-support-needed-household-count",
+      "kind": "ranking",
+      "key": "newborn-home-visit-support-needed-household-count",
+      "title": "赤ちゃん訪問で支援が必要とされた家庭の数",
+      "href": "/ranking/newborn-home-visit-support-needed-household-count",
+      "published": false
+    },
+    {
       "id": "ranking:newly-merged-company-count",
       "kind": "ranking",
       "key": "newly-merged-company-count",
       "title": "新設合併でできた企業の数",
       "href": "/ranking/newly-merged-company-count",
       "published": true
+    },
+    {
+      "id": "ranking:newly-opened-establishment-count-over-3-years",
+      "kind": "ranking",
+      "key": "newly-opened-establishment-count-over-3-years",
+      "title": "約3年間に新しくできた事業所の数",
+      "href": "/ranking/newly-opened-establishment-count-over-3-years",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-establishment-share-over-3-years",
+      "kind": "ranking",
+      "key": "newly-opened-establishment-share-over-3-years",
+      "title": "約3年間に新しくできた事業所の割合",
+      "href": "/ranking/newly-opened-establishment-share-over-3-years",
+      "published": false
     },
     {
       "id": "ranking:newly-opened-share-accommodation-food-establishments",
@@ -4906,6 +5050,14 @@
       "published": true
     },
     {
+      "id": "ranking:non-wooden-apartment-stock-floor-area",
+      "kind": "ranking",
+      "key": "non-wooden-apartment-stock-floor-area",
+      "title": "木造以外の共同住宅の延べ床面積",
+      "href": "/ranking/non-wooden-apartment-stock-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:non-wooden-building-contractor-establishments",
       "kind": "ranking",
       "key": "non-wooden-building-contractor-establishments",
@@ -4928,6 +5080,14 @@
       "title": "非木造住宅数",
       "href": "/ranking/non-wooden-dwellings",
       "published": true
+    },
+    {
+      "id": "ranking:non-wooden-housing-stock-floor-area",
+      "kind": "ranking",
+      "key": "non-wooden-housing-stock-floor-area",
+      "title": "木造以外の住宅の延べ床面積",
+      "href": "/ranking/non-wooden-housing-stock-floor-area",
+      "published": false
     },
     {
       "id": "ranking:non-worker-job-wish-rate",
@@ -5496,6 +5656,14 @@
       "title": "専門技能を生かすため非正規やフリーランスで働く人の割合",
       "href": "/ranking/nonregular-reason-use-skills-rate",
       "published": true
+    },
+    {
+      "id": "ranking:noodle-factory-count",
+      "kind": "ranking",
+      "key": "noodle-factory-count",
+      "title": "めん類の工場の数",
+      "href": "/ranking/noodle-factory-count",
+      "published": false
     },
     {
       "id": "ranking:noodle-maker-establishments",

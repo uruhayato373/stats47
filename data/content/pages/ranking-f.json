@@ -2762,6 +2762,14 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-act-nonresident-acquisition-area",
+      "kind": "ranking",
+      "key": "farmland-act-nonresident-acquisition-area",
+      "title": "市町村の外に住む人が取得した農地の面積",
+      "href": "/ranking/farmland-act-nonresident-acquisition-area",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-act-notification-transfer-area",
       "kind": "ranking",
       "key": "farmland-act-notification-transfer-area",
@@ -3066,6 +3074,14 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-conversion-to-golf-course-area",
+      "kind": "ranking",
+      "key": "farmland-conversion-to-golf-course-area",
+      "title": "ゴルフ場に転用した農地の面積",
+      "href": "/ranking/farmland-conversion-to-golf-course-area",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-conversion-to-government-hospital-area",
       "kind": "ranking",
       "key": "farmland-conversion-to-government-hospital-area",
@@ -3328,6 +3344,62 @@
       "title": "市町村の計画による農地の売買件数",
       "href": "/ranking/farmland-promotion-act-sale-count",
       "published": true
+    },
+    {
+      "id": "ranking:farmland-sale-reason-aging-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-aging-count",
+      "title": "高齢化を理由に売られた農地の件数",
+      "href": "/ranking/farmland-sale-reason-aging-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-reason-farm-debt-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-farm-debt-count",
+      "title": "農業の借金を整理するために売られた農地の件数",
+      "href": "/ranking/farmland-sale-reason-farm-debt-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-reason-labor-shortage-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-labor-shortage-count",
+      "title": "病気や労力不足で売られた農地の件数",
+      "href": "/ranking/farmland-sale-reason-labor-shortage-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-reason-poor-land-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-poor-land-count",
+      "title": "不便や低生産を理由に売られた農地の件数",
+      "href": "/ranking/farmland-sale-reason-poor-land-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-reason-retired-moved-away-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-retired-moved-away-count",
+      "title": "農業をやめて転出した人が売った農地の件数",
+      "href": "/ranking/farmland-sale-reason-retired-moved-away-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-reason-retired-same-town-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-retired-same-town-count",
+      "title": "農業をやめて地元に残る人が売った農地の件数",
+      "href": "/ranking/farmland-sale-reason-retired-same-town-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-sale-reason-side-job-count",
+      "kind": "ranking",
+      "key": "farmland-sale-reason-side-job-count",
+      "title": "兼業を理由に売られた農地の件数",
+      "href": "/ranking/farmland-sale-reason-side-job-count",
+      "published": false
     },
     {
       "id": "ranking:farmland-sale-to-intermediary-area",
@@ -9418,6 +9490,158 @@
       "published": true
     },
     {
+      "id": "ranking:fishing-boat-angling-catch-per-customer",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-catch-per-customer",
+      "title": "遊漁船の客1人1回当たりの釣った量",
+      "href": "/ranking/fishing-boat-angling-catch-per-customer",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-catch-volume",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-catch-volume",
+      "title": "遊漁船の客が釣った魚の量",
+      "href": "/ranking/fishing-boat-angling-catch-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-cod-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-cod-catch",
+      "title": "遊漁船の客が釣ったタラ類の量",
+      "href": "/ranking/fishing-boat-angling-cod-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-customer-count",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-customer-count",
+      "title": "遊漁船で釣りをした延べ人数",
+      "href": "/ranking/fishing-boat-angling-customer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-customers-per-operator",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-customers-per-operator",
+      "title": "遊漁船業者1業者当たりの客の数",
+      "href": "/ranking/fishing-boat-angling-customers-per-operator",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-flounder-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-flounder-catch",
+      "title": "遊漁船の客が釣ったヒラメの量",
+      "href": "/ranking/fishing-boat-angling-flounder-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-grunt-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-grunt-catch",
+      "title": "遊漁船の客が釣ったイサキの量",
+      "href": "/ranking/fishing-boat-angling-grunt-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-horse-mackerel-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-horse-mackerel-catch",
+      "title": "遊漁船の客が釣ったマアジの量",
+      "href": "/ranking/fishing-boat-angling-horse-mackerel-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-japanese-flying-squid-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-japanese-flying-squid-catch",
+      "title": "遊漁船の客が釣ったスルメイカの量",
+      "href": "/ranking/fishing-boat-angling-japanese-flying-squid-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-largehead-hairtail-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-largehead-hairtail-catch",
+      "title": "遊漁船の客が釣ったタチウオの量",
+      "href": "/ranking/fishing-boat-angling-largehead-hairtail-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-mackerel-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-mackerel-catch",
+      "title": "遊漁船の客が釣ったサバ類の量",
+      "href": "/ranking/fishing-boat-angling-mackerel-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-operator-count",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-operator-count",
+      "title": "遊漁船業者の数",
+      "href": "/ranking/fishing-boat-angling-operator-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-red-seabream-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-red-seabream-catch",
+      "title": "遊漁船の客が釣ったマダイの量",
+      "href": "/ranking/fishing-boat-angling-red-seabream-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-righteye-flounder-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-righteye-flounder-catch",
+      "title": "遊漁船の客が釣ったカレイ類の量",
+      "href": "/ranking/fishing-boat-angling-righteye-flounder-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-rockfish-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-rockfish-catch",
+      "title": "遊漁船の客が釣ったメバル類の量",
+      "href": "/ranking/fishing-boat-angling-rockfish-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-scorpionfish-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-scorpionfish-catch",
+      "title": "遊漁船の客が釣ったカサゴ類の量",
+      "href": "/ranking/fishing-boat-angling-scorpionfish-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-trips-per-operator",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-trips-per-operator",
+      "title": "遊漁船業者1業者当たりの出船回数",
+      "href": "/ranking/fishing-boat-angling-trips-per-operator",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-tuna-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-tuna-catch",
+      "title": "遊漁船の客が釣ったマグロ類の量",
+      "href": "/ranking/fishing-boat-angling-tuna-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:fishing-boat-angling-yellowtail-catch",
+      "kind": "ranking",
+      "key": "fishing-boat-angling-yellowtail-catch",
+      "title": "遊漁船の客が釣ったブリ類の量",
+      "href": "/ranking/fishing-boat-angling-yellowtail-catch",
+      "published": false
+    },
+    {
       "id": "ranking:fishing-boat-operator-establishments",
       "kind": "ranking",
       "key": "fishing-boat-operator-establishments",
@@ -9650,12 +9874,52 @@
       "published": true
     },
     {
+      "id": "ranking:fitness-club-annual-sales-survey",
+      "kind": "ranking",
+      "key": "fitness-club-annual-sales-survey",
+      "title": "フィットネスクラブの年間売上高",
+      "href": "/ranking/fitness-club-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:fitness-club-annual-users-survey",
+      "kind": "ranking",
+      "key": "fitness-club-annual-users-survey",
+      "title": "フィットネスクラブの年間利用者数",
+      "href": "/ranking/fitness-club-annual-users-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:fitness-club-count-survey",
+      "kind": "ranking",
+      "key": "fitness-club-count-survey",
+      "title": "フィットネスクラブの数",
+      "href": "/ranking/fitness-club-count-survey",
+      "published": false
+    },
+    {
       "id": "ranking:fitness-club-establishments-census",
       "kind": "ranking",
       "key": "fitness-club-establishments-census",
       "title": "フィットネスクラブ・スポーツジムの数",
       "href": "/ranking/fitness-club-establishments-census",
       "published": true
+    },
+    {
+      "id": "ranking:fitness-club-instructor-count",
+      "kind": "ranking",
+      "key": "fitness-club-instructor-count",
+      "title": "フィットネスクラブの指導員数",
+      "href": "/ranking/fitness-club-instructor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fitness-club-member-count",
+      "kind": "ranking",
+      "key": "fitness-club-member-count",
+      "title": "フィットネスクラブの個人会員数",
+      "href": "/ranking/fitness-club-member-count",
+      "published": false
     },
     {
       "id": "ranking:fitness-club-membership-fee",
@@ -9680,6 +9944,14 @@
       "title": "フィットネスクラブ・スポーツジムの利用者数",
       "href": "/ranking/fitness-club-users",
       "published": true
+    },
+    {
+      "id": "ranking:fitness-club-with-pool-count",
+      "kind": "ranking",
+      "key": "fitness-club-with-pool-count",
+      "title": "プールのあるフィットネスクラブの数",
+      "href": "/ranking/fitness-club-with-pool-count",
+      "published": false
     },
     {
       "id": "ranking:fitness-club-workers",
@@ -11714,6 +11986,14 @@
       "published": true
     },
     {
+      "id": "ranking:food-silo-capacity",
+      "kind": "ranking",
+      "key": "food-silo-capacity",
+      "title": "麦などを保管する民間サイロの収容力",
+      "href": "/ranking/food-silo-capacity",
+      "published": false
+    },
+    {
       "id": "ranking:food-specialty-shop-annual-sales",
       "kind": "ranking",
       "key": "food-specialty-shop-annual-sales",
@@ -11808,6 +12088,14 @@
       "title": "食料品・繊維・木製品などの製造業用建築物の着工床面積",
       "href": "/ranking/food-textile-wood-manufacturing-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:food-warehouse-capacity",
+      "kind": "ranking",
+      "key": "food-warehouse-capacity",
+      "title": "政府の米などを保管できる倉庫の収容力",
+      "href": "/ranking/food-warehouse-capacity",
+      "published": false
     },
     {
       "id": "ranking:food-worker-households",
@@ -12104,6 +12392,22 @@
       "title": "外国人のいる世帯の持ち家率",
       "href": "/ranking/foreign-household-home-ownership-rate",
       "published": true
+    },
+    {
+      "id": "ranking:foreign-language-classroom-count",
+      "kind": "ranking",
+      "key": "foreign-language-classroom-count",
+      "title": "外国語会話教室の教室数",
+      "href": "/ranking/foreign-language-classroom-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-language-classroom-student-count",
+      "kind": "ranking",
+      "key": "foreign-language-classroom-student-count",
+      "title": "外国語会話教室の受講生数",
+      "href": "/ranking/foreign-language-classroom-student-count",
+      "published": false
     },
     {
       "id": "ranking:foreign-language-school-establishments",
@@ -12914,12 +13218,108 @@
       "published": true
     },
     {
+      "id": "ranking:forest-drought-damage-amount",
+      "kind": "ranking",
+      "key": "forest-drought-damage-amount",
+      "title": "干害による森林の被害額",
+      "href": "/ranking/forest-drought-damage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-drought-damage-area",
+      "kind": "ranking",
+      "key": "forest-drought-damage-area",
+      "title": "干害を受けた森林の面積",
+      "href": "/ranking/forest-drought-damage-area",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-flood-damage-amount",
+      "kind": "ranking",
+      "key": "forest-flood-damage-amount",
+      "title": "水害による森林の被害額",
+      "href": "/ranking/forest-flood-damage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-flood-damage-area",
+      "kind": "ranking",
+      "key": "forest-flood-damage-area",
+      "title": "水害を受けた森林の面積",
+      "href": "/ranking/forest-flood-damage-area",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-frost-damage-amount",
+      "kind": "ranking",
+      "key": "forest-frost-damage-amount",
+      "title": "凍害による森林の被害額",
+      "href": "/ranking/forest-frost-damage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-frost-damage-area",
+      "kind": "ranking",
+      "key": "forest-frost-damage-area",
+      "title": "凍害を受けた森林の面積",
+      "href": "/ranking/forest-frost-damage-area",
+      "published": false
+    },
+    {
       "id": "ranking:forest-growing-stock-volume",
       "kind": "ranking",
       "key": "forest-growing-stock-volume",
       "title": "森林の木の蓄積量",
       "href": "/ranking/forest-growing-stock-volume",
       "published": true
+    },
+    {
+      "id": "ranking:forest-insurance-claim-count",
+      "kind": "ranking",
+      "key": "forest-insurance-claim-count",
+      "title": "森林保険の支払い対象となった災害の件数",
+      "href": "/ranking/forest-insurance-claim-count",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-insurance-contract-area",
+      "kind": "ranking",
+      "key": "forest-insurance-contract-area",
+      "title": "森林保険に入っている森林の面積",
+      "href": "/ranking/forest-insurance-contract-area",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-insurance-contract-count",
+      "kind": "ranking",
+      "key": "forest-insurance-contract-count",
+      "title": "森林保険の契約件数",
+      "href": "/ranking/forest-insurance-contract-count",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-insurance-coverage-amount",
+      "kind": "ranking",
+      "key": "forest-insurance-coverage-amount",
+      "title": "森林保険の補償額",
+      "href": "/ranking/forest-insurance-coverage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-insurance-damage-area",
+      "kind": "ranking",
+      "key": "forest-insurance-damage-area",
+      "title": "森林保険の支払い対象となった被害の面積",
+      "href": "/ranking/forest-insurance-damage-area",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-insurance-payout",
+      "kind": "ranking",
+      "key": "forest-insurance-payout",
+      "title": "森林保険で支払われた保険金",
+      "href": "/ranking/forest-insurance-payout",
+      "published": false
     },
     {
       "id": "ranking:forest-management-researcher-count",
@@ -12986,6 +13386,22 @@
       "published": true
     },
     {
+      "id": "ranking:forest-snow-damage-amount",
+      "kind": "ranking",
+      "key": "forest-snow-damage-amount",
+      "title": "雪害による森林の被害額",
+      "href": "/ranking/forest-snow-damage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-snow-damage-area",
+      "kind": "ranking",
+      "key": "forest-snow-damage-area",
+      "title": "雪害を受けた森林の面積",
+      "href": "/ranking/forest-snow-damage-area",
+      "published": false
+    },
+    {
       "id": "ranking:forest-specialty-production-employee-count",
       "kind": "ranking",
       "key": "forest-specialty-production-employee-count",
@@ -13008,6 +13424,38 @@
       "title": "森林の木の量のうち人工林の割合",
       "href": "/ranking/forest-stock-planted-share",
       "published": true
+    },
+    {
+      "id": "ranking:forest-weather-damage-amount",
+      "kind": "ranking",
+      "key": "forest-weather-damage-amount",
+      "title": "風や雪などの災害による森林の被害額",
+      "href": "/ranking/forest-weather-damage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-weather-damage-area",
+      "kind": "ranking",
+      "key": "forest-weather-damage-area",
+      "title": "風や雪などの災害を受けた森林の面積",
+      "href": "/ranking/forest-weather-damage-area",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-wind-damage-amount",
+      "kind": "ranking",
+      "key": "forest-wind-damage-amount",
+      "title": "風害による森林の被害額",
+      "href": "/ranking/forest-wind-damage-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:forest-wind-damage-area",
+      "kind": "ranking",
+      "key": "forest-wind-damage-area",
+      "title": "風害を受けた森林の面積",
+      "href": "/ranking/forest-wind-damage-area",
+      "published": false
     },
     {
       "id": "ranking:forestry-150-days-plus-hired-worker-count",
@@ -13610,6 +14058,70 @@
       "published": true
     },
     {
+      "id": "ranking:forestry-daily-wage-all",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-all",
+      "title": "林業で働く人の日給",
+      "href": "/ranking/forestry-daily-wage-all",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-chainsaw-company",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-chainsaw-company",
+      "title": "会社のチェーンソーで働く伐木作業者の日給",
+      "href": "/ranking/forestry-daily-wage-chainsaw-company",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-chainsaw-own",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-chainsaw-own",
+      "title": "自分のチェーンソーで働く伐木作業者の日給",
+      "href": "/ranking/forestry-daily-wage-chainsaw-own",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-fixed-pay",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-fixed-pay",
+      "title": "定額制で林業の仕事をする人の日給",
+      "href": "/ranking/forestry-daily-wage-fixed-pay",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-logging",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-logging",
+      "title": "伐木造材作業者の日給",
+      "href": "/ranking/forestry-daily-wage-logging",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-machine-hauling",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-machine-hauling",
+      "title": "機械で丸太を運び出す作業者の日給",
+      "href": "/ranking/forestry-daily-wage-machine-hauling",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-miscellaneous",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-miscellaneous",
+      "title": "林業の雑役の日給",
+      "href": "/ranking/forestry-daily-wage-miscellaneous",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-daily-wage-piece-rate",
+      "kind": "ranking",
+      "key": "forestry-daily-wage-piece-rate",
+      "title": "出来高制で林業の仕事をする人の日給",
+      "href": "/ranking/forestry-daily-wage-piece-rate",
+      "published": false
+    },
+    {
       "id": "ranking:forestry-entity-100ha-plus-share",
       "kind": "ranking",
       "key": "forestry-entity-100ha-plus-share",
@@ -13904,6 +14416,14 @@
       "title": "立ち木を買い取って生産した丸太の量",
       "href": "/ranking/forestry-standing-tree-purchase-log-volume",
       "published": true
+    },
+    {
+      "id": "ranking:forestry-survey-worker-count",
+      "kind": "ranking",
+      "key": "forestry-survey-worker-count",
+      "title": "木の伐採や運び出しで働く人の数",
+      "href": "/ranking/forestry-survey-worker-count",
+      "published": false
     },
     {
       "id": "ranking:forestry-temporary-employee-person-days",
@@ -14336,6 +14856,14 @@
       "title": "生鮮肉消費量",
       "href": "/ranking/fresh-meat-group-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:fresh-noodle-production-volume",
+      "kind": "ranking",
+      "key": "fresh-noodle-production-volume",
+      "title": "生めん・ゆでめんの生産量",
+      "href": "/ranking/fresh-noodle-production-volume",
+      "published": false
     },
     {
       "id": "ranking:fresh-ramen-noodles-price",
@@ -14914,6 +15442,22 @@
       "published": true
     },
     {
+      "id": "ranking:fruit-cold-storage-organization-count",
+      "kind": "ranking",
+      "key": "fruit-cold-storage-organization-count",
+      "title": "果物の低温貯蔵庫を持つ集出荷組織の数",
+      "href": "/ranking/fruit-cold-storage-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-collection-point-count",
+      "kind": "ranking",
+      "key": "fruit-collection-point-count",
+      "title": "果物の集荷場の数",
+      "href": "/ranking/fruit-collection-point-count",
+      "published": false
+    },
+    {
       "id": "ranking:fruit-contract-work-entity-count",
       "kind": "ranking",
       "key": "fruit-contract-work-entity-count",
@@ -14922,12 +15466,28 @@
       "published": true
     },
     {
+      "id": "ranking:fruit-dealer-shipment-volume",
+      "kind": "ranking",
+      "key": "fruit-dealer-shipment-volume",
+      "title": "産地の業者が出荷した果物の量",
+      "href": "/ranking/fruit-dealer-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:fruit-growing-farm-entity-count",
       "kind": "ranking",
       "key": "fruit-growing-farm-entity-count",
       "title": "果樹を栽培する農業経営体の数",
       "href": "/ranking/fruit-growing-farm-entity-count",
       "published": true
+    },
+    {
+      "id": "ranking:fruit-ja-shipment-volume",
+      "kind": "ranking",
+      "key": "fruit-ja-shipment-volume",
+      "title": "農協が出荷した果物の量",
+      "href": "/ranking/fruit-ja-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:fruit-jelly-former-spec-price",
@@ -14978,6 +15538,14 @@
       "published": true
     },
     {
+      "id": "ranking:fruit-organized-shipment-volume",
+      "kind": "ranking",
+      "key": "fruit-organized-shipment-volume",
+      "title": "農協や組合が集めて出荷した果物の量",
+      "href": "/ranking/fruit-organized-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:fruit-output-national-share",
       "kind": "ranking",
       "key": "fruit-output-national-share",
@@ -15008,6 +15576,70 @@
       "title": "農業産出額に占める果実の割合",
       "href": "/ranking/fruit-share-of-agricultural-output",
       "published": true
+    },
+    {
+      "id": "ranking:fruit-shipment-to-direct-sale-volume",
+      "kind": "ranking",
+      "key": "fruit-shipment-to-direct-sale-volume",
+      "title": "農協や業者が消費者に直接売った果物の量",
+      "href": "/ranking/fruit-shipment-to-direct-sale-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-shipment-to-processor-volume",
+      "kind": "ranking",
+      "key": "fruit-shipment-to-processor-volume",
+      "title": "農協や業者が加工業者へ出荷した果物の量",
+      "href": "/ranking/fruit-shipment-to-processor-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-shipment-to-retail-store-volume",
+      "kind": "ranking",
+      "key": "fruit-shipment-to-retail-store-volume",
+      "title": "農協や業者が小売店へ出荷した果物の量",
+      "href": "/ranking/fruit-shipment-to-retail-store-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-shipment-to-wholesale-market-volume",
+      "kind": "ranking",
+      "key": "fruit-shipment-to-wholesale-market-volume",
+      "title": "農協や業者が卸売市場へ出荷した果物の量",
+      "href": "/ranking/fruit-shipment-to-wholesale-market-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-shipping-dealer-count",
+      "kind": "ranking",
+      "key": "fruit-shipping-dealer-count",
+      "title": "果物の産地の集荷業者の数",
+      "href": "/ranking/fruit-shipping-dealer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-shipping-ja-count",
+      "kind": "ranking",
+      "key": "fruit-shipping-ja-count",
+      "title": "果物の集出荷をする農協の数",
+      "href": "/ranking/fruit-shipping-ja-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-shipping-organization-count",
+      "kind": "ranking",
+      "key": "fruit-shipping-organization-count",
+      "title": "果物を集めて出荷する農協や組合の数",
+      "href": "/ranking/fruit-shipping-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fruit-sorting-facility-count",
+      "kind": "ranking",
+      "key": "fruit-sorting-facility-count",
+      "title": "果物の選果場の数",
+      "href": "/ranking/fruit-sorting-facility-count",
+      "published": false
     },
     {
       "id": "ranking:fruit-store-establishments",
@@ -15418,6 +16050,38 @@
       "published": true
     },
     {
+      "id": "ranking:funeral-company-annual-sales-survey",
+      "kind": "ranking",
+      "key": "funeral-company-annual-sales-survey",
+      "title": "特定サービス産業実態調査の葬儀会社の年間売上高",
+      "href": "/ranking/funeral-company-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:funeral-company-count-survey",
+      "kind": "ranking",
+      "key": "funeral-company-count-survey",
+      "title": "特定サービス産業実態調査の葬儀会社の数",
+      "href": "/ranking/funeral-company-count-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:funeral-company-employee-count-survey",
+      "kind": "ranking",
+      "key": "funeral-company-employee-count-survey",
+      "title": "特定サービス産業実態調査の葬儀会社で働く人の数",
+      "href": "/ranking/funeral-company-employee-count-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:funeral-company-handled-count-survey",
+      "kind": "ranking",
+      "key": "funeral-company-handled-count-survey",
+      "title": "葬儀会社が扱った葬儀の件数",
+      "href": "/ranking/funeral-company-handled-count-survey",
+      "published": false
+    },
+    {
       "id": "ranking:funeral-crematory-worker-count",
       "kind": "ranking",
       "key": "funeral-crematory-worker-count",
@@ -15448,6 +16112,14 @@
       "title": "葬儀で冠婚葬祭互助会を使った割合",
       "href": "/ranking/funeral-mutual-aid-society-use-rate",
       "published": true
+    },
+    {
+      "id": "ranking:funeral-sales-per-funeral",
+      "kind": "ranking",
+      "key": "funeral-sales-per-funeral",
+      "title": "葬儀1件当たりの売上高",
+      "href": "/ranking/funeral-sales-per-funeral",
+      "published": false
     },
     {
       "id": "ranking:funeral-service-fee",

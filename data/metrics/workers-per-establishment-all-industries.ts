@@ -19,6 +19,17 @@ export const workersPerEstablishmentAllIndustries: MetricConfig = {
   },
   "supplementalSources": [
     {
+      "years": [2012],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "総務省・経済産業省「経済センサス-活動調査」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550005",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2016
       ],
@@ -59,10 +70,7 @@ export const workersPerEstablishmentAllIndustries: MetricConfig = {
   "surveyId": "economic-census-activity",
   "entities": ["prefecture", "city"],
   "years": {
-    "years": [
-      2016,
-      2021
-    ]
+    "years": [2012, 2016, 2021]
   },
   "yearFormat": "calendar",
   "visualization": {

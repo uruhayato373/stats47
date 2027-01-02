@@ -1,0 +1,1802 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500608",
+  "survey": "園芸施設共済統計表",
+  "files": {
+    "000001756254": {
+      "sha256": "0910080e3f1d4da5f240e9d6fa718079a529dd9dd9d9d722e80b0965e1a7d6a7",
+      "table": "都道府県別統計表（平成18年度）_1-1-1_引受_総括表_合計_合計"
+    },
+    "000001756256": {
+      "sha256": "be1dfdc1030444e54fb4a7e87f1a63902e6dd61a5b62010979e70ada44516813",
+      "table": "都道府県別統計表（平成18年度）_1-1-1_引受_総括表_合計_ガラス室２類"
+    },
+    "000001756342": {
+      "sha256": "be6e2d4614252af5a08d4eba2e2d2d11d5861040d02802b114a9cfd58acb7d8d",
+      "table": "都道府県別統計表（平成18年度）_2-1-1_被害・支払_総括表_合計_合計注"
+    },
+    "000002122336": {
+      "sha256": "b800428c37a19dc992660463acfe0b34021db2cc011438f679b24a5139209de0",
+      "table": "都道府県別統計表（平成19年度）_1-1-1_引受_総括表_合計_合計"
+    },
+    "000002122338": {
+      "sha256": "cdf388da22479b84d88712126367804fa7e1b4c8f07f97591f951b7a3128ecde",
+      "table": "都道府県別統計表（平成19年度）_1-1-1_引受_総括表_合計_ガラス室２類"
+    },
+    "000002122424": {
+      "sha256": "ddc7bde7ae49ce648fe48983ca0f1087bf593a1524f0baa4f3fb5fc74150cd65",
+      "table": "都道府県別統計表（平成19年度）_2-1-1_被害・支払_総括表_合計_合計注"
+    },
+    "000002161288": {
+      "sha256": "8e39f78c456f14dc40a741b60e6ed627f7c0dec5a6a63993611646bd3dbe4d64",
+      "table": "都道府県別統計表（平成17年度）_1-1-1_引受_総括表_合計_合計"
+    },
+    "000002161290": {
+      "sha256": "47666c62554e4cdf170631523ea260370c7f5ae1fa4210ff706e3eb1277fa833",
+      "table": "都道府県別統計表（平成17年度）_1-1-1_引受_総括表_合計_ガラス室２類"
+    },
+    "000002161376": {
+      "sha256": "74dae7815550fbb72bf7e61dea1084920a664551ba71d893d559b67c735a1cbe",
+      "table": "都道府県別統計表（平成17年度）_2-1-1_被害・支払_総括表_合計_合計注"
+    },
+    "000005926468": {
+      "sha256": "8a97197fcdb0bd3b529adf4f1a35927695ad78903acfb8d8ffa34d0c824807df",
+      "table": "都道府県別統計表_1-1-1_引受_総括表_合計(合計)"
+    },
+    "000005926470": {
+      "sha256": "0d46e0f19aa1e1a5f5019597443a9a7e4450a2889e2a6b9e210a765bec4e6228",
+      "table": "都道府県別統計表_1-1-1_引受_総括表_ガラス室2類(合計)"
+    },
+    "000005926528": {
+      "sha256": "d5de57f8c15aa24d450ee00882f22860607aa331a4e15dbf8e8ed9b7f9e08e46",
+      "table": "都道府県別統計表_2-1-1_被害・支払_総括表_合計(合計)"
+    },
+    "000005926621": {
+      "sha256": "9129aa1d0d3fa1ed91db97520936b4634dab5a9a2e7f9bce590babadd3a4e66a",
+      "table": "都道府県別統計表_4-1_被害率_合計（合計）"
+    },
+    "000005929600": {
+      "sha256": "91e05ce4c6b36d7aee2719378b14126bd9bfe09efbe591228934c13e5ec336c6",
+      "table": "都道府県別統計表（平成16年度）_1-1-1_引受_総括表_合計（合計）"
+    },
+    "000005929602": {
+      "sha256": "a93e7b3391c78ba7a2c3a1a791a8727edffd3fb29323123809095d11e6f921fc",
+      "table": "都道府県別統計表（平成16年度）_1-1-2_引受_総括表_ガラス室2類（合計）"
+    },
+    "000005929688": {
+      "sha256": "8cf480af6b58371867e577ebdde9f35cf5b09d22cc7d1d2aa9a3ebb9fd1a080f",
+      "table": "都道府県別統計表（平成16年度）_2-1-1_被害・支払_総括表_合計（合計）"
+    },
+    "000007520767": {
+      "sha256": "f4b8094ff3b80655ef4b7659c8653a09b93321c4f8a4609ba4ae3cf816192e83",
+      "table": "都道府県別統計表（平成20年度）_1-1-1_引受_総括表_合計（合計）"
+    },
+    "000007520769": {
+      "sha256": "7845d770c6e57c26ab7f3fcc472213347adf3f681853e14083d6eb6809f9620a",
+      "table": "都道府県別統計表（平成20年度）_1-1-1_引受_総括表_ガラス室２類（合計）"
+    },
+    "000007520855": {
+      "sha256": "acf0452f5c370699ed6b78622a2ee642465bcb319bd509a4d0f585071a36f865",
+      "table": "都道府県別統計表（平成20年度）_2-1-1_被害・支払_総括表_合計（合計）"
+    },
+    "000007520980": {
+      "sha256": "ec9e6ee4679efbda655b22473382f477e5aab8f042e1653f978f1b865ffe714c",
+      "table": "都道府県別統計表（平成20年度）_4-1_被害率_合計（合計）"
+    },
+    "000008770272": {
+      "sha256": "8b1870f080d497ab32208e212f25c1d49fd94175a53654cddddb586996dbd770",
+      "table": "都道府県別統計表（平成21年度）_1-1-1_引受 総括表_合計（合計）"
+    },
+    "000008770274": {
+      "sha256": "0fa2a9c59a309fc68e070981e9dd9bb8103214b54699d823bd8c22b01fda0784",
+      "table": "都道府県別統計表（平成21年度）_1-1-1_引受 総括表_ガラス室II類（合計）"
+    },
+    "000008770276": {
+      "sha256": "341ccbef545a57bb266f39f17da63c134b55aade873a3897bf3cfb8f646dfd0d",
+      "table": "都道府県別統計表（平成21年度）_1-1-1_引受 総括表_プラスチックハウスII類（合計）"
+    },
+    "000008770281": {
+      "sha256": "548be08ef97de76af5ea9836fbe95cd8ed3fbe3bbc2146fae90cca0c193258ee",
+      "table": "都道府県別統計表（平成21年度）_1-1-1_引受 総括表_プラスチックハウスVI類（合計）"
+    },
+    "000008770360": {
+      "sha256": "05f18b7c21d68f653edf2095fa5708574e2c62f2a1820067f89d226407e8862c",
+      "table": "都道府県別統計表（平成21年度）_2-1-1_被害・支払 総括表_合計（合計）"
+    },
+    "000008770485": {
+      "sha256": "2c9c43f9d242112b84080a7a853f64b194117531080994a88ebf0e402018e8bf",
+      "table": "都道府県別統計表（平成21年度）_4-1_被害率_合計（合計）"
+    },
+    "000008770566": {
+      "sha256": "be8d1ac5f0b1b72efc7950528ba6d7fe8369204175ab19e282eee436750d89b7",
+      "table": "参考資料_3_園芸用ガラス室・プラスチックハウスの設置状況_経営実農家数"
+    },
+    "000008770567": {
+      "sha256": "96667b1001093ca75f6081a8e3a49be10772724ae732a037d53f54a29b247a23",
+      "table": "参考資料_3_園芸用ガラス室・プラスチックハウスの設置状況_設置棟数"
+    },
+    "000008770568": {
+      "sha256": "d6394a3ca6413038a85ad7d412ee877b50ea1fcf5e5737065094bfeb16fa1cf9",
+      "table": "参考資料_3_園芸用ガラス室・プラスチックハウスの設置状況_設置実面積"
+    },
+    "000020084117": {
+      "sha256": "899f2d5ef27d0d8b9e9d0da37fe36dc2129c0abedcfb77fb1e18f846a549fcbc",
+      "table": "都道府県別統計表_3-1_引受_総括表_合計（施設区分別）"
+    },
+    "000020084126": {
+      "sha256": "070d509cd27f700438311c15be31e5b9e610afef8b4bdf8bf1989de438079211",
+      "table": "都道府県別統計表_3-2_被害・支払_総括表_合計（施設区分別）"
+    },
+    "000023628102": {
+      "sha256": "e1ca832e4eb6660736f12f8806e19d0b6768b20534eb57f1dba10df4689a0255",
+      "table": "都道府県別統計表_3-1_引受_総括表_合計（施設区分別）"
+    },
+    "000023628171": {
+      "sha256": "0c2a1885d9f50a040cea6e463487141f2c7566f587ea328f847183e904a36551",
+      "table": "都道府県別統計表_3-2_被害・支払_総括表_合計（施設区分別）"
+    },
+    "000031391807": {
+      "sha256": "9ead9aff3bb18d1d9796c5d94cb2483baed961c0d29e6f387a74b3a62d7edf44",
+      "table": "都道府県別統計表_3-1_引受_総括表_合計（施設区分別）"
+    },
+    "000031391816": {
+      "sha256": "77127f89877e6463869a89431b4e585c4b5bf8825093088401185fb3676a9791",
+      "table": "都道府県別統計表_3-2_被害・支払_総括表_合 計（施設区分別）"
+    },
+    "000031639844": {
+      "sha256": "dd3fde4dc16b474b25d22c3d8d7dde1cac067513cf9cdd6c56cf1e436418c29d",
+      "table": "都道府県別統計表_1_引受_総括表_合計"
+    },
+    "000031639853": {
+      "sha256": "a855126fcacea64b153e51be58062fad97c7ac79eae99fed75f33e11883b0930",
+      "table": "都道府県別統計表_2_被害・支払_総括表_合計"
+    }
+  },
+  "metrics": [
+    {
+      "key": "greenhouse-insurance-household-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "引受戸数/戸"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "引受戸数/戸"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "引受戸数/等数/戸"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "組合/引受戸数/戸"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 2,
+          "header": "組合/引受戸数/戸"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 2,
+          "header": "組合/引受戸数/戸"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 2,
+          "header": "組合/引受戸数/戸"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 2,
+          "header": "組合/引受戸数/戸"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-greenhouse-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受棟数/棟"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受棟数/棟"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "引受棟数/等数/棟"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(1)合計(合計)/引受面積/アール"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "引受面積/アール"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "引受面積/等数/アール"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-insured-value",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(1)合計(合計)/共済価額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(1)合計/共済価額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "共済価額/等数/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "組合/共済価額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 5,
+          "header": "組合/共済価額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 5,
+          "header": "組合/共済価額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 5,
+          "header": "組合/共済価額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 5,
+          "header": "組合/共済価額/千円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-coverage-amount",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "(1)合計(合計)/共済金額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "(1)合計/共済金額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "共済金額/等数/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "組合/共済金額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 6,
+          "header": "組合/共済金額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 6,
+          "header": "組合/共済金額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 6,
+          "header": "組合/共済金額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 6,
+          "header": "組合/共済金額/千円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-premium",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.000001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "(1)合計(合計)/共済掛金/施設内農作物/円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "1総括表/(1)合計/共済掛金/撤去費用/円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "1総括表/共済掛金/撤去費用/円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "組合/共済掛金/円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 11,
+          "header": "1総括表/(合計)/組合/共済掛金/円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 11,
+          "header": "組合/共済掛金/円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 11,
+          "header": "組合/共済掛金/円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 11,
+          "header": "組合/共済掛金/円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-national-premium-amount",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.000001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926468",
+          "sheet": "Sheet1",
+          "column": 17,
+          "header": "1総括表/注1/(1)合計(合計)/国庫負担額/乙/円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "1総括表/(1)合計/共済掛金/国庫負担額/円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "1総括表/共済掛金/国庫負担額/円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "組合/国庫負担額/円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 12,
+          "header": "1総括表/(合計)/組合/国庫負担額/円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 12,
+          "header": "組合/国庫負担額/円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 12,
+          "header": "組合/国庫負担額/円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 12,
+          "header": "組合/国庫負担額/円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-member-premium-amount",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.000001,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000005929600",
+          "sheet": "Sheet1",
+          "column": 15,
+          "header": "1総括表/(合計)/共済掛金/組合員等負担額/円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161288",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756254",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122336",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520767",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "1総括表/共済掛金/組合員等負担額/円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770272",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "組合/組合員等負担額/円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "合計",
+          "column": 13,
+          "header": "1総括表/(合計)/組合/組合員等負担額/円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 13,
+          "header": "組合/組合員等負担額/円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 13,
+          "header": "組合/組合員等負担額/円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 13,
+          "header": "組合/組合員等負担額/円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-damaged-household-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926528",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "被害戸数/戸"
+        },
+        {
+          "year": 2004,
+          "file": "000005929688",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "被害戸数/戸"
+        },
+        {
+          "year": 2005,
+          "file": "000002161376",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756342",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122424",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520855",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "組合/被害戸数/戸"
+        },
+        {
+          "year": 2009,
+          "file": "000008770360",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "組合/被害戸数/戸"
+        },
+        {
+          "year": 2010,
+          "file": "000031639853",
+          "sheet": "合計",
+          "column": 2,
+          "header": "組合/被害戸数/戸"
+        },
+        {
+          "year": 2011,
+          "file": "000020084126",
+          "sheet": "全種別",
+          "column": 2,
+          "header": "組合/被害戸数/戸"
+        },
+        {
+          "year": 2012,
+          "file": "000023628171",
+          "sheet": "全種別",
+          "column": 2,
+          "header": "組合/被害戸数/戸"
+        },
+        {
+          "year": 2013,
+          "file": "000031391816",
+          "sheet": "全種別",
+          "column": 2,
+          "header": "組合/被害戸数/戸"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-damaged-greenhouse-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926528",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "被害棟数/棟"
+        },
+        {
+          "year": 2004,
+          "file": "000005929688",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "被害棟数/棟"
+        },
+        {
+          "year": 2005,
+          "file": "000002161376",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756342",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122424",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520855",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "組合/被害棟数/棟"
+        },
+        {
+          "year": 2009,
+          "file": "000008770360",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "組合/被害棟数/棟"
+        },
+        {
+          "year": 2010,
+          "file": "000031639853",
+          "sheet": "合計",
+          "column": 3,
+          "header": "組合/被害棟数/棟"
+        },
+        {
+          "year": 2011,
+          "file": "000020084126",
+          "sheet": "全種別",
+          "column": 3,
+          "header": "組合/被害棟数/棟"
+        },
+        {
+          "year": 2012,
+          "file": "000023628171",
+          "sheet": "全種別",
+          "column": 3,
+          "header": "組合/被害棟数/棟"
+        },
+        {
+          "year": 2013,
+          "file": "000031391816",
+          "sheet": "全種別",
+          "column": 3,
+          "header": "組合/被害棟数/棟"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-damage-value",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.000001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926528",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(1)合計(合計)/被害額/円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929688",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(1)合計/被害額/円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161376",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756342",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122424",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520855",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "組合/被害額/円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770360",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "組合/被害額/円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639853",
+          "sheet": "合計",
+          "column": 4,
+          "header": "組合/被害額/円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084126",
+          "sheet": "全種別",
+          "column": 4,
+          "header": "組合/被害額/円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628171",
+          "sheet": "全種別",
+          "column": 4,
+          "header": "組合/被害額/円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391816",
+          "sheet": "全種別",
+          "column": 4,
+          "header": "組合/被害額/円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-payout",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.000001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926528",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "(1)合計(合計)/共済金/円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929688",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "注/(1)合計/共済金/円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161376",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756342",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122424",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520855",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "組合/共済金/円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770360",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "組合/共済金/円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639853",
+          "sheet": "合計",
+          "column": 8,
+          "header": "組合/共済金/円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084126",
+          "sheet": "全種別",
+          "column": 8,
+          "header": "組合/共済金/円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628171",
+          "sheet": "全種別",
+          "column": 8,
+          "header": "組合/共済金/円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391816",
+          "sheet": "全種別",
+          "column": 8,
+          "header": "組合/共済金/円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-crop-payout",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "scale": 0.000001,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926528",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "1総括表/(1)合計(合計)/共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2004,
+          "file": "000005929688",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "1総括表/注/(合計)/共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2005,
+          "file": "000002161376",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756342",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122424",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520855",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "1総括表/共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2009,
+          "file": "000008770360",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "注/共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2010,
+          "file": "000031639853",
+          "sheet": "合計",
+          "column": 11,
+          "header": "1総括表/(合計)/共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2011,
+          "file": "000020084126",
+          "sheet": "全種別",
+          "column": 11,
+          "header": "共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2012,
+          "file": "000023628171",
+          "sheet": "全種別",
+          "column": 11,
+          "header": "共済金の内訳/施設内農作物/円"
+        },
+        {
+          "year": 2013,
+          "file": "000031391816",
+          "sheet": "全種別",
+          "column": 11,
+          "header": "共済金の内訳/施設内農作物/円"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-glass-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926470",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受棟数/棟"
+        },
+        {
+          "year": 2004,
+          "file": "000005929602",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "引受棟数/棟"
+        },
+        {
+          "year": 2005,
+          "file": "000002161290",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756256",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122338",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520769",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "引受棟数/等数/棟"
+        },
+        {
+          "year": 2009,
+          "file": "000008770274",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "ガラⅡ",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 41,
+          "header": "(3)ガラス室II類(全種別の計)/組合/引受棟数/棟"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 41,
+          "header": "(3)ガラス室II類(全種別の計)/組合/引受棟数/棟"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 41,
+          "header": "(3)ガラス室II類(全種別の計)/組合/引受棟数/棟"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-glass-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926470",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(3)ガラス室II類(合計)/引受面積/アール"
+        },
+        {
+          "year": 2004,
+          "file": "000005929602",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "引受面積/アール"
+        },
+        {
+          "year": 2005,
+          "file": "000002161290",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000001756256",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000002122338",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": ""
+        },
+        {
+          "year": 2008,
+          "file": "000007520769",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "引受面積/等数/アール"
+        },
+        {
+          "year": 2009,
+          "file": "000008770274",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "ガラⅡ",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 42,
+          "header": "(3)ガラス室II類(全種別の計)/組合/引受面積/アール"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 42,
+          "header": "(3)ガラス室II類(全種別の計)/組合/引受面積/アール"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 42,
+          "header": "(3)ガラス室II類(全種別の計)/組合/引受面積/アール"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-pipe-house-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008770276",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "プラⅡ",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 79,
+          "header": "(5)プラスチックハウスII類(全種別の計)/組合/引受棟数/棟"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 79,
+          "header": "(5)プラスチックハウスII類(全種別の計)/組合/引受棟数/棟"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 79,
+          "header": "(5)プラスチックハウスII類(全種別の計)/組合/引受棟数/棟"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-pipe-house-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008770276",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "プラⅡ",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 80,
+          "header": "(5)プラスチックハウスII類(全種別の計)/組合/引受面積/アール"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 80,
+          "header": "(5)プラスチックハウスII類(全種別の計)/組合/引受面積/アール"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 80,
+          "header": "(5)プラスチックハウスII類(全種別の計)/組合/引受面積/アール"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-rain-shelter-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008770281",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "プラⅥ",
+          "column": 3,
+          "header": "組合/引受棟数/棟"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 174,
+          "header": "(10)プラスチックハウスVI類(全種別の計)/組合/引受棟数/棟"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 174,
+          "header": "(10)プラスチックハウスVI類(全種別の計)/組合/引受棟数/棟"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 174,
+          "header": "(10)プラスチックハウスVI類(全種別の計)/組合/引受棟数/棟"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-rain-shelter-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008770281",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2010,
+          "file": "000031639844",
+          "sheet": "プラⅥ",
+          "column": 4,
+          "header": "組合/引受面積/アール"
+        },
+        {
+          "year": 2011,
+          "file": "000020084117",
+          "sheet": "総括表",
+          "column": 175,
+          "header": "(10)プラスチックハウスVI類(全種別の計)/組合/引受面積/アール"
+        },
+        {
+          "year": 2012,
+          "file": "000023628102",
+          "sheet": "総括表",
+          "column": 175,
+          "header": "(10)プラスチックハウスVI類(全種別の計)/組合/引受面積/アール"
+        },
+        {
+          "year": 2013,
+          "file": "000031391807",
+          "sheet": "総括表",
+          "column": 175,
+          "header": "(10)プラスチックハウスVI類(全種別の計)/組合/引受面積/アール"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-damaged-share",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926621",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "棟数/被害率/%"
+        },
+        {
+          "year": 2008,
+          "file": "000007520980",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": ""
+        },
+        {
+          "year": 2009,
+          "file": "000008770485",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-insurance-loss-ratio",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000005926621",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "合計(合計)/金額(計)/被害率/%"
+        },
+        {
+          "year": 2008,
+          "file": "000007520980",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2009,
+          "file": "000008770485",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-glass-farm-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770566",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "平成15年度/ガラス室"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-plastic-farm-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770566",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "平成15年度/プラスチックハウス"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-glass-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770568",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "15年度/ガラス室"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-plastic-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770568",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "15年度/プラスチックハウス"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-glass-house-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770567",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "15年度/ガラス室"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-plastic-house-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770567",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "15年度/プラスチックハウス"
+        }
+      ]
+    },
+    {
+      "key": "greenhouse-installation-total-house-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000008770567",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "15年度/計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "施設の類別・補償の型 (施設内農作物の有無・撤去費用の有無) 別の引受と被害・支払",
+      "reason": "共済の契約区分を掛け合わせた内訳で、題だけで意味が伝わらない"
+    },
+    {
+      "what": "鉄骨ハウス (プラスチックハウス3類〜5類) の棟数と面積",
+      "reason": "既存の指標は3類から5類の合計で、表には類ごとの値しか無く、ほかの列から足さないと作れない"
+    },
+    {
+      "what": "ガラス室1類・プラスチックハウス1類と7類",
+      "reason": "加入のある県が少なく、類の番号の意味が読者に伝わらない"
+    },
+    {
+      "what": "月別棟数・共済責任期間別棟数",
+      "reason": "契約の事務処理の内訳で、読者に意味が伝わらない"
+    },
+    {
+      "what": "組合等・連合会・政府特別会計・共済掛金の収支、保険料・再保険料・連合会交付金",
+      "reason": "保険の事務処理の内訳で、県の農業の様子を表さない"
+    },
+    {
+      "what": "標準率・基準共済掛金率・年度別金額被害率",
+      "reason": "掛金を決めるための料率の表で、類ごとの制度の値のため"
+    },
+    {
+      "what": "園芸用ガラス室・プラスチックハウスの設置状況 (経営実農家数・設置実面積・設置棟数)",
+      "reason": "2005・2007・2009年は既存の指標が持つので、表にある2003年だけを足した"
+    },
+    {
+      "what": "共済金の内訳の附帯施設と撤去費用",
+      "reason": "施設の本体に付く費用の内訳で、県ごとの違いを読む題材にならない"
+    }
+  ]
+}

@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450043",
+  "survey": "21世紀出生児縦断調査（平成13年出生児）",
+  "files": {
+    "000002384803": {
+      "sha256": "e7d197d1cd864c2b2af46d55addc60ee6bead9f882ee3c694991bc931ba5a787",
+      "table": "129_子ども数・総数に対する割合，都道府県、１年間に医療機関にかかった（かかっている）病気やけが（複数回答）別",
+      "kind": 1
+    },
+    "000002384826": {
+      "sha256": "64731af05bb77e93e8d595c331225546df6ffc6532b0ca17ff5f6499e6e498a1",
+      "table": "152_子ども数・総数に対する割合，都道府県、子どもを育てていてよかったと思うこと（複数回答）別",
+      "kind": 1
+    },
+    "000002384836": {
+      "sha256": "9913596f3f3a40fe283dcd51dbbad45e48de335dc333f409b1ce39e0ee7e1992",
+      "table": "162_子ども数・総数に対する割合，都道府県、子どもを育てていて負担に思うことや悩み（複数回答）別",
+      "kind": 1
+    },
+    "000002405369": {
+      "sha256": "796848663d9e08a0e66fc1755145622f762ad492100c892a82eb9e1d83181cd8",
+      "table": "109_子ども数・総数に対する割合，都道府県、１年間に医療機関にかかった（かかっている）病気やけが（複数回答）別",
+      "kind": 1
+    },
+    "000002405393": {
+      "sha256": "28d0de342cb0ff317e8b83e5a00664589d21bb9bab45c1d8c3c074ad799fd2a8",
+      "table": "133_子ども数・総数に対する割合，都道府県、子どもを育てていてよかったと思うこと（複数回答）別",
+      "kind": 1
+    },
+    "000002405405": {
+      "sha256": "84dc6a8addc219df4e98d427d066eeb243552f51b6a6014a0b03580f6c4fce75",
+      "table": "145_子ども数・総数に対する割合，都道府県、子どもを育てていて負担に思うことや悩み（複数回答）別",
+      "kind": 1
+    },
+    "000002405424": {
+      "sha256": "eb31a53fa7c4ed21ec894043fdf5ab93ed338e6ba393eeb4f506f41917daecfa",
+      "table": "164_子ども数・総数に対する割合，都道府県、子育て費用の負担感、負担に思う子育て費用（複数回答）別",
+      "kind": 1
+    },
+    "000002513845": {
+      "sha256": "fc3948437fe75faeecc8f5db0a0670ceeaaac704abbab44e935a911b05dd59e4",
+      "table": "119_子ども数・総数に対する割合，性、都道府県、性格（複数回答）別",
+      "kind": 1
+    },
+    "000002515010": {
+      "sha256": "c5bc0851e733d6076c50bc73801e98a0528bf813fb3639def2d4d6d1c15f202b",
+      "table": "180_父と同居している子ども数・構成割合，性、都道府県、父の休日の過ごし方別",
+      "kind": 1
+    },
+    "000002516356": {
+      "sha256": "ca875b07e054a4d93570aa8ae931e82f78696b402227769b31595145cc160341",
+      "table": "101_子ども数・総数に対する割合，性，都道府県，遊びの種類(複数回答)別",
+      "kind": 1
+    },
+    "000002516371": {
+      "sha256": "1544ad95222ce5fa8670689f8ade1e74e0bac3c050a391a2243085bc68f3c71e",
+      "table": "116_子ども数・総数に対する割合，都道府県，１年間に医療機関に通った(通っている)病気やけが(複数回答)別",
+      "kind": 1
+    },
+    "000002517297": {
+      "sha256": "22e7689745284797d6329e6724248f56de29e447921cb30ec83bffbc210a2d15",
+      "table": "40_父と同居している子ども数・構成割合，家事育児の内容，都道府県，父の家事育児の状況別",
+      "kind": 1
+    },
+    "000002517322": {
+      "sha256": "82f156114b43953047b2a78360dc54185d69bb344797f7569ffdd4f8a61e43f4",
+      "table": "65_子ども数・総数に対する割合，都道府県，子育てで意識して行っていること(複数回答)別",
+      "kind": 1
+    },
+    "000002517378": {
+      "sha256": "85a2ae49b5c6525eabef86be057e00ee75f8ee5cafe079456724677d5ea5e33a",
+      "table": "121_子ども数・構成割合，都道府県，子育ての不安や悩みの状況別",
+      "kind": 1
+    },
+    "000007688986": {
+      "sha256": "9e358b26a74f4d3e39ecc7b31d54c3baf87796c9081c77e6ee65d31460960e4c",
+      "table": "146_子ども数・総数に対する割合, 都道府県、子どもがいてよかったと思うこと(複数回答）別",
+      "kind": 1
+    },
+    "000007688996": {
+      "sha256": "6475bdcd3e8ed196b465bf4de820c255cae78e144020b8decd3449818760e4c5",
+      "table": "156_子ども数・総数に対する割合, 都道府県、子どもを育てていて負担に思うことや悩み(複数回答）別",
+      "kind": 1
+    },
+    "000008537769": {
+      "sha256": "3511df9418d844fb27d041df8b44a96909e2bceb9bd463c2465324a17d49e6fd",
+      "table": "149_子ども数・総数に対する割合，都道府県、１年間に医療機関で診察を受けた病気やけが（複数回答）別",
+      "kind": 1
+    },
+    "000008537779": {
+      "sha256": "18fc7e0f1f77f7e7cc95db9f310260c14ba0fe6e9e966da0c4efb5fa6440a934",
+      "table": "159_子ども数・総数に対する割合，都道府県、子どもを育てていて負担に思うことや悩み（複数回答）別",
+      "kind": 1
+    },
+    "000008537801": {
+      "sha256": "4173f71150780810aff116f0ebf7a8fb5ec30064c5a0db7b056cdd5332fd74be",
+      "table": "181_子ども数・総数に対する割合，都道府県、子どもがいてよかったと思うこと（複数回答）別",
+      "kind": 1
+    }
+  },
+  "metrics": [
+    {
+      "key": "birth-cohort-father-bathes-always",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 2,
+          "column": 8,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/いつもする"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-diapers-always",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 1,
+          "column": 8,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/いつもする"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-plays-always",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 4,
+          "column": 8,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/いつもする"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-walks-always",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 5,
+          "column": 8,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/いつもする"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-takes-out-garbage-always",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 10,
+          "column": 8,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/いつもする"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-shopping-always",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 11,
+          "column": 8,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/いつもする"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-never-cooks",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 6,
+          "column": 11,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/まったくしない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-never-washes-dishes",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 7,
+          "column": 11,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/まったくしない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-never-cleans",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 8,
+          "column": 11,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/まったくしない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-never-does-laundry",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517297",
+          "sheet": "csv",
+          "block": 9,
+          "column": 11,
+          "header": "第1回21世紀出生児縦断調査/父と同居している子ども数・構成割合,家事育児の内容,都道府県,父の家事育児の状況別/まったくしない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-father-holiday-with-family",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002515010",
+          "sheet": "csv",
+          "column": 10,
+          "header": "第3回21世紀出生児縦断調査/家族と一緒に過ごすことが多い"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-no-childrearing-worry",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517378",
+          "sheet": "csv",
+          "column": 9,
+          "header": "第1回21世紀出生児縦断調査/ほとんどない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-hugs-often",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517322",
+          "sheet": "csv",
+          "column": 14,
+          "header": "第1回21世紀出生児縦断調査/子ども数・総数に対する割合,都道府県,子育てで意識して行っていること(複数回答)別/意識して行っていることがある(複数回答)/よく/だっこ/する/さない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-outdoor-air",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000002517322",
+          "sheet": "csv",
+          "column": 16,
+          "header": "第1回21世紀出生児縦断調査/子ども数・総数に対する割合,都道府県,子育てで意識して行っていること(複数回答)別/意識して行っていることがある(複数回答)/外気浴を/させる/る/さない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-picture-books",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516356",
+          "sheet": "csv",
+          "column": 21,
+          "header": "第2回21世紀出生児縦断調査/絵本・お話/ぬいぐるみ"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-tv-video",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516356",
+          "sheet": "csv",
+          "column": 22,
+          "header": "第2回21世紀出生児縦断調査/ビデオ・/テレビ"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-songs-dance",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516356",
+          "sheet": "csv",
+          "column": 23,
+          "header": "第2回21世紀出生児縦断調査/歌・踊り/テレビ"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-sand-water-play",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516356",
+          "sheet": "csv",
+          "column": 24,
+          "header": "第2回21世紀出生児縦断調査/砂遊び・水遊び/テレビ"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-slides-playground",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516356",
+          "sheet": "csv",
+          "column": 25,
+          "header": "第2回21世紀出生児縦断調査/すべり台など/戸外の遊具"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-walks",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516356",
+          "sheet": "csv",
+          "column": 28,
+          "header": "第2回21世紀出生児縦断調査/お散歩/乗り物"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-hospitalized",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516371",
+          "sheet": "csv",
+          "block": 1,
+          "column": 25,
+          "header": "第2回21世紀出生児縦断調査/入院した/(している)/病気やけが/はなかった"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-ear-infection",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516371",
+          "sheet": "csv",
+          "block": 1,
+          "column": 8,
+          "header": "第2回21世紀出生児縦断調査/中耳炎/外耳炎"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-atopic-dermatitis",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516371",
+          "sheet": "csv",
+          "block": 1,
+          "column": 13,
+          "header": "第2回21世紀出生児縦断調査/アトピー性/皮膚炎/湿疹"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-toddler-asthma",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002516371",
+          "sheet": "csv",
+          "block": 1,
+          "column": 10,
+          "header": "第2回21世紀出生児縦断調査/ぜんそく/気管支炎/肺炎"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age3-active",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002513845",
+          "sheet": "csv",
+          "block": 3,
+          "column": 3,
+          "header": "活発"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age3-playful",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002513845",
+          "sheet": "csv",
+          "block": 3,
+          "column": 5,
+          "header": "お調子者"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age3-own-pace",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002513845",
+          "sheet": "csv",
+          "block": 3,
+          "column": 13,
+          "header": "何事もマイペース"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age3-cautious",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002513845",
+          "sheet": "csv",
+          "block": 3,
+          "column": 9,
+          "header": "何事にも慎重"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-cost-heavy-burden",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405424",
+          "sheet": "csv",
+          "block": 1,
+          "column": 2,
+          "header": "第5回21世紀出生児縦断調査/大変負担に思う"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-cost-no-burden",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405424",
+          "sheet": "csv",
+          "block": 1,
+          "column": 18,
+          "header": "第5回21世紀出生児縦断調査/負担に思わない/その他"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age4-tooth-decay",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405369",
+          "sheet": "csv",
+          "block": 1,
+          "column": 21,
+          "header": "第5回21世紀出生児縦断調査/1年間に医療機関にかかった(かかっている)病気やけが(複数回答)/う歯〔むし歯〕"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age5-tooth-decay",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002384803",
+          "sheet": "csv",
+          "block": 1,
+          "column": 21,
+          "header": "第6回21世紀出生児縦断調査/この1年間に病院や診療所にかかった(かかっている)病気やけが(複数回答)/う歯〔むし歯〕"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-age8-nasal-allergy",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2009,
+          "file": "000008537769",
+          "sheet": "csv",
+          "block": 1,
+          "column": 8,
+          "header": "第8回21世紀出生児縦断調査/1年間に病院や診療所で診察を受けた病気やけが(複数回答)/アレルギー性鼻炎、アレルギー性結膜炎"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-made-friends-through-child",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405393",
+          "sheet": "csv",
+          "block": 1,
+          "column": 7,
+          "header": "第5回21世紀出生児縦断調査/子どもを育てていてよかったと思うこと(複数回答)/子どもを通して自分の友人が増えた"
+        },
+        {
+          "year": 2006,
+          "file": "000002384826",
+          "sheet": "csv",
+          "column": 20,
+          "header": "第6回21世紀出生児縦断調査/子どもを育てていてよかったと思うこと(複数回答)/子どもを通して自分の友人が増えた"
+        },
+        {
+          "year": 2008,
+          "file": "000007688986",
+          "sheet": "csv",
+          "block": 1,
+          "column": 7,
+          "header": "第7回21世紀出生児縦断調査/子どもがいてよかったと思うこと(複数回答)/子どもを通して自分の友人が増えた"
+        },
+        {
+          "year": 2009,
+          "file": "000008537801",
+          "sheet": "csv",
+          "block": 1,
+          "column": 7,
+          "header": "第8回21世紀出生児縦断調査/子どもがいてよかったと思うこと(複数回答)/子どもを通して自分の友人が増えた"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-burden-expenses",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405405",
+          "sheet": "csv",
+          "block": 1,
+          "column": 4,
+          "header": "第5回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育てで出費がかさむ"
+        },
+        {
+          "year": 2006,
+          "file": "000002384836",
+          "sheet": "csv",
+          "block": 1,
+          "column": 4,
+          "header": "第6回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育てで出費がかさむ"
+        },
+        {
+          "year": 2008,
+          "file": "000007688996",
+          "sheet": "csv",
+          "block": 1,
+          "column": 4,
+          "header": "第7回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育ての出費がかさむ"
+        },
+        {
+          "year": 2009,
+          "file": "000008537779",
+          "sheet": "csv",
+          "block": 1,
+          "column": 4,
+          "header": "第8回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育ての出費がかさむ"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-burden-no-free-time",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405405",
+          "sheet": "csv",
+          "block": 1,
+          "column": 5,
+          "header": "第5回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/自分の自由な時間が持てない"
+        },
+        {
+          "year": 2006,
+          "file": "000002384836",
+          "sheet": "csv",
+          "block": 1,
+          "column": 5,
+          "header": "第6回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/自分の自由な時間が持てない"
+        },
+        {
+          "year": 2008,
+          "file": "000007688996",
+          "sheet": "csv",
+          "block": 1,
+          "column": 5,
+          "header": "第7回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/自分の自由な時間が持てない"
+        },
+        {
+          "year": 2009,
+          "file": "000008537779",
+          "sheet": "csv",
+          "block": 1,
+          "column": 5,
+          "header": "第8回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/自分の自由な時間が持てない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-burden-physical-fatigue",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405405",
+          "sheet": "csv",
+          "block": 1,
+          "column": 3,
+          "header": "第5回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育てによる身体の疲れが大きい"
+        },
+        {
+          "year": 2006,
+          "file": "000002384836",
+          "sheet": "csv",
+          "block": 1,
+          "column": 3,
+          "header": "第6回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育てによる身体の疲れが大きい"
+        },
+        {
+          "year": 2008,
+          "file": "000007688996",
+          "sheet": "csv",
+          "block": 1,
+          "column": 3,
+          "header": "第7回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子育てによる身体の疲れが大きい"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-burden-not-enough-time-with-child",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000007688996",
+          "sheet": "csv",
+          "block": 1,
+          "column": 7,
+          "header": "第7回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子どもと過ごす時間が十分に作れない"
+        },
+        {
+          "year": 2009,
+          "file": "000008537779",
+          "sheet": "csv",
+          "block": 1,
+          "column": 7,
+          "header": "第8回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子どもと過ごす時間が十分に作れない"
+        }
+      ]
+    },
+    {
+      "key": "birth-cohort-burden-no-nearby-doctor",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000002405405",
+          "sheet": "csv",
+          "block": 1,
+          "column": 15,
+          "header": "第5回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子どもが急病のとき診てくれる医者が近くにいない"
+        },
+        {
+          "year": 2006,
+          "file": "000002384836",
+          "sheet": "csv",
+          "block": 1,
+          "column": 15,
+          "header": "第6回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子どもが急病のとき診てくれる医者が近くにいない"
+        },
+        {
+          "year": 2008,
+          "file": "000007688996",
+          "sheet": "csv",
+          "block": 1,
+          "column": 14,
+          "header": "第7回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子どもが急病のとき診てくれる医者が近くにいない"
+        },
+        {
+          "year": 2009,
+          "file": "000008537779",
+          "sheet": "csv",
+          "block": 1,
+          "column": 14,
+          "header": "第8回21世紀出生児縦断調査/子どもを育てていて負担に思うことや悩み(複数回答)/子どもが急病のとき診てくれる医者が近くにいない"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "水ぼうそう・おたふくかぜ・はしか・インフルエンザなど流行する病気の受診",
+      "reason": "その年にどこで流行したかで順位が決まり、県の特徴を表さない"
+    },
+    {
+      "what": "父親の家事・育児の「ときどきする」「ほとんどしない」、男女別の性格や病気",
+      "reason": "「いつもする」「まったくしない」で代表でき、区分の掛け合わせで題が長くなる"
+    },
+    {
+      "what": "負担に思う子育て費用の内訳（医療費・保育料・習い事など）",
+      "reason": "「大変負担」と「やや負担」の人に分けて集計されていて、片方だけでは費用ごとの負担の割合にならない"
+    },
+    {
+      "what": "そのほかの遊び・悩み・よかったこと・病気・性格",
+      "reason": "県のあいだのばらつきが標本の大きさから計算した揺れの2.5倍に届かず、順位が意味を持ちにくい"
+    },
+    {
+      "what": "「気が短い」などの性格",
+      "reason": "県民の性格を悪く見せる順位になるため作らない"
+    },
+    {
+      "what": "2001年の回と2005年以降の回の「よかったこと」「負担」の結合",
+      "reason": "2001年は選択肢の言い方が違うため、2005年以降だけをつないだ"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "赤ちゃんをいつもお風呂に入れる父親の割合が高い都道府県は？",
+      "rankingKey": "birth-cohort-father-bathes-always"
+    },
+    {
+      "question": "赤ちゃんに外気浴をさせるよう心がける人の割合が高い都道府県は？",
+      "rankingKey": "birth-cohort-outdoor-air"
+    },
+    {
+      "question": "性格がマイペースな3歳半の子の割合が高い都道府県は？",
+      "rankingKey": "birth-cohort-age3-own-pace"
+    }
+  ]
+}

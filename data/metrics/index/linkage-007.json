@@ -1755,6 +1755,54 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-age5-tooth-decay",
+      "pageId": null,
+      "title": "5歳半までの1年間に虫歯で受診した子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384803"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6a203aa3e08d268e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-age5-tooth-decay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-father-diapers-always",
+      "pageId": null,
+      "title": "赤ちゃんのおむつをいつも替える父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-diapers-always",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boiler-soot-dust-emissions",
       "pageId": "ranking:boiler-soot-dust-emissions",
       "title": "ボイラーから出るばいじんの量",
@@ -3218,6 +3266,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-machine-operator",
+      "pageId": null,
+      "title": "建設機械の運転工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-machine-operator",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-outdoor-parking-land-area",
       "pageId": "ranking:corporate-outdoor-parking-land-area",
       "title": "法人が所有する駐車場の土地面積",
@@ -3407,6 +3479,30 @@
       "consumers": [
         {
           "pageId": "ranking:deaths-age-85-89-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-farm-municipality-run-municipality-count",
+      "pageId": null,
+      "title": "市区町村や教育委員会が教育ファームに取り組む市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-municipality-run-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -4276,6 +4372,30 @@
         },
         {
           "pageId": "ranking:employees-personal-services-entertainment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "esthetic-salon-annual-sales-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査のエステサロンの年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232373"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b61e32d481191c4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:esthetic-salon-annual-sales-survey",
           "kind": "ranking"
         }
       ],
@@ -5870,6 +5990,30 @@
         },
         {
           "pageId": "ranking:forestry-temporary-worker-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fresh-noodle-production-volume",
+      "pageId": null,
+      "title": "生めん・ゆでめんの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655722"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e8dce8586545b843"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fresh-noodle-production-volume",
           "kind": "ranking"
         }
       ],
@@ -7893,6 +8037,30 @@
       "consumers": [
         {
           "pageId": "ranking:industry-promotion-fund-balance-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "inspected-first-grade-rice-ratio",
+      "pageId": null,
+      "title": "米の1等米比率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722665"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ec60b91780be87c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-first-grade-rice-ratio",
           "kind": "ranking"
         }
       ],
@@ -13483,6 +13651,54 @@
         },
         {
           "pageId": "ranking:quarrying-gravel-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-mixer-count",
+      "pageId": null,
+      "title": "生コンクリートを練るミキサの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-mixer-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "residential-land-estate-development-area",
+      "pageId": null,
+      "title": "造成が終わった住宅団地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008955824"
+        },
+        "fetcherKey": "manual",
+        "configHash": "89ff7acfac27005a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-estate-development-area",
           "kind": "ranking"
         }
       ],

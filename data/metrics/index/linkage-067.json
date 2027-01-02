@@ -2041,6 +2041,30 @@
       "themes": []
     },
     {
+      "metricKey": "cold-storage-stored-livestock-product-weight",
+      "pageId": null,
+      "title": "冷蔵倉庫に預けられている肉などの畜産物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416340"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1e38522461f3b1ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cold-storage-stored-livestock-product-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "colorectal-cancer-screening-recipients-workplace",
       "pageId": "ranking:colorectal-cancer-screening-recipients-workplace",
       "title": "大腸がん検診受診者数",
@@ -2070,6 +2094,30 @@
       "consumers": [
         {
           "pageId": "ranking:colorectal-cancer-screening-recipients-workplace",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-daily-wage-chipper",
+      "pageId": null,
+      "title": "はつり工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-chipper",
           "kind": "ranking"
         }
       ],
@@ -3111,6 +3159,30 @@
         },
         {
           "pageId": "ranking:employed-persons-age-85plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "exercise-guidance-persons",
+      "pageId": null,
+      "title": "保健所や市町村の運動指導を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384143"
+        },
+        "fetcherKey": "manual",
+        "configHash": "cd42b87efdb6fe01"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:exercise-guidance-persons",
           "kind": "ranking"
         }
       ],
@@ -5118,8 +5190,27 @@
           "cdCat02": "160",
           "cdTab": "0360"
         },
-        "derived": false,
-        "configHash": "4e93c2cdccd15d54"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e59c3814c59ad95f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12181,6 +12272,30 @@
       "consumers": [
         {
           "pageId": "ranking:specialized-school-full-time-teachers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-dilated-cardiomyopathy",
+      "pageId": null,
+      "title": "特発性拡張型心筋症で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-dilated-cardiomyopathy",
           "kind": "ranking"
         }
       ],

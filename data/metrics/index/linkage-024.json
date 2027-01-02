@@ -11611,6 +11611,30 @@
       "themes": []
     },
     {
+      "metricKey": "potato-dejima-planted-area",
+      "pageId": null,
+      "title": "デジマ(暖かい地域のじゃがいも)の作付面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519151"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1a1e9c9750a39bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potato-dejima-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "powder-charcoal-production",
       "pageId": "ranking:powder-charcoal-production",
       "title": "粉炭の生産量",
@@ -11927,6 +11951,30 @@
         },
         {
           "pageId": "ranking:prenatal-postnatal-home-visit-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-non-wooden-office-shop-stock-floor-area",
+      "pageId": null,
+      "title": "木造以外の事務所・店舗の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ffbf407b85eabfd6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-non-wooden-office-shop-stock-floor-area",
           "kind": "ranking"
         }
       ],

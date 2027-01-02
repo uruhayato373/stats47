@@ -1076,6 +1076,30 @@
       "themes": []
     },
     {
+      "metricKey": "bowling-alley-annual-users-survey",
+      "pageId": null,
+      "title": "ボウリング場の年間利用者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229315"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7e0f29888b7ea38b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bowling-alley-annual-users-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cable-television-subscribing-households",
       "pageId": "ranking:cable-television-subscribing-households",
       "title": "ケーブルテレビ加入世帯数",
@@ -2454,6 +2478,30 @@
       "consumers": [
         {
           "pageId": "ranking:cinema-part-time-worker-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cold-storage-stored-frozen-food-weight",
+      "pageId": null,
+      "title": "冷蔵倉庫に預けられている冷凍食品の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416340"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1e38522461f3b1ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cold-storage-stored-frozen-food-weight",
           "kind": "ranking"
         }
       ],
@@ -7758,6 +7806,30 @@
       "themes": []
     },
     {
+      "metricKey": "fruit-shipment-to-direct-sale-volume",
+      "pageId": null,
+      "title": "農協や業者が消費者に直接売った果物の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007397776"
+        },
+        "fetcherKey": "manual",
+        "configHash": "421de752295c7079"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-shipment-to-direct-sale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fruit-tree-mutual-aid-insured-area",
       "pageId": "ranking:fruit-tree-mutual-aid-insured-area",
       "title": "果樹共済に加入する園地の面積",
@@ -8650,6 +8722,30 @@
       "consumers": [
         {
           "pageId": "ranking:general-partnership-dissolution-registration-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-warehouse-stored-electrical-machinery-weight",
+      "pageId": null,
+      "title": "普通倉庫に預けられている電気機械の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031416375"
+        },
+        "fetcherKey": "manual",
+        "configHash": "39fa7f8093862a3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-warehouse-stored-electrical-machinery-weight",
           "kind": "ranking"
         }
       ],
@@ -12385,6 +12481,30 @@
         },
         {
           "pageId": "ranking:married-ratio-age-65-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "maternal-child-phone-consultation-count",
+      "pageId": null,
+      "title": "妊産婦や乳幼児の電話相談の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384153"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b2360bd5c413f154"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:maternal-child-phone-consultation-count",
           "kind": "ranking"
         }
       ],
@@ -16152,10 +16272,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "dcd0cd4cea6e0bbf"
+        "configHash": "93dcdf88fc069a83"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16310,6 +16443,30 @@
       "consumers": [
         {
           "pageId": "ranking:retired-elderly-couple-monthly-food-nsfie",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-farm-free-transfer-volume",
+      "pageId": null,
+      "title": "農家が無償で譲った米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563097"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1422766106f162d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-free-transfer-volume",
           "kind": "ranking"
         }
       ],
@@ -20482,6 +20639,30 @@
         },
         {
           "pageId": "ranking:widowed-population-male-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wildland-fire-damage-amount",
+      "pageId": null,
+      "title": "林野火災の損害額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359835"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9afcfe83947714ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wildland-fire-damage-amount",
           "kind": "ranking"
         }
       ],

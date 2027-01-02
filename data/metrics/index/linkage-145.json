@@ -3044,6 +3044,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-lisianthus-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のトルコギキョウ1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-lisianthus-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "detached-house-floor-area-ratio-to-site",
       "pageId": "ranking:detached-house-floor-area-ratio-to-site",
       "title": "一戸建ての敷地に対する延べ面積の割合",
@@ -4990,6 +5014,30 @@
       "consumers": [
         {
           "pageId": "ranking:farm-restaurant-10k-customers-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farmland-conversion-to-golf-course-area",
+      "pageId": null,
+      "title": "ゴルフ場に転用した農地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698843"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f6943187a0006402"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-conversion-to-golf-course-area",
           "kind": "ranking"
         }
       ],
@@ -7011,6 +7059,30 @@
       "themes": []
     },
     {
+      "metricKey": "forest-insurance-contract-count",
+      "pageId": null,
+      "title": "森林保険の契約件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359736"
+        },
+        "fetcherKey": "manual",
+        "configHash": "241f037be3215016"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-insurance-contract-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forestry-cooperative-staff-monthly-salary",
       "pageId": "ranking:forestry-cooperative-staff-monthly-salary",
       "title": "森林組合の専従職員の平均給与",
@@ -7403,6 +7475,30 @@
         },
         {
           "pageId": "ranking:full-time-farms-commercial-farms",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "game-software-sales",
+      "pageId": null,
+      "title": "ゲームソフトの年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229255"
+        },
+        "fetcherKey": "manual",
+        "configHash": "01206bb151800abc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:game-software-sales",
           "kind": "ranking"
         }
       ],
@@ -10184,6 +10280,54 @@
       "themes": [
         "regional-transport"
       ]
+    },
+    {
+      "metricKey": "land-purchase-amount-by-corporations",
+      "pageId": null,
+      "title": "法人が買った土地の取引額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808495"
+        },
+        "fetcherKey": "manual",
+        "configHash": "5481498e9dbaf441"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-purchase-amount-by-corporations",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "leasing-annual-contract-amount",
+      "pageId": null,
+      "title": "リースの年間契約高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229250"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d435dd7c6653ae6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:leasing-annual-contract-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "library-screening-participants",

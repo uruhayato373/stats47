@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00200551",
+  "survey": "事業所・企業統計調査",
+  "files": {
+    "000000290183": {
+      "sha256": "70b700d2a9140982df7c4a6a98ae3569ca0bd189992b9661041522caa9f8bb23",
+      "table": "1_経営組織（8区分），存続・新設・廃業別民営事業所数及び男女別従業者数－全国，都道府県，13大都市圏（平成16年・13年）"
+    },
+    "000000290228": {
+      "sha256": "5e3bbf6f275fb11ecd6b70950b1fc6132ffe13530890a96f6c2fef3107a432a4",
+      "table": "3_企業産業（大分類），経営組織（3区分）別企業数－全国，都道府県，14大都市，13大都市圏（平成16年・13年）"
+    },
+    "000000292727": {
+      "sha256": "e378a17743add1b0b9ac5f1d2ccf845ce2cc94c653e785120431970c442fe2fb",
+      "table": "18_企業産業（大分類），経営組織（3区分）別企業数－全国，都道府県，14大都市，12大都市圏"
+    },
+    "000000292731": {
+      "sha256": "a9b665ac5691647ed4d7da00df6e9f14bcfc8ba773ac8041cb3225f2ce71b1d4",
+      "table": "22_企業産業（大分類），会社成立時期（7区分）別企業数－全国，都道府県，14大都市"
+    },
+    "000000292733": {
+      "sha256": "5311267102abfa14df21f494febfd8632c2adcd8d92346f1f8d082e384c19e0b",
+      "table": "24_平成8年10月2日以降の会社の合併・分割等の状況（5区分）別企業数－全国，都道府県，14大都市"
+    },
+    "000000292734": {
+      "sha256": "02c16fc56fc6836000221d5bed083ef425fd22b312d1f029c831741eeb989dab",
+      "table": "25_会社成立時期（7区分：全国のみ）・企業産業（大分類），電子商取引の状況別企業数－全国，都道府県，14大都市"
+    },
+    "000000295444": {
+      "sha256": "99182106dc080cb49afe68e8f1fbfe0a7f1b116a0fc2856bf11cc42ff006d882",
+      "table": "1_経営組織（7区分）・従業者規模（10区分），存続（事業の転換の有無別）・新設・廃業別事業所数及び従業者数［民営］－全国，都道府県（平成13年・11年）"
+    },
+    "000000296018": {
+      "sha256": "cdc788ebd1b64973c40288281fc25fa1235fee715ce8dbdfa678633ae1546c3b",
+      "table": "1_経営組織（7区分）・従業者規模（9区分），存続・新設・廃業別事業所数及び従業者数[民営]－全国，都道府県（平成11年・8年）"
+    },
+    "000000296829": {
+      "sha256": "b506a4435cba51d690146356a8d57da8ee9000534b627137e362bf8722bdcb9d",
+      "table": "4_企業産業（大分類），経営組織（3区分）別企業数－全国，都道府県，13大都市，11大都市圏（平成11年・8年）"
+    },
+    "000002417752": {
+      "sha256": "3d44a79a09813a4b0d89161df183437092614f894c297cb138b02609a593d10a",
+      "table": "1_経営組織（２区分）別全事業所数，従業上の地位（６区分），男女別従業者数及び派遣・下請従業者数－全国，都道府県，市区町村(平成18年)"
+    }
+  },
+  "metrics": [
+    {
+      "key": "newly-opened-establishment-count-over-3-years",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000000296018",
+          "sheet": "A001",
+          "column": 15,
+          "header": "事業所数Numberofestablishments/新設事業所/Change/Newly-organized/実数/(%)/Number"
+        },
+        {
+          "year": 2004,
+          "file": "000000290183",
+          "sheet": "A001",
+          "column": 17,
+          "header": "事業所数/Numberofestablishments/存続事業所/新設事業所/平成13年/(%)/Newly-/organized"
+        }
+      ]
+    },
+    {
+      "key": "closed-establishment-count-over-3-years",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000000296018",
+          "sheet": "A001",
+          "column": 17,
+          "header": "事業所数Numberofestablishments/廃業事業所/Change/Abolished/実数/(%)/Number"
+        },
+        {
+          "year": 2004,
+          "file": "000000290183",
+          "sheet": "A001",
+          "column": 18,
+          "header": "事業所数/Numberofestablishments/存続事業所/廃業事業所/平成13年/(%)/Newly-/Abolished"
+        }
+      ]
+    },
+    {
+      "key": "newly-opened-establishment-share-over-3-years",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000000296018",
+          "sheet": "A001",
+          "column": 16,
+          "header": "事業所数Numberofestablishments/新設事業所/Change/Newly-organized/割合/(%)/Ratio"
+        }
+      ]
+    },
+    {
+      "key": "closed-establishment-share-over-3-years",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000000296018",
+          "sheet": "A001",
+          "column": 18,
+          "header": "事業所数Numberofestablishments/廃業事業所/Change/Abolished/割合/(%)/Ratio"
+        }
+      ]
+    },
+    {
+      "key": "business-type-changed-establishment-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000295444",
+          "sheet": "C001",
+          "column": 17,
+          "header": "事業所数/存続事業所/平成11年/事業の転換/(%)/あり"
+        }
+      ]
+    },
+    {
+      "key": "company-count-establishment-census",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1996,
+          "file": "000000296829",
+          "sheet": "A004",
+          "column": 11,
+          "header": "A~L全産業/Total/平成8年/構成比/(%)"
+        },
+        {
+          "year": 1999,
+          "file": "000000296829",
+          "sheet": "A004",
+          "column": 9,
+          "header": "A~L全産業/総数/平成11年"
+        },
+        {
+          "year": 2001,
+          "file": "000000292727",
+          "sheet": "A018",
+          "column": 9,
+          "header": "A~L全産業(M公務を除く)/企業数/Numberof/enterprises"
+        },
+        {
+          "year": 2004,
+          "file": "000000290228",
+          "sheet": "A003",
+          "column": 13,
+          "header": "A~Q/全産業/総数Total/平成16年"
+        }
+      ]
+    },
+    {
+      "key": "joint-stock-company-count-establishment-census",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000000296829",
+          "sheet": "A004",
+          "column": 13,
+          "header": "A~L全産業/Total/株式会社/平成8年/~11年/増加率/(%)/Stock/companies"
+        },
+        {
+          "year": 2001,
+          "file": "000000292727",
+          "sheet": "A018",
+          "column": 10,
+          "header": "A~L全産業(M公務を除く)/株式会社/Stock/companies"
+        },
+        {
+          "year": 2004,
+          "file": "000000290228",
+          "sheet": "A003",
+          "column": 16,
+          "header": "A~Q/全産業/総数Total/株式/会社/増加率/(%)/(b)"
+        }
+      ]
+    },
+    {
+      "key": "limited-company-count-establishment-census",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 1999,
+          "file": "000000296829",
+          "sheet": "A004",
+          "column": 14,
+          "header": "A~L全産業/Total/有限会社/平成8年/~11年/増加率/(%)/Limited/companies"
+        },
+        {
+          "year": 2001,
+          "file": "000000292727",
+          "sheet": "A018",
+          "column": 11,
+          "header": "A~L全産業(M公務を除く)/有限会社/Limited/companies"
+        },
+        {
+          "year": 2004,
+          "file": "000000290228",
+          "sheet": "A003",
+          "column": 17,
+          "header": "A~Q/全産業/総数Total/有限/会社/増加率/(%)/(c)"
+        }
+      ]
+    },
+    {
+      "key": "companies-founded-before-1955-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000292731",
+          "sheet": "A022",
+          "column": 10,
+          "header": "A~L全産業(M公務を除く)/昭和29年/以前/andbefore"
+        }
+      ]
+    },
+    {
+      "key": "companies-with-electronic-commerce-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000292734",
+          "sheet": "A025",
+          "column": 12,
+          "header": "電子商取引を行っている企業数/総数/Total"
+        }
+      ]
+    },
+    {
+      "key": "companies-selling-online-to-consumers-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000292734",
+          "sheet": "A025",
+          "column": 19,
+          "header": "Numberofenterprisesengagedinelectroniccommerce/OnlythroughtheInternet/一般消費者と行っているWithconsumers/総数/サービス等/After-sales/servicesand/Total"
+        }
+      ]
+    },
+    {
+      "key": "companies-absorbing-merger-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000292733",
+          "sheet": "A024",
+          "column": 16,
+          "header": "吸収合併の/Newlyestablishedtomerge/吸収合併/した企業数/企業数/不詳/Acquired/and/merged"
+        }
+      ]
+    },
+    {
+      "key": "companies-established-by-split-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000292733",
+          "sheet": "A024",
+          "column": 22,
+          "header": "forJapan,Prefecturesand14MajorCities/分社・分割の状況/Separating/Dividing/分社・分割/により新た/に設立され/た企業数/以降/Not/(a)"
+        }
+      ]
+    },
+    {
+      "key": "companies-relocated-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2001,
+          "file": "000000292733",
+          "sheet": "A024",
+          "column": 28,
+          "header": "forJapan,Prefecturesand14MajorCities/移転の状況/Location/移転した/企業数/Dateofestablishment/不詳/以降/Not/Moved"
+        }
+      ]
+    },
+    {
+      "key": "dispatched-subcontract-workers-received-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000002417752",
+          "sheet": "b001",
+          "column": 32,
+          "header": "Total(continued)/他からの派遣・下請従業者数/常用雇用者(続き)/(再掲)うち他への派遣・下請従業者数/(b)/女/総数/Total"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "産業の大分類・中分類・小分類別の事業所の数と従業者の数 (1996・1999・2001・2004・2006年)",
+      "reason": "既存の経済センサスの指標に同じ年の値がある"
+    },
+    {
+      "what": "経営組織別・従業者規模別・本所と支所別の事業所の数",
+      "reason": "個人経営・支所・県外本社の割合の既存の指標に同じ内容の年がある。足りない1999年の個人経営の割合は、表に実数しかない"
+    },
+    {
+      "what": "従業者規模・産業・経営組織・資本金・支所数を2つ以上掛け合わせた数",
+      "reason": "2区分以上の掛け合わせで題が伝わらない"
+    },
+    {
+      "what": "1999〜2001年と1996〜2001年の新設・廃業の数と割合",
+      "reason": "前回からの期間が約2年と約5年で、約3年の1999年・2004年の値と並べられない"
+    },
+    {
+      "what": "親会社・子会社のある会社の数、新設合併の会社の数",
+      "reason": "割合または同じ数の既存の指標がある"
+    },
+    {
+      "what": "調査区の数、事業所の数で分けた市区町村・町丁の数、分布の特性値",
+      "reason": "調査のための区画の集計で、県の特徴を表さない"
+    },
+    {
+      "what": "地域特性別 (商店街・工業団地など) の事業所の数、市区町村別の表",
+      "reason": "1つの表が2枚のシートに分かれ、県がそろわない"
+    },
+    {
+      "what": "事業内容が不詳の事業所を含む総数、増加数・増加率、人口1万人当たりの数",
+      "reason": "総数の既存の指標と同じ内容か、既存の値から計算できる"
+    }
+  ]
+}

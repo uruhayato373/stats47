@@ -786,6 +786,30 @@
       "themes": []
     },
     {
+      "metricKey": "bread-factory-count",
+      "pageId": null,
+      "title": "パン工場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655755"
+        },
+        "fetcherKey": "manual",
+        "configHash": "85dfa492e54107b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bread-factory-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "broiler-shipping-farm-entity-count",
       "pageId": "ranking:broiler-shipping-farm-entity-count",
       "title": "ブロイラーを出荷した農業経営体の数",
@@ -3923,10 +3947,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "694efabb2f0d4e7a"
+        "configHash": "fcad6847a27cbafc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5818,10 +5855,29 @@
           "cdTab": "130"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c1f794c9579c2eb2"
+        "configHash": "fd04ee67614f65ec"
       },
       "dependencies": [],
       "normalizationDependencies": [],

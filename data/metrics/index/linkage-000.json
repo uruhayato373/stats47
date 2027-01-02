@@ -9038,6 +9038,30 @@
       "themes": []
     },
     {
+      "metricKey": "local-government-office-building-floor-area",
+      "pageId": null,
+      "title": "自治体の庁舎など事務所の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757156"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14d9579557156438"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-government-office-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lubricating-oil-sales-volume-refiners",
       "pageId": "ranking:lubricating-oil-sales-volume-refiners",
       "title": "潤滑油の販売量",
@@ -10421,6 +10445,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-colorectal-cancer-screening-recipients",
+      "pageId": null,
+      "title": "市町村の大腸がん検診の受診者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384245"
+        },
+        "fetcherKey": "manual",
+        "configHash": "95436ebb6a5c4cce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-colorectal-cancer-screening-recipients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "municipal-housing-corporation-rent-fee",
       "pageId": "ranking:municipal-housing-corporation-rent-fee",
       "title": "市の住宅供給公社の家賃",
@@ -11372,10 +11420,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2319612337aa4a7a"
+        "configHash": "e47f82c19b79492e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11873,10 +11934,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f08c082427e7fdb7"
+        "configHash": "a7d0737a3dc80c71"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15792,6 +15867,30 @@
         },
         {
           "pageId": "ranking:special-needs-school-over-10km-child-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-behcet-disease",
+      "pageId": null,
+      "title": "ベーチェット病で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-behcet-disease",
           "kind": "ranking"
         }
       ],

@@ -4770,6 +4770,30 @@
       "themes": []
     },
     {
+      "metricKey": "dispatched-subcontract-workers-received-count",
+      "pageId": null,
+      "title": "派遣・下請で来て働く人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002417752"
+        },
+        "fetcherKey": "manual",
+        "configHash": "14d8cb586baad943"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dispatched-subcontract-workers-received-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-couple-households-without-child-ratio",
       "pageId": "ranking:elderly-couple-households-without-child-ratio",
       "title": "高齢夫婦世帯で子がいない割合",
@@ -8726,6 +8750,30 @@
       "themes": []
     },
     {
+      "metricKey": "home-visit-dental-checkup-persons",
+      "pageId": null,
+      "title": "訪問による歯科検診・保健指導を受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384157"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9cadfb19bc5ddab8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-visit-dental-checkup-persons",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-service-industry-sales-per-establishment",
       "pageId": "ranking:internet-service-industry-sales-per-establishment",
       "title": "サイト運営などのネットサービス業の1事業所当たりの年間売上高",
@@ -10483,6 +10531,30 @@
       "themes": []
     },
     {
+      "metricKey": "land-purchase-out-of-prefecture-buyer-share",
+      "pageId": null,
+      "title": "県外の買主が占める土地取引の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031808480"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f701fdf4444ad8ef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:land-purchase-out-of-prefecture-buyer-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "large-retail-home-appliance-sales",
       "pageId": "ranking:large-retail-home-appliance-sales",
       "title": "百貨店・スーパーの家電の販売額",
@@ -11441,6 +11513,30 @@
         },
         {
           "pageId": "ranking:married-population-male-age-40-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mental-health-home-visits",
+      "pageId": null,
+      "title": "精神保健福祉の訪問指導を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e5439f3a462bbfd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mental-health-home-visits",
           "kind": "ranking"
         }
       ],
@@ -15778,6 +15874,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-farm-glutinous-sales-volume",
+      "pageId": null,
+      "title": "農家が売ったり譲ったりしたもち米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563093"
+        },
+        "fetcherKey": "manual",
+        "configHash": "21b375e208f53aa9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-glutinous-sales-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-pest-control-contract-area",
       "pageId": "ranking:rice-pest-control-contract-area",
       "title": "稲の病害虫の防除を請け負った面積",
@@ -17600,6 +17720,30 @@
       "themes": []
     },
     {
+      "metricKey": "specific-disease-spinocerebellar-degeneration",
+      "pageId": null,
+      "title": "脊髄小脳変性症で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-spinocerebellar-degeneration",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "subsidized-construction-expense-prefecture",
       "pageId": "ranking:subsidized-construction-expense-prefecture",
       "title": "国の補助を受けた建設事業費",
@@ -18365,10 +18509,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "871b7347e7cf8c82"
+        "configHash": "0de24cb9f148e0d8"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18898,6 +19056,30 @@
       "consumers": [
         {
           "pageId": "ranking:used-electronics-store-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-dealer-shipment-volume",
+      "pageId": null,
+      "title": "産地の業者が出荷した野菜の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145001"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fa417c4b9b64067"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-dealer-shipment-volume",
           "kind": "ranking"
         }
       ],

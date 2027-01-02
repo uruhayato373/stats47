@@ -2337,6 +2337,30 @@
       ]
     },
     {
+      "metricKey": "cut-spray-chrysanthemum-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のスプレーぎく1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-spray-chrysanthemum-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "daily-sns-user-rate",
       "pageId": "ranking:daily-sns-user-rate",
       "title": "SNSを毎日使う人の割合",
@@ -3573,8 +3597,29 @@
           "cdCat02": "100",
           "cdTab": "120"
         },
-        "derived": false,
-        "configHash": "a79c254f89b5e23c"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e23e449a65bf7795"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3608,10 +3653,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "fe1bfd94845ef14f"
+        "configHash": "fc44c7c23c065485"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10277,6 +10341,30 @@
       "themes": []
     },
     {
+      "metricKey": "potted-foliage-plant-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えの観葉植物の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-foliage-plant-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "precision-instrument-inspector-count",
       "pageId": "ranking:precision-instrument-inspector-count",
       "title": "計測機器・光学機器の検査の仕事をする人の人数",
@@ -10927,10 +11015,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "0deee8f44306907f"
+        "configHash": "1cd74448ffde9383"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13504,6 +13605,30 @@
       "themes": []
     },
     {
+      "metricKey": "sterilization-count-calendar-year",
+      "pageId": null,
+      "title": "不妊手術の1〜12月の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384137"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1337ef2f8ac20b7e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sterilization-count-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "study-participation-rate-natural-science",
       "pageId": "ranking:study-participation-rate-natural-science",
       "title": "自然科学を学ぶ人の割合",
@@ -14195,10 +14320,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c3a6f3a872d0c373"
+        "configHash": "0d4363fa0c68cc65"
       },
       "dependencies": [],
       "normalizationDependencies": [

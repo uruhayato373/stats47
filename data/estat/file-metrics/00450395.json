@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00450395",
+  "survey": "国民健康保険診療施設年報",
+  "files": {
+    "000002948755": {
+      "sha256": "9958f083ac323a74d2511302ea724c490b335db91141b13512e1104220cde098",
+      "table": "3_統計表"
+    },
+    "000002948758": {
+      "sha256": "086a5cc47df279e2582779981c946f3ea052d192fd4d03d1428ee340c4a92774",
+      "table": "3_統計表"
+    },
+    "000002948761": {
+      "sha256": "e9abc59ae18f5fe1acc0120ad6a1a84ea526dabca08fd77175614d628b344748",
+      "table": "3_統計表"
+    },
+    "000002948764": {
+      "sha256": "217e19564b33a9376394ec514fc1728ed17f3082cf8aa1148cb04c8959854843",
+      "table": "3_統計表"
+    },
+    "000002948767": {
+      "sha256": "ded2162fc10eedf34a72ea106f8f9c2c0da58ba6c0f4a30ccf394548ebc03bd8",
+      "table": "3_統計表"
+    },
+    "000002948770": {
+      "sha256": "45b35f8a5f670d3a431c47c92d9201b4b69e7c0b15b40039732e870f3fd2caeb",
+      "table": "3_統計表"
+    },
+    "000002948773": {
+      "sha256": "1cba59a361f9308e33874fc5a9ba2de830268cd996f4410d60ea926550166f1f",
+      "table": "3_統計表"
+    },
+    "000004519253": {
+      "sha256": "4e2bb45ce2d36ed7dc626c12f5d1b17301b4e3230913d2c3abd20d301da78077",
+      "table": "3_統計表"
+    }
+  },
+  "metrics": [
+    {
+      "key": "national-health-insurance-facility-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第１表",
+          "column": 5,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-bed-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第１表",
+          "column": 14,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-doctor-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第１表",
+          "column": 20,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-dentist-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第１表",
+          "column": 21,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-pharmacist-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第１表",
+          "column": 22,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-nurse-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第１表",
+          "column": 23,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-claim-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第３表",
+          "column": 8,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-treatment-days",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第３表",
+          "column": 9,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "national-health-insurance-facility-medical-cost",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "scale": 0.001,
+      "points": [
+        {
+          "year": 2000,
+          "file": "000002948773",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2001,
+          "file": "000002948770",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2002,
+          "file": "000002948767",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2003,
+          "file": "000002948764",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2004,
+          "file": "000002948761",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2005,
+          "file": "000002948758",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2006,
+          "file": "000002948755",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        },
+        {
+          "year": 2007,
+          "file": "000004519253",
+          "sheet": "第３表",
+          "column": 10,
+          "header": ""
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "勘定別の収入・支出（第２表）",
+      "reason": "会計の方式で直診勘定と企業会計に分かれ、県ごとの合計が表に無い。会計の内訳で題が伝わらない"
+    },
+    {
+      "what": "施設の種類（イ・ロ・ハ・ニ）・診療科目の種類・病床の種類別",
+      "reason": "規模の区分が記号で題が伝わらず、総数を採用した"
+    },
+    {
+      "what": "病院だけ・診療所だけの施設数と診療",
+      "reason": "総数の内訳で、県によっては数施設しかなく順位が意味を持ちにくい"
+    },
+    {
+      "what": "技術職員・事務職員・その他の職員数",
+      "reason": "国保直営の施設だけの職種の内訳で、医師・看護師などを採用した"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "国保直営の病院・診療所が多い都道府県は？",
+      "rankingKey": "national-health-insurance-facility-count"
+    },
+    {
+      "question": "国保直営の病院・診療所の歯科医師数が多い都道府県は？",
+      "rankingKey": "national-health-insurance-facility-dentist-count"
+    },
+    {
+      "question": "国保直営の病院・診療所の診療件数が多い都道府県は？",
+      "rankingKey": "national-health-insurance-facility-claim-count"
+    }
+  ]
+}

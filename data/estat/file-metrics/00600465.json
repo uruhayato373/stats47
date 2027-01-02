@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600465",
+  "survey": "全国幹線旅客純流動調査",
+  "files": {
+    "000040193109": {
+      "sha256": "98ec6d68864644eeb61c8ddcfac9c1f7ff58c315d917b1b321c63842378e26ed",
+      "table": "代表交通機関別流動表_居住地－旅行先（50府県）純流動表（平日）"
+    },
+    "000040193111": {
+      "sha256": "d79266f80d1222fc70e0113d4c2bfbb5953f9f7652aa6fa9f455a488061e7637",
+      "table": "代表交通機関別流動表_居住地－旅行先（50府県）純流動表（年間）"
+    },
+    "000040193140": {
+      "sha256": "8a42dddc48b02c732e030cb9763d8f900c9a57de129ee61ad9fcae3b73f2c640",
+      "table": "代表交通機関別都道府県間_OD別所要時間"
+    },
+    "000040193141": {
+      "sha256": "4b126c0fdf052b410cd328e01c6085c411bfff840b2c9eae73db18c0483f4ce4",
+      "table": "代表交通機関別都道府県間_OD別費用"
+    },
+    "000040193205": {
+      "sha256": "f2921b93aab4cc9e57cd01256ce708b0e0d448f9d5058e410be230bc826e061b",
+      "table": "居住地から旅行先_代表交通機関別流動表_居住地－旅行先（50府県）純流動表（秋期平日１日）"
+    },
+    "000040193207": {
+      "sha256": "6c85234c13a3cbbc932e2c0214904ad9263b54d237c3d2c91d0c24b32a8ea35e",
+      "table": "居住地から旅行先_代表交通機関別流動表_居住地－旅行先（50府県）純流動表（年間）"
+    },
+    "000040193236": {
+      "sha256": "8f52cf2c3b00f6dc52d7d50001faddf43062f5881fbd5dcb253d7c64fca109d5",
+      "table": "代表交通機関別都道府県間_OD別所要時間"
+    },
+    "000040193237": {
+      "sha256": "88bc1edfe3c659f41625c319c9fe751d695eab57e3685d0c5aa855f72a829620",
+      "table": "代表交通機関別都道府県間_OD別費用"
+    },
+    "000040193245": {
+      "sha256": "3349ef2ec1e3375ea09ed7cce02b940d6838f6f5520c7ef9c54ac5409d14d487",
+      "table": "居住地から旅行先_代表交通機関別流動表_居住地－旅行先（50府県）純流動表（秋期平日１日）"
+    },
+    "000040193247": {
+      "sha256": "de033a5b7b75fdcff5b99bd92f7e52a73ee07a833647f3eb39ac47be8f68e0dd",
+      "table": "居住地から旅行先_代表交通機関別流動表_居住地－旅行先（50府県）純流動表（年間）"
+    },
+    "000040193258": {
+      "sha256": "909614da0eb352468e9448eb5349154d826223dbbd7d5716bc5be838b730dd6e",
+      "table": "代表交通機関別都道府県間_OD別所要時間"
+    },
+    "000040193265": {
+      "sha256": "2b1a505c30808f503be63605928de46f0df4e72212a03e8e4c3116b3c3cc1039",
+      "table": "都道府県間流動表_居住地から旅行先_代表交通機関別都道府県間流動表（秋期１日）"
+    },
+    "000040193272": {
+      "sha256": "c404917d38bcf4fdaf1189a53777fe13e01fca51ab2dd8be01c05df3e08ade3b",
+      "table": "都道府県間流動表_居住地から旅行先_代表交通機関別都道府県間流動表（秋期１日）"
+    },
+    "000040193278": {
+      "sha256": "23e100da98cb18e6e21b689785395ce406a921eb91c6943b460e07a58c4a2ca4",
+      "table": "都道府県間流動表_居住地から旅行先_代表交通機関別都道府県間流動表（秋期１日）"
+    }
+  },
+  "metrics": [
+    {
+      "key": "intercity-trips-by-residents",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000040193207",
+          "sheet": "代_全機関",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193111",
+          "sheet": "代_全機関",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-trips-by-residents",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000040193247",
+          "sheet": "代_鉄道",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2010,
+          "file": "000040193207",
+          "sheet": "代_鉄道",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193111",
+          "sheet": "代_鉄道",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-air-trips-by-residents",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000040193247",
+          "sheet": "代_航空",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2010,
+          "file": "000040193207",
+          "sheet": "代_航空",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193111",
+          "sheet": "代_航空",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-bus-trips-by-residents",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000040193247",
+          "sheet": "代_バス",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2010,
+          "file": "000040193207",
+          "sheet": "代_バス",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193111",
+          "sheet": "代_バス",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-car-trips-by-residents",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000040193207",
+          "sheet": "代_乗用車等",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193111",
+          "sheet": "代_乗用車等",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-trips-to-tokyo-by-residents",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000040193207",
+          "sheet": "代_全機関",
+          "column": 17,
+          "header": "東京"
+        },
+        {
+          "year": 2015,
+          "file": "000040193111",
+          "sheet": "代_全機関",
+          "column": 17,
+          "header": "東京"
+        }
+      ]
+    },
+    {
+      "key": "intercity-rail-weekday-trips-by-residents",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 1990,
+          "file": "000040193278",
+          "sheet": "代_鉄道_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 1995,
+          "file": "000040193272",
+          "sheet": "代_鉄道_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2000,
+          "file": "000040193265",
+          "sheet": "代_鉄道_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2005,
+          "file": "000040193245",
+          "sheet": "代_鉄道_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2010,
+          "file": "000040193205",
+          "sheet": "代_鉄道_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193109",
+          "sheet": "代_鉄道_全目的",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "intercity-air-weekday-trips-by-residents",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 1990,
+          "file": "000040193278",
+          "sheet": "代_航空_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 1995,
+          "file": "000040193272",
+          "sheet": "代_航空_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2000,
+          "file": "000040193265",
+          "sheet": "代_航空_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2005,
+          "file": "000040193245",
+          "sheet": "代_航空_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2010,
+          "file": "000040193205",
+          "sheet": "代_航空_全目的",
+          "column": 52,
+          "header": "合計"
+        },
+        {
+          "year": 2015,
+          "file": "000040193109",
+          "sheet": "代_航空_全目的",
+          "column": 52,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "rail-travel-time-to-tokyo",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2005,
+          "file": "000040193258",
+          "sheet": "鉄道",
+          "column": 17,
+          "header": "東京"
+        },
+        {
+          "year": 2010,
+          "file": "000040193236",
+          "sheet": "鉄道",
+          "column": 17,
+          "header": "東京"
+        },
+        {
+          "year": 2015,
+          "file": "000040193140",
+          "sheet": "鉄道",
+          "column": 18,
+          "header": "東京"
+        }
+      ]
+    },
+    {
+      "key": "rail-travel-cost-to-tokyo",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2010,
+          "file": "000040193237",
+          "sheet": "鉄道",
+          "column": 17,
+          "header": "東京"
+        },
+        {
+          "year": 2015,
+          "file": "000040193141",
+          "sheet": "鉄道",
+          "column": 18,
+          "header": "東京"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "2005年の居住地別の全交通機関・車の人数",
+      "reason": "2005年は車の人数だけが前後の半分ほど (全国6.1億人、2010年は10.5億人) で、出発地別の表とも合わず、比べられない"
+    },
+    {
+      "what": "出発地別の人数",
+      "reason": "帰りの移動も数えるため、住んでいる人の旅行の人数とほぼ同じ内容で意味が分かりにくい"
+    },
+    {
+      "what": "都道府県どうし・生活圏どうしの移動の人数 (行列) とデータベースの表、休日の値",
+      "reason": "出発地と目的地の組み合わせで、県ごとの1つの値にならない。休日は年間の値の内訳"
+    },
+    {
+      "what": "旅行先としての県の人数",
+      "reason": "行列の最下段の合計の行にだけあり、県を行に持つ表が無い"
+    },
+    {
+      "what": "船の人数",
+      "reason": "値のある県が少なく、船の航路がある県だけの数になる"
+    },
+    {
+      "what": "バス・飛行機・車での東京までの時間と費用、距離",
+      "reason": "調査の回によって値の無い県が変わり、2015年に計算のしかたが変わったとみられる段差がある (大阪から飛行機で146分が193分)"
+    },
+    {
+      "what": "OD別信頼性",
+      "reason": "推計の精度を示す値で、県の姿を表さない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "県外へ旅行や出張をした県民の延べ人数が多い都道府県は？",
+      "rankingKey": "intercity-trips-by-residents"
+    },
+    {
+      "question": "バスで県外へ旅行や出張をした県民の延べ人数が多い都道府県は？",
+      "rankingKey": "intercity-bus-trips-by-residents"
+    },
+    {
+      "question": "平日1日に鉄道で県外へ移動した県民の数が多い都道府県は？",
+      "rankingKey": "intercity-rail-weekday-trips-by-residents"
+    }
+  ]
+}

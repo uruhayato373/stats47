@@ -335,10 +335,8 @@ export async function applySupplements(
         );
       }
       if (s.source.kind === "retained-published") {
-        if (primaryScale !== undefined && primaryScale !== 1) {
-          throw new Error(`${config.key}: retained-published は valueScale を持つ指標に使えない (公開中の値は換算済み)`);
-        }
-        const values = await readRetainedPublishedValues(config.key, entity, s.years);
+        // 公開中の値は換算済み (倍率 1)。shapeFor* が主出典の valueScale を掛けるので、その分を先に割り戻す
+        const values = rescaleSupplementValues(await readRetainedPublishedValues(config.key, entity, s.years), 1, primaryScale);
         return { years: s.years, values, raw: { totalNumber: values.length, toNumber: values.length }, sources: [] };
       }
       const estatSource = s.source;

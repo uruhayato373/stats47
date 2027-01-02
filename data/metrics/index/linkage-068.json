@@ -6832,10 +6832,29 @@
           "cdTab": "190"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "c841ed57854060f4"
+        "configHash": "25b17ad97e5273ce"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9404,6 +9423,30 @@
       "consumers": [
         {
           "pageId": "ranking:kiwifruit-mutual-aid-coverage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "large-corporation-unused-land-area",
+      "pageId": null,
+      "title": "大きな法人が持つ使っていない土地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f99fead8cbf5fd0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-corporation-unused-land-area",
           "kind": "ranking"
         }
       ],
@@ -12721,6 +12764,30 @@
       "themes": []
     },
     {
+      "metricKey": "rabies-vaccination-certificates-calendar-year",
+      "pageId": null,
+      "title": "狂犬病の予防注射済票の交付数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002483249"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1a68089f15d14b3a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rabies-vaccination-certificates-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "railway-track-worker-count",
       "pageId": "ranking:railway-track-worker-count",
       "title": "線路工事の仕事をする人の人数",
@@ -15820,10 +15887,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "8c4503c7c3ceab2e"
+        "configHash": "8b881f69d071261c"
       },
       "dependencies": [],
       "normalizationDependencies": [

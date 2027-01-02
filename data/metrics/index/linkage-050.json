@@ -5629,6 +5629,30 @@
       "themes": []
     },
     {
+      "metricKey": "forestry-daily-wage-chainsaw-company",
+      "pageId": null,
+      "title": "会社のチェーンソーで働く伐木作業者の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-chainsaw-company",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gateball-croquet-court-count-public",
       "pageId": "ranking:gateball-croquet-court-count-public",
       "title": "ゲートボール・クロッケー場数",
@@ -5985,6 +6009,54 @@
       "themes": []
     },
     {
+      "metricKey": "goods-rental-leasing-industry-employee-count",
+      "pageId": null,
+      "title": "リース・レンタル業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229250"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d435dd7c6653ae6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:goods-rental-leasing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-strawberry-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるいちごの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-strawberry-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-information-communication-h23",
       "pageId": "ranking:gross-prefectural-product-information-communication-h23",
       "title": "県内総生産額",
@@ -6329,6 +6401,30 @@
       "consumers": [
         {
           "pageId": "ranking:hardware-store-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-center-non-regular-staff-person-days",
+      "pageId": null,
+      "title": "保健所や市町村で活動した非常勤職員の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384152"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6fc36ce48fdf650f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-center-non-regular-staff-person-days",
           "kind": "ranking"
         }
       ],
@@ -12394,6 +12490,30 @@
       "themes": []
     },
     {
+      "metricKey": "regular-employee-job-placements",
+      "pageId": null,
+      "title": "正社員の就職件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340310"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bae065a1f478b674"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:regular-employee-job-placements",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "resident-foreigner-population",
       "pageId": "ranking:resident-foreigner-population",
       "title": "在留外国人数",
@@ -16392,10 +16512,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d89608c1f52772f4"
+        "configHash": "e6f499150921aa2e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16485,6 +16618,30 @@
       "consumers": [
         {
           "pageId": "ranking:university-expense-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-shipping-dealer-count",
+      "pageId": null,
+      "title": "野菜の産地の集荷業者の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000005145001"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4fa417c4b9b64067"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-shipping-dealer-count",
           "kind": "ranking"
         }
       ],

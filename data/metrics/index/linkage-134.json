@@ -3468,6 +3468,30 @@
       "themes": []
     },
     {
+      "metricKey": "companies-with-electronic-commerce-count",
+      "pageId": null,
+      "title": "電子商取引をしている会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000292734"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a8cbbf8f730a87ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:companies-with-electronic-commerce-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "continuing-non-workers-male",
       "pageId": "ranking:continuing-non-workers-male",
       "title": "男性の継続非就業者数",
@@ -3494,6 +3518,30 @@
       "consumers": [
         {
           "pageId": "ranking:continuing-non-workers-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-branch-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り枝1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-branch-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -3894,6 +3942,30 @@
       "consumers": [
         {
           "pageId": "ranking:education-board-culture-class-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-farm-financial-support-municipality-count",
+      "pageId": null,
+      "title": "教育ファームにお金の支援をする市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-financial-support-municipality-count",
           "kind": "ranking"
         }
       ],
@@ -6736,10 +6808,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7439bb11ec84376c"
+        "configHash": "5162d9856111a5ea"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7026,6 +7111,30 @@
       "themes": []
     },
     {
+      "metricKey": "greenhouse-fig-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるいちじくの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719379"
+        },
+        "fetcherKey": "manual",
+        "configHash": "66ecc10de0e77d28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-fig-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "greenhouse-insurance-greenhouse-count",
       "pageId": "ranking:greenhouse-insurance-greenhouse-count",
       "title": "園芸施設共済に加入した施設の棟数",
@@ -7048,8 +7157,33 @@
           "cdCat02": "100",
           "cdTab": "0350"
         },
-        "derived": false,
-        "configHash": "49aead0e899e8b79"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "eaf31c2a5c55dba1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9614,10 +9748,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "67cb0c661e693f59"
+        "configHash": "61a5f9a40da58d47"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11124,10 +11271,25 @@
                 "cdCat01": "001"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農業資源調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500240"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "56cbb609c1c6bd9c"
+        "configHash": "6881c0d6924d98f5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13888,6 +14050,30 @@
         },
         {
           "pageId": "ranking:potato-shipment-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-hydrangea-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた鉢植えのアジサイの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-hydrangea-wholesale-volume",
           "kind": "ranking"
         }
       ],

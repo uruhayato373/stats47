@@ -6131,6 +6131,30 @@
       "themes": []
     },
     {
+      "metricKey": "hygiene-education-sessions",
+      "pageId": null,
+      "title": "保健所の衛生教育の開催回数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384194"
+        },
+        "fetcherKey": "manual",
+        "configHash": "de1f08928c4e8379"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hygiene-education-sessions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "indecent-assault-arrestee-count",
       "pageId": "ranking:indecent-assault-arrestee-count",
       "title": "強制わいせつの検挙人員",
@@ -13703,6 +13727,30 @@
         },
         {
           "pageId": "ranking:special-needs-school-education-cost-per-student",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specific-disease-primary-biliary-cholangitis",
+      "pageId": null,
+      "title": "原発性胆汁性肝硬変（今の原発性胆汁性胆管炎）で特定疾患の受給者証を持つ人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384186"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bbe423df1372e5d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:specific-disease-primary-biliary-cholangitis",
           "kind": "ranking"
         }
       ],

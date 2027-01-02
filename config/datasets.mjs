@@ -970,6 +970,10 @@ export const DATASETS = [
       { field: "pending[].metricKeys[]", to: "registry:metrics" },
     ] }),
   d("estat.year-decisions-schema", "data/estat/year-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
+  d("estat.file-metrics", "data/estat/file-metrics/{name}.json", "ledger", "data", "data", "e-Stat に表計算ファイルでしか無い統計表から作る指標の台帳 (1 調査 1 ファイル。名前は政府統計コード)。指標の年ごとに、読むファイル・シート・列・見出しと SHA-256、採らなかった題材の理由を持つ。値は external-metric-ingest.yml の estat-files が作る", { schema: "data/estat/file-metrics.schema.json", refs: [
+      { field: "metrics[].key", to: "registry:metrics" },
+    ] }),
+  d("estat.file-metrics-schema", "data/estat/file-metrics.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
   d("estat.area-table-sets", "data/estat/area-table-sets/sets.json", "ledger", "data", "data", "1 県 1 枚に分かれた e-Stat の表の束。県コードと表番号、年のコードと西暦の対応 (沖縄だけ違う束を含む)、市区町村の名前の軸の対応を持つ。指標は source.areaTables で束の名前を指す", { schema: "data/estat/area-table-sets/sets.schema.json" }),
   d("estat.area-table-sets-schema", "data/estat/area-table-sets/sets.schema.json", "schema", "data", "data", "上の束の JSON Schema"),
   d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),

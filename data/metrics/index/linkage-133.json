@@ -1724,6 +1724,54 @@
       ]
     },
     {
+      "metricKey": "bedding-plant-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた花壇用の苗の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bedding-plant-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-father-bathes-always",
+      "pageId": null,
+      "title": "赤ちゃんをいつもお風呂に入れる父親の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517297"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a98157e42306e6e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-father-bathes-always",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "building-material-mineral-metal-wholesale-sales",
       "pageId": "ranking:building-material-mineral-metal-wholesale-sales",
       "title": "建築材料・鉱物・金属の卸売の年間販売額",
@@ -1902,10 +1950,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cafdb337e98276c2"
+        "configHash": "14581a198f54c938"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2715,10 +2777,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f03064c937460712"
+        "configHash": "d6a0abedee8680e0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6054,6 +6129,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-gerbera-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のガーベラの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-gerbera-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "data-plan-cap-reached-rate",
       "pageId": "ranking:data-plan-cap-reached-rate",
       "title": "2段階定額の上限に毎月のように達する人の割合",
@@ -8276,6 +8375,30 @@
       "themes": []
     },
     {
+      "metricKey": "fitness-club-member-count",
+      "pageId": null,
+      "title": "フィットネスクラブの個人会員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229270"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1d8958462a58edf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fitness-club-member-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "full-medical-checkup-checkup-share-among-recipients",
       "pageId": "ranking:full-medical-checkup-checkup-share-among-recipients",
       "title": "健診を受けた人のうち人間ドックを受けた人の割合",
@@ -8997,6 +9120,30 @@
       "consumers": [
         {
           "pageId": "ranking:grape-mutual-aid-payout-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-spinach-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるほうれん草の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-spinach-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -9798,6 +9945,30 @@
         },
         {
           "pageId": "ranking:interactive-whiteboard-classroom-rate-high-school",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intercity-rail-departing-passengers",
+      "pageId": null,
+      "title": "県内から新幹線や特急で出発した人の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031561675"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d27add000106cac3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-departing-passengers",
           "kind": "ranking"
         }
       ],
@@ -18302,6 +18473,30 @@
       "themes": []
     },
     {
+      "metricKey": "tennis-facility-annual-sales-survey",
+      "pageId": null,
+      "title": "テニス場の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229312"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c367051bb7554dde"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tennis-facility-annual-sales-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "traffic-negligence-suspect-received-count",
       "pageId": "ranking:traffic-negligence-suspect-received-count",
       "title": "自動車事故の過失致死傷事件で検察が受理した人員",
@@ -19521,6 +19716,30 @@
       "consumers": [
         {
           "pageId": "ranking:wedding-hall-business-sales-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wildland-fire-count",
+      "pageId": null,
+      "title": "林野火災の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359835"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9afcfe83947714ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wildland-fire-count",
           "kind": "ranking"
         }
       ],

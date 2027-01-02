@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abortion-count-pregnancy-12-15weeks-calendar-year",
+      "pageId": null,
+      "title": "妊娠12〜15週の人工妊娠中絶の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384120"
+        },
+        "fetcherKey": "manual",
+        "configHash": "efc753db8a4d122a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abortion-count-pregnancy-12-15weeks-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "appetite-loss-symptom-person-count",
       "pageId": "ranking:appetite-loss-symptom-person-count",
       "title": "食欲不振の自覚症状がある人の数",
@@ -5363,6 +5387,54 @@
       "themes": []
     },
     {
+      "metricKey": "forestry-daily-wage-logging",
+      "pageId": null,
+      "title": "伐木造材作業者の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-logging",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forestry-daily-wage-miscellaneous",
+      "pageId": null,
+      "title": "林業の雑役の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-miscellaneous",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forestry-expense-prefecture",
       "pageId": "ranking:forestry-expense-prefecture",
       "title": "林業費",
@@ -5956,6 +6028,30 @@
       "consumers": [
         {
           "pageId": "ranking:gas-oil-appliance-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-celery-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるセロリの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-celery-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -9875,6 +9971,30 @@
       "themes": [
         "aging-society"
       ]
+    },
+    {
+      "metricKey": "municipal-health-education-participants",
+      "pageId": null,
+      "title": "健康教育の参加者の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384247"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa5f18d5292fccc8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-health-education-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "night-soil-treatment-volume",

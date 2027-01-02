@@ -6,7 +6,7 @@ import { METRIC_DEFINITIONS_DIR } from '../../../config/paths.mjs';
  * R2 yearCode にそのまま入れると「年フィルタが 0 件」「年セレクタにフルコード表示」等の不具合が
  * 再発する (詳細: .claude/rules/estat-api.md / packages/estat-api/.../extract-year-code.ts)。
  *
- * 本 lint は config.years に 4 桁年 (1900-2100) 以外が混入したら fail する。
+ * 本 lint は config.years に 4 桁年 (1880-2100) 以外が混入したら fail する。
  * 新規 metric 量産・編集後、CI / pre-commit / data-ingester agent から実行する。
  *
  * 使い方:
@@ -22,7 +22,8 @@ const METRICS_DIR = resolve(__dirname, "../../..", METRIC_DEFINITIONS_DIR);
 
 import { METRICS_REGISTRY } from "../src/registry";
 
-const MIN_YEAR = 1900;
+// 繭生産統計の県別の値は明治19年 (1886年) から
+const MIN_YEAR = 1880;
 const MAX_YEAR = 2100;
 
 interface Violation {

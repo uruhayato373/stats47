@@ -5469,6 +5469,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-flounder-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったヒラメの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-flounder-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "floor-area-per-dwelling-couple-only-household",
       "pageId": "ranking:floor-area-per-dwelling-couple-only-household",
       "title": "夫婦のみの世帯の住宅の広さ",
@@ -6619,6 +6643,30 @@
       "consumers": [
         {
           "pageId": "ranking:foreign-resident-under-15-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-drought-damage-amount",
+      "pageId": null,
+      "title": "干害による森林の被害額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-drought-damage-amount",
           "kind": "ranking"
         }
       ],
@@ -12023,6 +12071,30 @@
         },
         {
           "pageId": "ranking:necktie-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "newborn-home-visit-support-needed-household-count",
+      "pageId": null,
+      "title": "赤ちゃん訪問で支援が必要とされた家庭の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028831457"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fc11940e52c7c939"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:newborn-home-visit-support-needed-household-count",
           "kind": "ranking"
         }
       ],

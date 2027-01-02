@@ -1627,6 +1627,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-cost-no-burden",
+      "pageId": null,
+      "title": "子育ての費用を負担に思わない人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002405424"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c79b76e88da5b783"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-cost-no-burden",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "breast-screening-municipal-share",
       "pageId": "ranking:breast-screening-municipal-share",
       "title": "乳がん検診を市区町村の検診で受けた人の割合",
@@ -4212,6 +4236,30 @@
       "themes": [
         "real-income"
       ]
+    },
+    {
+      "metricKey": "crushed-sand-production-weight",
+      "pageId": null,
+      "title": "砕砂の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-sand-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "cucumber-harvest-volume",
@@ -7643,6 +7691,54 @@
       "themes": []
     },
     {
+      "metricKey": "greenhouse-grape-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるぶどうの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719379"
+        },
+        "fetcherKey": "manual",
+        "configHash": "66ecc10de0e77d28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-grape-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-green-onion-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるねぎの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-green-onion-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-accommodation-food-h23",
       "pageId": "ranking:gross-prefectural-product-accommodation-food-h23",
       "title": "県内総生産額",
@@ -9225,6 +9321,30 @@
       "consumers": [
         {
           "pageId": "ranking:industry-manufacturing-scheduled-earnings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "information-service-industry-sales-amount",
+      "pageId": null,
+      "title": "情報サービス業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229255"
+        },
+        "fetcherKey": "manual",
+        "configHash": "01206bb151800abc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:information-service-industry-sales-amount",
           "kind": "ranking"
         }
       ],
@@ -14499,6 +14619,30 @@
       "themes": []
     },
     {
+      "metricKey": "rice-farm-food-consumption-volume",
+      "pageId": null,
+      "title": "農家がご飯用に食べた米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563096"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3c7cb157d6d1f752"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-food-consumption-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rural-settlement-direct-delivery-exchange-count",
       "pageId": "ranking:rural-settlement-direct-delivery-exchange-count",
       "title": "産地直送で都市と交流する集落の数",
@@ -15910,6 +16054,30 @@
       "consumers": [
         {
           "pageId": "ranking:teacher-ict-training-participation-rate-high-school",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "telemarketing-industry-employee-count",
+      "pageId": null,
+      "title": "テレマーケティング業の従業者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002232332"
+        },
+        "fetcherKey": "manual",
+        "configHash": "19725051561aea38"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:telemarketing-industry-employee-count",
           "kind": "ranking"
         }
       ],

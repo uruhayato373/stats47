@@ -4190,6 +4190,30 @@
       "themes": []
     },
     {
+      "metricKey": "crushed-stone-purchased-electricity",
+      "pageId": null,
+      "title": "砕石の生産で使う電力の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-purchased-electricity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-malignant-neoplasms-female",
       "pageId": "ranking:deaths-malignant-neoplasms-female",
       "title": "女性の悪性新生物による死亡者数",
@@ -7628,6 +7652,30 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-fisheries-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hand-stretched-somen-production-volume",
+      "pageId": null,
+      "title": "手延べそうめんの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655723"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f55988893ea382fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hand-stretched-somen-production-volume",
           "kind": "ranking"
         }
       ],
@@ -15244,6 +15292,30 @@
       "themes": []
     },
     {
+      "metricKey": "raw-chinese-noodle-production-volume",
+      "pageId": null,
+      "title": "生の中華めんの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655722"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e8dce8586545b843"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:raw-chinese-noodle-production-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ready-mixed-concrete-manufacturing-industry-employee-count",
       "pageId": "ranking:ready-mixed-concrete-manufacturing-industry-employee-count",
       "title": "生コンクリート製造業の従業者数",
@@ -16049,6 +16121,30 @@
       "consumers": [
         {
           "pageId": "ranking:rice-crop-yield-index",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-flour-factory-count",
+      "pageId": null,
+      "title": "米粉工場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655740"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3347c94076b54be3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-flour-factory-count",
           "kind": "ranking"
         }
       ],
@@ -19239,6 +19335,30 @@
         },
         {
           "pageId": "ranking:special-needs-school-classes-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "steamed-chinese-noodle-production-volume",
+      "pageId": null,
+      "title": "焼きそば用など蒸した中華めんの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007711429"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1df76d0baca2608a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:steamed-chinese-noodle-production-volume",
           "kind": "ranking"
         }
       ],

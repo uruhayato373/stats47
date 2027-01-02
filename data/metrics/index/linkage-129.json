@@ -1841,10 +1841,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "170a834a20d3c395"
+        "configHash": "b6a5ae705f2405e3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2306,6 +2319,30 @@
       "consumers": [
         {
           "pageId": "ranking:children-self-reliance-support-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "companies-founded-before-1955-count",
+      "pageId": null,
+      "title": "昭和29年以前にできた会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000292731"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8e02841ad03d8c01"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:companies-founded-before-1955-count",
           "kind": "ranking"
         }
       ],
@@ -9156,10 +9193,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "ba41aaec3b0ee087"
+        "configHash": "f31e4d1834f72d23"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9302,6 +9352,30 @@
       "consumers": [
         {
           "pageId": "ranking:gladiolus-bulb-grower-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "golf-range-site-area",
+      "pageId": null,
+      "title": "ゴルフ練習場の敷地面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229321"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b136837ddcb748d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-range-site-area",
           "kind": "ranking"
         }
       ],
@@ -17356,6 +17430,54 @@
       ]
     },
     {
+      "metricKey": "tea-asatsuyu-cultivated-area",
+      "pageId": null,
+      "title": "お茶の品種「あさつゆ」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9430aa44822f1e57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tea-asatsuyu-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tea-sayamakaori-cultivated-area",
+      "pageId": null,
+      "title": "お茶の品種「さやまかおり」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9430aa44822f1e57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tea-sayamakaori-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tomato-planted-area",
       "pageId": "ranking:tomato-planted-area",
       "title": "トマトの作付面積",
@@ -18442,6 +18564,30 @@
       "consumers": [
         {
           "pageId": "ranking:wakasagi-egg-stocking-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wedding-hall-annual-sales-survey",
+      "pageId": null,
+      "title": "特定サービス産業実態調査の結婚式場の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229280"
+        },
+        "fetcherKey": "manual",
+        "configHash": "68172ed7305489c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wedding-hall-annual-sales-survey",
           "kind": "ranking"
         }
       ],

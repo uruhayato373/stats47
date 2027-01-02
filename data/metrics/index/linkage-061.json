@@ -582,6 +582,30 @@
       "themes": []
     },
     {
+      "metricKey": "bedridden-home-visit-guidance-persons",
+      "pageId": null,
+      "title": "訪問指導を受けた寝たきりの人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002388538"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f462767c1015f647"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bedridden-home-visit-guidance-persons",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bell-pepper-harvest-volume",
       "pageId": "ranking:bell-pepper-harvest-volume",
       "title": "ピーマンの収穫量",
@@ -5287,10 +5311,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "598fcd0eed1af319"
+        "configHash": "9f3eb96cc6b282b7"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6253,8 +6290,24 @@
           "statsDataId": "0000010109",
           "cdCat01": "I2501"
         },
-        "derived": false,
-        "configHash": "c46a353375c18bc4"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「地域保健事業報告（保健所運営報告）」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450030"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6a230478657739c3"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10176,6 +10229,30 @@
       "themes": []
     },
     {
+      "metricKey": "national-health-insurance-facility-dentist-count",
+      "pageId": null,
+      "title": "国保直営の病院・診療所の歯科医師数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000004519253"
+        },
+        "fetcherKey": "manual",
+        "configHash": "a36039c706f961a6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-facility-dentist-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-premium-per-insured",
       "pageId": "ranking:national-health-insurance-premium-per-insured",
       "title": "加入者1人当たりの国民健康保険料",
@@ -12243,10 +12320,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7fc2ee0821405193"
+        "configHash": "73b0e91631b824c9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -12705,10 +12795,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "6382f1199bbed5d6"
+        "configHash": "03329a8d829d909c"
       },
       "dependencies": [],
       "normalizationDependencies": [

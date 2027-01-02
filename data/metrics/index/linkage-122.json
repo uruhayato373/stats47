@@ -3338,10 +3338,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "50842205ab6bbbac"
+        "configHash": "84721fb12d8b5f8e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7040,10 +7053,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b21a265b284db460"
+        "configHash": "a7e02739dcda2afc"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7544,6 +7570,30 @@
       "consumers": [
         {
           "pageId": "ranking:frozen-seafood-food-manufacturing-industry-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-sorting-facility-count",
+      "pageId": null,
+      "title": "果物の選果場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398033"
+        },
+        "fetcherKey": "manual",
+        "configHash": "cd528ce55a051a54"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-sorting-facility-count",
           "kind": "ranking"
         }
       ],
@@ -8139,10 +8189,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "4fc6609b5d41743a"
+        "configHash": "4dd521d5981685ae"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9762,6 +9825,30 @@
       "themes": []
     },
     {
+      "metricKey": "large-corporation-unused-land-owner-count",
+      "pageId": null,
+      "title": "県内に使っていない土地を持つ大きな法人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031704813"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f99fead8cbf5fd0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-corporation-unused-land-owner-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "library-briefing-information-rate",
       "pageId": "ranking:library-briefing-information-rate",
       "title": "説明会や訪問で情報を出す図書館の割合",
@@ -10694,6 +10781,30 @@
       "consumers": [
         {
           "pageId": "ranking:mobile-device-internet-user-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-health-education-sessions",
+      "pageId": null,
+      "title": "健康教育の開催回数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384247"
+        },
+        "fetcherKey": "manual",
+        "configHash": "aa5f18d5292fccc8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-health-education-sessions",
           "kind": "ranking"
         }
       ],

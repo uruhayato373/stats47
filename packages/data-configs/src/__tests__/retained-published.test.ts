@@ -63,11 +63,13 @@ describe('applySupplements (retained-published)', () => {
     expect(notes).toEqual(['city-supplement=2023|2024']);
   });
 
-  it('換算倍率を持つ指標には使えない (公開中の値は換算済みなので二重に掛かる)', async () => {
+  it('換算倍率を持つ指標では、後で倍率を掛けたときに公開中の値へ戻る大きさで合流させる', async () => {
     vi.stubEnv('R2_PUBLIC_FETCH_URL', 'https://r2.example');
-    const scaled = { ...config, source: { ...config.source, valueScale: 0.1 } } as unknown as MetricConfig;
+    vi.stubGlobal('fetch', ok(published));
+    const scaled = { ...config, source: { ...config.source, valueScale: 0.001 } } as unknown as MetricConfig;
     const fetched = { values: [], sources: [], raw: { totalNumber: 0, toNumber: 0 } };
-    await expect(applySupplements('APP', scaled, fetched as never, new Map(), [], 'city')).rejects.toThrow(/valueScale/);
+    const merged = await applySupplements('APP', scaled, fetched as never, new Map(), [], 'city');
+    expect(merged.values.map((x) => x.$)).toEqual(['710', '-']);
   });
 });
 

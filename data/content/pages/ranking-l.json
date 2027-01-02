@@ -522,6 +522,46 @@
       "published": true
     },
     {
+      "id": "ranking:land-purchase-amount-by-corporations",
+      "kind": "ranking",
+      "key": "land-purchase-amount-by-corporations",
+      "title": "法人が買った土地の取引額",
+      "href": "/ranking/land-purchase-amount-by-corporations",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-amount-by-individuals",
+      "kind": "ranking",
+      "key": "land-purchase-amount-by-individuals",
+      "title": "個人が買った土地の取引額",
+      "href": "/ranking/land-purchase-amount-by-individuals",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-amount-total",
+      "kind": "ranking",
+      "key": "land-purchase-amount-total",
+      "title": "土地の取引額",
+      "href": "/ranking/land-purchase-amount-total",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-out-of-prefecture-buyer-share",
+      "kind": "ranking",
+      "key": "land-purchase-out-of-prefecture-buyer-share",
+      "title": "県外の買主が占める土地取引の割合",
+      "href": "/ranking/land-purchase-out-of-prefecture-buyer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:land-purchase-tokyo-buyer-share",
+      "kind": "ranking",
+      "key": "land-purchase-tokyo-buyer-share",
+      "title": "東京の買主が占める土地取引の割合",
+      "href": "/ranking/land-purchase-tokyo-buyer-share",
+      "published": false
+    },
+    {
       "id": "ranking:land-readjustment-expense-prefecture",
       "kind": "ranking",
       "key": "land-readjustment-expense-prefecture",
@@ -808,6 +848,46 @@
       "title": "就職・転職した人のうち大企業に入った人の割合",
       "href": "/ranking/large-company-share-of-new-hires",
       "published": true
+    },
+    {
+      "id": "ranking:large-corporation-inventory-land-area",
+      "kind": "ranking",
+      "key": "large-corporation-inventory-land-area",
+      "title": "大きな法人が販売用に持つ土地の面積",
+      "href": "/ranking/large-corporation-inventory-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:large-corporation-landowner-count",
+      "kind": "ranking",
+      "key": "large-corporation-landowner-count",
+      "title": "県内に土地を持つ大きな法人の数",
+      "href": "/ranking/large-corporation-landowner-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-corporation-owned-land-area",
+      "kind": "ranking",
+      "key": "large-corporation-owned-land-area",
+      "title": "大きな法人が所有する土地の面積",
+      "href": "/ranking/large-corporation-owned-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:large-corporation-unused-land-area",
+      "kind": "ranking",
+      "key": "large-corporation-unused-land-area",
+      "title": "大きな法人が持つ使っていない土地の面積",
+      "href": "/ranking/large-corporation-unused-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:large-corporation-unused-land-owner-count",
+      "kind": "ranking",
+      "key": "large-corporation-unused-land-owner-count",
+      "title": "県内に使っていない土地を持つ大きな法人の数",
+      "href": "/ranking/large-corporation-unused-land-owner-count",
+      "published": false
     },
     {
       "id": "ranking:large-dairy-farm-cattle-count",
@@ -1912,6 +1992,14 @@
       "title": "農業経営体が貸している耕地の面積",
       "href": "/ranking/leased-out-farmland-area-by-farm-entity",
       "published": true
+    },
+    {
+      "id": "ranking:leasing-annual-contract-amount",
+      "kind": "ranking",
+      "key": "leasing-annual-contract-amount",
+      "title": "リースの年間契約高",
+      "href": "/ranking/leasing-annual-contract-amount",
+      "published": false
     },
     {
       "id": "ranking:leather-footwear-manufacturing-employee-count",
@@ -3426,6 +3514,14 @@
       "published": true
     },
     {
+      "id": "ranking:limited-company-count-establishment-census",
+      "kind": "ranking",
+      "key": "limited-company-count-establishment-census",
+      "title": "有限会社の数",
+      "href": "/ranking/limited-company-count-establishment-census",
+      "published": false
+    },
+    {
       "id": "ranking:limited-liability-intermediate-corporation-establishment-count",
       "kind": "ranking",
       "key": "limited-liability-intermediate-corporation-establishment-count",
@@ -4146,6 +4242,14 @@
       "published": true
     },
     {
+      "id": "ranking:loaf-bread-production-volume",
+      "kind": "ranking",
+      "key": "loaf-bread-production-volume",
+      "title": "食パンの生産量",
+      "href": "/ranking/loaf-bread-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:loan-balance-agriculture",
       "kind": "ranking",
       "key": "loan-balance-agriculture",
@@ -4402,6 +4506,22 @@
       "published": true
     },
     {
+      "id": "ranking:local-government-building-floor-area",
+      "kind": "ranking",
+      "key": "local-government-building-floor-area",
+      "title": "自治体が持つ建物の延べ床面積",
+      "href": "/ranking/local-government-building-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-education-building-floor-area",
+      "kind": "ranking",
+      "key": "local-government-education-building-floor-area",
+      "title": "自治体が持つ教育施設の延べ床面積",
+      "href": "/ranking/local-government-education-building-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:local-government-employed-persons",
       "kind": "ranking",
       "key": "local-government-employed-persons",
@@ -4423,6 +4543,30 @@
       "key": "local-government-final-consumption-expenditure-real-h27",
       "title": "地方政府等最終消費支出",
       "href": "/ranking/local-government-final-consumption-expenditure-real-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-medical-building-floor-area",
+      "kind": "ranking",
+      "key": "local-government-medical-building-floor-area",
+      "title": "自治体が持つ医療施設の延べ床面積",
+      "href": "/ranking/local-government-medical-building-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-office-building-floor-area",
+      "kind": "ranking",
+      "key": "local-government-office-building-floor-area",
+      "title": "自治体の庁舎など事務所の延べ床面積",
+      "href": "/ranking/local-government-office-building-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-welfare-building-floor-area",
+      "kind": "ranking",
+      "key": "local-government-welfare-building-floor-area",
+      "title": "自治体が持つ福祉施設の延べ床面積",
+      "href": "/ranking/local-government-welfare-building-floor-area",
       "published": false
     },
     {
@@ -4784,6 +4928,14 @@
       "title": "要支援・要介護認定者数",
       "href": "/ranking/long-term-care-certified-persons",
       "published": true
+    },
+    {
+      "id": "ranking:long-term-care-children-consultation-persons",
+      "kind": "ranking",
+      "key": "long-term-care-children-consultation-persons",
+      "title": "長く療養する子どもの相談などを受けた人の数",
+      "href": "/ranking/long-term-care-children-consultation-persons",
+      "published": false
     },
     {
       "id": "ranking:long-term-care-dischargeable-inpatient-rate",

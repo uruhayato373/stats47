@@ -4625,6 +4625,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-orchid-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花の洋ラン1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-orchid-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "day-service-office-count",
       "pageId": "ranking:day-service-office-count",
       "title": "通所介護事業所数",
@@ -6647,10 +6671,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "fca248051066bd42"
+        "configHash": "cc06c5a3b7f5a568"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7638,10 +7681,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "d94071f0dc18ed2b"
+        "configHash": "06be1e962937734d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8900,10 +8957,24 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002,
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "feff7d6973daeca4"
+        "configHash": "3a34c18fb99a720e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10779,6 +10850,30 @@
         },
         {
           "pageId": "ranking:lent-orchard-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "long-term-care-children-consultation-persons",
+      "pageId": null,
+      "title": "長く療養する子どもの相談などを受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384161"
+        },
+        "fetcherKey": "manual",
+        "configHash": "18cb13f608a924b9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:long-term-care-children-consultation-persons",
           "kind": "ranking"
         }
       ],
@@ -12716,6 +12811,30 @@
       ]
     },
     {
+      "metricKey": "national-government-building-floor-area",
+      "pageId": null,
+      "title": "国が持つ建物の延べ床面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031757155"
+        },
+        "fetcherKey": "manual",
+        "configHash": "cf6df44aacb6422d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:national-government-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-price-regional-difference-index-recreation-services",
       "pageId": "ranking:national-price-regional-difference-index-recreation-services",
       "title": "全国物価地域差指数",
@@ -13252,6 +13371,30 @@
       "consumers": [
         {
           "pageId": "ranking:paid-leave-zero-days-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parenting-class-sessions",
+      "pageId": null,
+      "title": "育児学級の開催回数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1c595a0eeb93dddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parenting-class-sessions",
           "kind": "ranking"
         }
       ],
@@ -19461,6 +19604,30 @@
       "consumers": [
         {
           "pageId": "ranking:water-wasabi-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wedding-shinto-style-count",
+      "pageId": null,
+      "title": "神前式の結婚式の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229280"
+        },
+        "fetcherKey": "manual",
+        "configHash": "68172ed7305489c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wedding-shinto-style-count",
           "kind": "ranking"
         }
       ],

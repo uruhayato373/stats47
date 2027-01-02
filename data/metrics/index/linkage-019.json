@@ -729,10 +729,23 @@
                 "cdTab": "703-2021"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "edf7b99c31a09d77"
+        "configHash": "b7349efac8931a21"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3497,6 +3510,30 @@
       "consumers": [
         {
           "pageId": "ranking:cut-branch-agricultural-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-freesia-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のフリージア1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-freesia-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -6310,10 +6347,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2000,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e9aaedd4a5e9d26f"
+        "configHash": "1a5a0ea79ab80faa"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6683,6 +6734,30 @@
         },
         {
           "pageId": "ranking:general-restaurant-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "government-rice-purchase-volume",
+      "pageId": null,
+      "title": "国が備蓄のために買い入れた米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722694"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0f6798ffb05ec52e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:government-rice-purchase-volume",
           "kind": "ranking"
         }
       ],
@@ -16816,6 +16891,30 @@
       "themes": []
     },
     {
+      "metricKey": "sesame-harvest-volume",
+      "pageId": null,
+      "title": "ごまの収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519096"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3a42b413535f526a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sesame-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-mother-households-income-500plus",
       "pageId": "ranking:single-mother-households-income-500plus",
       "title": "所得500万円以上の母子世帯数",
@@ -18714,6 +18813,30 @@
       "themes": []
     },
     {
+      "metricKey": "tennis-facility-annual-users",
+      "pageId": null,
+      "title": "テニス場の年間利用者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002233049"
+        },
+        "fetcherKey": "manual",
+        "configHash": "fe7e63bb7d41cfba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tennis-facility-annual-users",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "three-generation-share-of-elderly-households-with-65plus",
       "pageId": "ranking:three-generation-share-of-elderly-households-with-65plus",
       "title": "65歳以上の人がいる世帯のうち三世代世帯の割合",
@@ -19593,10 +19716,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "71b4cf5feba48e50"
+        "configHash": "b3be41b54afe8a64"
       },
       "dependencies": [],
       "normalizationDependencies": [

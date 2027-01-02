@@ -8295,10 +8295,33 @@
           "cdTab": "0510"
         },
         "ops": {
-          "valueScale": 0.000001
+          "valueScale": 0.000001,
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "46551aebdcac7498"
+        "configHash": "91379ed6cfb7ab8d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11419,6 +11442,30 @@
       "consumers": [
         {
           "pageId": "ranking:mens-undershirt-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mental-health-day-care-visits",
+      "pageId": null,
+      "title": "保健所や市町村の精神科デイケアの延べ参加者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e5439f3a462bbfd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mental-health-day-care-visits",
           "kind": "ranking"
         }
       ],
@@ -17112,10 +17159,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "3759659873a2e00b"
+        "configHash": "f02c958cd31ab5ff"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17128,6 +17188,30 @@
         },
         {
           "pageId": "ranking:rice-grain-retail-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-shipped-volume",
+      "pageId": null,
+      "title": "米の出荷量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722668"
+        },
+        "fetcherKey": "manual",
+        "configHash": "01994b1ab0ba4141"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-shipped-volume",
           "kind": "ranking"
         }
       ],

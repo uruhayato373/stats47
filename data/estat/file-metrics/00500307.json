@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00500307",
+  "survey": "米麦加工食品生産動態等統計調査",
+  "files": {
+    "000001218213": {
+      "sha256": "29cd4099755a78ddefdca7d86167da8ef966f20613fe9f1b4d90bfa6199966a9",
+      "table": "8_みそ・しょうゆ・米菓・米穀粉の都道府県別生産量"
+    },
+    "000001218214": {
+      "sha256": "c2942c3e1c58c4a0348991574e2e8ab00df391092d84efd1d83984e9c8961f8b",
+      "table": "9_パン類の都道府県別生産量"
+    },
+    "000001218215": {
+      "sha256": "a478b4ddc25fe41e4258c7996ce32625aa54a039874d5670e035db80c062569a",
+      "table": "10_生めんの都道府県別生産量"
+    },
+    "000001218216": {
+      "sha256": "6f948e73c8d1f09adcaf3e292f6c07f763f5ed06b144e75e0b512f38e7882171",
+      "table": "11_乾めんの都道府県別生産量"
+    },
+    "000001218226": {
+      "sha256": "27077ea0e76ce1bfe0c357186fde9ea512b3dfef397e3b1181a6e3a8b3941ea9",
+      "table": "6_みそ・しょうゆ・米菓・米穀粉の都道府県別生産量"
+    },
+    "000001218227": {
+      "sha256": "36bca68c823cffad585cfd2d41bf4675aebd1349fa211686287f7d212bf4938a",
+      "table": "7_パン類の都道府県別生産量"
+    },
+    "000001218228": {
+      "sha256": "eec23f349565b2ba2f8e7d26b3defc56090627f2f4e1d1ba751c94246466553c",
+      "table": "8_生めんの都道府県別生産量"
+    },
+    "000001218229": {
+      "sha256": "eae6d3f3bf84eae04b56516b8f34e3398fe84873f78dc16a9ef00c33fb70c035",
+      "table": "9_乾めんの都道府県別生産量"
+    },
+    "000001218239": {
+      "sha256": "a4cabbbf6183a29dbbcb66b6f7d9273a163675978f297cfb1ad9483f766f5842",
+      "table": "6_みそ・しょうゆ・米菓・米穀粉の都道府県別生産量"
+    },
+    "000001218240": {
+      "sha256": "7195039c83d34402c30e21ef390eb53e3fee79dfd59c5f9bd2533af86eeee839",
+      "table": "7_パン類の都道府県別生産量"
+    },
+    "000001218241": {
+      "sha256": "65e8653b98a9dd68dd1219e161e778a8488010ebd2300f44e85e352a2f006696",
+      "table": "8_生めんの都道府県別生産量"
+    },
+    "000001218242": {
+      "sha256": "7b14cb679bfb445981cc1578a8402f2a041d24653a2c274147c75ee390cfb10d",
+      "table": "9_乾めんの都道府県別生産量"
+    },
+    "000002952219": {
+      "sha256": "1fcc1958a52ab84c8f8065b22e919bfbb267482e7438067d552427d9afb948fd",
+      "table": "6_みそ・しょうゆ・米菓・米穀粉の都道府県別生産量"
+    },
+    "000002952220": {
+      "sha256": "245c4b0f58efbb051885fe37fe44716347c6ee57291e94b26373fe2e0f1c5570",
+      "table": "7_パン類の都道府県別生産量"
+    },
+    "000002952221": {
+      "sha256": "c64c1b0ea23250a14c758ab77afc6c4290d3be1d1f64e35659de4c19ad93c9d2",
+      "table": "8_生めんの都道府県別生産量"
+    },
+    "000002952222": {
+      "sha256": "76589a995c70e15d703f719bbe960f1589853f2d0381864aa30855ef3c015454",
+      "table": "9_乾めんの都道府県別生産量"
+    },
+    "000002952231": {
+      "sha256": "c5a2baf078797dace7883d2c00a193114d489b7baf726e7145baa2ac292786a6",
+      "table": "6_みそ・しょうゆ・米菓・米穀粉の都道府県別生産量"
+    },
+    "000002952232": {
+      "sha256": "5f8c398efb1088416a4332ceedafcc20702853180f64e78cb980315485103d79",
+      "table": "7_パン類の都道府県別生産量"
+    },
+    "000002952233": {
+      "sha256": "c9e86ecd119debe72fee15a063f9f2575b2a62166aed7c39dbabca61141e1f05",
+      "table": "8_生めんの都道府県別生産量"
+    },
+    "000002952234": {
+      "sha256": "c0452def434546ae4635bb6bdb3cb51369e04b31bf134f0851270f33f1a6cc57",
+      "table": "9_乾めんの都道府県別生産量"
+    },
+    "000007655720": {
+      "sha256": "262378d6e933584f44b3dcad27d1ff9ed32b4e3ab544edfce232a145c894307c",
+      "table": "平成21年米麦加工食品生産動向_1_平成21年の生産量_(参考1）みそ，しょうゆ，米菓，米穀粉の都道府県別生産量"
+    },
+    "000007655721": {
+      "sha256": "2cad97f6003de6e4c2b9bdd01e3c0ecf6f29cfcca43b7dbb2e97b98d0139749c",
+      "table": "平成21年米麦加工食品生産動向_1_平成21年の生産量_(参考2）パン類の都道府県別生産量"
+    },
+    "000007655722": {
+      "sha256": "0f29163b68c5085d10faf4641cfd8e43ebac1f198b30db6d8f36025ce926db62",
+      "table": "平成21年米麦加工食品生産動向_1_平成21年の生産量_(参考3）生めん類の都道府県別生産量"
+    },
+    "000007655723": {
+      "sha256": "0ffef5d491ea5023e5b5ea7f29d50b0518dc0a9f9cae9542335c3563cf4a29fc",
+      "table": "平成21年米麦加工食品生産動向_1_平成21年の生産量_(参考4）乾めん類の都道府県別生産量"
+    },
+    "000007655725": {
+      "sha256": "ec8af5bebeb83794360f73a71a8f61a4a76ef08bef4999bcf61749e44013e7a5",
+      "table": "平成20年米麦加工食品企業実態動向_1_味噌_都道府県別、従業員数規模別工場数"
+    },
+    "000007655730": {
+      "sha256": "cde22f91eb898f40ab1cadd2177909d4f5a25aa815b2ede28ebd0c5fdd7c3964",
+      "table": "平成20年米麦加工食品企業実態動向_2_醤油等_都道府県別、従業員数規模別工場数"
+    },
+    "000007655735": {
+      "sha256": "d0d7111009f094aff2bf8b4258aed74e16b4bc728f97678cb1a98e321b407751",
+      "table": "平成20年米麦加工食品企業実態動向_3_米菓_都道府県別、従業員数規模別工場数"
+    },
+    "000007655740": {
+      "sha256": "b6e29dc1acc5eef630cfa53df6f7191c4cc01cc6fa7e4ff4b12b4a6c67d724e0",
+      "table": "平成20年米麦加工食品企業実態動向_4_米穀粉_都道府県別、従業員数規模別工場数"
+    },
+    "000007655755": {
+      "sha256": "831c50caed1322081fc3f847718a154baf82439a30025878a227f60353af9869",
+      "table": "平成20年米麦加工食品企業実態動向_7_パン_都道府県別、従業員数規模別工場数"
+    },
+    "000007655760": {
+      "sha256": "1093d75ffafc368e0fbdf8c995ac9d1e26c9c877f12f1d9e9315c2e8ba7d525b",
+      "table": "平成20年米麦加工食品企業実態動向_8_めん類_都道府県別、従業員数規模別工場数"
+    },
+    "000007711427": {
+      "sha256": "df719162346f1375ee300a2b9c2a3e067eb7a3e6b55db0dbbd55e41694bbf263",
+      "table": "平成20年米麦加工食品生産動向_1_平成20年の生産量_(参考１）みそ，しょうゆ，米菓，米穀粉の都道府県別生産量（平成20年）"
+    },
+    "000007711428": {
+      "sha256": "819feac185cfb5454827110ba96bf6d492ee6169e295828af3156a7093f4bbe6",
+      "table": "平成20年米麦加工食品生産動向_1_平成20年の生産量_(参考２）パン類の都道府県別生産量（平成20年）"
+    },
+    "000007711429": {
+      "sha256": "23b0c8f2edece2c977df2dd2b9e0bc4b8493fb8ee5dca3515836823584d2f621",
+      "table": "平成20年米麦加工食品生産動向_1_平成20年の生産量_(参考３）生めん類の都道府県別生産量（平成20年）"
+    },
+    "000007711430": {
+      "sha256": "42a7cabed72df1eff4e85b8db124f8ecee1549272654294fadf92989d955c885",
+      "table": "平成20年米麦加工食品生産動向_1_平成20年の生産量_(参考４）乾めん類の都道府県別生産量（平成20年）"
+    },
+    "000007711432": {
+      "sha256": "057f5ef3732aa7ba21dca9e7129e60fa5a2748b7c218df6668bbf05c2af93682",
+      "table": "平成19年米麦加工食品企業実態動向_1_みそ_都道府県別、従業員数規模別工場数"
+    },
+    "000007711442": {
+      "sha256": "02b1374cfa7759f70cd62ee343b1a537f9ea87d15a27bf7f01786ddf95d0b5e1",
+      "table": "平成19年米麦加工食品企業実態動向_3_米菓_都道府県別、従業員数規模別工場数"
+    },
+    "000007711447": {
+      "sha256": "508b9bb58d6d480881bbeff10169cf0b39e1d2af38bc6915aea590f2bc9cca58",
+      "table": "平成19年米麦加工食品企業実態動向_4_米穀粉_都道府県別、従業員数規模別工場数"
+    },
+    "000007711462": {
+      "sha256": "92853f4983a840aa4e500f9d4dbd02c472abb557239fceea4afd746f8eca04f8",
+      "table": "平成19年米麦加工食品企業実態動向_7_パン_都道府県別、従業員数規模別工場数"
+    },
+    "000007711467": {
+      "sha256": "253f5d6a5203f4c89a91c2c42af59eca8abc76b59c7a930f3d64b712a2e778d7",
+      "table": "平成19年米麦加工食品企業実態動向_8_めん類_都道府県別・従業員数規模別工場数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "miso-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952219",
+          "sheet": "1",
+          "column": 1,
+          "header": "みそ/生産量/(トン)"
+        },
+        {
+          "year": 2004,
+          "file": "000002952231",
+          "sheet": "01",
+          "column": 1,
+          "header": "みそ/生産量/(トン)"
+        },
+        {
+          "year": 2005,
+          "file": "000001218213",
+          "sheet": "都道府県",
+          "column": 1,
+          "header": "みそ/生産量/(トン)"
+        },
+        {
+          "year": 2006,
+          "file": "000001218226",
+          "sheet": "都道府県",
+          "column": 1,
+          "header": "みそ/生産量/(トン)"
+        },
+        {
+          "year": 2007,
+          "file": "000001218239",
+          "sheet": "都道府県",
+          "column": 1,
+          "header": "みそ/生産量/(トン)"
+        },
+        {
+          "year": 2008,
+          "file": "000007711427",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "みそ/生産量/(トン)"
+        },
+        {
+          "year": 2009,
+          "file": "000007655720",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "平成21年の生産量/みそ/生産量/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "soy-sauce-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952219",
+          "sheet": "1",
+          "column": 3,
+          "header": "しょうゆ/生産量/(kl)"
+        },
+        {
+          "year": 2004,
+          "file": "000002952231",
+          "sheet": "01",
+          "column": 3,
+          "header": "しょうゆ/生産量/(kl)"
+        },
+        {
+          "year": 2005,
+          "file": "000001218213",
+          "sheet": "都道府県",
+          "column": 3,
+          "header": "しょうゆ/生産量/(kl)"
+        },
+        {
+          "year": 2006,
+          "file": "000001218226",
+          "sheet": "都道府県",
+          "column": 3,
+          "header": "しょうゆ/生産量/(kl)"
+        },
+        {
+          "year": 2007,
+          "file": "000001218239",
+          "sheet": "都道府県",
+          "column": 3,
+          "header": "しょうゆ/生産量/(kl)"
+        },
+        {
+          "year": 2008,
+          "file": "000007711427",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "しょうゆ/生産量/(kl)"
+        },
+        {
+          "year": 2009,
+          "file": "000007655720",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "平成21年の生産量/しょうゆ/生産量/(kl)"
+        }
+      ]
+    },
+    {
+      "key": "rice-cracker-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952219",
+          "sheet": "1",
+          "column": 5,
+          "header": "米菓/生産量/(トン)"
+        },
+        {
+          "year": 2004,
+          "file": "000002952231",
+          "sheet": "01",
+          "column": 5,
+          "header": "米菓/生産量/(トン)"
+        },
+        {
+          "year": 2005,
+          "file": "000001218213",
+          "sheet": "都道府県",
+          "column": 5,
+          "header": "米菓/生産量/(トン)"
+        },
+        {
+          "year": 2006,
+          "file": "000001218226",
+          "sheet": "都道府県",
+          "column": 5,
+          "header": "米菓/生産量/(トン)"
+        },
+        {
+          "year": 2007,
+          "file": "000001218239",
+          "sheet": "都道府県",
+          "column": 5,
+          "header": "米菓/生産量/(トン)"
+        },
+        {
+          "year": 2008,
+          "file": "000007711427",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "米菓/生産量/(トン)"
+        },
+        {
+          "year": 2009,
+          "file": "000007655720",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成21年の生産量/米菓/生産量/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "rice-flour-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952219",
+          "sheet": "1",
+          "column": 7,
+          "header": "米穀粉/生産量/(トン)"
+        },
+        {
+          "year": 2004,
+          "file": "000002952231",
+          "sheet": "01",
+          "column": 7,
+          "header": "米穀粉/生産量/(トン)"
+        },
+        {
+          "year": 2005,
+          "file": "000001218213",
+          "sheet": "都道府県",
+          "column": 7,
+          "header": "米穀粉/生産量/(トン)"
+        },
+        {
+          "year": 2006,
+          "file": "000001218226",
+          "sheet": "都道府県",
+          "column": 7,
+          "header": "米穀粉/生産量/(トン)"
+        },
+        {
+          "year": 2007,
+          "file": "000001218239",
+          "sheet": "都道府県",
+          "column": 7,
+          "header": "米穀粉/生産量/(トン)"
+        },
+        {
+          "year": 2008,
+          "file": "000007711427",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "米穀粉/生産量/(トン)"
+        },
+        {
+          "year": 2009,
+          "file": "000007655720",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "平成21年の生産量/米穀粉/生産量/(トン)"
+        }
+      ]
+    },
+    {
+      "key": "loaf-bread-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 4.04,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952220",
+          "sheet": "1",
+          "column": 1,
+          "header": "食パン/生産量"
+        },
+        {
+          "year": 2004,
+          "file": "000002952232",
+          "sheet": "1",
+          "column": 1,
+          "header": "食パン/生産量"
+        },
+        {
+          "year": 2005,
+          "file": "000001218214",
+          "sheet": "都道府県別",
+          "column": 1,
+          "header": "食パン/生産量"
+        },
+        {
+          "year": 2006,
+          "file": "000001218227",
+          "sheet": "都道府県別",
+          "column": 1,
+          "header": "食パン/生産量"
+        },
+        {
+          "year": 2007,
+          "file": "000001218240",
+          "sheet": "都道府県別",
+          "column": 1,
+          "header": "食パン/生産量"
+        },
+        {
+          "year": 2008,
+          "file": "000007711428",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "食パン/生産量"
+        },
+        {
+          "year": 2009,
+          "file": "000007655721",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "食パン/生産量"
+        }
+      ]
+    },
+    {
+      "key": "sweet-bun-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952220",
+          "sheet": "1",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        },
+        {
+          "year": 2004,
+          "file": "000002952232",
+          "sheet": "1",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        },
+        {
+          "year": 2005,
+          "file": "000001218214",
+          "sheet": "都道府県別",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        },
+        {
+          "year": 2006,
+          "file": "000001218227",
+          "sheet": "都道府県別",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        },
+        {
+          "year": 2007,
+          "file": "000001218240",
+          "sheet": "都道府県別",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        },
+        {
+          "year": 2008,
+          "file": "000007711428",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        },
+        {
+          "year": 2009,
+          "file": "000007655721",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "菓子パン/生産量"
+        }
+      ]
+    },
+    {
+      "key": "school-lunch-bread-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 2.02,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952220",
+          "sheet": "1",
+          "column": 5,
+          "header": "学給パン/生産量"
+        },
+        {
+          "year": 2004,
+          "file": "000002952232",
+          "sheet": "1",
+          "column": 5,
+          "header": "学給パン/生産量"
+        },
+        {
+          "year": 2005,
+          "file": "000001218214",
+          "sheet": "都道府県別",
+          "column": 5,
+          "header": "学給パン/生産量"
+        },
+        {
+          "year": 2006,
+          "file": "000001218227",
+          "sheet": "都道府県別",
+          "column": 5,
+          "header": "学給パン/生産量"
+        },
+        {
+          "year": 2007,
+          "file": "000001218240",
+          "sheet": "都道府県別",
+          "column": 4,
+          "header": "学級パン/生産量"
+        },
+        {
+          "year": 2008,
+          "file": "000007711428",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "学給パン/生産量"
+        },
+        {
+          "year": 2009,
+          "file": "000007655721",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "学給パン/生産量"
+        }
+      ]
+    },
+    {
+      "key": "fresh-noodle-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3.03,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 9,
+          "header": "単位:小麦粉使用トン/合計/ゆでめん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 9,
+          "header": "単位:小麦粉使用トン/合計/ゆでめん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 9,
+          "header": "単位:小麦粉使用トン/合計/ゆでめん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 9,
+          "header": "単位:小麦粉使用トン/合計/ゆでめん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 9,
+          "header": "(単位:小麦粉使用トン)/合計/ゆでめん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "(単位:小麦粉使用トン)/合計/ゆでめん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "(単位:小麦粉使用トン)/合計/ゆでめん"
+        }
+      ]
+    },
+    {
+      "key": "raw-udon-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 1,
+          "header": "<-うどん->/生めん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 1,
+          "header": "<-うどん->/生めん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 1,
+          "header": "<-うどん->/生めん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 1,
+          "header": "<-うどん->/生めん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "うどん/生めん"
+        }
+      ]
+    },
+    {
+      "key": "boiled-udon-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3.03,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 2,
+          "header": "<-うどん->/ゆでめん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 2,
+          "header": "<-うどん->/ゆでめん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 2,
+          "header": "<-うどん->/ゆでめん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 2,
+          "header": "<-うどん->/ゆでめん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 2,
+          "header": "<-うどん->/ゆでめん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "うどん/ゆでめん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "うどん/ゆでめん"
+        }
+      ]
+    },
+    {
+      "key": "raw-chinese-noodle-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3.03,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 3,
+          "header": "<--中華めん-->/生めん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 3,
+          "header": "<--中華めん-->/生めん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 3,
+          "header": "<--中華めん-->/生めん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 3,
+          "header": "<--中華めん-->/生めん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 3,
+          "header": "<--中華めん-->/生めん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "中華めん/生めん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "中華めん/生めん"
+        }
+      ]
+    },
+    {
+      "key": "steamed-chinese-noodle-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 5,
+          "header": "<--中華めん-->/蒸しめん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 5,
+          "header": "<--中華めん-->/蒸しめん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 5,
+          "header": "<--中華めん-->/蒸しめん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 5,
+          "header": "<--中華めん-->/蒸しめん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 5,
+          "header": "<--中華めん-->/蒸しめん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "中華めん/蒸しめん"
+        }
+      ]
+    },
+    {
+      "key": "dumpling-wrapper-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 2.02,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 6,
+          "header": "<--中華めん-->/皮類"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 6,
+          "header": "<--中華めん-->/皮類"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 6,
+          "header": "<--中華めん-->/皮類"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 6,
+          "header": "<--中華めん-->/皮類"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 6,
+          "header": "<--中華めん-->/皮類"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "中華めん/皮類"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "中華めん/皮類"
+        }
+      ]
+    },
+    {
+      "key": "raw-soba-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5.05,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 7,
+          "header": "<-日本そば->/生めん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 7,
+          "header": "<-日本そば->/生めん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 7,
+          "header": "<-日本そば->/生めん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 7,
+          "header": "<-日本そば->/生めん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 7,
+          "header": "<-日本そば->/生めん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "日本そば/生めん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "日本そば/生めん"
+        }
+      ]
+    },
+    {
+      "key": "boiled-soba-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 2.02,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952221",
+          "sheet": "1",
+          "column": 8,
+          "header": "<-日本そば->/ゆでめん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952233",
+          "sheet": "1",
+          "column": 8,
+          "header": "<-日本そば->/ゆでめん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218215",
+          "sheet": "生めん公表用",
+          "column": 8,
+          "header": "<-日本そば->/ゆでめん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218228",
+          "sheet": "生めん公表用",
+          "column": 8,
+          "header": "<-日本そば->/ゆでめん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218241",
+          "sheet": "生めん公表用",
+          "column": 8,
+          "header": "<-日本そば->/ゆでめん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711429",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "日本そば/ゆでめん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655722",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "日本そば/ゆでめん"
+        }
+      ]
+    },
+    {
+      "key": "dried-noodle-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 10,
+          "header": "単位:小麦粉使用トン/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 10,
+          "header": "単位:小麦粉使用トン/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 10,
+          "header": "単位:小麦粉使用トン/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 10,
+          "header": "単位:小麦粉使用トン/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 10,
+          "header": "(単位:小麦粉使用トン)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "(単位:小麦粉使用トン)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "(単位:小麦粉使用トン)/合計"
+        }
+      ]
+    },
+    {
+      "key": "dried-udon-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 1,
+          "header": "うどん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 1,
+          "header": "うどん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 1,
+          "header": "うどん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 1,
+          "header": "うどん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 1,
+          "header": "うどん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "うどん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "うどん"
+        }
+      ]
+    },
+    {
+      "key": "dried-hiyamugi-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 3,
+          "header": "ひやむぎ"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 3,
+          "header": "ひやむぎ"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 3,
+          "header": "ひやむぎ"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 3,
+          "header": "ひやむぎ"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 3,
+          "header": "ひやむぎ"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "ひやむぎ"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "ひやむぎ"
+        }
+      ]
+    },
+    {
+      "key": "dried-somen-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 4,
+          "header": "そうめん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 4,
+          "header": "そうめん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 4,
+          "header": "そうめん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 4,
+          "header": "そうめん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 4,
+          "header": "そうめん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "そうめん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "そうめん"
+        }
+      ]
+    },
+    {
+      "key": "hand-stretched-somen-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 7,
+          "header": "手延そうめん"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 7,
+          "header": "手延そうめん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 7,
+          "header": "手延そうめん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 7,
+          "header": "手延そうめん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 7,
+          "header": "手延そうめん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "手延そうめん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "手延そうめん"
+        }
+      ]
+    },
+    {
+      "key": "hand-stretched-udon-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 5.48,
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 5,
+          "header": "手延うどん"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 5,
+          "header": "手延うどん"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 5,
+          "header": "手延うどん"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 5,
+          "header": "手延うどん"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "手延うどん"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "手延うどん"
+        }
+      ]
+    },
+    {
+      "key": "dried-chinese-noodle-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 8,
+          "header": "干中華"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 8,
+          "header": "干中華"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 8,
+          "header": "干中華"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 8,
+          "header": "干中華"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 8,
+          "header": "干中華"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "干中華"
+        }
+      ]
+    },
+    {
+      "key": "dried-soba-production-volume",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000002952222",
+          "sheet": "1",
+          "column": 9,
+          "header": "日本そば"
+        },
+        {
+          "year": 2004,
+          "file": "000002952234",
+          "sheet": "1",
+          "column": 9,
+          "header": "日本そば"
+        },
+        {
+          "year": 2005,
+          "file": "000001218216",
+          "sheet": "乾めん公表用",
+          "column": 9,
+          "header": "日本そば"
+        },
+        {
+          "year": 2006,
+          "file": "000001218229",
+          "sheet": "乾めん公表用",
+          "column": 9,
+          "header": "日本そば"
+        },
+        {
+          "year": 2007,
+          "file": "000001218242",
+          "sheet": "乾めん公表用",
+          "column": 9,
+          "header": "日本そば"
+        },
+        {
+          "year": 2008,
+          "file": "000007711430",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "日本そば"
+        },
+        {
+          "year": 2009,
+          "file": "000007655723",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "日本そば"
+        }
+      ]
+    },
+    {
+      "key": "miso-factory-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2007,
+          "file": "000007711432",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        },
+        {
+          "year": 2008,
+          "file": "000007655725",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "soy-sauce-factory-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000007655730",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "rice-cracker-factory-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2007,
+          "file": "000007711442",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        },
+        {
+          "year": 2008,
+          "file": "000007655735",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "rice-flour-factory-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2007,
+          "file": "000007711447",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "合計"
+        },
+        {
+          "year": 2008,
+          "file": "000007655740",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "bread-factory-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2007,
+          "file": "000007711462",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "合計"
+        },
+        {
+          "year": 2008,
+          "file": "000007655755",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "noodle-factory-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2007,
+          "file": "000007711467",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        },
+        {
+          "year": 2008,
+          "file": "000007655760",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "合計"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "資本金別・従業員数別の工場数",
+      "reason": "事務的な規模の区分で、工場の合計だけを採った"
+    },
+    {
+      "what": "会社の売上金額と部門ごとの売上金額",
+      "reason": "答えた工場だけの合計で、めん類の総売上が1年で4割減るなど回ごとの差が大きい"
+    },
+    {
+      "what": "従業員数・臨時雇用者の延べ人数",
+      "reason": "答えた工場の入れ替わりで、めん類の臨時雇用者が1年で40分の1になるなど値が安定しない"
+    },
+    {
+      "what": "米・麦・大豆などの原料の使用量",
+      "reason": "産地と種類の2つの区分の掛け合わせになり、答えた工場だけの合計"
+    },
+    {
+      "what": "その他パン・ゆでた中華めん・ひらめん・手延べひやむぎの生産量",
+      "reason": "意味が伝わりにくいか、作る県と量が少ない品目"
+    },
+    {
+      "what": "そば粉の使用量・乾めんの年末在庫",
+      "reason": "生産量と内容が重なる。在庫は2005年の全国計が前後の10倍で誤りとみられる"
+    },
+    {
+      "what": "生産量の対前年比・全国に占める割合",
+      "reason": "増減と自明な構成比"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "みその生産量が多い都道府県は？",
+      "rankingKey": "miso-production-volume"
+    },
+    {
+      "question": "ゆでうどんの生産量が多い都道府県は？",
+      "rankingKey": "boiled-udon-production-volume"
+    },
+    {
+      "question": "機械で作るそうめんの生産量が多い都道府県は？",
+      "rankingKey": "dried-somen-production-volume"
+    }
+  ]
+}

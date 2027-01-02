@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00600940",
+  "survey": "建築物ストック統計",
+  "files": {
+    "000031757153": {
+      "sha256": "501f10ca69dde43cbdbaf5da9caf8d56b55d73bb2ce90e1c060d760ea4c53642",
+      "table": "住宅"
+    },
+    "000031757154": {
+      "sha256": "740a73faeaf8993050dd6b6c815b2d6046fb0e9fa07dc1ff247d11a272599c21",
+      "table": "法人等の非住宅建築物"
+    },
+    "000031757155": {
+      "sha256": "07e49de99d2324e61532beaa55c6e9fb0922a402f40427e137ecd097114f7c7a",
+      "table": "公共の非住宅建築物－国"
+    },
+    "000031757156": {
+      "sha256": "ec7ffc95c6a0cc614db6df3d30978285a4e923218701c0efec97c539581a8a0b",
+      "table": "公共の非住宅建築物－地方公共団体"
+    }
+  },
+  "metrics": [
+    {
+      "key": "housing-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757153",
+          "sheet": "平成20年10月1日現在（都道府県別）",
+          "block": 8,
+          "column": 28,
+          "header": "平成20年10月1日現在/単位:万m2/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757153",
+          "sheet": "平成25年10月1日現在（都道府県別）",
+          "block": 8,
+          "column": 33,
+          "header": "平成25年10月1日現在/単位:万m2/合計"
+        }
+      ]
+    },
+    {
+      "key": "wooden-housing-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757153",
+          "sheet": "平成20年10月1日現在（都道府県別）",
+          "block": 3,
+          "column": 28,
+          "header": "平成20年10月1日現在/単位:万m2/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757153",
+          "sheet": "平成25年10月1日現在（都道府県別）",
+          "block": 3,
+          "column": 33,
+          "header": "平成25年10月1日現在/単位:万m2/合計"
+        }
+      ]
+    },
+    {
+      "key": "non-wooden-housing-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757153",
+          "sheet": "平成20年10月1日現在（都道府県別）",
+          "block": 7,
+          "column": 28,
+          "header": "平成20年10月1日現在/単位:万m2/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757153",
+          "sheet": "平成25年10月1日現在（都道府県別）",
+          "block": 7,
+          "column": 33,
+          "header": "平成25年10月1日現在/単位:万m2/合計"
+        }
+      ]
+    },
+    {
+      "key": "non-wooden-apartment-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757153",
+          "sheet": "平成20年10月1日現在（都道府県別）",
+          "block": 5,
+          "column": 28,
+          "header": "平成20年10月1日現在/単位:万m2/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757153",
+          "sheet": "平成25年10月1日現在（都道府県別）",
+          "block": 5,
+          "column": 33,
+          "header": "平成25年10月1日現在/単位:万m2/合計"
+        }
+      ]
+    },
+    {
+      "key": "housing-stock-built-before-1951-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757153",
+          "sheet": "平成20年10月1日現在（都道府県別）",
+          "block": 8,
+          "column": 4,
+          "header": "昭和25年以前"
+        },
+        {
+          "year": 2013,
+          "file": "000031757153",
+          "sheet": "平成25年10月1日現在（都道府県別）",
+          "block": 8,
+          "column": 4,
+          "header": "昭和25年以前"
+        }
+      ]
+    },
+    {
+      "key": "private-nonresidential-building-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757154",
+          "sheet": "平成20年1月1日現在（都道府県別）",
+          "block": 12,
+          "column": 27,
+          "header": "合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757154",
+          "sheet": "平成25年1月1日現在（都道府県別）",
+          "block": 12,
+          "column": 32,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "private-non-wooden-office-shop-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757154",
+          "sheet": "平成20年1月1日現在（都道府県別）",
+          "block": 4,
+          "column": 27,
+          "header": "合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757154",
+          "sheet": "平成25年1月1日現在（都道府県別）",
+          "block": 4,
+          "column": 32,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "private-non-wooden-factory-warehouse-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757154",
+          "sheet": "平成20年1月1日現在（都道府県別）",
+          "block": 5,
+          "column": 27,
+          "header": "合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757154",
+          "sheet": "平成25年1月1日現在（都道府県別）",
+          "block": 5,
+          "column": 32,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "private-wooden-nonresidential-building-stock-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757154",
+          "sheet": "平成20年1月1日現在（都道府県別）",
+          "block": 3,
+          "column": 27,
+          "header": "合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757154",
+          "sheet": "平成25年1月1日現在（都道府県別）",
+          "block": 3,
+          "column": 32,
+          "header": "合計"
+        }
+      ]
+    },
+    {
+      "key": "private-nonresidential-building-built-before-1951-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2008,
+          "file": "000031757154",
+          "sheet": "平成20年1月1日現在（都道府県別）",
+          "block": 12,
+          "column": 4,
+          "header": "昭和25年以前"
+        },
+        {
+          "year": 2013,
+          "file": "000031757154",
+          "sheet": "平成25年1月1日現在（都道府県別）",
+          "block": 12,
+          "column": 4,
+          "header": "昭和25年以前"
+        }
+      ]
+    },
+    {
+      "key": "local-government-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成24年度",
+          "column": 6,
+          "header": "単位:万m2/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成25年度",
+          "column": 6,
+          "header": "単位:万m2/合計"
+        },
+        {
+          "year": 2014,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成26年度",
+          "column": 6,
+          "header": "単位:万m2/合計"
+        },
+        {
+          "year": 2015,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成27年度",
+          "column": 6,
+          "header": "単位:万m2/合計"
+        },
+        {
+          "year": 2016,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成28年度",
+          "column": 6,
+          "header": "単位:万m2/合計"
+        }
+      ]
+    },
+    {
+      "key": "local-government-office-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2011,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成23年度",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2012,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成24年度",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2013,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成25年度",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2014,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成26年度",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2015,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成27年度",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2016,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成28年度",
+          "column": 1,
+          "header": "事務所"
+        }
+      ]
+    },
+    {
+      "key": "local-government-education-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2011,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成23年度",
+          "column": 3,
+          "header": "※平成23年度公共施設状況調より/教育施設"
+        },
+        {
+          "year": 2012,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成24年度",
+          "column": 4,
+          "header": "※平成24年度公共施設状況調より/教育施設"
+        },
+        {
+          "year": 2013,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成25年度",
+          "column": 4,
+          "header": "※平成25年度公共施設状況調より/教育施設"
+        },
+        {
+          "year": 2014,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成26年度",
+          "column": 4,
+          "header": "※平成26年度公共施設状況調より/教育施設"
+        },
+        {
+          "year": 2015,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成27年度",
+          "column": 4,
+          "header": "※平成27年度公共施設状況調より/教育施設"
+        },
+        {
+          "year": 2016,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成28年度",
+          "column": 4,
+          "header": "※平成28年度公共施設状況調より/教育施設"
+        }
+      ]
+    },
+    {
+      "key": "local-government-medical-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2012,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成24年度",
+          "column": 2,
+          "header": "医療施設"
+        },
+        {
+          "year": 2013,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成25年度",
+          "column": 2,
+          "header": "医療施設"
+        },
+        {
+          "year": 2014,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成26年度",
+          "column": 2,
+          "header": "医療施設"
+        },
+        {
+          "year": 2015,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成27年度",
+          "column": 2,
+          "header": "医療施設"
+        },
+        {
+          "year": 2016,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成28年度",
+          "column": 2,
+          "header": "医療施設"
+        }
+      ]
+    },
+    {
+      "key": "local-government-welfare-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2006,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成18年度",
+          "column": 2,
+          "header": "福祉施設"
+        },
+        {
+          "year": 2007,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成19年度",
+          "column": 2,
+          "header": "福祉施設"
+        },
+        {
+          "year": 2008,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成20年度",
+          "column": 2,
+          "header": "福祉施設"
+        },
+        {
+          "year": 2009,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成21年度",
+          "column": 2,
+          "header": "福祉施設"
+        },
+        {
+          "year": 2010,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成22年度",
+          "column": 2,
+          "header": "福祉施設"
+        },
+        {
+          "year": 2011,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成23年度",
+          "column": 2,
+          "header": "※平成23年度公共施設状況調より/福祉施設"
+        },
+        {
+          "year": 2012,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成24年度",
+          "column": 3,
+          "header": "※平成24年度公共施設状況調より/福祉施設"
+        },
+        {
+          "year": 2013,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成25年度",
+          "column": 3,
+          "header": "※平成25年度公共施設状況調より/福祉施設"
+        },
+        {
+          "year": 2014,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成26年度",
+          "column": 3,
+          "header": "※平成26年度公共施設状況調より/福祉施設"
+        },
+        {
+          "year": 2015,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成27年度",
+          "column": 3,
+          "header": "※平成27年度公共施設状況調より/福祉施設"
+        },
+        {
+          "year": 2016,
+          "file": "000031757156",
+          "sheet": "公共非住宅（地方公共団体）平成28年度",
+          "column": 3,
+          "header": "※平成28年度公共施設状況調より/福祉施設"
+        }
+      ]
+    },
+    {
+      "key": "national-government-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031757155",
+          "sheet": "公共非住宅（国）平成27年3月31日現在",
+          "column": 5,
+          "header": "単位:万m2/合計"
+        },
+        {
+          "year": 2016,
+          "file": "000031757155",
+          "sheet": "公共非住宅（国）平成28年3月31日現在",
+          "column": 5,
+          "header": "単位:万m2/合計"
+        },
+        {
+          "year": 2017,
+          "file": "000031757155",
+          "sheet": "公共非住宅（国）平成29年3月31日現在",
+          "column": 5,
+          "header": "単位:万m2/合計"
+        }
+      ]
+    },
+    {
+      "key": "national-government-office-building-floor-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2015,
+          "file": "000031757155",
+          "sheet": "公共非住宅（国）平成27年3月31日現在",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2016,
+          "file": "000031757155",
+          "sheet": "公共非住宅（国）平成28年3月31日現在",
+          "column": 1,
+          "header": "事務所"
+        },
+        {
+          "year": 2017,
+          "file": "000031757155",
+          "sheet": "公共非住宅（国）平成29年3月31日現在",
+          "column": 1,
+          "header": "事務所"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "木造の共同住宅・事務所・工場、構造が不詳の建物の延べ床面積",
+      "reason": "木造と木造以外の合計、用途の大きいものを採っており、残りは面積が小さいか構造と用途の細かい掛け合わせになる"
+    },
+    {
+      "what": "竣工年代ごとの延べ床面積 (1951年以降の各年代・各年)",
+      "reason": "年代の区分が30前後あり、着工の統計と重なるため、古い建物の総量が分かる1950年以前だけを採った"
+    },
+    {
+      "what": "自治体の建物の2005〜2011年度の合計と2005〜2010年度の事務所、その他の区分",
+      "reason": "2011・2012年度に集計へ加わる施設の範囲が広がり、前後の年と比べられない。その他は中身が分からない"
+    },
+    {
+      "what": "国の建物の2009〜2014年の値と教育・医療施設",
+      "reason": "2015年に事務所とその他の区分が組み替わり、前の年と比べられない。教育・医療施設は値のある県が少なく面積も小さい"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "住宅の延べ床面積が広い都道府県は？",
+      "rankingKey": "housing-stock-floor-area"
+    },
+    {
+      "question": "住宅以外の民間の建物の延べ床面積が広い都道府県は？",
+      "rankingKey": "private-nonresidential-building-stock-floor-area"
+    },
+    {
+      "question": "自治体が持つ建物の延べ床面積が広い都道府県は？",
+      "rankingKey": "local-government-building-floor-area"
+    }
+  ]
+}

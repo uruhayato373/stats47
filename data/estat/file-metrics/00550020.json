@@ -1,0 +1,3178 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00550020",
+  "survey": "商業統計調査",
+  "files": {
+    "000002253704": {
+      "sha256": "fc9b3e210295291678c036c6be9d87119c19ca98b45b529ed7f92d1076eed3a1",
+      "table": "概況(平成20年4月3日公表)_4_概況統計表"
+    },
+    "000002266897": {
+      "sha256": "8762003ad87f470ea7ab10fa05eb301e7a1a4744fa8699ed7831c7fbd49ad378",
+      "table": "データ_1_統計表"
+    },
+    "000002266930": {
+      "sha256": "93c5fa305b9dad988dafb896c7e57847d157f8a04b6f88442a929fd85a37c33a",
+      "table": "立地環境特性別統計編（小売業）_9_立地環境特性別統計編"
+    },
+    "000002269926": {
+      "sha256": "4c9e76766ae6620738b68cdc27e3cbb28c83e19a843fb4d5b097ec063b873295",
+      "table": "概況_8_産業編"
+    },
+    "000002269927": {
+      "sha256": "fc86ec244e606a6fe97478ba6cee644d8b72211e142bd3e530ad0ac45e187586",
+      "table": "概況_9_品目編"
+    }
+  },
+  "metrics": [
+    {
+      "key": "kimono-fabric-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 133,
+          "header": "56織物・衣服・身の回り品小売/56111呉服・服地小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bedding-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 134,
+          "header": "56織物・衣服・身の回り品小売/56121寝具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bedding-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 134,
+          "header": "56織物・衣服・身の回り品小売/56121寝具小売"
+        }
+      ]
+    },
+    {
+      "key": "menswear-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 135,
+          "header": "56織物・衣服・身の回り品小売/56211男子服小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "mens-clothing-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 135,
+          "header": "56織物・衣服・身の回り品小売/56211男子服小売"
+        }
+      ]
+    },
+    {
+      "key": "womenswear-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 136,
+          "header": "56織物・衣服・身の回り品小売/56311婦人服小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "womens-clothing-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 136,
+          "header": "56織物・衣服・身の回り品小売/56311婦人服小売"
+        }
+      ]
+    },
+    {
+      "key": "childrens-clothing-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 137,
+          "header": "56織物・衣服・身の回り品小売/56321子供服小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "childrens-clothing-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 137,
+          "header": "56織物・衣服・身の回り品小売/56321子供服小売"
+        }
+      ]
+    },
+    {
+      "key": "shoe-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 138,
+          "header": "56織物・衣服・身の回り品小売/56411靴小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "shoes-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 138,
+          "header": "56織物・衣服・身の回り品小売/56411靴小売"
+        }
+      ]
+    },
+    {
+      "key": "footwear-except-shoe-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 139,
+          "header": "56織物・衣服・身の回り品小売/56421履物(靴を除く)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bag-pouch-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 140,
+          "header": "56織物・衣服・身の回り品小売/56911かばん・袋物小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bags-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 140,
+          "header": "56織物・衣服・身の回り品小売/56911かばん・袋物小売"
+        }
+      ]
+    },
+    {
+      "key": "underwear-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 141,
+          "header": "56織物・衣服・身の回り品小売/56921下着類小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "underwear-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 141,
+          "header": "56織物・衣服・身の回り品小売/56921下着類小売"
+        }
+      ]
+    },
+    {
+      "key": "haberdashery-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 142,
+          "header": "56織物・衣服・身の回り品小売/56922小間物・化粧道具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "liquor-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 145,
+          "header": "57飲食料品小売/57211酒小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "liquor-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 145,
+          "header": "57飲食料品小売/57211酒小売"
+        }
+      ]
+    },
+    {
+      "key": "meat-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 146,
+          "header": "57飲食料品小売/57311食肉小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "meat-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 146,
+          "header": "57飲食料品小売/57311食肉小売"
+        }
+      ]
+    },
+    {
+      "key": "egg-poultry-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 147,
+          "header": "57飲食料品小売/57321卵・鳥肉小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "eggs-poultry-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 147,
+          "header": "57飲食料品小売/57321卵・鳥肉小売"
+        }
+      ]
+    },
+    {
+      "key": "fresh-fish-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 148,
+          "header": "57飲食料品小売/57411鮮魚小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "fresh-fish-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 148,
+          "header": "57飲食料品小売/57411鮮魚小売"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 149,
+          "header": "57飲食料品小売/57511野菜小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "vegetables-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 149,
+          "header": "57飲食料品小売/57511野菜小売"
+        }
+      ]
+    },
+    {
+      "key": "fruit-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 150,
+          "header": "57飲食料品小売/57521果実小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "fruit-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 150,
+          "header": "57飲食料品小売/57521果実小売"
+        }
+      ]
+    },
+    {
+      "key": "made-on-site-confectionery-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 151,
+          "header": "57飲食料品小売/57611菓子(製造)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "confectionery-made-in-store-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 151,
+          "header": "57飲食料品小売/57611菓子(製造)小売"
+        }
+      ]
+    },
+    {
+      "key": "purchased-confectionery-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 152,
+          "header": "57飲食料品小売/57621菓子(非製造)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "confectionery-bought-in-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 152,
+          "header": "57飲食料品小売/57621菓子(非製造)小売"
+        }
+      ]
+    },
+    {
+      "key": "made-on-site-bread-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 153,
+          "header": "57飲食料品小売/57631パン(製造)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bread-baked-in-store-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 153,
+          "header": "57飲食料品小売/57631パン(製造)小売"
+        }
+      ]
+    },
+    {
+      "key": "purchased-bread-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 154,
+          "header": "57飲食料品小売/57641パン(非製造)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bread-bought-in-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 154,
+          "header": "57飲食料品小売/57641パン(非製造)小売"
+        }
+      ]
+    },
+    {
+      "key": "rice-grain-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 155,
+          "header": "57飲食料品小売/57711米穀類小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "rice-grains-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 155,
+          "header": "57飲食料品小売/57711米穀類小売"
+        }
+      ]
+    },
+    {
+      "key": "milk-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 156,
+          "header": "57飲食料品小売/57921牛乳小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "milk-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 156,
+          "header": "57飲食料品小売/57921牛乳小売"
+        }
+      ]
+    },
+    {
+      "key": "beverage-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 157,
+          "header": "57飲食料品小売/57931飲料(牛乳を除く・茶類飲料を含む)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "beverages-excluding-milk-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 157,
+          "header": "57飲食料品小売/57931飲料(牛乳を除く・茶類飲料を含む)小売"
+        }
+      ]
+    },
+    {
+      "key": "tea-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 158,
+          "header": "57飲食料品小売/57941茶類小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "tea-leaves-coffee-beans-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 158,
+          "header": "57飲食料品小売/57941茶類小売"
+        }
+      ]
+    },
+    {
+      "key": "ready-meal-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 159,
+          "header": "57飲食料品小売/57951料理品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "prepared-food-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 159,
+          "header": "57飲食料品小売/57951料理品小売"
+        }
+      ]
+    },
+    {
+      "key": "tofu-fish-paste-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 160,
+          "header": "57飲食料品小売/57961豆腐・かまぼこ等小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "tofu-fish-paste-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 160,
+          "header": "57飲食料品小売/57961豆腐・かまぼこ等小売"
+        }
+      ]
+    },
+    {
+      "key": "dried-food-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 161,
+          "header": "57飲食料品小売/57971乾物小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "new-passenger-car-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 164,
+          "header": "58自動車・自転車小売/58111乗用車(新車)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "new-passenger-car-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 164,
+          "header": "58自動車・自転車小売/58111乗用車(新車)小売"
+        }
+      ]
+    },
+    {
+      "key": "new-truck-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 165,
+          "header": "58自動車・自転車小売/58112トラック(新車)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "used-passenger-car-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 166,
+          "header": "58自動車・自転車小売/58121乗用車(中古)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "used-passenger-car-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 166,
+          "header": "58自動車・自転車小売/58121乗用車(中古)小売"
+        }
+      ]
+    },
+    {
+      "key": "used-truck-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 167,
+          "header": "58自動車・自転車小売/58122トラック(中古)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "used-truck-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 167,
+          "header": "58自動車・自転車小売/58122トラック(中古)小売"
+        }
+      ]
+    },
+    {
+      "key": "auto-parts-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 168,
+          "header": "58自動車・自転車小売/58131自動車部分品・附属品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "auto-parts-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 168,
+          "header": "58自動車・自転車小売/58131自動車部分品・附属品小売"
+        }
+      ]
+    },
+    {
+      "key": "motorcycle-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 169,
+          "header": "58自動車・自転車小売/58141二輪自動車小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "motorcycle-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 169,
+          "header": "58自動車・自転車小売/58141二輪自動車小売"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 170,
+          "header": "58自動車・自転車小売/58211自転車小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 170,
+          "header": "58自動車・自転車小売/58211自転車小売"
+        }
+      ]
+    },
+    {
+      "key": "furniture-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 172,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59111家具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "furniture-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 172,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59111家具小売"
+        }
+      ]
+    },
+    {
+      "key": "carpet-curtain-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 173,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59112じゅうたん・カーテン小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "carpet-curtain-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 173,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59112じゅうたん・カーテン小売"
+        }
+      ]
+    },
+    {
+      "key": "fittings-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 174,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59121建具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "tatami-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 175,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59131畳小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "religious-goods-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 176,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59141宗教用具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "religious-articles-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 176,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59141宗教用具小売"
+        }
+      ]
+    },
+    {
+      "key": "electric-office-machine-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 178,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59221電気事務機械器具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "office-electronics-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 178,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59221電気事務機械器具小売"
+        }
+      ]
+    },
+    {
+      "key": "sewing-knitting-machine-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 179,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59291ミシン・編機小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "sewing-machine-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 179,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59291ミシン・編機小売"
+        }
+      ]
+    },
+    {
+      "key": "hardware-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 181,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59911金物小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "hardware-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 181,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59911金物小売"
+        }
+      ]
+    },
+    {
+      "key": "household-sundries-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 182,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59921荒物小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "sundry-goods-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 182,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59921荒物小売"
+        }
+      ]
+    },
+    {
+      "key": "pottery-glassware-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 183,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59931陶磁器・ガラス器小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "pottery-glassware-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 183,
+          "header": "59家具・じゅう器・家庭用機械器具小売/59931陶磁器・ガラス器小売"
+        }
+      ]
+    },
+    {
+      "key": "otc-drug-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 186,
+          "header": "60その他の小売/60111一般用医薬品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "otc-medicine-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 186,
+          "header": "60その他の小売/60111一般用医薬品小売"
+        }
+      ]
+    },
+    {
+      "key": "prescription-drug-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 187,
+          "header": "60その他の小売/60121医療用医薬品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "prescription-medicine-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 187,
+          "header": "60その他の小売/60121医療用医薬品小売"
+        }
+      ]
+    },
+    {
+      "key": "cosmetics-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 188,
+          "header": "60その他の小売/60131化粧品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "cosmetics-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 188,
+          "header": "60その他の小売/60131化粧品小売"
+        }
+      ]
+    },
+    {
+      "key": "farm-machinery-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 189,
+          "header": "60その他の小売/60211農業用機械器具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "farm-machinery-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 189,
+          "header": "60その他の小売/60211農業用機械器具小売"
+        }
+      ]
+    },
+    {
+      "key": "seed-seedling-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 190,
+          "header": "60その他の小売/60221苗・種子小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "seedlings-seeds-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 190,
+          "header": "60その他の小売/60221苗・種子小売"
+        }
+      ]
+    },
+    {
+      "key": "fertilizer-feed-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 191,
+          "header": "60その他の小売/60231肥料・飼料小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "fertilizer-feed-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 191,
+          "header": "60その他の小売/60231肥料・飼料小売"
+        }
+      ]
+    },
+    {
+      "key": "gasoline-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 192,
+          "header": "60その他の小売/60311揮発油小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "gasoline-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 192,
+          "header": "60その他の小売/60311揮発油小売"
+        }
+      ]
+    },
+    {
+      "key": "diesel-oil-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 193,
+          "header": "60その他の小売/60312軽油小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "diesel-fuel-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 193,
+          "header": "60その他の小売/60312軽油小売"
+        }
+      ]
+    },
+    {
+      "key": "heavy-oil-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 194,
+          "header": "60その他の小売/60313重油小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "butane-gas-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 195,
+          "header": "60その他の小売/60314ブタンガス小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "kerosene-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 197,
+          "header": "60その他の小売/60321灯油小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "kerosene-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 197,
+          "header": "60その他の小売/60321灯油小売"
+        }
+      ]
+    },
+    {
+      "key": "propane-gas-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 198,
+          "header": "60その他の小売/60322プロパンガス小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "propane-gas-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 198,
+          "header": "60その他の小売/60322プロパンガス小売"
+        }
+      ]
+    },
+    {
+      "key": "book-magazine-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 200,
+          "header": "60その他の小売/60411書籍・雑誌小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "new-books-magazines-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 200,
+          "header": "60その他の小売/60411書籍・雑誌小売"
+        }
+      ]
+    },
+    {
+      "key": "newspaper-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 201,
+          "header": "60その他の小売/60421新聞小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "paper-stationery-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 202,
+          "header": "60その他の小売/60431紙・文房具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "paper-stationery-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 202,
+          "header": "60その他の小売/60431紙・文房具小売"
+        }
+      ]
+    },
+    {
+      "key": "sporting-goods-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 203,
+          "header": "60その他の小売/60511スポーツ用品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "sporting-goods-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 203,
+          "header": "60その他の小売/60511スポーツ用品小売"
+        }
+      ]
+    },
+    {
+      "key": "toy-entertainment-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 204,
+          "header": "60その他の小売/60521がん具・娯楽用品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "toys-hobby-goods-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 204,
+          "header": "60その他の小売/60521がん具・娯楽用品小売"
+        }
+      ]
+    },
+    {
+      "key": "clock-eyewear-optical-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 207,
+          "header": "60その他の小売/60711時計・眼鏡・光学機械小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "watches-glasses-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 207,
+          "header": "60その他の小売/60711時計・眼鏡・光学機械小売"
+        }
+      ]
+    },
+    {
+      "key": "tobacco-smoking-goods-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 208,
+          "header": "60その他の小売/60911たばこ・喫煙具小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "tobacco-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 208,
+          "header": "60その他の小売/60911たばこ・喫煙具小売"
+        }
+      ]
+    },
+    {
+      "key": "flower-plant-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 209,
+          "header": "60その他の小売/60921花・植木小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "flowers-plants-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 209,
+          "header": "60その他の小売/60921花・植木小売"
+        }
+      ]
+    },
+    {
+      "key": "building-material-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 210,
+          "header": "60その他の小売/60931建築材料小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "building-materials-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 210,
+          "header": "60その他の小売/60931建築材料小売"
+        }
+      ]
+    },
+    {
+      "key": "jewelry-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 211,
+          "header": "60その他の小売/60941ジュエリー製品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "jewelry-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 211,
+          "header": "60その他の小売/60941ジュエリー製品小売"
+        }
+      ]
+    },
+    {
+      "key": "pet-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 212,
+          "header": "60その他の小売/60951ペット小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "pets-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 212,
+          "header": "60その他の小売/60951ペット小売"
+        }
+      ]
+    },
+    {
+      "key": "pet-supplies-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 213,
+          "header": "60その他の小売/60952ペット用品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "pet-supplies-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 213,
+          "header": "60その他の小売/60952ペット用品小売"
+        }
+      ]
+    },
+    {
+      "key": "antique-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 214,
+          "header": "60その他の小売/60961骨とう品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "secondhand-goods-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 215,
+          "header": "60その他の小売/60971他の中古品(骨とう品を除く)小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "secondhand-goods-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 215,
+          "header": "60その他の小売/60971他の中古品(骨とう品を除く)小売"
+        }
+      ]
+    },
+    {
+      "key": "souvenir-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 216,
+          "header": "60その他の小売/60991みやげ品小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "souvenir-retail-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 216,
+          "header": "60その他の小売/60991みやげ品小売"
+        }
+      ]
+    },
+    {
+      "key": "detergent-retail-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 217,
+          "header": "60その他の小売/60992合成洗剤小売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "detergent-retail-item-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 217,
+          "header": "60その他の小売/60992合成洗剤小売"
+        }
+      ]
+    },
+    {
+      "key": "chemical-fiber-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 8,
+          "header": "501繊維品(衣服、身の回り品を除く)卸売/50121化学繊維卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "shoe-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 17,
+          "header": "502衣服・身の回り品卸売/50251靴卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "shoe-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 17,
+          "header": "502衣服・身の回り品卸売/50251靴卸売"
+        }
+      ]
+    },
+    {
+      "key": "footwear-except-shoe-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 18,
+          "header": "502衣服・身の回り品卸売/50261履物(靴を除く)卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "footwear-except-shoe-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 18,
+          "header": "502衣服・身の回り品卸売/50261履物(靴を除く)卸売"
+        }
+      ]
+    },
+    {
+      "key": "sugar-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 30,
+          "header": "512食料・飲料卸売/51211砂糖卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "sugar-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 30,
+          "header": "512食料・飲料卸売/51211砂糖卸売"
+        }
+      ]
+    },
+    {
+      "key": "miso-soy-sauce-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 31,
+          "header": "512食料・飲料卸売/51221味そ・しょう油卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "canned-bottled-food-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 34,
+          "header": "512食料・飲料卸売/51251缶詰・瓶詰食品(気密容器入りのもの)卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "canned-bottled-food-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 34,
+          "header": "512食料・飲料卸売/51251缶詰・瓶詰食品(気密容器入りのもの)卸売"
+        }
+      ]
+    },
+    {
+      "key": "dye-pigment-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 47,
+          "header": "522化学製品卸売/52221染料・顔料卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "oil-wax-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 48,
+          "header": "522化学製品卸売/52231油脂・ろう卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "gasoline-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 52,
+          "header": "523鉱物・金属材料卸売/52312揮発油卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "gasoline-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 52,
+          "header": "523鉱物・金属材料卸売/52312揮発油卸売"
+        }
+      ]
+    },
+    {
+      "key": "kerosene-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 53,
+          "header": "523鉱物・金属材料卸売/52313灯油卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "kerosene-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 53,
+          "header": "523鉱物・金属材料卸売/52313灯油卸売"
+        }
+      ]
+    },
+    {
+      "key": "diesel-oil-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 54,
+          "header": "523鉱物・金属材料卸売/52314軽油卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "heavy-oil-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 55,
+          "header": "523鉱物・金属材料卸売/52315重油卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "heavy-oil-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 55,
+          "header": "523鉱物・金属材料卸売/52315重油卸売"
+        }
+      ]
+    },
+    {
+      "key": "lpg-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 56,
+          "header": "523鉱物・金属材料卸売/52316液化石油ガス(LPG)卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "lpg-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 56,
+          "header": "523鉱物・金属材料卸売/52316液化石油ガス(LPG)卸売"
+        }
+      ]
+    },
+    {
+      "key": "textile-machinery-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 76,
+          "header": "531一般機械器具卸売/53192繊維機械器具卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "pump-compressor-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 77,
+          "header": "531一般機械器具卸売/53193ポンプ・圧縮機卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "pump-compressor-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 77,
+          "header": "531一般機械器具卸売/53193ポンプ・圧縮機卸売"
+        }
+      ]
+    },
+    {
+      "key": "passenger-car-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 80,
+          "header": "532自動車卸売/53211乗用車卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "passenger-car-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 80,
+          "header": "532自動車卸売/53211乗用車卸売"
+        }
+      ]
+    },
+    {
+      "key": "truck-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 81,
+          "header": "532自動車卸売/53212トラック卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "truck-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 81,
+          "header": "532自動車卸売/53212トラック卸売"
+        }
+      ]
+    },
+    {
+      "key": "motorcycle-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 82,
+          "header": "532自動車卸売/53213二輪自動車卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "motorcycle-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 82,
+          "header": "532自動車卸売/53213二輪自動車卸売"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 90,
+          "header": "539その他の機械器具卸売/53911自転車卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bicycle-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 90,
+          "header": "539その他の機械器具卸売/53911自転車卸売"
+        }
+      ]
+    },
+    {
+      "key": "clock-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 93,
+          "header": "539その他の機械器具卸売/53922時計卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "clock-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 93,
+          "header": "539その他の機械器具卸売/53922時計卸売"
+        }
+      ]
+    },
+    {
+      "key": "cosmetics-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 106,
+          "header": "542医薬品・化粧品等卸売/54231化粧品卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "cosmetics-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 106,
+          "header": "542医薬品・化粧品等卸売/54231化粧品卸売"
+        }
+      ]
+    },
+    {
+      "key": "bar-soap-wholesale-goods-seller-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "事業所数",
+          "column": 107,
+          "header": "542医薬品・化粧品等卸売/54232石けん卸売/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "bar-soap-wholesale-goods-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269927",
+          "sheet": "年間商品販売額",
+          "column": 107,
+          "header": "542医薬品・化粧品等卸売/54232石けん卸売"
+        }
+      ]
+    },
+    {
+      "key": "textile-apparel-wholesale-group-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 14,
+          "header": "50:繊維・衣服等卸売業/事業所数"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 11,
+          "header": "50:繊維・衣服等卸売業/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "textile-apparel-wholesale-group-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 15,
+          "header": "50:繊維・衣服等卸売業/従業者数(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 12,
+          "header": "50:繊維・衣服等卸売業/従業者数(人)"
+        }
+      ]
+    },
+    {
+      "key": "textile-apparel-wholesale-group-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 16,
+          "header": "50:繊維・衣服等卸売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 13,
+          "header": "50:繊維・衣服等卸売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "food-drink-wholesale-group-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 18,
+          "header": "51:飲食料品卸売業/事業所数"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 14,
+          "header": "51:飲食料品卸売業/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "food-drink-wholesale-group-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 19,
+          "header": "51:飲食料品卸売業/従業者数(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 15,
+          "header": "51:飲食料品卸売業/従業者数(人)"
+        }
+      ]
+    },
+    {
+      "key": "food-drink-wholesale-group-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 20,
+          "header": "51:飲食料品卸売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 16,
+          "header": "51:飲食料品卸売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "building-material-mineral-metal-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 22,
+          "header": "52:建設材料、鉱物・金属材料等卸売業/事業所数"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 17,
+          "header": "52:建設材料、鉱物・金属材料等卸売業/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "building-material-mineral-metal-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 23,
+          "header": "52:建設材料、鉱物・金属材料等卸売業/従業者数(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 18,
+          "header": "52:建設材料、鉱物・金属材料等卸売業/従業者数(人)"
+        }
+      ]
+    },
+    {
+      "key": "building-material-mineral-metal-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 24,
+          "header": "52:建設材料、鉱物・金属材料等卸売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 19,
+          "header": "52:建設材料、鉱物・金属材料等卸売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "machinery-wholesale-group-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 26,
+          "header": "53:機械器具卸売業/事業所数"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 20,
+          "header": "53:機械器具卸売業/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "machinery-wholesale-group-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 27,
+          "header": "53:機械器具卸売業/従業者数(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 21,
+          "header": "53:機械器具卸売業/従業者数(人)"
+        }
+      ]
+    },
+    {
+      "key": "machinery-wholesale-group-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 28,
+          "header": "53:機械器具卸売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 22,
+          "header": "53:機械器具卸売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "general-merchandise-wholesale-establishments",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 10,
+          "header": "49:各種商品卸売業/事業所数"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 8,
+          "header": "49:各種商品卸売業/事業所数"
+        }
+      ]
+    },
+    {
+      "key": "general-merchandise-wholesale-workers",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 11,
+          "header": "49:各種商品卸売業/従業者数(人)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 9,
+          "header": "49:各種商品卸売業/従業者数(人)"
+        }
+      ]
+    },
+    {
+      "key": "general-merchandise-wholesale-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 12,
+          "header": "49:各種商品卸売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 10,
+          "header": "49:各種商品卸売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "apparel-retail-group-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 46,
+          "header": "56:織物・衣服・身の回り品小売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 36,
+          "header": "56:織物・衣服・身の回り品小売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "food-retail-group-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 51,
+          "header": "57:飲食料品小売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 40,
+          "header": "57:飲食料品小売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "other-retail-group-sales",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 66,
+          "header": "60:その他の小売業/年間商品販売額(百万円)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 52,
+          "header": "60:その他の小売業/年間商品販売額(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "other-retail-group-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 68,
+          "header": "60:その他の小売業/売場面積(m2)"
+        },
+        {
+          "year": 2004,
+          "file": "000002266897",
+          "sheet": "第３表",
+          "column": 53,
+          "header": "60:その他の小売業/売場面積(m2)"
+        }
+      ]
+    },
+    {
+      "key": "shopping-street-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266930",
+          "sheet": "第９表",
+          "block": 1,
+          "column": 4,
+          "header": "住宅地区/工業地区/その他地区/計/駅周辺型商業集積地区/市街地型商業集積地区/住宅地背景型商業集積地区/ロードサイド型商業集積地区/その他の商業集積地区/オフィス街地区/住宅地区/工業地区/その他地区"
+        }
+      ]
+    },
+    {
+      "key": "shopping-street-retail-establishment-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266930",
+          "sheet": "第９表",
+          "block": 1,
+          "column": 5,
+          "header": ""
+        }
+      ]
+    },
+    {
+      "key": "large-scale-retail-location-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266930",
+          "sheet": "第９表",
+          "column": 12,
+          "header": "大規模小売店舗/大規模小売店舗数/(m2)"
+        }
+      ]
+    },
+    {
+      "key": "large-scale-retail-tenant-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266930",
+          "sheet": "第９表",
+          "column": 13,
+          "header": "大規模小売店舗/大規模小売店舗内事業所数/(m2)"
+        }
+      ]
+    },
+    {
+      "key": "large-scale-retail-sales-floor-area",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266930",
+          "sheet": "第９表",
+          "column": 19,
+          "header": "大規模小売店舗/売場面積/(m2)"
+        }
+      ]
+    },
+    {
+      "key": "very-large-retail-location-count",
+      "mode": "add-years",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2004,
+          "file": "000002266930",
+          "sheet": "第１０表",
+          "column": 20,
+          "header": "大規模小売店舗面積規模別/10000m2以上/大規模小売店舗数/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "wholesale-goods-inventory-value",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 9,
+          "header": "卸売業計/商品手持額(百万円)"
+        },
+        {
+          "year": 2007,
+          "file": "000002253704",
+          "sheet": "概況第３表",
+          "column": 9,
+          "header": "概況第3表都道府県別、産業分類中分類別の事業所数、従業者数、年間商品販売額、商品手持額及び売場面積/卸売業計/商品手持額/(百万円)"
+        }
+      ]
+    },
+    {
+      "key": "retail-goods-inventory-value",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000002269926",
+          "sheet": "第３表",
+          "column": 37,
+          "header": "小売業計/商品手持額(百万円)"
+        },
+        {
+          "year": 2007,
+          "file": "000002253704",
+          "sheet": "概況第３表",
+          "column": 37,
+          "header": "概況第3表都道府県別、産業分類中分類別の事業所数、従業者数、年間商品販売額、商品手持額及び売場面積/小売業計/商品手持額/(百万円)"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "1999年の中分類別の店の数・働く人・販売額",
+      "reason": "2002年に産業分類が変わる前の区分で、既存の指標の区分とそろうか表の中で確かめられない"
+    },
+    {
+      "what": "1999年の立地環境別・大規模小売店舗別の集計",
+      "reason": "大規模小売店舗の範囲と商業集積地区の決め方が2004年以降と同じか表に書かれておらず、既存の指標につなげない"
+    },
+    {
+      "what": "1999〜2004年の業態別の集計、コンビニの終日営業の割合",
+      "reason": "既存の指標に同じ年の値がある"
+    },
+    {
+      "what": "2004年の駅周辺・市街地・住宅地・ロードサイド別の店の数",
+      "reason": "より新しい2007年・2014年の同じ集計がe-Statのデータベースにあり、そちらを元に作る題材"
+    },
+    {
+      "what": "卸売の品目のうち既存の指標に無いもの・「その他」の品目",
+      "reason": "複数の品をまとめた残りの区分か、2002年の1時点しかなく新しい年は品目の区分が違う"
+    },
+    {
+      "what": "既存の指標と水準が大きく違う品目 (帽子・ネクタイなどの洋品雑貨の小売販売額、畳の小売販売額、カメラ・写真用品を売る店の数、カメラ・写真用品の小売販売額、化学繊維の卸売販売額、みそ・しょうゆの卸売販売額、染料・顔料の卸売販売額、油脂・ろうの卸売販売額、原油を扱う卸売事業所の数、汎用エンジンを扱う卸売事業所の数、汎用エンジンの卸売販売額、カメラを扱う卸売事業所の数、カメラの卸売販売額)",
+      "reason": "2002年と前後の回で品目の範囲が同じと確かめられない"
+    },
+    {
+      "what": "品目別の販売額と店の数の2002年の値 (antiques-retail-item-sales・butane-gas-retail-item-sales・crude-oil-wholesale-goods-sales・diesel-oil-wholesale-goods-sales・dried-food-retail-item-sales・fittings-retail-item-sales・footwear-excluding-shoes-retail-item-sales・heavy-oil-retail-item-sales・kimono-fabric-retail-item-sales・musical-instrument-retail-goods-seller-count・musical-instruments-retail-item-sales・new-truck-retail-item-sales・tanned-leather-wholesale-goods-seller-count・textile-machinery-wholesale-goods-sales)",
+      "reason": "公開中の2014年か2021年の値と、水準が3倍以上違うか県の並びの相関が0.75に届かず、品目の範囲が同じと確かめられない"
+    }
+  ]
+}

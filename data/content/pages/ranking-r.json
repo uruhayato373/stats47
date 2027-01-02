@@ -2,6 +2,14 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:rabies-vaccination-certificates-calendar-year",
+      "kind": "ranking",
+      "key": "rabies-vaccination-certificates-calendar-year",
+      "title": "狂犬病の予防注射済票の交付数",
+      "href": "/ranking/rabies-vaccination-certificates-calendar-year",
+      "published": false
+    },
+    {
       "id": "ranking:rabies-vaccination-dogs",
       "kind": "ranking",
       "key": "rabies-vaccination-dogs",
@@ -80,6 +88,22 @@
       "title": "ラディッシュの出荷量",
       "href": "/ranking/radish-shipment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:rail-travel-cost-to-tokyo",
+      "kind": "ranking",
+      "key": "rail-travel-cost-to-tokyo",
+      "title": "鉄道で東京へ行くのにかかる費用",
+      "href": "/ranking/rail-travel-cost-to-tokyo",
+      "published": false
+    },
+    {
+      "id": "ranking:rail-travel-time-to-tokyo",
+      "kind": "ranking",
+      "key": "rail-travel-time-to-tokyo",
+      "title": "鉄道で東京へ行くのにかかる時間",
+      "href": "/ranking/rail-travel-time-to-tokyo",
+      "published": false
     },
     {
       "id": "ranking:railway-car-part-producer-establishment-count",
@@ -192,6 +216,14 @@
       "title": "鉄道車両用部分品製造業の従業者数",
       "href": "/ranking/railway-vehicle-part-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rain-shelter-facility-area",
+      "kind": "ranking",
+      "key": "rain-shelter-facility-area",
+      "title": "雨よけ施設の面積",
+      "href": "/ranking/rain-shelter-facility-area",
+      "published": false
     },
     {
       "id": "ranking:rainbow-red-kiwifruit-cultivated-area",
@@ -410,6 +442,14 @@
       "published": true
     },
     {
+      "id": "ranking:raw-chinese-noodle-production-volume",
+      "kind": "ranking",
+      "key": "raw-chinese-noodle-production-volume",
+      "title": "生の中華めんの生産量",
+      "href": "/ranking/raw-chinese-noodle-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:raw-lacquer-production-volume",
       "kind": "ranking",
       "key": "raw-lacquer-production-volume",
@@ -522,6 +562,22 @@
       "published": true
     },
     {
+      "id": "ranking:raw-soba-production-volume",
+      "kind": "ranking",
+      "key": "raw-soba-production-volume",
+      "title": "生そばの生産量",
+      "href": "/ranking/raw-soba-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-udon-production-volume",
+      "kind": "ranking",
+      "key": "raw-udon-production-volume",
+      "title": "生うどんの生産量",
+      "href": "/ranking/raw-udon-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:reaction-furnace-nitrogen-oxide-emissions",
       "kind": "ranking",
       "key": "reaction-furnace-nitrogen-oxide-emissions",
@@ -552,6 +608,30 @@
       "title": "生コンクリート製造業の従業者数",
       "href": "/ranking/ready-mixed-concrete-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-mixer-count",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-mixer-count",
+      "title": "生コンクリートを練るミキサの数",
+      "href": "/ranking/ready-mixed-concrete-mixer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-monthly-capacity",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-monthly-capacity",
+      "title": "生コンクリートの1か月の生産能力",
+      "href": "/ranking/ready-mixed-concrete-monthly-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:ready-mixed-concrete-plant-count",
+      "kind": "ranking",
+      "key": "ready-mixed-concrete-plant-count",
+      "title": "生コンクリートの製造設備の数",
+      "href": "/ranking/ready-mixed-concrete-plant-count",
+      "published": false
     },
     {
       "id": "ranking:ready-mixed-concrete-producer-establishment-count",
@@ -1160,6 +1240,14 @@
       "title": "再生骨材の生産事業所数",
       "href": "/ranking/recycled-aggregate-producer-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:recycled-aggregate-production-weight",
+      "kind": "ranking",
+      "key": "recycled-aggregate-production-weight",
+      "title": "再生骨材の生産量",
+      "href": "/ranking/recycled-aggregate-production-weight",
+      "published": false
     },
     {
       "id": "ranking:recycled-aggregate-shipment-value",
@@ -2042,6 +2130,30 @@
       "published": true
     },
     {
+      "id": "ranking:regular-employee-job-placements",
+      "kind": "ranking",
+      "key": "regular-employee-job-placements",
+      "title": "正社員の就職件数",
+      "href": "/ranking/regular-employee-job-placements",
+      "published": false
+    },
+    {
+      "id": "ranking:regular-employee-monthly-active-job-openings-annual-total",
+      "kind": "ranking",
+      "key": "regular-employee-monthly-active-job-openings-annual-total",
+      "title": "正社員の月間有効求人数",
+      "href": "/ranking/regular-employee-monthly-active-job-openings-annual-total",
+      "published": false
+    },
+    {
+      "id": "ranking:regular-employee-new-job-openings",
+      "kind": "ranking",
+      "key": "regular-employee-new-job-openings",
+      "title": "正社員の新規求人数",
+      "href": "/ranking/regular-employee-new-job-openings",
+      "published": false
+    },
+    {
       "id": "ranking:regular-employee-share-accommodation-food-establishments",
       "kind": "ranking",
       "key": "regular-employee-share-accommodation-food-establishments",
@@ -2922,6 +3034,22 @@
       "published": true
     },
     {
+      "id": "ranking:research-testing-analysis-industry-employee-count",
+      "kind": "ranking",
+      "key": "research-testing-analysis-industry-employee-count",
+      "title": "研究開発支援検査分析業の従業者数",
+      "href": "/ranking/research-testing-analysis-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:research-testing-analysis-industry-sales-amount",
+      "kind": "ranking",
+      "key": "research-testing-analysis-industry-sales-amount",
+      "title": "研究開発支援検査分析業の年間売上高",
+      "href": "/ranking/research-testing-analysis-industry-sales-amount",
+      "published": false
+    },
+    {
       "id": "ranking:researcher-annual-income",
       "kind": "ranking",
       "key": "researcher-annual-income",
@@ -3338,6 +3466,30 @@
       "published": true
     },
     {
+      "id": "ranking:residential-land-development-area",
+      "kind": "ranking",
+      "key": "residential-land-development-area",
+      "title": "造成が終わった住宅用地の面積",
+      "href": "/ranking/residential-land-development-area",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-land-development-project-count",
+      "kind": "ranking",
+      "key": "residential-land-development-project-count",
+      "title": "住宅用地の造成工事の件数",
+      "href": "/ranking/residential-land-development-project-count",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-land-estate-development-area",
+      "kind": "ranking",
+      "key": "residential-land-estate-development-area",
+      "title": "造成が終わった住宅団地の面積",
+      "href": "/ranking/residential-land-estate-development-area",
+      "published": false
+    },
+    {
       "id": "ranking:residential-land-price-change-rate",
       "kind": "ranking",
       "key": "residential-land-price-change-rate",
@@ -3352,6 +3504,38 @@
       "title": "バブル期と比べた住宅地の地価",
       "href": "/ranking/residential-land-price-index-since-1991",
       "published": true
+    },
+    {
+      "id": "ranking:residential-land-private-development-area",
+      "kind": "ranking",
+      "key": "residential-land-private-development-area",
+      "title": "民間の発注で造成した住宅用地の面積",
+      "href": "/ranking/residential-land-private-development-area",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-land-public-development-area",
+      "kind": "ranking",
+      "key": "residential-land-public-development-area",
+      "title": "公共の発注で造成した住宅用地の面積",
+      "href": "/ranking/residential-land-public-development-area",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-land-small-development-area",
+      "kind": "ranking",
+      "key": "residential-land-small-development-area",
+      "title": "小規模な開発で造成した住宅用地の面積",
+      "href": "/ranking/residential-land-small-development-area",
+      "published": false
+    },
+    {
+      "id": "ranking:residential-land-small-development-project-count",
+      "kind": "ranking",
+      "key": "residential-land-small-development-project-count",
+      "title": "小規模な住宅用地の造成工事の件数",
+      "href": "/ranking/residential-land-small-development-project-count",
+      "published": false
     },
     {
       "id": "ranking:residential-land-transaction-median-price",
@@ -3440,6 +3624,14 @@
       "title": "呼吸器の病気の平均在院日数",
       "href": "/ranking/respiratory-disease-average-length-of-stay",
       "published": true
+    },
+    {
+      "id": "ranking:rest-guidance-persons",
+      "kind": "ranking",
+      "key": "rest-guidance-persons",
+      "title": "保健所や市町村の休養指導を受けた延べ人数",
+      "href": "/ranking/rest-guidance-persons",
+      "published": false
     },
     {
       "id": "ranking:restaurant-count",
@@ -3656,6 +3848,14 @@
       "title": "小売業商品手持額",
       "href": "/ranking/retail-goods-inventory-amount",
       "published": true
+    },
+    {
+      "id": "ranking:retail-goods-inventory-value",
+      "kind": "ranking",
+      "key": "retail-goods-inventory-value",
+      "title": "小売業の商品の在庫額",
+      "href": "/ranking/retail-goods-inventory-value",
+      "published": false
     },
     {
       "id": "ranking:retail-internet-establishment-share",
@@ -4130,6 +4330,14 @@
       "published": true
     },
     {
+      "id": "ranking:rice-business-registration-count",
+      "kind": "ranking",
+      "key": "rice-business-registration-count",
+      "title": "米の出荷・販売の届け出をした事業者の数",
+      "href": "/ranking/rice-business-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:rice-consumption-expenditure",
       "kind": "ranking",
       "key": "rice-consumption-expenditure",
@@ -4194,6 +4402,14 @@
       "published": true
     },
     {
+      "id": "ranking:rice-cracker-factory-count",
+      "kind": "ranking",
+      "key": "rice-cracker-factory-count",
+      "title": "米菓工場の数",
+      "href": "/ranking/rice-cracker-factory-count",
+      "published": false
+    },
+    {
       "id": "ranking:rice-cracker-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "rice-cracker-manufacturing-industry-employee-count",
@@ -4208,6 +4424,14 @@
       "title": "せんべい・あられなど米菓の生産事業所数",
       "href": "/ranking/rice-cracker-producer-establishment-count",
       "published": true
+    },
+    {
+      "id": "ranking:rice-cracker-production-volume",
+      "kind": "ranking",
+      "key": "rice-cracker-production-volume",
+      "title": "せんべい・あられなど米菓の生産量",
+      "href": "/ranking/rice-cracker-production-volume",
+      "published": false
     },
     {
       "id": "ranking:rice-cracker-shipment-value",
@@ -4248,6 +4472,46 @@
       "title": "もみの乾燥を請け負った面積",
       "href": "/ranking/rice-drying-contract-area",
       "published": true
+    },
+    {
+      "id": "ranking:rice-farm-direct-sales-volume",
+      "kind": "ranking",
+      "key": "rice-farm-direct-sales-volume",
+      "title": "農家が農協を通さずに売った米の量",
+      "href": "/ranking/rice-farm-direct-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-food-consumption-volume",
+      "kind": "ranking",
+      "key": "rice-farm-food-consumption-volume",
+      "title": "農家がご飯用に食べた米の量",
+      "href": "/ranking/rice-farm-food-consumption-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-free-transfer-volume",
+      "kind": "ranking",
+      "key": "rice-farm-free-transfer-volume",
+      "title": "農家が無償で譲った米の量",
+      "href": "/ranking/rice-farm-free-transfer-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-glutinous-food-consumption-volume",
+      "kind": "ranking",
+      "key": "rice-farm-glutinous-food-consumption-volume",
+      "title": "農家が食べたもち米の量",
+      "href": "/ranking/rice-farm-glutinous-food-consumption-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-glutinous-sales-volume",
+      "kind": "ranking",
+      "key": "rice-farm-glutinous-sales-volume",
+      "title": "農家が売ったり譲ったりしたもち米の量",
+      "href": "/ranking/rice-farm-glutinous-sales-volume",
+      "published": false
     },
     {
       "id": "ranking:rice-farm-household-consumption",
@@ -4346,6 +4610,46 @@
       "published": true
     },
     {
+      "id": "ranking:rice-farm-october-end-stock-volume",
+      "kind": "ranking",
+      "key": "rice-farm-october-end-stock-volume",
+      "title": "農家が持っている米の在庫",
+      "href": "/ranking/rice-farm-october-end-stock-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-person-monthly-rice-consumption",
+      "kind": "ranking",
+      "key": "rice-farm-person-monthly-rice-consumption",
+      "title": "米農家の人が1か月に食べる米の量",
+      "href": "/ranking/rice-farm-person-monthly-rice-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-purchase-volume",
+      "kind": "ranking",
+      "key": "rice-farm-purchase-volume",
+      "title": "農家が買い入れた米の量",
+      "href": "/ranking/rice-farm-purchase-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-sales-through-coop-volume",
+      "kind": "ranking",
+      "key": "rice-farm-sales-through-coop-volume",
+      "title": "農家が農協などへ売った米の量",
+      "href": "/ranking/rice-farm-sales-through-coop-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-farm-seed-use-volume",
+      "kind": "ranking",
+      "key": "rice-farm-seed-use-volume",
+      "title": "農家が種もみに使った米の量",
+      "href": "/ranking/rice-farm-seed-use-volume",
+      "published": false
+    },
+    {
       "id": "ranking:rice-farming-cooperative-corporation-count",
       "kind": "ranking",
       "key": "rice-farming-cooperative-corporation-count",
@@ -4360,6 +4664,22 @@
       "title": "米作りの10a当たり肥料費",
       "href": "/ranking/rice-fertilizer-cost-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:rice-flour-factory-count",
+      "kind": "ranking",
+      "key": "rice-flour-factory-count",
+      "title": "米粉工場の数",
+      "href": "/ranking/rice-flour-factory-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-flour-production-volume",
+      "kind": "ranking",
+      "key": "rice-flour-production-volume",
+      "title": "米粉の生産量",
+      "href": "/ranking/rice-flour-production-volume",
+      "published": false
     },
     {
       "id": "ranking:rice-full-contract-area",
@@ -4680,6 +5000,14 @@
       "title": "農業産出額に占める米の割合",
       "href": "/ranking/rice-share-of-agricultural-output",
       "published": true
+    },
+    {
+      "id": "ranking:rice-shipped-volume",
+      "kind": "ranking",
+      "key": "rice-shipped-volume",
+      "title": "米の出荷量",
+      "href": "/ranking/rice-shipped-volume",
+      "published": false
     },
     {
       "id": "ranking:rice-staple-food-planted-area",
@@ -5666,6 +5994,14 @@
       "published": true
     },
     {
+      "id": "ranking:row-cover-cultivation-area",
+      "kind": "ranking",
+      "key": "row-cover-cultivation-area",
+      "title": "べたがけ栽培の面積",
+      "href": "/ranking/row-cover-cultivation-area",
+      "published": false
+    },
+    {
       "id": "ranking:row-house-housing-starts",
       "kind": "ranking",
       "key": "row-house-housing-starts",
@@ -6416,6 +6752,22 @@
       "title": "い草の作付面積",
       "href": "/ranking/rush-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:rush-prefecture-report-harvest-volume",
+      "kind": "ranking",
+      "key": "rush-prefecture-report-harvest-volume",
+      "title": "県の報告によるい草の収穫量",
+      "href": "/ranking/rush-prefecture-report-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-prefecture-report-planted-area",
+      "kind": "ranking",
+      "key": "rush-prefecture-report-planted-area",
+      "title": "県の報告によるい草の作付面積",
+      "href": "/ranking/rush-prefecture-report-planted-area",
+      "published": false
     },
     {
       "id": "ranking:rush-yield-per-10a",

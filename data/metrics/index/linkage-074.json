@@ -3841,6 +3841,78 @@
       "themes": []
     },
     {
+      "metricKey": "crushed-stone-for-road-production-weight",
+      "pageId": null,
+      "title": "道路用の砕石の生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-for-road-production-weight",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-orchid-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花の洋ランの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-orchid-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-rose-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のばらの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-rose-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "day-service-users",
       "pageId": "ranking:day-service-users",
       "title": "通所介護利用者数",
@@ -8073,6 +8145,30 @@
       "themes": []
     },
     {
+      "metricKey": "intercity-rail-access-car-park-and-ride-share",
+      "pageId": null,
+      "title": "新幹線や特急の駅まで車で行き駐車する人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031561771"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28a5b5c5bf9c30dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-access-car-park-and-ride-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ja-life-mutual-aid-in-force",
       "pageId": "ranking:ja-life-mutual-aid-in-force",
       "title": "農協の生命総合共済の保有契約高",
@@ -10738,6 +10834,30 @@
       "themes": []
     },
     {
+      "metricKey": "municipal-functional-training-sessions",
+      "pageId": null,
+      "title": "市町村の機能訓練の実施回数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384240"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1482670e251dc619"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-functional-training-sessions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-like-facility-barrier-free-rate",
       "pageId": "ranking:museum-like-facility-barrier-free-rate",
       "title": "バリアフリー設備がある博物館類似施設の割合",
@@ -11423,8 +11543,24 @@
           "statsDataId": "0000010109",
           "cdCat01": "I2701"
         },
-        "derived": false,
-        "configHash": "7999c049a27094c6"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "厚生労働省「地域保健事業報告（保健所運営報告）」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450030"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b71bc57a971b660d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16045,6 +16181,30 @@
       "consumers": [
         {
           "pageId": "ranking:sundry-goods-wholesale-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sweet-bun-production-volume",
+      "pageId": null,
+      "title": "菓子パンの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655721"
+        },
+        "fetcherKey": "manual",
+        "configHash": "18ae462fe970e64e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sweet-bun-production-volume",
           "kind": "ranking"
         }
       ],

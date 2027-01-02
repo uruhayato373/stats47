@@ -4042,10 +4042,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "4d947cfdeda14b0a"
+        "configHash": "7c01600bb9bcdb60"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9186,6 +9205,30 @@
       "themes": []
     },
     {
+      "metricKey": "new-job-openings-general-annual-total",
+      "pageId": null,
+      "title": "新規求人数（一般）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340306"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3ade0dc09f1fc29b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-job-openings-general-annual-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nonregular-reason-household-supplement-rate",
       "pageId": "ranking:nonregular-reason-household-supplement-rate",
       "title": "家計の足しや学費のために非正規やフリーランスで働く人の割合",
@@ -11461,10 +11504,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "72ecb2b32e1a0bd2"
+        "configHash": "69fdce9182c9281e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13953,10 +14009,23 @@
                 "cdCat03": "010010000"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "b63c568cc0cff78f"
+        "configHash": "4fef7bf0f21fb2c3"
       },
       "dependencies": [],
       "normalizationDependencies": [

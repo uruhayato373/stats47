@@ -29,6 +29,17 @@ export const wheatHarvestVolume: MetricConfig = {
   },
   "supplementalSources": [
     {
+      "years": [2003, 2004, 2005, 2006, 2007, 2008],
+      "source": {
+        "kind": "retained-published",
+        "ingest": "estat-files",
+        "displayName": "農林水産省「食糧統計年報」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310",
+      },
+      "entities": ["prefecture"],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+    },
+    {
       "years": [
         2023
       ],

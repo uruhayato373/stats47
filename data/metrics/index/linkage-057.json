@@ -2023,10 +2023,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "5291c49a4a5714c9"
+        "configHash": "0b7cc42e69d772e5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2491,6 +2504,30 @@
       "themes": []
     },
     {
+      "metricKey": "companies-absorbing-merger-count",
+      "pageId": null,
+      "title": "ほかの会社を吸収合併した会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000292733"
+        },
+        "fetcherKey": "manual",
+        "configHash": "90fcdb7487ee2d6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:companies-absorbing-merger-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "company-executives",
       "pageId": "ranking:company-executives",
       "title": "役員数",
@@ -2865,6 +2902,30 @@
       "consumers": [
         {
           "pageId": "ranking:constipation-symptom-person-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-daily-wage-navvy",
+      "pageId": null,
+      "title": "土工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-navvy",
           "kind": "ranking"
         }
       ],
@@ -6857,6 +6918,30 @@
       "themes": []
     },
     {
+      "metricKey": "farmland-sale-reason-poor-land-count",
+      "pageId": null,
+      "title": "不便や低生産を理由に売られた農地の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000010698791"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1fb5f51ce9154a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farmland-sale-reason-poor-land-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "farmland-sale-to-qualified-corporation-area",
       "pageId": "ranking:farmland-sale-to-qualified-corporation-area",
       "title": "農地を持てる農業法人が市町村の計画で買った農地の面積",
@@ -10269,6 +10354,30 @@
       "themes": []
     },
     {
+      "metricKey": "konjac-akagiodama-cultivated-area",
+      "pageId": null,
+      "title": "こんにゃくいも「あかぎおおだま」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519140"
+        },
+        "fetcherKey": "manual",
+        "configHash": "abff8e5f579c9966"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:konjac-akagiodama-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lacquerware-maker-workers",
       "pageId": "ranking:lacquerware-maker-workers",
       "title": "漆器の製造所で働く人の数",
@@ -12296,6 +12405,30 @@
         },
         {
           "pageId": "ranking:moped-count-50cc-or-less",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-health-counseling-participants",
+      "pageId": null,
+      "title": "市町村の健康相談を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384248"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e6f96f96c5940821"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-health-counseling-participants",
           "kind": "ranking"
         }
       ],
@@ -20445,10 +20578,24 @@
                 "cdCat02": "14820"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2000,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "268de7395a5975e6"
+        "configHash": "3cdcf87c4beffeef"
       },
       "dependencies": [],
       "normalizationDependencies": [

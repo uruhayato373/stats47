@@ -3475,6 +3475,30 @@
       ]
     },
     {
+      "metricKey": "crushed-stone-plant-count",
+      "pageId": null,
+      "title": "砕石を生産する事業所の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031946147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b42111afa248cf0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crushed-stone-plant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cut-chrysanthemum-price",
       "pageId": "ranking:cut-chrysanthemum-price",
       "title": "きく（切り花）の価格",
@@ -4869,10 +4893,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "0b43d231915af96e"
+        "configHash": "c24d335f9792493c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4906,10 +4949,29 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "90645a36ba9b7ec9"
+        "configHash": "bc27cf48af76d47b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7907,6 +7969,30 @@
       "themes": []
     },
     {
+      "metricKey": "inspected-sake-rice-volume",
+      "pageId": null,
+      "title": "検査を受けた酒米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722663"
+        },
+        "fetcherKey": "manual",
+        "configHash": "197d49ed3405b85c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inspected-sake-rice-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-service-industry-operating-expenses",
       "pageId": "ranking:internet-service-industry-operating-expenses",
       "title": "サイト運営などのネットサービス業の年間営業費用",
@@ -9352,10 +9438,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "fa0309bd342d4420"
+        "configHash": "db504251a1e8edee"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15602,10 +15701,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「食糧統計年報」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500310"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "c6598c3838c37ea3"
+        "configHash": "048b5828ff8333ab"
       },
       "dependencies": [],
       "normalizationDependencies": [],

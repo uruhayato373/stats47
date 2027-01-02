@@ -5472,6 +5472,30 @@
       ]
     },
     {
+      "metricKey": "cut-lily-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花のゆり1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-lily-wholesale-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-heart-disease-excl-hypertensive-female",
       "pageId": "ranking:deaths-heart-disease-excl-hypertensive-female",
       "title": "心疾患による死亡者数",
@@ -5914,6 +5938,54 @@
         },
         {
           "pageId": "ranking:dwellings-built-2021-2023-sep",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "education-farm-farmer-introduction-municipality-count",
+      "pageId": null,
+      "title": "教育ファームの受け入れ農家を紹介する市区町村の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000008640786"
+        },
+        "fetcherKey": "manual",
+        "configHash": "09bdbdebc440a00e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-farm-farmer-introduction-municipality-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-home-visit-guidance-persons",
+      "pageId": null,
+      "title": "保健師などの訪問指導を受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002388538"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f462767c1015f647"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-home-visit-guidance-persons",
           "kind": "ranking"
         }
       ],
@@ -10511,6 +10583,30 @@
       "themes": []
     },
     {
+      "metricKey": "konjac-native-variety-cultivated-area",
+      "pageId": null,
+      "title": "在来種のこんにゃくいもの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002224381"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e0a7f17836e4185b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:konjac-native-variety-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kuroawabitake-mushroom-production-volume",
       "pageId": "ranking:kuroawabitake-mushroom-production-volume",
       "title": "くろあわびたけの生産量",
@@ -11050,10 +11146,23 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2008
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "cc7b3bf89b2cef5b"
+        "configHash": "e96f38f20a918235"
       },
       "dependencies": [],
       "normalizationDependencies": [

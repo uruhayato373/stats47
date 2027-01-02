@@ -14,7 +14,7 @@ export const shortName = (prefName) => (prefName === '北海道' ? prefName : pr
 
 export function cellValue(cell) {
   let value = cell?.value;
-  if (value && typeof value === 'object') value = value.result ?? value.richText?.map((t) => t.text).join('') ?? null;
+  if (value && typeof value === 'object') value = value.result ?? value.richText?.map((t) => t.text).join('') ?? cell.result ?? null; // 数式の結果が 0 のとき value に result が無い
   return value ?? null;
 }
 

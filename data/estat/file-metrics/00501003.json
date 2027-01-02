@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00501003",
+  "survey": "緑化樹木の生産状況調査",
+  "files": {
+    "000002227208": {
+      "sha256": "12e9abe7ebe157879bf5fc79bed0e9957db538ccf8ed5136331ee5a16a8ebba5",
+      "table": "概要_都道府県別統計表_経営形態別生産事業体数"
+    },
+    "000002227209": {
+      "sha256": "d0de7590cc39107a17cd338b9930a60ec3de138944f5168438b60945adda0d7c",
+      "table": "概要_都道府県別統計表_生産規模別生産事業体数"
+    },
+    "000002227211": {
+      "sha256": "bab6e34762c74c3b32e1eb6003555267b6d0549010118745097c8d46bc7f8214",
+      "table": "概要_都道府県別統計表_生産規模別栽培面積"
+    },
+    "000002227212": {
+      "sha256": "1f44a6ec6586606eb61b5239019f120a2b946dd8b991d62b485c51b1d861e055",
+      "table": "概要_都道府県別統計表_経営形態別平均栽培面積"
+    },
+    "000002227213": {
+      "sha256": "6abfcb84de594599ce90fb4fbbccbb5f13ae319aaccd590992fc2cd1501cafc4",
+      "table": "概要_都道府県別統計表_樹種群別生産本数"
+    },
+    "000002589241": {
+      "sha256": "a6d922087d7fc454b227e28dd50d56797f4e20ea6e3e2dffe639c223f1bf25a2",
+      "table": "概要_都道府県別統計表_経営形態別生産事業体数_特殊樹木"
+    },
+    "000002589242": {
+      "sha256": "7cd5b226222df95d07ad75aa543d19e85d09438f1a90ffc14583ac5a4fd1367f",
+      "table": "概要_都道府県別統計表_生産規模別生産事業体数_特殊樹木"
+    },
+    "000002589244": {
+      "sha256": "7d0bd5c7afca1aac09ac651016b2415a0b1b743cb41dbe704fb0a1c7f4a97709",
+      "table": "概要_都道府県別統計表_生産規模別栽培面積_特殊樹木"
+    },
+    "000002589245": {
+      "sha256": "2e2667a1d9f8f5f25ac15b1cab052610f629d0032802f449cc287b7760168bef",
+      "table": "概要_都道府県別統計表_経営形態別平均栽培面積_特殊樹木"
+    },
+    "000002589246": {
+      "sha256": "115e715116cc5ce8d7fd9cbd94a0cc8d20042db219a8ca3bb3db65f1e5699e1b",
+      "table": "概要_都道府県別統計表_樹種群別生産本数_特殊樹木"
+    },
+    "000004858532": {
+      "sha256": "d308be0f09fd74208a526d3c61d69bfa9b73b34b3e697f8e17d1129671091042",
+      "table": "都道府県別統計表_9_事業体数"
+    },
+    "000004858533": {
+      "sha256": "3207fd167a06c4844a2cbb09d32b9060c0a56ca5c3d9c5b448a8815a13b74e79",
+      "table": "都道府県別統計表_10_生産規模別事業体制"
+    },
+    "000004858535": {
+      "sha256": "c9894cacdc152cafeb376041a53edb21d94838102af95cb319f4b01110d7aa76",
+      "table": "都道府県別統計表_12_生産規模別生産面積"
+    },
+    "000004858536": {
+      "sha256": "2f78f6a5e162c1f7bfef31ac02bfb2a8f1685010c40d2b5cc593544f4cd9844e",
+      "table": "都道府県別統計表_13_経営形態別平均生産面積"
+    },
+    "000004858537": {
+      "sha256": "5985c1e05fd3ea1db84022fe3ff7e13cbaf1aeae1b7eb8bb1ccac1d950e4651a",
+      "table": "都道府県別統計表_14_樹種群別生産本数"
+    },
+    "000004858557": {
+      "sha256": "d3640b28776e9822ea5ae3393be98bbd9f6aa8d38dee65319d4ab01582390440",
+      "table": "都道府県別統計表_9_事業体数"
+    },
+    "000004858558": {
+      "sha256": "78b7ee9447aea1cffe62f52d23c90dae3f4836a73165f7cbb093b7dadcdaf28e",
+      "table": "都道府県別統計表_10_生産規模別事業体数"
+    },
+    "000004858560": {
+      "sha256": "8a9729b3bb446164295116b313f4ddd9059f34213d1faca86c42058cc821bdaa",
+      "table": "都道府県別統計表_12_生産規模別事業体数"
+    },
+    "000004858561": {
+      "sha256": "9e223886b784e3b01ed5bf7a9b82eb3908df110050943f86341ba813f9f3f6f0",
+      "table": "都道府県別統計表_13_経営形態別生産面積"
+    },
+    "000004858562": {
+      "sha256": "e7e727edcb743af27176c8fc88add96f70b8942b1385667e613a5afe390c5763",
+      "table": "都道府県別統計表_14_樹種郡別生産本数"
+    },
+    "000004858714": {
+      "sha256": "5c0c78f4e730e43d0a5c67253ac60ca4bdc21db0a049d431fba88467cf96f72d",
+      "table": "都道府県別統計表_9_事業体数"
+    },
+    "000004858715": {
+      "sha256": "665dc19787edecf2c9e3c3a9059f9025300b6d28db1ce8851e9cef53f7156390",
+      "table": "都道府県別統計表_10_生産規模別事業体数"
+    },
+    "000004858717": {
+      "sha256": "e36893efd7952abb154826f641c3130688f9fa9ea0675e83045218aadabf24cd",
+      "table": "都道府県別統計表_12_生産規模別生産面積"
+    },
+    "000004858718": {
+      "sha256": "af9db8ad7e0104541470dbc13e5ed39779ad3ee773fa95a3861a42504988a144",
+      "table": "都道府県別統計表_13_経営形態別平均生産面積"
+    },
+    "000004858719": {
+      "sha256": "d7d546ec9f039a0cb06d869439b467cece2701ff75131e725c23d4882d66ffc9",
+      "table": "都道府県別統計表_14_樹種群別生産本数"
+    },
+    "000004858871": {
+      "sha256": "b802eb606c8e16e0f41559f6c9732a847baacfa59bee435be32cc169aec35766",
+      "table": "都道府県別統計表_9_経営形態別事業体数"
+    },
+    "000004858872": {
+      "sha256": "01816300b98e9d31e5a567d533ab6383f651169f68a6f684a257d9d136d8d200",
+      "table": "都道府県別統計表_10_生産規模別事業体数"
+    },
+    "000004858874": {
+      "sha256": "1796e7697a85f395ee5acb0d125c2d25379024c5df47b24ecfafae0f6e4b846c",
+      "table": "都道府県別統計表_12_生産規模別生産面積"
+    },
+    "000004858875": {
+      "sha256": "19da9792936caa0e82337e32bcf165d9b7caf82218a9791d4761ffa887b6a0c9",
+      "table": "都道府県別統計表_13_経営形態別平均生産面積"
+    },
+    "000004858876": {
+      "sha256": "945b38118a217bc045a4f2498ae4b114a0c9ba2e932a77b919955cebb213334d",
+      "table": "都道府県別統計表_14_樹種群別生産本数"
+    },
+    "000005901847": {
+      "sha256": "c685738700058e8ccb0284a23dc629a0ba4a23c29749174e171b5994ccde4ae4",
+      "table": "都道府県別統計表_3_経営形態別生産事業体数"
+    },
+    "000005901848": {
+      "sha256": "837aa4583f42f8efde9e1ff1977e83c21dc0dba2032cbf50a30f21cd90a15ab6",
+      "table": "都道府県別統計表_3_生産規模別生産事業体数"
+    },
+    "000005901850": {
+      "sha256": "bde12d1096db2f43556c093f9e7d8c00e688f85883a615c227f904d85d5f1e30",
+      "table": "都道府県別統計表_3_生産規模別栽培面積"
+    },
+    "000005901851": {
+      "sha256": "07603687e782a796e895a0af92e542a358317ca395adad476f845d5cd8e7f3aa",
+      "table": "都道府県別統計表_3_経営形態別平均栽培面積"
+    },
+    "000005901852": {
+      "sha256": "2832ba0e59e7776c012688b4420c1b9d5f31a0d82c3dac9d4dbf2f9e11d0eebb",
+      "table": "都道府県別統計表_3_樹種群別生産本数"
+    },
+    "000008283764": {
+      "sha256": "a9ba2310ed7bb57986f22a87d41c2ce12089472d189312906565efec9fbabee0",
+      "table": "都道府県別統計表_3-1_経営形態別生産事業体数"
+    },
+    "000008283765": {
+      "sha256": "e8f94aae4be8ddde1824bb2cd253dffa4db7dae7df5bfd1961689936a3411cff",
+      "table": "都道府県別統計表_3-2_生産規模別生産事業体数"
+    },
+    "000008283767": {
+      "sha256": "ad9f25975e46b9f748f423c963ddeaa73571394ac8f43b4ad8664e15c3b61a49",
+      "table": "都道府県別統計表_3-4_生産規模別栽培面積"
+    },
+    "000008283768": {
+      "sha256": "cbc7ee48d54f1a5cec45fe129a4c839a2d4e27406d631d8b667179136e3639a4",
+      "table": "都道府県別統計表_3-5_経営形態別平均栽培面積"
+    },
+    "000008283769": {
+      "sha256": "ce3585f972d3de03e6cb71160870ee3a281a12b87324fcee2a120c4ab1599a20",
+      "table": "都道府県別統計表_3-6_樹種群別生産本数"
+    }
+  },
+  "metrics": [
+    {
+      "key": "garden-tree-producer-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858533",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:戸)/合計"
+        },
+        {
+          "year": 2003,
+          "file": "000004858558",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:戸)/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000004858715",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:戸)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000004858872",
+          "sheet": "sheet1",
+          "column": 16,
+          "header": "(単位:戸)/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000002589242",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:戸)/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000002227209",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:事業体)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000005901848",
+          "sheet": "Ⅲ-表2",
+          "column": 6,
+          "header": "(単位:事業体)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000008283765",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:事業体)/合計"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-corporate-producer-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858532",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2003,
+          "file": "000004858557",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2004,
+          "file": "000004858714",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2005,
+          "file": "000004858871",
+          "sheet": "sheet1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2006,
+          "file": "000002589241",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2007,
+          "file": "000002227208",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2008,
+          "file": "000005901847",
+          "sheet": "Ⅲ-表1",
+          "column": 2,
+          "header": "法人"
+        },
+        {
+          "year": 2009,
+          "file": "000008283764",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "法人"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-cultivation-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "scale": 0.01,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858535",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2003,
+          "file": "000004858560",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000004858717",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000004858874",
+          "sheet": "sheet1",
+          "column": 16,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000002589244",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000002227211",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000005901850",
+          "sheet": "Ⅲ-表4",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000008283767",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-area-per-producer",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858536",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2003,
+          "file": "000004858561",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000004858718",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000004858875",
+          "sheet": "sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000002589245",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000002227212",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000005901851",
+          "sheet": "Ⅲ-表5",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000008283768",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "(単位:アール)/合計"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-production-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 2.02,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858537",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2003,
+          "file": "000004858562",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000004858719",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000004858876",
+          "sheet": "sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000002589246",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000002227213",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000005901852",
+          "sheet": "Ⅲ-表6",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000008283769",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "(単位:千本)/合計"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-conifer-production-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858537",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2003,
+          "file": "000004858562",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2004,
+          "file": "000004858719",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2005,
+          "file": "000004858876",
+          "sheet": "sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2006,
+          "file": "000002589246",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2007,
+          "file": "000002227213",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2008,
+          "file": "000005901852",
+          "sheet": "Ⅲ-表6",
+          "column": 1,
+          "header": "針葉樹"
+        },
+        {
+          "year": 2009,
+          "file": "000008283769",
+          "sheet": "Sheet1",
+          "column": 1,
+          "header": "針葉樹"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-evergreen-broadleaf-production-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858537",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2003,
+          "file": "000004858562",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2004,
+          "file": "000004858719",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2005,
+          "file": "000004858876",
+          "sheet": "sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2006,
+          "file": "000002589246",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2007,
+          "file": "000002227213",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2008,
+          "file": "000005901852",
+          "sheet": "Ⅲ-表6",
+          "column": 2,
+          "header": "常緑広葉樹"
+        },
+        {
+          "year": 2009,
+          "file": "000008283769",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "常緑広葉樹"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-deciduous-broadleaf-production-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 1.01,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858537",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2003,
+          "file": "000004858562",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2004,
+          "file": "000004858719",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2005,
+          "file": "000004858876",
+          "sheet": "sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2006,
+          "file": "000002589246",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2007,
+          "file": "000002227213",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2008,
+          "file": "000005901852",
+          "sheet": "Ⅲ-表6",
+          "column": 3,
+          "header": "落葉広葉樹"
+        },
+        {
+          "year": 2009,
+          "file": "000008283769",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "落葉広葉樹"
+        }
+      ]
+    },
+    {
+      "key": "garden-tree-shrub-production-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "sum",
+      "tolerance": 3.03,
+      "points": [
+        {
+          "year": 2002,
+          "file": "000004858537",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2003,
+          "file": "000004858562",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2004,
+          "file": "000004858719",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2005,
+          "file": "000004858876",
+          "sheet": "sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2006,
+          "file": "000002589246",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2007,
+          "file": "000002227213",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2008,
+          "file": "000005901852",
+          "sheet": "Ⅲ-表6",
+          "column": 5,
+          "header": "低木性樹木"
+        },
+        {
+          "year": 2009,
+          "file": "000008283769",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "低木性樹木"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "農家・林家、組合、国や県などの経営形態別の数と面積",
+      "reason": "農家が大半で総数と順位が同じになり、ほかは0でない県が少ない"
+    },
+    {
+      "what": "生産規模別の数と面積",
+      "reason": "規模の区分で分けた事務的な内訳で、総数と順位がほぼ同じになる"
+    },
+    {
+      "what": "高さの規格別の生産本数",
+      "reason": "樹種と高さの掛け合わせで、題だけでは意味が伝わらない"
+    },
+    {
+      "what": "特殊樹木 (ヤシ・ソテツなど) の生産本数",
+      "reason": "県の半分で0で、年ごとの増減が大きく、中身が題で伝わらない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "庭木や緑化樹の生産本数が多い都道府県は？",
+      "rankingKey": "garden-tree-production-count"
+    },
+    {
+      "question": "庭木や緑化樹を生産する農家などの数が多い都道府県は？",
+      "rankingKey": "garden-tree-producer-count"
+    },
+    {
+      "question": "庭木や緑化樹の生産者1戸当たりの栽培面積が広い都道府県は？",
+      "rankingKey": "garden-tree-area-per-producer"
+    }
+  ]
+}

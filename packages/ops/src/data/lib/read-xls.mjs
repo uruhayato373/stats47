@@ -1,6 +1,7 @@
 /**
- * 旧形式 Excel (.xls = OLE2 + BIFF8) の最小リーダ。依存パッケージなしで値だけを読む。
- * 対応: SST 文字列 / LABELSST / LABEL / NUMBER / RK / MULRK / FORMULA(数値結果) / CONTINUE。
+ * 旧形式 Excel (.xls = OLE2 + BIFF8 / BIFF5) の最小リーダ。依存パッケージなしで値だけを読む。
+ * 対応: SST 文字列 / LABELSST / LABEL / RSTRING / NUMBER / RK / MULRK / FORMULA(数値結果) / CONTINUE。
+ * Excel 95 以前の形式 (BIFF5。文字列に幅のフラグが無く、日本語は Shift_JIS) も読む。
  * 書式・日付変換・セル結合は扱わない (数値は生の number、文字列は string)。
  *
  * 使い方: const sheets = readXls(buffer);  // { name, rows: Map<rowIdx, Map<colIdx, value>> }[]
@@ -134,11 +135,22 @@ function parseSst(chunks) {
   return out;
 }
 
+const BIFF8 = 0x0600;
+const shiftJis = new TextDecoder("shift_jis");
+
+/** 文字数の直後 (off) から始まる文字列。BIFF8 は幅のフラグ 1 byte が前に付き、BIFF5 は Shift_JIS の byte 列 */
+function readText(data, off, cch, biff8) {
+  if (!biff8) return shiftJis.decode(data.subarray(off, off + cch));
+  const body = data.subarray(off + 1);
+  return data[off] & 1 ? body.subarray(0, cch * 2).toString("utf16le") : body.subarray(0, cch).toString("latin1");
+}
+
 export function readXls(buffer) {
   const wb = readCfbStream(buffer, ["Workbook", "Book"]);
   const sheets = [];
   let sst = [];
   const recs = [...records(wb)];
+  const biff8 = recs[0].data.readUInt16LE(0) >= BIFF8;
   // SST (+ CONTINUE)
   for (let i = 0; i < recs.length; i++) {
     if (recs[i].id === 0x00fc) {
@@ -153,9 +165,7 @@ export function readXls(buffer) {
   for (const r of recs) {
     if (r.id === 0x0085) {
       const off = r.data.readUInt32LE(0);
-      const cch = r.data[6];
-      const wide = r.data[7] & 1;
-      const name = wide ? r.data.subarray(8, 8 + cch * 2).toString("utf16le") : r.data.subarray(8, 8 + cch).toString("latin1");
+      const name = readText(r.data, 7, r.data[6], biff8);
       sheets.push({ name, offset: off, rows: new Map() });
     }
   }
@@ -178,18 +188,14 @@ export function readXls(buffer) {
         const row = data.readUInt16LE(0), c0 = data.readUInt16LE(2);
         const n = (data.length - 6) / 6;
         for (let k = 0; k < n; k++) set(row, c0 + k, decodeRk(data.readInt32LE(4 + k * 6 + 2)));
-      } else if (id === 0x0204) {
-        const cch = data.readUInt16LE(6);
-        const wide = data[8] & 1;
-        set(data.readUInt16LE(0), data.readUInt16LE(2), wide ? data.subarray(9, 9 + cch * 2).toString("utf16le") : data.subarray(9, 9 + cch).toString("latin1"));
+      } else if (id === 0x0204 || id === 0x00d6) { // LABEL / RSTRING (装飾付きの文字)
+        set(data.readUInt16LE(0), data.readUInt16LE(2), readText(data, 8, data.readUInt16LE(6), biff8));
       } else if (id === 0x0006) {
         const r = data.readUInt16LE(0), c = data.readUInt16LE(2);
         if (data.readUInt16LE(12) !== 0xffff) set(r, c, data.readDoubleLE(6));
         else lastFormula = [r, c];
       } else if (id === 0x0207 && lastFormula) {
-        const cch = data.readUInt16LE(0);
-        const wide = data[2] & 1;
-        set(lastFormula[0], lastFormula[1], wide ? data.subarray(3, 3 + cch * 2).toString("utf16le") : data.subarray(3, 3 + cch).toString("latin1"));
+        set(lastFormula[0], lastFormula[1], readText(data, 2, data.readUInt16LE(0), biff8));
         lastFormula = null;
       }
     }

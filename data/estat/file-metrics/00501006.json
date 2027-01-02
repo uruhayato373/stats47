@@ -1,0 +1,2303 @@
+{
+  "schemaVersion": 1,
+  "statCode": "00501006",
+  "survey": "森林国営保険事業統計書",
+  "files": {
+    "000002028331": {
+      "sha256": "c1f8a0c0d2bd1c9c9b1d84079e3c6ed2462372f123d94e27457775f5a8f6b60d",
+      "table": "事業統計表 平成18年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000002028406": {
+      "sha256": "2efab2ef5d0c6c31fe310bd0a9cfef848c81588c577295825f2f4929537e5649",
+      "table": "事業統計表 平成18年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000002028422": {
+      "sha256": "436f0d347f034e552d69134d0541c3e08e6b63b42beecbe8358e779ee448342e",
+      "table": "付録_1_森林災害被害状況_森林気象災害（都道府県別総括）"
+    },
+    "000002028423": {
+      "sha256": "dd6ca20497a6b388d77e0fdbe1d2cbcdba76f7d32a02b44739ee60c8f5b3873a",
+      "table": "付録_1_森林災害被害状況_森林気象災害（都道府県別、災害別）"
+    },
+    "000002028430": {
+      "sha256": "a2dfda03c2c37cf7ebc049acfda8e5c62e1534268d1579976074e593f191ea2d",
+      "table": "付録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000002315290": {
+      "sha256": "6026d8a622e7db97bb29bcc8cae034a29d021fd2aa1d4661422c3f1fd16a71a2",
+      "table": "事業統計表 平成19年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000002315366": {
+      "sha256": "17f7edfca92e3f696567e3cc32503a1ef992610e6a9133c4358d03a1cbfcbfd6",
+      "table": "事業統計表 平成19年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000002315382": {
+      "sha256": "1d4def2eaab347f6e1dfda6fc466cba51bb3253d1fc252a745db5c4910ef20dd",
+      "table": "付録_1_森林災害被害状況_森林気象災害（都道府県別総括）"
+    },
+    "000002315383": {
+      "sha256": "4e23dbfeab0483df5ea3ea3658ce1d47811bb1298df00d47135f8cca0ad28872",
+      "table": "付録_1_森林災害被害状況_森林気象災害（都道府県別、災害別）"
+    },
+    "000002315390": {
+      "sha256": "1d58181229e1b2c2a95688bc811ad11e54a6378f4fdb05e3f43a01746cc1f44a",
+      "table": "付録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000004939325": {
+      "sha256": "ac2f2e3be7bc6d3f78050a82183abba8f04b8f0bb485fa18dd5d2f7d0df5274f",
+      "table": "事業統計表 平成16年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000004939400": {
+      "sha256": "71b93b44a08209e865671918ef32e2fe5e0e502fdcd2f4385d81f541b6f8a723",
+      "table": "事業統計表 平成16年度都道府県別森林国営保険損害てん補状況_6_保険事故(火災・気象災・噴火災)合計"
+    },
+    "000004939418": {
+      "sha256": "cdb6541578906cb3284eab787bbee294534bfe64a1dba333dc9df6732fc844d3",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別総括"
+    },
+    "000004939419": {
+      "sha256": "063eb0d431db9ee2ee61b99be196a5c9f2803be908d91b95e9b1f801a6e8b884",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別、災害別"
+    },
+    "000004939429": {
+      "sha256": "b7191deb49619e76d351d182b285222eb09da20b849440595919cba42716cc80",
+      "table": "付録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000006270927": {
+      "sha256": "70b4b496fd8429970eb6a1e0f7c44adb2152ffd67a1ae135466e11a2fd1bb031",
+      "table": "事業統計表 平成17年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000006271029": {
+      "sha256": "2fc43a1b733a41d1ed2e5fed1b8e9e8ed14df83978c444a2c7d7505433b655c5",
+      "table": "事業統計表 平成17年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000006271062": {
+      "sha256": "474e687760f5a7cfcbe6a12584c1ab252e5a10c3f3d5a6e9bdb332cf1439d550",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別総括"
+    },
+    "000006271063": {
+      "sha256": "29b3c2ffb7275ad79a07df4419d88ee806e75c3206610a7a7ad0a91dc3a770cf",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別、災害別"
+    },
+    "000006271076": {
+      "sha256": "f920e3a71d8eb79a9dd2da5030d2312825bce3f62fbac14246896b89207f510a",
+      "table": "付録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000006440704": {
+      "sha256": "9b03e9952a870f39ac8eab2257658c4cf036b5fa6d67a39a32e76bc46889686d",
+      "table": "事業統計表 平成20年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000006440779": {
+      "sha256": "560758b6eface8e49d621174654c2eb1024778375c3d88e70b9c981d5291279a",
+      "table": "事業統計表 平成20年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000006440795": {
+      "sha256": "6644f58b2ce130561508f042958d23f9e38f2528572ccb08c9879c6682354edc",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別総括"
+    },
+    "000006440796": {
+      "sha256": "f857af7fb45e2659bc48d48dd2b9b19e28d421a2563565a7868eab26fe96eed0",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別、災害別"
+    },
+    "000006440803": {
+      "sha256": "8c3df06643174a48ecbde8932420dd395acf9151ca49f3c70c5d607b7d949dc1",
+      "table": "付録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000006712203": {
+      "sha256": "7c7dcc456354b7c1971f9c88ab00794377e17645212bfc3a87d9c582617ff100",
+      "table": "事業統計表 平成15年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000006712278": {
+      "sha256": "ec9adea14bbdf038266e07d415d98c957a14ff4faa426286c92fd40108f29b19",
+      "table": "事業統計表 平成15年度都道府県別森林国営保険損害てん補状況_6_保険事故(火災・気象災・噴火災)合計"
+    },
+    "000006712294": {
+      "sha256": "f8c352a042227a76ea458b832c98be6b3ea489d05e8c1c0416a70c4d7f60c6f0",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別総括"
+    },
+    "000006712295": {
+      "sha256": "fdb1587d91705cd34b3aff5a039bbfe71f3e7ea7c09062a8a203ca0baec198d7",
+      "table": "付録_1_森林災害被害状況_森林気象災害都道府県別、災害別"
+    },
+    "000006712302": {
+      "sha256": "d3026f5be3ca92bfc470593201153fd9ec3d9bf5f0c43c45a527eed7d3187cfb",
+      "table": "付録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000008264294": {
+      "sha256": "86b6184121148ca20056b595f6cd93c714722b6cb9c7f7f85c7a93aad0be900b",
+      "table": "事業統計表 平成21年度都道府県別森林国営保険契約状況_2_契約保有高"
+    },
+    "000008264369": {
+      "sha256": "7855301059e0d26fb6fc6e2d6263596d884575629fd348f3bcdfe90a146b70d5",
+      "table": "事業統計表 平成21年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000008264385": {
+      "sha256": "34f7bb81b612a2ee524e03e4416f0b82dbf970f2e992050c1afa4e45b85c5714",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別総括"
+    },
+    "000008264386": {
+      "sha256": "c79b933cbb9f3d07746c44fcbb8b204c77f60def1fdc0f714140575a343d1740",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別、災害別"
+    },
+    "000008264393": {
+      "sha256": "37fb6f3641ec43ac130a176683dee0c7843c4f50276c6762b8210fb3b7f688d9",
+      "table": "附録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000022067834": {
+      "sha256": "0277459462cc49d5a4e2f8dffec662158cf08b0068bfd40859d0b54bb82a6f62",
+      "table": "事業統計表 平成22年度都道府県別森林国営保険契約状況_3_契約保有高"
+    },
+    "000022067909": {
+      "sha256": "ffaed20404dfb07f8563cbe94f4a3f6b6167efc740df16b9948a9c9e7f1c24b6",
+      "table": "事業統計表 平成22年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000022067925": {
+      "sha256": "d7cd4e3f650aa6a331b3e25c8271edca97d2f75ccd7d36b692312d2ea29f1002",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別総括"
+    },
+    "000022067926": {
+      "sha256": "46b5a9fd8453379fd4a0d52309fa5b292fdadaf598c00d5497959369d572a79e",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別、災害別"
+    },
+    "000022067933": {
+      "sha256": "5ceb850d34faf42b6a675b3aa89d8b3b7c2b4856ecf1d8cf18a65159bc87a2a5",
+      "table": "附録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000022068119": {
+      "sha256": "fb8d14d1fc0c487734c2e40e5611bd0ff076604fef1bd12d974bcc1e117ba477",
+      "table": "事業統計表 平成23年度都道府県別森林国営保険契約状況_3_契約保有高"
+    },
+    "000022068194": {
+      "sha256": "6f7b032e76a7e13784a6a9d14dcc882af14c5d6c91e96e2c019b70c356aa9a91",
+      "table": "事業統計表 平成23年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000022068210": {
+      "sha256": "1f3908c14407958427e6ac3d4c99d2a5670065c861221198ad20db840201c2b9",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別総括"
+    },
+    "000022068211": {
+      "sha256": "47d04fd493cc126ace3e5e533b8c70bec4399e2a168b57cfc2238a8e48b9467a",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別、災害別"
+    },
+    "000022068218": {
+      "sha256": "13befa628ff1e1296ac6007431299bd83ddcbc6fcb3003281ffe519f57758ce5",
+      "table": "附録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000023598922": {
+      "sha256": "9ff7fc662e7aebc422637dea6485a01b354e52f770ec6751bd1f51700b7784b1",
+      "table": "事業統計表 平成24年度都道府県別森林国営保険契約状況_3_契約保有高"
+    },
+    "000023598997": {
+      "sha256": "c411f36f1e92d488afe063f2e6a34089d0cfc707081d8aaa2a7eb76342a216b2",
+      "table": "事業統計表 平成24年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000023599013": {
+      "sha256": "58badf56ef7f7e3c62e7fb133fe946288ccad7ee4ee062aca3eba3c95233492f",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別総括"
+    },
+    "000023599014": {
+      "sha256": "61e6fd766fc835f40a8c7edb9748a27045c3d8882e1cc08ba95ce17e935089b6",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別、災害別"
+    },
+    "000023599021": {
+      "sha256": "3eb66b7878ac2ac924747544c377230b3e15a2f4ec43359cedd2e01ab6b31108",
+      "table": "附録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000027241332": {
+      "sha256": "e3820ad79babe288091e02ed5f829e9424dc032240f0e528515966242f419331",
+      "table": "事業統計表 平成25年度都道府県別森林国営保険契約状況_3_契約保有高"
+    },
+    "000027241407": {
+      "sha256": "31aeb986c0198c8b95a9b2f2b769c6a1e6230092e828a315b5dc2752eb4b016e",
+      "table": "事業統計表 平成25年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000027241423": {
+      "sha256": "083134827aecdb5e91c1dcde55bc522032df6289fe817dcbd74b3c8803856ea5",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別総括"
+    },
+    "000027241424": {
+      "sha256": "6826f8dbd7906a17e4e4cf45de16853ad35ba91c31d52ccdf1fc8e32c86129ff",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別、災害別"
+    },
+    "000027241431": {
+      "sha256": "741c8af44e4b0257c3bb53126173f688734f61fe6dffcfec9784bd251f7fef4e",
+      "table": "附録_1_森林災害被害状況_林野火災都道府県別総括"
+    },
+    "000031359736": {
+      "sha256": "0dd9a59d304a2e401201caa4d43c9d53af022cd28909d7dd80b45a57a9f3bea0",
+      "table": "事業統計表 平成26年度都道府県別森林国営保険契約状況_3_契約保有高"
+    },
+    "000031359811": {
+      "sha256": "c400a74e41710a86d2bf47302748a5bb77bf18d93ed37887cea8497e754432c1",
+      "table": "事業統計表 平成26年度都道府県別森林国営保険損害てん補状況_6_保険事故（火災・気象災・噴火災）合計"
+    },
+    "000031359827": {
+      "sha256": "47da902753d0add7d348d0c30185a85dfe78f9d5e957d8880c5c34e499156c83",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別総括"
+    },
+    "000031359828": {
+      "sha256": "eabeb0ec52f20cc007312f7f46847ffb381d50151adcd9eeed123bfa94b6a5f2",
+      "table": "附録_1_森林災害被害状況_森林気象災害 都道府県別、災害別"
+    },
+    "000031359835": {
+      "sha256": "9d231ee7829ecf3a71e046c101fa35e46f38cfda00ddabc7fd3be7936382c031",
+      "table": "附録_1_森林災害被害状況_林野火災都道府県別総括"
+    }
+  },
+  "metrics": [
+    {
+      "key": "forest-insurance-contract-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712203",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "減少分/件数/件"
+        },
+        {
+          "year": 2004,
+          "file": "000004939325",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "平成15年度末契約保有高/件数"
+        },
+        {
+          "year": 2005,
+          "file": "000006270927",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成16年度末契約保有高/件数"
+        },
+        {
+          "year": 2006,
+          "file": "000002028331",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "平成17年度末契約保有高/件数"
+        },
+        {
+          "year": 2007,
+          "file": "000002315290",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "平成18年度末契約保有高/件数"
+        },
+        {
+          "year": 2008,
+          "file": "000006440704",
+          "sheet": "提出用",
+          "column": 4,
+          "header": "平成19年度末契約保有高/件数"
+        },
+        {
+          "year": 2009,
+          "file": "000008264294",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成20年度末契約保有高/件数"
+        },
+        {
+          "year": 2010,
+          "file": "000022067834",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成22年度末契約保有高/件数"
+        },
+        {
+          "year": 2011,
+          "file": "000022068119",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成23年度末契約保有高/件数"
+        },
+        {
+          "year": 2012,
+          "file": "000023598922",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成24年度末契約保有高/件数"
+        },
+        {
+          "year": 2013,
+          "file": "000027241332",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成25年度末契約保有高/件数"
+        },
+        {
+          "year": 2014,
+          "file": "000031359736",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "平成26年度末契約保有高/件数"
+        }
+      ]
+    },
+    {
+      "key": "forest-insurance-contract-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712203",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "平成14年度末契約保有高/面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939325",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "平成15年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2005,
+          "file": "000006270927",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成16年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2006,
+          "file": "000002028331",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "平成17年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2007,
+          "file": "000002315290",
+          "sheet": "Sheet1",
+          "column": 3,
+          "header": "平成18年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2008,
+          "file": "000006440704",
+          "sheet": "提出用",
+          "column": 5,
+          "header": "平成19年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2009,
+          "file": "000008264294",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成20年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2010,
+          "file": "000022067834",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成22年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2011,
+          "file": "000022068119",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成23年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2012,
+          "file": "000023598922",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成24年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2013,
+          "file": "000027241332",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成25年度末契約保有高/面積(ha)"
+        },
+        {
+          "year": 2014,
+          "file": "000031359736",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成26年度末契約保有高/面積(ha)"
+        }
+      ]
+    },
+    {
+      "key": "forest-insurance-coverage-amount",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 1e-06,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712203",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成14年度末契約保有高/責任保険金額/円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939325",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成15年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2005,
+          "file": "000006270927",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "平成16年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2006,
+          "file": "000002028331",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成17年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2007,
+          "file": "000002315290",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "平成18年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2008,
+          "file": "000006440704",
+          "sheet": "提出用",
+          "column": 7,
+          "header": "平成19年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2009,
+          "file": "000008264294",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "平成20年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2010,
+          "file": "000022067834",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "平成22年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2011,
+          "file": "000022068119",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "平成23年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2012,
+          "file": "000023598922",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "平成24年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2013,
+          "file": "000027241332",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "平成25年度末契約保有高/責任保険金額(円)"
+        },
+        {
+          "year": 2014,
+          "file": "000031359736",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "平成26年度末契約保有高/責任保険金額(円)"
+        }
+      ]
+    },
+    {
+      "key": "forest-insurance-claim-count",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712278",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2004,
+          "file": "000004939400",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2005,
+          "file": "000006271029",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2006,
+          "file": "000002028406",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "件数"
+        },
+        {
+          "year": 2007,
+          "file": "000002315366",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "件数"
+        },
+        {
+          "year": 2008,
+          "file": "000006440779",
+          "sheet": "(6)提出",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2009,
+          "file": "000008264369",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2010,
+          "file": "000022067909",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2011,
+          "file": "000022068194",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2012,
+          "file": "000023598997",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2013,
+          "file": "000027241407",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        },
+        {
+          "year": 2014,
+          "file": "000031359811",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "件数"
+        }
+      ]
+    },
+    {
+      "key": "forest-insurance-damage-area",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712278",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000004939400",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000006271029",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000002028406",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000002315366",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000006440779",
+          "sheet": "(6)提出",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000008264369",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2010,
+          "file": "000022067909",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2011,
+          "file": "000022068194",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2012,
+          "file": "000023598997",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000027241407",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        },
+        {
+          "year": 2014,
+          "file": "000031359811",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "損害面積(ha)/合計"
+        }
+      ]
+    },
+    {
+      "key": "forest-insurance-payout",
+      "mode": "new",
+      "dash": "missing",
+      "national": "none",
+      "scale": 1e-06,
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712278",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2004,
+          "file": "000004939400",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2005,
+          "file": "000006271029",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2006,
+          "file": "000002028406",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2007,
+          "file": "000002315366",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2008,
+          "file": "000006440779",
+          "sheet": "(6)提出",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2009,
+          "file": "000008264369",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2010,
+          "file": "000022067909",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2011,
+          "file": "000022068194",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2012,
+          "file": "000023598997",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2013,
+          "file": "000027241407",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        },
+        {
+          "year": 2014,
+          "file": "000031359811",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "保険金(円)/合計"
+        }
+      ]
+    },
+    {
+      "key": "wildland-fire-count",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 1998,
+          "file": "000006712302",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "林野火災(件)/10年"
+        },
+        {
+          "year": 1999,
+          "file": "000004939429",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "林野火災(件)/11年"
+        },
+        {
+          "year": 2000,
+          "file": "000006271076",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "林野火災(件)/12年"
+        },
+        {
+          "year": 2001,
+          "file": "000002028430",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "林野火災(件)/13年"
+        },
+        {
+          "year": 2002,
+          "file": "000002315390",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "林野火災(件)/14年"
+        },
+        {
+          "year": 2003,
+          "file": "000006440803",
+          "sheet": "都道府県別",
+          "column": 4,
+          "header": "林野火災(件)/15年"
+        },
+        {
+          "year": 2004,
+          "file": "000008264393",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "林野火災(件)/16年"
+        },
+        {
+          "year": 2005,
+          "file": "000022067933",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "林野火災(件)/17年"
+        },
+        {
+          "year": 2006,
+          "file": "000022068218",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "林野火災(件)/18年"
+        },
+        {
+          "year": 2007,
+          "file": "000023599021",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "林野火災(件)/19年"
+        },
+        {
+          "year": 2008,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "林野火災(件)/20年"
+        },
+        {
+          "year": 2009,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 5,
+          "header": "林野火災(件)/21年"
+        },
+        {
+          "year": 2010,
+          "file": "000027241431",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "林野火災(件)/22年"
+        },
+        {
+          "year": 2011,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "林野火災(件)/23年"
+        },
+        {
+          "year": 2012,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "林野火災(件)/24年"
+        },
+        {
+          "year": 2013,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "林野火災(件)/25年"
+        }
+      ]
+    },
+    {
+      "key": "wildland-fire-burned-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 1998,
+          "file": "000006712302",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "焼損面積(ha)/10年"
+        },
+        {
+          "year": 1999,
+          "file": "000004939429",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "焼損面積(ha)/11年"
+        },
+        {
+          "year": 2000,
+          "file": "000006271076",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/12年"
+        },
+        {
+          "year": 2001,
+          "file": "000002028430",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "焼損面積(ha)/13年"
+        },
+        {
+          "year": 2002,
+          "file": "000002315390",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "焼損面積(ha)/14年"
+        },
+        {
+          "year": 2003,
+          "file": "000006440803",
+          "sheet": "都道府県別",
+          "column": 9,
+          "header": "焼損面積(ha)/15年"
+        },
+        {
+          "year": 2004,
+          "file": "000008264393",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/16年"
+        },
+        {
+          "year": 2005,
+          "file": "000022067933",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/17年"
+        },
+        {
+          "year": 2006,
+          "file": "000022068218",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/18年"
+        },
+        {
+          "year": 2007,
+          "file": "000023599021",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/19年"
+        },
+        {
+          "year": 2008,
+          "file": "000027241431",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/20年"
+        },
+        {
+          "year": 2009,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "焼損面積(ha)/21年"
+        },
+        {
+          "year": 2010,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "焼損面積(ha)/22年"
+        },
+        {
+          "year": 2011,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "焼損面積(ha)/23年"
+        },
+        {
+          "year": 2012,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "焼損面積(ha)/24年"
+        },
+        {
+          "year": 2013,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 13,
+          "header": "焼損面積(ha)/25年"
+        }
+      ]
+    },
+    {
+      "key": "wildland-fire-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 1998,
+          "file": "000006712302",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "損害額(千円)/10年"
+        },
+        {
+          "year": 1999,
+          "file": "000004939429",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "損害額(千円)/11年"
+        },
+        {
+          "year": 2000,
+          "file": "000006271076",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/12年"
+        },
+        {
+          "year": 2001,
+          "file": "000002028430",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "損害額(千円)/13年"
+        },
+        {
+          "year": 2002,
+          "file": "000002315390",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "損害額(千円)/14年"
+        },
+        {
+          "year": 2003,
+          "file": "000006440803",
+          "sheet": "都道府県別",
+          "column": 14,
+          "header": "損害額(千円)/15年"
+        },
+        {
+          "year": 2004,
+          "file": "000008264393",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/16年"
+        },
+        {
+          "year": 2005,
+          "file": "000022067933",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/17年"
+        },
+        {
+          "year": 2006,
+          "file": "000022068218",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/18年"
+        },
+        {
+          "year": 2007,
+          "file": "000023599021",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/19年"
+        },
+        {
+          "year": 2008,
+          "file": "000027241431",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/20年"
+        },
+        {
+          "year": 2009,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "損害額(千円)/21年"
+        },
+        {
+          "year": 2010,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 15,
+          "header": "損害額(千円)/22年"
+        },
+        {
+          "year": 2011,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "損害額(千円)/23年"
+        },
+        {
+          "year": 2012,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 17,
+          "header": "損害額(千円)/24年"
+        },
+        {
+          "year": 2013,
+          "file": "000031359835",
+          "sheet": "Sheet1",
+          "column": 18,
+          "header": "損害額(千円)/25年"
+        }
+      ]
+    },
+    {
+      "key": "forest-weather-damage-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712294",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939418",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2005,
+          "file": "000006271062",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2006,
+          "file": "000002028422",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2007,
+          "file": "000002315382",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2008,
+          "file": "000006440795",
+          "sheet": "（4）～（6）",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2009,
+          "file": "000008264385",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2010,
+          "file": "000022067925",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2011,
+          "file": "000022068210",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2012,
+          "file": "000023599013",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2013,
+          "file": "000027241423",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        },
+        {
+          "year": 2014,
+          "file": "000031359827",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害面積/ha"
+        }
+      ]
+    },
+    {
+      "key": "forest-weather-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712294",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939418",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000006271062",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2006,
+          "file": "000002028422",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2007,
+          "file": "000002315382",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2008,
+          "file": "000006440795",
+          "sheet": "（4）～（6）",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008264385",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000022067925",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000022068210",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023599013",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000027241423",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        },
+        {
+          "year": 2014,
+          "file": "000031359827",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "気象災害合計/被害額/千円"
+        }
+      ]
+    },
+    {
+      "key": "forest-wind-damage-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 2,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害面積/ha"
+        }
+      ]
+    },
+    {
+      "key": "forest-wind-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 4,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 6,
+          "header": "風害/被害額/千円"
+        }
+      ]
+    },
+    {
+      "key": "forest-flood-damage-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 8,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 7,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 10,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害面積/ha"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害面積/ha"
+        }
+      ]
+    },
+    {
+      "key": "forest-flood-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 10,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 9,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 12,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "水害/被害額/千円"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 11,
+          "header": "水害/被害額/千円"
+        }
+      ]
+    },
+    {
+      "key": "forest-snow-damage-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 12,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 16,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害面積/ha"
+        }
+      ]
+    },
+    {
+      "key": "forest-snow-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 18,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 14,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 18,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 18,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 16,
+          "header": "雪害/被害額/千円"
+        }
+      ]
+    },
+    {
+      "key": "forest-drought-damage-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 20,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 20,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 17,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 17,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 22,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害面積/ha"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害面積/ha"
+        }
+      ]
+    },
+    {
+      "key": "forest-drought-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 19,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 24,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "干害/被害額/千円"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 21,
+          "header": "干害/被害額/千円"
+        }
+      ]
+    },
+    {
+      "key": "forest-frost-damage-area",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 28,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 22,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 28,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 28,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害面積/ha"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害面積/ha"
+        }
+      ]
+    },
+    {
+      "key": "forest-frost-damage-amount",
+      "mode": "new",
+      "dash": "zero",
+      "national": "none",
+      "points": [
+        {
+          "year": 2003,
+          "file": "000006712295",
+          "sheet": "Sheet1",
+          "column": 28,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2004,
+          "file": "000004939419",
+          "sheet": "Sheet1",
+          "column": 28,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2005,
+          "file": "000006271063",
+          "sheet": "Sheet1",
+          "column": 30,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2006,
+          "file": "000002028423",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2007,
+          "file": "000002315383",
+          "sheet": "Sheet1",
+          "column": 24,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2008,
+          "file": "000006440796",
+          "sheet": "（4）～（6）",
+          "column": 30,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2009,
+          "file": "000008264386",
+          "sheet": "Sheet1",
+          "column": 30,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2010,
+          "file": "000022067926",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2011,
+          "file": "000022068211",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2012,
+          "file": "000023599014",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2013,
+          "file": "000027241424",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害額/千円"
+        },
+        {
+          "year": 2014,
+          "file": "000031359828",
+          "sheet": "Sheet1",
+          "column": 26,
+          "header": "凍害/被害額/千円"
+        }
+      ]
+    }
+  ],
+  "notAdopted": [
+    {
+      "what": "収入保険料 (徴収決定済額) の月別表",
+      "reason": "保険の会計処理の月ごとの値のため"
+    },
+    {
+      "what": "新規契約の齢級別・所有区分別の加入状況、新規契約状況、契約の増減",
+      "reason": "契約事務の内訳で、年度末の契約の件数と面積を採っている"
+    },
+    {
+      "what": "保険事故の災害別・齢級別 (干害・水害・雪害・林齢別、針葉樹と広葉樹の別)",
+      "reason": "保険に入った森林だけの細かい内訳で、県内全体の災害別の被害を附録の表から採っている"
+    },
+    {
+      "what": "森林気象災害の潮害・雹害、実損面積・利用見込額・実損額",
+      "reason": "潮害と雹害は被害のある県が5に届かない年が多く、実損の値は被害面積・被害額とほぼ同じ内容のため"
+    },
+    {
+      "what": "噴火災・地震災害別の被害状況",
+      "reason": "表が2007・2008年度だけで、被害のある県がごく少ない"
+    }
+  ],
+  "readerQuestions": [
+    {
+      "question": "森林保険に入っている森林の面積が広い都道府県は？",
+      "rankingKey": "forest-insurance-contract-area"
+    },
+    {
+      "question": "森林保険の契約件数が多い都道府県は？",
+      "rankingKey": "forest-insurance-contract-count"
+    },
+    {
+      "question": "林野火災で焼けた面積が広い都道府県は？",
+      "rankingKey": "wildland-fire-burned-area"
+    }
+  ]
+}

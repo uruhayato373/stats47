@@ -2306,6 +2306,30 @@
       "themes": []
     },
     {
+      "metricKey": "child-protection-council-case-count",
+      "pageId": null,
+      "title": "見守りの必要な子どものケース登録数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028819122"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4ac5c14d5d4fc760"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-protection-council-case-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "christian-believers-count",
       "pageId": "ranking:christian-believers-count",
       "title": "キリスト教系信者数",
@@ -6171,6 +6195,30 @@
       "themes": []
     },
     {
+      "metricKey": "home-visit-guidance-staff-person-days",
+      "pageId": null,
+      "title": "訪問指導にあたった職員の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384244"
+        },
+        "fetcherKey": "manual",
+        "configHash": "64f2228a26563e0d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-visit-guidance-staff-person-days",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "household-owned-home-site-total-area",
       "pageId": "ranking:household-owned-home-site-total-area",
       "title": "世帯が持つ住まいの敷地の総面積",
@@ -6205,6 +6253,30 @@
       "consumers": [
         {
           "pageId": "ranking:household-owned-home-site-total-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intercity-trips-to-tokyo-by-residents",
+      "pageId": null,
+      "title": "東京へ旅行や出張をした県民の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193111"
+        },
+        "fetcherKey": "manual",
+        "configHash": "26d22394da1b7d7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-trips-to-tokyo-by-residents",
           "kind": "ranking"
         }
       ],
@@ -10809,6 +10881,30 @@
       "consumers": [
         {
           "pageId": "ranking:service-establishments-busy-sunday-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shigellosis-patients",
+      "pageId": null,
+      "title": "細菌性赤痢の患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412855"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f1cbb8ace5793ccf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shigellosis-patients",
           "kind": "ranking"
         }
       ],

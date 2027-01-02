@@ -278,6 +278,30 @@
       "themes": []
     },
     {
+      "metricKey": "amusement-theme-park-sales-survey",
+      "pageId": null,
+      "title": "遊園地・テーマパークの年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229318"
+        },
+        "fetcherKey": "manual",
+        "configHash": "37a0123d6fd2fe88"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:amusement-theme-park-sales-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apple-tsugaru-bearing-tree-area",
       "pageId": "ranking:apple-tsugaru-bearing-tree-area",
       "title": "つがる(りんご)の結果樹面積",
@@ -5612,6 +5636,30 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-large-set-net-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "food-warehouse-capacity",
+      "pageId": null,
+      "title": "政府の米などを保管できる倉庫の収容力",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007722735"
+        },
+        "fetcherKey": "manual",
+        "configHash": "49413011d8007a04"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:food-warehouse-capacity",
           "kind": "ranking"
         }
       ],
@@ -14306,10 +14354,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "e44a073f31e320c8"
+        "configHash": "1b49982998a37094"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -15762,6 +15823,30 @@
       "consumers": [
         {
           "pageId": "ranking:study-participation-rate-medicine-health",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tea-okumidori-cultivated-area",
+      "pageId": null,
+      "title": "お茶の品種「おくみどり」の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9430aa44822f1e57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tea-okumidori-cultivated-area",
           "kind": "ranking"
         }
       ],

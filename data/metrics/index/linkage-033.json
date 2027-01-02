@@ -2634,6 +2634,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-apprentice",
+      "pageId": null,
+      "title": "建設の見習いの日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-apprentice",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "criminal-arrest-rate",
       "pageId": "ranking:criminal-arrest-rate",
       "title": "刑法犯検挙率",
@@ -3588,6 +3612,30 @@
         },
         {
           "pageId": "ranking:disposable-income-worker-households-national-household-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dried-udon-production-volume",
+      "pageId": null,
+      "title": "乾めんのうどんの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655723"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f55988893ea382fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-udon-production-volume",
           "kind": "ranking"
         }
       ],
@@ -5568,6 +5616,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-cod-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったタラ類の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-cod-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "food-expenditure-ratio-multi-person-households",
       "pageId": "ranking:food-expenditure-ratio-multi-person-households",
       "title": "食料費割合",
@@ -5845,6 +5917,30 @@
         },
         {
           "pageId": "ranking:food-expenditure-ratio-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-insurance-claim-count",
+      "pageId": null,
+      "title": "森林保険の支払い対象となった災害の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359811"
+        },
+        "fetcherKey": "manual",
+        "configHash": "dd651c3db782572c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-insurance-claim-count",
           "kind": "ranking"
         }
       ],
@@ -12758,6 +12854,30 @@
       "themes": []
     },
     {
+      "metricKey": "prefectural-natural-park-visitors",
+      "pageId": null,
+      "title": "県立自然公園の年間利用者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031725929"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4a53b5d6a157cc9d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-natural-park-visitors",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-junior-college-humanities-tuition-fee",
       "pageId": "ranking:private-junior-college-humanities-tuition-fee",
       "title": "私立短大の授業料",
@@ -17101,6 +17221,30 @@
       "consumers": [
         {
           "pageId": "ranking:waste-related-test-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wildland-fire-burned-area",
+      "pageId": null,
+      "title": "林野火災で焼けた面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359835"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9afcfe83947714ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wildland-fire-burned-area",
           "kind": "ranking"
         }
       ],

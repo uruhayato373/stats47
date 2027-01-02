@@ -4245,6 +4245,30 @@
       "themes": []
     },
     {
+      "metricKey": "cut-sweet-pea-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のスイートピーの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-sweet-pea-wholesale-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "daily-steps-female-20plus",
       "pageId": "ranking:daily-steps-female-20plus",
       "title": "女性の1日の平均歩数",
@@ -5288,10 +5312,35 @@
           "cdTab": "180"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "8157546213d60159"
+        "configHash": "285d9b8451276b2f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6750,6 +6799,30 @@
       "themes": []
     },
     {
+      "metricKey": "forestry-daily-wage-machine-hauling",
+      "pageId": null,
+      "title": "機械で丸太を運び出す作業者の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-machine-hauling",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fresh-tea-leaf-agricultural-output-value",
       "pageId": "ranking:fresh-tea-leaf-agricultural-output-value",
       "title": "茶の生葉の農業産出額",
@@ -7490,6 +7563,30 @@
         },
         {
           "pageId": "ranking:general-ward-bed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "goods-rental-leasing-industry-sales-amount",
+      "pageId": null,
+      "title": "リース・レンタル業の年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229250"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d435dd7c6653ae6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:goods-rental-leasing-industry-sales-amount",
           "kind": "ranking"
         }
       ],
@@ -12401,6 +12498,30 @@
       ]
     },
     {
+      "metricKey": "measles-notified-patients",
+      "pageId": null,
+      "title": "届け出られたはしかの患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412857"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7b77bbd275c00715"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:measles-notified-patients",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "melon-planted-area",
       "pageId": "ranking:melon-planted-area",
       "title": "メロンの作付面積",
@@ -12889,6 +13010,30 @@
       "consumers": [
         {
           "pageId": "ranking:melon-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mental-health-community-exchange-participants",
+      "pageId": null,
+      "title": "精神障害のある人と地域住民の交流会に参加した延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384148"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e5252451c3461d44"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mental-health-community-exchange-participants",
           "kind": "ranking"
         }
       ],
@@ -14334,6 +14479,30 @@
       "themes": []
     },
     {
+      "metricKey": "parttime-monthly-active-job-openings-regular-annual-total",
+      "pageId": null,
+      "title": "パートタイム月間有効求人数（常用）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031340307"
+        },
+        "fetcherKey": "manual",
+        "configHash": "44e044f1bf1474d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parttime-monthly-active-job-openings-regular-annual-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pasture-only-field-area",
       "pageId": "ranking:pasture-only-field-area",
       "title": "牧草専用の畑の面積",
@@ -15455,6 +15624,30 @@
         },
         {
           "pageId": "ranking:pots-kettles-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-cyclamen-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えのシクラメン1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-cyclamen-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -18198,6 +18391,30 @@
       "consumers": [
         {
           "pageId": "ranking:unclassified-symptoms-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetable-collection-point-count",
+      "pageId": null,
+      "title": "野菜の集荷場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398010"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e0b841f0185d8bd3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetable-collection-point-count",
           "kind": "ranking"
         }
       ],

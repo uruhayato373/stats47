@@ -2740,6 +2740,30 @@
       "themes": []
     },
     {
+      "metricKey": "construction-daily-wage-electrician",
+      "pageId": null,
+      "title": "電気工の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257513"
+        },
+        "fetcherKey": "manual",
+        "configHash": "963bac921cd930e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-daily-wage-electrician",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-owned-factory-count",
       "pageId": "ranking:corporate-owned-factory-count",
       "title": "法人が所有する工場の数",
@@ -4032,10 +4056,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "94d8ff35fcc19b82"
+        "configHash": "e96c97a121913f14"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5497,6 +5534,30 @@
       "themes": []
     },
     {
+      "metricKey": "fishing-boat-angling-horse-mackerel-catch",
+      "pageId": null,
+      "title": "遊漁船の客が釣ったマアジの量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002951730"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1667148d7f134364"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-boat-angling-horse-mackerel-catch",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "flood-damage-steep-slope-failure",
       "pageId": "ranking:flood-damage-steep-slope-failure",
       "title": "がけ崩れによる水害被害額",
@@ -5795,6 +5856,30 @@
       "consumers": [
         {
           "pageId": "ranking:foreign-population-usa-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-frost-damage-area",
+      "pageId": null,
+      "title": "凍害を受けた森林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-frost-damage-area",
           "kind": "ranking"
         }
       ],
@@ -8927,6 +9012,30 @@
       "themes": []
     },
     {
+      "metricKey": "intercity-air-trips-by-residents",
+      "pageId": null,
+      "title": "飛行機で県外へ旅行や出張をした県民の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193111"
+        },
+        "fetcherKey": "manual",
+        "configHash": "26d22394da1b7d7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-air-trips-by-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "jam-consumption-expenditure",
       "pageId": "ranking:jam-consumption-expenditure",
       "title": "ジャム消費支出額",
@@ -9521,6 +9630,30 @@
       "consumers": [
         {
           "pageId": "ranking:job-wish-reason-spare-time-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "joint-stock-company-count-establishment-census",
+      "pageId": null,
+      "title": "株式会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000290228"
+        },
+        "fetcherKey": "manual",
+        "configHash": "2387dd7bd1315ce2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:joint-stock-company-count-establishment-census",
           "kind": "ranking"
         }
       ],
@@ -15162,10 +15295,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "127148b506b31de8"
+        "configHash": "563f15a7638bd754"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19703,6 +19849,30 @@
       "consumers": [
         {
           "pageId": "ranking:white-bread-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wild-silkworm-farm-household-count",
+      "pageId": null,
+      "title": "天蚕を育てる農家の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002657553"
+        },
+        "fetcherKey": "manual",
+        "configHash": "df9619355fa37c8c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wild-silkworm-farm-household-count",
           "kind": "ranking"
         }
       ],

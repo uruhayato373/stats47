@@ -754,6 +754,14 @@
       "published": true
     },
     {
+      "id": "ranking:tea-asatsuyu-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-asatsuyu-cultivated-area",
+      "title": "お茶の品種「あさつゆ」の栽培面積",
+      "href": "/ranking/tea-asatsuyu-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:tea-coffee-manufacturer-establishments",
       "kind": "ranking",
       "key": "tea-coffee-manufacturer-establishments",
@@ -842,6 +850,14 @@
       "published": true
     },
     {
+      "id": "ranking:tea-kanayamidori-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-kanayamidori-cultivated-area",
+      "title": "お茶の品種「かなやみどり」の栽培面積",
+      "href": "/ranking/tea-kanayamidori-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:tea-leaves-coffee-beans-retail-item-sales",
       "kind": "ranking",
       "key": "tea-leaves-coffee-beans-retail-item-sales",
@@ -882,6 +898,22 @@
       "published": true
     },
     {
+      "id": "ranking:tea-native-variety-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-native-variety-cultivated-area",
+      "title": "在来種のお茶の栽培面積",
+      "href": "/ranking/tea-native-variety-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-okumidori-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-okumidori-cultivated-area",
+      "title": "お茶の品種「おくみどり」の栽培面積",
+      "href": "/ranking/tea-okumidori-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:tea-picked-area",
       "kind": "ranking",
       "key": "tea-picked-area",
@@ -904,6 +936,22 @@
       "title": "茶葉・コーヒー豆などを売る店の数",
       "href": "/ranking/tea-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "ranking:tea-saemidori-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-saemidori-cultivated-area",
+      "title": "お茶の品種「さえみどり」の栽培面積",
+      "href": "/ranking/tea-saemidori-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-sayamakaori-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-sayamakaori-cultivated-area",
+      "title": "お茶の品種「さやまかおり」の栽培面積",
+      "href": "/ranking/tea-sayamakaori-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:tea-store-establishments",
@@ -960,6 +1008,22 @@
       "title": "お茶の卸売事業所で働く人の数",
       "href": "/ranking/tea-wholesale-workers",
       "published": true
+    },
+    {
+      "id": "ranking:tea-yabukita-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-yabukita-cultivated-area",
+      "title": "お茶の品種「やぶきた」の栽培面積",
+      "href": "/ranking/tea-yabukita-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-yutakamidori-cultivated-area",
+      "kind": "ranking",
+      "key": "tea-yutakamidori-cultivated-area",
+      "title": "お茶の品種「ゆたかみどり」の栽培面積",
+      "href": "/ranking/tea-yutakamidori-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:teacher-administrative-computer-provision-rate-all",
@@ -1466,6 +1530,22 @@
       "published": true
     },
     {
+      "id": "ranking:telemarketing-industry-employee-count",
+      "kind": "ranking",
+      "key": "telemarketing-industry-employee-count",
+      "title": "テレマーケティング業の従業者数",
+      "href": "/ranking/telemarketing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:telemarketing-industry-sales-amount",
+      "kind": "ranking",
+      "key": "telemarketing-industry-sales-amount",
+      "title": "テレマーケティング業の年間売上高",
+      "href": "/ranking/telemarketing-industry-sales-amount",
+      "published": false
+    },
+    {
       "id": "ranking:telepathology-clinic-count",
       "kind": "ranking",
       "key": "telepathology-clinic-count",
@@ -1720,6 +1800,30 @@
       "title": "テニスコートの使用料",
       "href": "/ranking/tennis-court-rental-former-spec-fee",
       "published": true
+    },
+    {
+      "id": "ranking:tennis-facility-annual-sales-survey",
+      "kind": "ranking",
+      "key": "tennis-facility-annual-sales-survey",
+      "title": "テニス場の年間売上高",
+      "href": "/ranking/tennis-facility-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:tennis-facility-annual-users",
+      "kind": "ranking",
+      "key": "tennis-facility-annual-users",
+      "title": "テニス場の年間利用者数",
+      "href": "/ranking/tennis-facility-annual-users",
+      "published": false
+    },
+    {
+      "id": "ranking:tennis-facility-court-count",
+      "kind": "ranking",
+      "key": "tennis-facility-court-count",
+      "title": "テニス場のコート数",
+      "href": "/ranking/tennis-facility-court-count",
+      "published": false
     },
     {
       "id": "ranking:tennis-racket-former-spec-price",
@@ -2080,6 +2184,14 @@
       "title": "試験検査件数",
       "href": "/ranking/testing-and-inspection-count",
       "published": true
+    },
+    {
+      "id": "ranking:tetanus-patients",
+      "kind": "ranking",
+      "key": "tetanus-patients",
+      "title": "破傷風の患者数",
+      "href": "/ranking/tetanus-patients",
+      "published": false
     },
     {
       "id": "ranking:textbook-consumption-expenditure",
@@ -2450,6 +2562,22 @@
       "published": true
     },
     {
+      "id": "ranking:theater-hall-annual-sales-survey",
+      "kind": "ranking",
+      "key": "theater-hall-annual-sales-survey",
+      "title": "劇場・貸しホールの年間売上高",
+      "href": "/ranking/theater-hall-annual-sales-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:theater-hall-employee-count-survey",
+      "kind": "ranking",
+      "key": "theater-hall-employee-count-survey",
+      "title": "劇場・貸しホールの従業者数",
+      "href": "/ranking/theater-hall-employee-count-survey",
+      "published": false
+    },
+    {
       "id": "ranking:theater-mass-media-information-rate",
       "kind": "ranking",
       "key": "theater-mass-media-information-rate",
@@ -2472,6 +2600,14 @@
       "title": "築40年以上の劇場・音楽堂の割合",
       "href": "/ranking/theater-old-building-rate",
       "published": true
+    },
+    {
+      "id": "ranking:theater-own-play-performance-days",
+      "kind": "ranking",
+      "key": "theater-own-play-performance-days",
+      "title": "劇場が自ら行う演劇公演の日数",
+      "href": "/ranking/theater-own-play-performance-days",
+      "published": false
     },
     {
       "id": "ranking:theater-own-publication-information-rate",
@@ -2504,6 +2640,14 @@
       "title": "リハーサル室や練習室がある劇場・音楽堂の割合",
       "href": "/ranking/theater-rehearsal-room-rate",
       "published": true
+    },
+    {
+      "id": "ranking:theater-rental-play-days",
+      "kind": "ranking",
+      "key": "theater-rental-play-days",
+      "title": "演劇のために貸し出された劇場の日数",
+      "href": "/ranking/theater-rental-play-days",
+      "published": false
     },
     {
       "id": "ranking:theater-social-media-information-rate",
@@ -6370,6 +6514,14 @@
       "published": true
     },
     {
+      "id": "ranking:tsutsugamushi-disease-patients",
+      "kind": "ranking",
+      "key": "tsutsugamushi-disease-patients",
+      "title": "つつが虫病の患者数",
+      "href": "/ranking/tsutsugamushi-disease-patients",
+      "published": false
+    },
+    {
       "id": "ranking:tsuwabuki-production",
       "kind": "ranking",
       "key": "tsuwabuki-production",
@@ -6416,6 +6568,14 @@
       "title": "結核医療費の国庫負担金",
       "href": "/ranking/tuberculosis-medical-grant-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:tuberculosis-patients-found-by-checkup",
+      "kind": "ranking",
+      "key": "tuberculosis-patients-found-by-checkup",
+      "title": "結核の健康診断で見つかった患者の数",
+      "href": "/ranking/tuberculosis-patients-found-by-checkup",
+      "published": false
     },
     {
       "id": "ranking:tuition-consumption-expenditure",
@@ -6488,6 +6648,14 @@
       "title": "まぐろの価格",
       "href": "/ranking/tuna-sashimi-price",
       "published": true
+    },
+    {
+      "id": "ranking:tunnel-cultivation-area",
+      "kind": "ranking",
+      "key": "tunnel-cultivation-area",
+      "title": "トンネル栽培の面積",
+      "href": "/ranking/tunnel-cultivation-area",
+      "published": false
     },
     {
       "id": "ranking:tunnel-dam-mining-worker-annual-income",
@@ -6920,6 +7088,14 @@
       "title": "農業以外が主の兼業農家の数",
       "href": "/ranking/type-2-part-time-farm-household-count",
       "published": true
+    },
+    {
+      "id": "ranking:typhoid-fever-patients",
+      "kind": "ranking",
+      "key": "typhoid-fever-patients",
+      "title": "腸チフスの患者数",
+      "href": "/ranking/typhoid-fever-patients",
+      "published": false
     },
     {
       "id": "ranking:typhoon-public-works-damage-amount",

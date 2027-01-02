@@ -2016,6 +2016,30 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-outdoor-air",
+      "pageId": null,
+      "title": "赤ちゃんに外気浴をさせるよう心がける人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002517322"
+        },
+        "fetcherKey": "manual",
+        "configHash": "69baa171505f8344"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-outdoor-air",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "borrowed-orchard-area",
       "pageId": "ranking:borrowed-orchard-area",
       "title": "借りて耕している樹園地の面積",
@@ -6591,10 +6615,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "488899cfaf41a99c"
+        "configHash": "7bb52901ff5e46b6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6630,10 +6673,29 @@
           "cdTab": "110"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "29eee4932d5b0b30"
+        "configHash": "52dab30513e2ee2a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7552,10 +7614,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7471513a298a0b05"
+        "configHash": "8b0e1940783e3313"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -8497,6 +8572,30 @@
       "themes": []
     },
     {
+      "metricKey": "greenhouse-garland-chrysanthemum-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てる春菊の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-garland-chrysanthemum-cultivation-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "greenhouse-insurance-payout-per-area",
       "pageId": "ranking:greenhouse-insurance-payout-per-area",
       "title": "ハウス・温室1a当たりの支払共済金",
@@ -8992,6 +9091,30 @@
       "consumers": [
         {
           "pageId": "ranking:ground-mineral-product-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-center-full-time-staff-count",
+      "pageId": null,
+      "title": "保健所と市町村の保健部門で働く常勤職員の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384150"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6cc9158a62acff29"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-center-full-time-staff-count",
           "kind": "ranking"
         }
       ],
@@ -10312,6 +10435,30 @@
         },
         {
           "pageId": "ranking:interactive-whiteboards-per-school-junior-high",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intercity-rail-trips-by-residents",
+      "pageId": null,
+      "title": "鉄道で県外へ旅行や出張をした県民の延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040193111"
+        },
+        "fetcherKey": "manual",
+        "configHash": "26d22394da1b7d7f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-trips-by-residents",
           "kind": "ranking"
         }
       ],
@@ -13375,6 +13522,30 @@
       "consumers": [
         {
           "pageId": "ranking:own-house-asset-value-per-household",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "parenting-class-participants",
+      "pageId": null,
+      "title": "育児学級に参加した延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384154"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1c595a0eeb93dddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parenting-class-participants",
           "kind": "ranking"
         }
       ],

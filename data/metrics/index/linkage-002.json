@@ -4520,10 +4520,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "13f5b5a11c71180c"
+        "configHash": "75034e2d5d56dc56"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -5857,6 +5870,30 @@
         },
         {
           "pageId": "ranking:cut-flowers-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-small-chrysanthemum-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での切り花の小ぎく1本の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-small-chrysanthemum-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -9538,6 +9575,30 @@
       "themes": []
     },
     {
+      "metricKey": "forest-weather-damage-area",
+      "pageId": null,
+      "title": "風や雪などの災害を受けた森林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359827"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6c589a2e81de2535"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-weather-damage-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forestry-cooperative-member-count",
       "pageId": "ranking:forestry-cooperative-member-count",
       "title": "森林組合の組合員数",
@@ -9949,6 +10010,30 @@
       "consumers": [
         {
           "pageId": "ranking:governor-office-lifelong-learning-total-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "greenhouse-bell-pepper-cultivation-area",
+      "pageId": null,
+      "title": "ハウスで育てるピーマンの栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000009719376"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3982447e38e29c25"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:greenhouse-bell-pepper-cultivation-area",
           "kind": "ranking"
         }
       ],
@@ -13765,6 +13850,30 @@
         },
         {
           "pageId": "ranking:melon-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mental-health-consultation-visits",
+      "pageId": null,
+      "title": "精神保健福祉の相談を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384147"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e5439f3a462bbfd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mental-health-consultation-visits",
           "kind": "ranking"
         }
       ],
@@ -20671,10 +20780,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "9d958b835ef207d2"
+        "configHash": "ab69492985adc316"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -20960,6 +21082,30 @@
       "themes": []
     },
     {
+      "metricKey": "sterilization-rate-15-49-calendar-year",
+      "pageId": null,
+      "title": "不妊手術の実施率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384138"
+        },
+        "fetcherKey": "manual",
+        "configHash": "cde0139cee97f537"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sterilization-rate-15-49-calendar-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "teacher-ict-lesson-preparation-skill-rate-special-needs",
       "pageId": "ranking:teacher-ict-lesson-preparation-skill-rate-special-needs",
       "title": "授業の準備や評価にICTを使える教員の割合",
@@ -21090,6 +21236,30 @@
       "consumers": [
         {
           "pageId": "ranking:teacher-student-ict-use-guidance-skill-rate-junior-high",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "theater-hall-annual-sales-survey",
+      "pageId": null,
+      "title": "劇場・貸しホールの年間売上高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229324"
+        },
+        "fetcherKey": "manual",
+        "configHash": "8f336590fa0435fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:theater-hall-annual-sales-survey",
           "kind": "ranking"
         }
       ],

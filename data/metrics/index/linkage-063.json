@@ -456,6 +456,54 @@
       "themes": []
     },
     {
+      "metricKey": "birth-cohort-toddler-sand-water-play",
+      "pageId": null,
+      "title": "1歳半の子の遊びが砂遊びや水遊びの割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516356"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55748a67a9ff5f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-sand-water-play",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-toddler-songs-dance",
+      "pageId": null,
+      "title": "1歳半の子の遊びが歌や踊りの割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002516356"
+        },
+        "fetcherKey": "manual",
+        "configHash": "55748a67a9ff5f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-toddler-songs-dance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bitter-melon-price",
       "pageId": "ranking:bitter-melon-price",
       "title": "ゴーヤーの価格",
@@ -5793,14 +5841,63 @@
           "cdCat02": "100",
           "cdTab": "0660"
         },
-        "derived": false,
-        "configHash": "13c0213da8d6d268"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "69218f3ffb4342d6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:greenhouse-insurance-damaged-greenhouse-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "health-checkup-recipients-age3",
+      "pageId": null,
+      "title": "3歳児健診を受けた子どもの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384229"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1e00fb930cdb9a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-checkup-recipients-age3",
           "kind": "ranking"
         }
       ],
@@ -7038,6 +7135,30 @@
       ]
     },
     {
+      "metricKey": "hygiene-education-participants",
+      "pageId": null,
+      "title": "保健所の衛生教育に参加した延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384194"
+        },
+        "fetcherKey": "manual",
+        "configHash": "de1f08928c4e8379"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hygiene-education-participants",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "independent-grant-general-affairs",
       "pageId": "ranking:independent-grant-general-affairs",
       "title": "県独自の総務関係の補助金",
@@ -7068,6 +7189,30 @@
       "consumers": [
         {
           "pageId": "ranking:independent-grant-general-affairs",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "indigo-cultivated-area",
+      "pageId": null,
+      "title": "藍の栽培面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519102"
+        },
+        "fetcherKey": "manual",
+        "configHash": "eac89f8df4c713cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:indigo-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -7735,6 +7880,30 @@
       "themes": []
     },
     {
+      "metricKey": "intercity-rail-access-walk-bicycle-share",
+      "pageId": null,
+      "title": "新幹線や特急の駅まで歩きや自転車で行く人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031561771"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28a5b5c5bf9c30dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intercity-rail-access-walk-bicycle-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-unfamiliar-household-rate",
       "pageId": "ranking:internet-unfamiliar-household-rate",
       "title": "インターネットをよく知らないと答えた世帯の割合",
@@ -8161,6 +8330,30 @@
       "consumers": [
         {
           "pageId": "ranking:lipstick-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "loaf-bread-production-volume",
+      "pageId": null,
+      "title": "食パンの生産量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007655721"
+        },
+        "fetcherKey": "manual",
+        "configHash": "18ae462fe970e64e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:loaf-bread-production-volume",
           "kind": "ranking"
         }
       ],
@@ -10795,6 +10988,30 @@
       "consumers": [
         {
           "pageId": "ranking:potted-foliage-plant-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potted-foliage-plant-wholesale-price",
+      "pageId": null,
+      "title": "卸売市場での鉢植えの観葉植物1鉢の価格",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895625"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c1ca215dd5d99db4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-foliage-plant-wholesale-price",
           "kind": "ranking"
         }
       ],
@@ -15419,6 +15636,30 @@
       "consumers": [
         {
           "pageId": "ranking:sweet-corn-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "syphilis-patients",
+      "pageId": null,
+      "title": "梅毒の患者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002412846"
+        },
+        "fetcherKey": "manual",
+        "configHash": "28dfe080d27bbeab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:syphilis-patients",
           "kind": "ranking"
         }
       ],

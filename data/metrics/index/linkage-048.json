@@ -458,6 +458,30 @@
       "themes": []
     },
     {
+      "metricKey": "child-protection-council-coordinator-fulltime-staff-count",
+      "pageId": null,
+      "title": "子どもの見守りを専任で調整する市町村の職員数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000028818313"
+        },
+        "fetcherKey": "manual",
+        "configHash": "86a6451c2343fd87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-protection-council-coordinator-fulltime-staff-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "childrens-clothes-consumption-expenditure",
       "pageId": "ranking:childrens-clothes-consumption-expenditure",
       "title": "子供服消費支出額",
@@ -1280,6 +1304,30 @@
       "consumers": [
         {
           "pageId": "ranking:coastal-merchant-ship-port-calls",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "companies-relocated-count",
+      "pageId": null,
+      "title": "移転した会社の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000000292733"
+        },
+        "fetcherKey": "manual",
+        "configHash": "90fcdb7487ee2d6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:companies-relocated-count",
           "kind": "ranking"
         }
       ],
@@ -3973,10 +4021,29 @@
           "cdTab": "100"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "retained": [
+            {
+              "years": [
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「農地の権利移動・借賃等調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500601"
+              },
+              "yearSuffix": "年"
+            }
+          ]
         },
         "derived": true,
-        "configHash": "a4cbf19245b36141"
+        "configHash": "f6c5d584ecc2d317"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5181,6 +5248,30 @@
       "consumers": [
         {
           "pageId": "ranking:foliage-plant-potted-grower-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forest-flood-damage-area",
+      "pageId": null,
+      "title": "水害を受けた森林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-flood-damage-area",
           "kind": "ranking"
         }
       ],
@@ -7107,6 +7198,30 @@
       "consumers": [
         {
           "pageId": "ranking:international-divorce-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intractable-disease-consultation-persons",
+      "pageId": null,
+      "title": "難病の相談などを受けた人の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384149"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d8aa1720f4c301fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:intractable-disease-consultation-persons",
           "kind": "ranking"
         }
       ],
@@ -11799,6 +11914,30 @@
       "themes": []
     },
     {
+      "metricKey": "rest-guidance-persons",
+      "pageId": null,
+      "title": "保健所や市町村の休養指導を受けた延べ人数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000002384145"
+        },
+        "fetcherKey": "manual",
+        "configHash": "591d3314db034e27"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rest-guidance-persons",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rice-store-floor-area",
       "pageId": "ranking:rice-store-floor-area",
       "title": "米屋の売場面積",
@@ -12432,6 +12571,30 @@
         },
         {
           "pageId": "ranking:row-houses",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rush-prefecture-report-harvest-volume",
+      "pageId": null,
+      "title": "県の報告によるい草の収穫量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007519152"
+        },
+        "fetcherKey": "manual",
+        "configHash": "414bb5be5930a1cd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rush-prefecture-report-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -13476,10 +13639,23 @@
                 "cdCat03": "010000000"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2004
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "f51e7f450dc91b24"
+        "configHash": "dd3601170d123334"
       },
       "dependencies": [],
       "normalizationDependencies": [

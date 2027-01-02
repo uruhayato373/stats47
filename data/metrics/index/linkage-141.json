@@ -72,6 +72,30 @@
       "themes": []
     },
     {
+      "metricKey": "agricultural-zone-total-land-area",
+      "pageId": null,
+      "title": "農業用に指定された区域の農用地の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000012884579"
+        },
+        "fetcherKey": "manual",
+        "configHash": "0041522446091f87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agricultural-zone-total-land-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "almond-price",
       "pageId": "ranking:almond-price",
       "title": "アーモンドの価格",
@@ -778,6 +802,30 @@
       "consumers": [
         {
           "pageId": "ranking:beef-grazing-farm-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-cohort-age8-nasal-allergy",
+      "pageId": null,
+      "title": "8歳までの1年間に鼻炎や結膜炎のアレルギーで受診した子の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000008537769"
+        },
+        "fetcherKey": "manual",
+        "configHash": "00063b8a26094f39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-cohort-age8-nasal-allergy",
           "kind": "ranking"
         }
       ],
@@ -1986,10 +2034,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "2bb3a637948b36b6"
+        "configHash": "663c847506f3790a"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3322,6 +3383,30 @@
         },
         {
           "pageId": "ranking:cut-flower-farm-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-statice-wholesale-volume",
+      "pageId": null,
+      "title": "卸売市場で売られた切り花のスターチスの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000006895578"
+        },
+        "fetcherKey": "manual",
+        "configHash": "67de01f8efa5d933"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-statice-wholesale-volume",
           "kind": "ranking"
         }
       ],
@@ -5969,6 +6054,30 @@
       "themes": []
     },
     {
+      "metricKey": "fitness-club-with-pool-count",
+      "pageId": null,
+      "title": "プールのあるフィットネスクラブの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002229270"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1d8958462a58edf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fitness-club-with-pool-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "food-manufacturing-establishments",
       "pageId": "ranking:food-manufacturing-establishments",
       "title": "食料品製造業の事業所数",
@@ -6605,6 +6714,54 @@
       "themes": []
     },
     {
+      "metricKey": "forest-snow-damage-area",
+      "pageId": null,
+      "title": "雪害を受けた森林の面積",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031359828"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6152aefd29f5d174"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forest-snow-damage-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forestry-daily-wage-chainsaw-own",
+      "pageId": null,
+      "title": "自分のチェーンソーで働く伐木作業者の日給",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000001257600"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6b0648e1df582acc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forestry-daily-wage-chainsaw-own",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fresh-fruit-consumption-quantity",
       "pageId": "ranking:fresh-fruit-consumption-quantity",
       "title": "生鮮果物消費量",
@@ -6904,6 +7061,30 @@
         },
         {
           "pageId": "ranking:fresh-vegetables-group-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-cold-storage-organization-count",
+      "pageId": null,
+      "title": "果物の低温貯蔵庫を持つ集出荷組織の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000007398043"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ffdf5254b9b2180f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-cold-storage-organization-count",
           "kind": "ranking"
         }
       ],
@@ -8962,8 +9143,25 @@
           "cdCat03": "120",
           "cdTab": "0820"
         },
-        "derived": false,
-        "configHash": "ed0c623ce74383b7"
+        "ops": {
+          "retained": [
+            {
+              "years": [
+                2003,
+                2008,
+                2009
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "農林水産省「園芸施設共済統計表」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500608"
+              },
+              "yearSuffix": "年度"
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "36b93f80ab9a8733"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16178,10 +16376,24 @@
                 "scheme": "name"
               }
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2000,
+                2003
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「特定サービス産業実態調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550040"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "138238dcee396f8f"
+        "configHash": "d5a45b1327d095fe"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16190,6 +16402,30 @@
       "consumers": [
         {
           "pageId": "ranking:radio-advertising-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ready-mixed-concrete-monthly-capacity",
+      "pageId": null,
+      "title": "生コンクリートの1か月の生産能力",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000031823738"
+        },
+        "fetcherKey": "manual",
+        "configHash": "83e77229ea4022a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ready-mixed-concrete-monthly-capacity",
           "kind": "ranking"
         }
       ],
@@ -16586,6 +16822,30 @@
         },
         {
           "pageId": "ranking:refrigerated-warehousing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rice-farm-sales-through-coop-volume",
+      "pageId": null,
+      "title": "農家が農協などへ売った米の量",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000002563097"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d1422766106f162d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-farm-sales-through-coop-volume",
           "kind": "ranking"
         }
       ],
@@ -18953,10 +19213,23 @@
                 "city"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "7deffecabaa5fa71"
+        "configHash": "44dae8d83a18a14b"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -19369,10 +19642,23 @@
                 "prefecture"
               ]
             }
+          ],
+          "retained": [
+            {
+              "years": [
+                2002
+              ],
+              "ingest": "estat-files",
+              "source": {
+                "name": "経済産業省「商業統計調査」",
+                "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00550020"
+              },
+              "yearSuffix": "年"
+            }
           ]
         },
         "derived": true,
-        "configHash": "de4cb05a37fe6001"
+        "configHash": "8906a5d6a9aa9465"
       },
       "dependencies": [],
       "normalizationDependencies": [
