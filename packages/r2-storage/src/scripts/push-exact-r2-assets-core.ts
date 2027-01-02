@@ -102,6 +102,28 @@ export function validateNarrowPrefix(rawPrefix: string): string {
   return prefix;
 }
 
+/**
+ * `--keys-file <path>` を `--key <ファイルの中身>` に置き換える。キーが数千件あると、コマンドの引数に並べる形では
+ * OS の引数の長さの上限を超えて起動できない (2027-01-02 の external-metric-ingest で発生)。
+ */
+export function expandKeysFileArgs(
+  args: readonly string[],
+  readFile: (path: string) => string
+): string[] {
+  const expanded: string[] = [];
+  for (let index = 0; index < args.length; index += 1) {
+    const [name, inlineValue] = args[index].split('=', 2);
+    if (name !== '--keys-file') {
+      expanded.push(args[index]);
+      continue;
+    }
+    const path = inlineValue ?? args[++index];
+    if (!path || path.startsWith('--')) throw new Error('--keys-file の値がありません');
+    expanded.push('--key', readFile(path).trim());
+  }
+  return expanded;
+}
+
 export function parseExactAssetArgs(args: readonly string[]): {
   selection: ExactAssetSelection;
   dryRun: boolean;

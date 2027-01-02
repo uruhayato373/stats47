@@ -8,6 +8,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 
 import type { ImageObjectStore, StoredImageObject } from '../../image-pipeline';
 import {
+  expandKeysFileArgs,
   parseExactAssetArgs,
   publishExactR2Assets,
   resolveExactAssetCandidates,
@@ -354,5 +355,16 @@ describe('exact R2 asset publisher', () => {
     expect(candidates.map(({ key }) => key)).toEqual([
       'app/blog/article-a/chart.svg',
     ]);
+  });
+
+  it('キーをファイルから読み、引数に並べた場合と同じ選択になる', () => {
+    const args = expandKeysFileArgs(
+      ['--keys-file', 'keys.txt', '--dry-run'],
+      (path) => (path === 'keys.txt' ? 'app/blog/a/chart.svg,app/blog/b/chart.svg\n' : '')
+    );
+    expect(parseExactAssetArgs(args)).toEqual(
+      parseExactAssetArgs(['--key', 'app/blog/a/chart.svg,app/blog/b/chart.svg', '--dry-run'])
+    );
+    expect(() => expandKeysFileArgs(['--keys-file'], () => '')).toThrow('--keys-file');
   });
 });

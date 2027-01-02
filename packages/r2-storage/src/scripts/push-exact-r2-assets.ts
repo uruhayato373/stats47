@@ -4,6 +4,7 @@
  * 対象は `.local/r2` 内の明示key、または十分狭いprefix+extensionだけ。
  */
 
+import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 import { config } from 'dotenv';
@@ -11,6 +12,7 @@ import { config } from 'dotenv';
 import { createS3ImageObjectStoreFromEnv } from '../image-pipeline';
 import { assertR2WriteAllowed } from './_assert-ci-write';
 import {
+  expandKeysFileArgs,
   parseExactAssetArgs,
   publishExactR2Assets,
   resolveExactAssetCandidates,
@@ -64,7 +66,9 @@ async function main(): Promise<void> {
     console.log(JSON.stringify({ ...result, concurrency }));
     return;
   }
-  const { selection, dryRun } = parseExactAssetArgs(process.argv.slice(2));
+  const { selection, dryRun } = parseExactAssetArgs(
+    expandKeysFileArgs(process.argv.slice(2), (path) => readFileSync(path, 'utf8'))
+  );
   config({ path: resolve(PROJECT_ROOT, '.env.local') });
   const candidates = resolveExactAssetCandidates(PROJECT_ROOT, selection);
   // ローカルでは Mac で作る prefix (sns/・media/note-backgrounds/ など) の key だけを通す (r2-key-classes.ts)

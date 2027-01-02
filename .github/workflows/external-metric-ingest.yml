@@ -153,13 +153,13 @@ jobs:
         if: inputs.dry_run != 'false'
         run: |
           npx tsx packages/r2-storage/src/scripts/push-exact-r2-assets.ts \
-            --key "$(cat "$KEYS_FILE")" --dry-run
+            --keys-file "$KEYS_FILE" --dry-run
 
       - name: 📤 報告に載ったキーだけを R2 へ上げる
         if: inputs.dry_run == 'false'
         run: |
           npx tsx packages/r2-storage/src/scripts/push-exact-r2-assets.ts \
-            --key "$(cat "$KEYS_FILE")"
+            --keys-file "$KEYS_FILE"
 
       - name: 📝 Summary
         if: always()

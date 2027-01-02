@@ -633,7 +633,7 @@ export function resolveCodedAreaAxis(
   members: readonly AreaAxisMember[],
   cities: readonly MunicipalityMaster[],
 ): { byCode: Map<string, string>; unresolved: AreaAxisMember[]; missingPrefectures: string[] } {
-  const prefectureByCode = new Map(PREFECTURES.map((p) => [p.code.slice(0, 2), p]));
+  const prefectureByCode = new Map(PREFECTURES.map((p) => [to2DigitPrefCode(p.code), p]));
   const cityByCode = new Map(cities.map((c) => [c.cityCode, c]));
   const byCode = new Map<string, string>();
   const unresolved: AreaAxisMember[] = [];
