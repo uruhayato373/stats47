@@ -22,6 +22,9 @@ const R2_BASE = `${R2_PUBLIC_BASE_URL}/gis/mlit/20240101`;
 
 export const revalidate = 86400;
 
+/** 地図の描画データは robots.txt で取得を許可したまま、検索結果には出さない (/api/geo/history/ と同じ。sitemap にも載せない)。 */
+const TOPOLOGY_HEADERS = { ...LONG_LIVED_DATA_CACHE_HEADERS, "X-Robots-Tag": "noindex" };
+
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ code: string }> },
@@ -36,12 +39,14 @@ export async function GET(
     if (!topology) {
       return new Response("topojson not found", { status: 404, headers: NO_STORE_CACHE_HEADERS });
     }
-    return Response.json(topology, { headers: LONG_LIVED_DATA_CACHE_HEADERS });
+    return Response.json(topology, { headers: TOPOLOGY_HEADERS });
   }
 
   if (code !== "prefecture") {
     return new Response("invalid code", { status: 400, headers: NO_STORE_CACHE_HEADERS });
   }
 
-  return proxyR2Json(`${R2_BASE}/prefecture.topojson`, "topojson not found");
+  const upstream = await proxyR2Json(`${R2_BASE}/prefecture.topojson`, "topojson not found");
+  if (upstream.ok) upstream.headers.set("X-Robots-Tag", "noindex");
+  return upstream;
 }
