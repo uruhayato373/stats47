@@ -15,7 +15,8 @@ export const startedBuildingConstructionCost: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "fiscal",
@@ -40,5 +41,14 @@ export const startedBuildingConstructionCost: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
-  }
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003117502",
+    "cdTab": "14",
+    "cdCat01": "11",
+    "displayName": "建築着工統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003117502"
+  },
+  "note": "工事費は着工前に届け出た予定額で、実際にかかった費用ではない。市区町村の値は2011〜2019年度だけ。建物が少ない市区町村などは原表で値が伏せられ、空欄になる。"
 };

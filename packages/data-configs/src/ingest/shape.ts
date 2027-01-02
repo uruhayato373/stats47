@@ -215,6 +215,12 @@ export function shapeForPrefecture(
 export function shapeForCity(config: MetricConfig, values: EstatValue[], actualSource: Extract<SourceConfig, { kind: "estat" }>) {
   const masters = loadAreaMasters();
   const scale = actualSource.valueScale;
+  // 市区町村の表でも、職員や対象のいない自治体の 0 を最下位の値にしない (主出典か市区町村の出典のどちらかに宣言があれば効く)
+  const zeroAsMissing = actualSource.zeroAsMissing === true || (config.source.kind === "estat" && config.source.zeroAsMissing === true);
+  const readValue = (raw: string) => {
+    const value = applyValueScale(parseEstatValue(raw), scale);
+    return zeroAsMissing && value === 0 ? null : value;
+  };
   const excludedYears = new Set((config.cityYearExclusions ?? []).flatMap(({ years }) => years.map(String)));
   const rawRows: ShapedRow[] = values
     .filter((v) => !excludedYears.has(v["@time"].slice(0, 4)) && isIngestableCityCode(v["@area"], masters.city) && inYearRange((typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4)), config))
@@ -225,7 +231,7 @@ export function shapeForCity(config: MetricConfig, values: EstatValue[], actualS
         areaName: masters.city.get(v["@area"]) ?? "",
         yearCode,
         yearName: yearNameOf(yearCode, config),
-        value: applyValueScale(parseEstatValue(v.$), scale),
+        value: readValue(v.$),
         unit: config.unit,
         rank: null as number | null,
         prefectureCode: to2DigitPrefCode(v["@area"]),

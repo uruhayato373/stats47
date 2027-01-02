@@ -284,6 +284,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "manufacturing-establishments",
         "title": "製造業事業所数",
         "readerLabel": "製造業事業所数",
+        "subtitle": "総数",
         "hook": "製造業事業所数が最も多い県は？"
       },
       {

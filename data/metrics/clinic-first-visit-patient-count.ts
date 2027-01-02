@@ -95,6 +95,24 @@ export const clinicFirstVisitPatientCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003078131"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027867",
+        "cdTab": "14",
+        "cdCat01": "3",
+        "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -102,6 +120,7 @@ export const clinicFirstVisitPatientCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
       2011,
       2014,
       2017,
@@ -113,7 +132,7 @@ export const clinicFirstVisitPatientCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

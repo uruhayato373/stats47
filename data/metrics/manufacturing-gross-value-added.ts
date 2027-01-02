@@ -25,6 +25,7 @@ const source: EstatSource = {
 export const manufacturingGrossValueAdded: MetricConfig = {
   "key": "manufacturing-gross-value-added",
   "title": "製造業の粗付加価値額",
+  "subtitle": "総数",
   "description": "製造業の全事業所について、1年間の製造品出荷額等から原材料・燃料・電力の使用額等と内国消費税額等を差し引いた金額。減価償却費を差し引く前の値。",
   "note": "2025年経済構造実態調査（製造業事業所調査）の二次集計で、値は2024年1年間の実績。表の単位は万円で、百万円に換算している。秘匿の市区町村は値なしとして扱う。",
   "unit": "百万円",

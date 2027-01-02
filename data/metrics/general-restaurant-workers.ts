@@ -5,7 +5,7 @@ export const generalRestaurantWorkers: MetricConfig = {
   "key": "general-restaurant-workers",
   "title": "食堂・レストラン（専門料理店を除く）で働く人の数",
   "description": "経済センサス‐活動調査で、主な事業が「食堂,レストラン(専門料理店を除く)」の民営事業所で働く人の数。",
-  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
+  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。市区町村の2006年以前の値は、調査時点の市区町村の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
   "unit": "人",
   "category": "commercial",
   "source": {
@@ -162,9 +162,31 @@ export const generalRestaurantWorkers: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003000564",
+        "cdCat02": "421",
+        "cdCat01": "001",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003000564"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
     }
   ],
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
       2001,
@@ -181,7 +203,7 @@ export const generalRestaurantWorkers: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

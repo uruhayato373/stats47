@@ -2,6 +2,95 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "accommodation-food-service-building-count-calendar-city",
+      "pageId": null,
+      "title": "1〜12月に着工した宿泊業・飲食サービス業用の建築物の棟数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004019181",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "56"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004019181",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "56"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003114492",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "56"
+          },
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004019181",
+          "cdCat01": "56",
+          "cdTab": "12"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003114492",
+                "cdCat01": "56",
+                "cdTab": "12"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8ba5ecb3b51247ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:accommodation-food-service-building-count-calendar-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:accommodation-food-service-building-count-calendar-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "acoustic-part-small-motor-manufacturing-industry-employee-count",
       "pageId": "ranking:acoustic-part-small-motor-manufacturing-industry-employee-count",
       "title": "音響部品・磁気ヘッド・小形モータ製造業の従業者数",
@@ -653,6 +742,44 @@
       "themes": []
     },
     {
+      "metricKey": "agri-mutual-aid-revenue-mutual-aid-insurance-and-care-compensation-municipal",
+      "pageId": null,
+      "title": "農業共済事業会計の保険金及び診療補てん金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003173061",
+          "filters": {
+            "cdTab": "100100",
+            "cdCat01": "130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003173061",
+          "cdCat01": "130",
+          "cdTab": "100100"
+        },
+        "derived": false,
+        "configHash": "1511e0f21b87cff9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-insurance-and-care-compensation-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:agri-mutual-aid-revenue-mutual-aid-insurance-and-care-compensation-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-private-net-value-added",
       "pageId": "ranking:agriculture-forestry-private-net-value-added",
       "title": "業種別の純付加価値額",
@@ -915,6 +1042,86 @@
       "themes": [
         "healthcare"
       ]
+    },
+    {
+      "metricKey": "apparel-textile-products-manufacturing-capital-equipment-ratio",
+      "pageId": null,
+      "title": "衣服・その他の繊維製品製造業の従業者1人当たり有形固定資産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003014160",
+          "filters": {
+            "cdCat01": "060020000",
+            "cdCat02": "12"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003014160",
+          "cdCat01": "060020000",
+          "cdCat02": "12"
+        },
+        "derived": false,
+        "configHash": "b1bee0f4f8b48daf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apparel-textile-products-manufacturing-capital-equipment-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "apparel-textile-products-manufacturing-establishments-300-plus-employees",
+      "pageId": null,
+      "title": "衣服・その他の繊維製品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003014158",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "12"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003014159",
+          "filters": {
+            "cdCat01": "010020000",
+            "cdCat02": "12"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003014158",
+          "cdCat01": "010020000",
+          "cdCat02": "12"
+        },
+        "derived": false,
+        "configHash": "045250a861368673"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:apparel-textile-products-manufacturing-establishments-300-plus-employees",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:apparel-textile-products-manufacturing-establishments-300-plus-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "asparagus-harvest-volume",
@@ -2425,6 +2632,42 @@
       "themes": []
     },
     {
+      "metricKey": "care-service-expenditure-to-other-accts-to-ord-acct-municipal",
+      "pageId": null,
+      "title": "介護サービス事業勘定の普通会計に対するもの",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003173064",
+          "filters": {
+            "cdTab": "161000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003173064",
+          "cdTab": "161000"
+        },
+        "derived": false,
+        "configHash": "9e7b065d9cf5fff8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:care-service-expenditure-to-other-accts-to-ord-acct-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:care-service-expenditure-to-other-accts-to-ord-acct-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ceremonial-service-industry-operating-expenses",
       "pageId": "ranking:ceremonial-service-industry-operating-expenses",
       "title": "冠婚葬祭業の年間営業費用",
@@ -2697,6 +2940,136 @@
       "consumers": [
         {
           "pageId": "ranking:child-urine-protein-rate-elementary",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-emr-adoption-count-partial-partner",
+      "pageId": null,
+      "title": "電子カルテの導入状況別の診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003027110",
+          "filters": {
+            "cdTab": "8",
+            "cdCat01": "9",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003027110",
+          "cdCat01": "9",
+          "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+          "cdTab": "8"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "bc749001f795733c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-emr-adoption-count-partial-partner",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-medical-record-digitization-count-without-beds-planned-fy2020-or-later",
+      "pageId": null,
+      "title": "電子カルテの導入状況別の診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300529",
+          "filters": {
+            "cdTab": "7",
+            "cdCat01": "170",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat03": "3"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300529",
+          "cdCat01": "170",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdCat03": "3",
+          "cdTab": "7"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "7aef6e017a956b34"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-medical-record-digitization-count-without-beds-planned-fy2020-or-later",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-receipt-computer-status-count-all-adopted",
+      "pageId": null,
+      "title": "レセプト処理用コンピューターの導入状況別の診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003124666",
+          "filters": {
+            "cdTab": "7",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "1",
+            "cdCat03": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003124666",
+          "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdCat02": "1",
+          "cdCat03": "2",
+          "cdTab": "7"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "e6b910f0908c4b8b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-receipt-computer-status-count-all-adopted",
           "kind": "ranking"
         }
       ],
@@ -4172,6 +4545,104 @@
       "consumers": [
         {
           "pageId": "ranking:deaf-children-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dental-clinic-open-hours-count-thu-20-21",
+      "pageId": null,
+      "title": "診療時間を表示している歯科診療所の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300527",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "27",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003075554",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "27",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124677",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "27"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300527",
+          "cdCat01": "27",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "31"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003075554",
+                "cdCat01": "27",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "31"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124677",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "27",
+                "cdTab": "31"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "484e380fe56b7e46"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-clinic-open-hours-count-thu-20-21",
           "kind": "ranking"
         }
       ],
@@ -5968,6 +6439,170 @@
       "themes": []
     },
     {
+      "metricKey": "furniture-manufacturing-shipment-location-quotient",
+      "pageId": null,
+      "title": "家具・装備品製造業の出荷額の特化係数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003145990",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "13"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131538",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "13"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097942",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "13"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094951",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "13"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086672",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "13"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031588",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "13"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014160",
+          "filters": {
+            "cdCat01": "040040000",
+            "cdCat02": "14"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003145990",
+          "cdCat01": "040040000",
+          "cdCat02": "13"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003131538",
+                "cdCat01": "040040000",
+                "cdCat02": "13"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097942",
+                "cdCat01": "040040000",
+                "cdCat02": "13"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094951",
+                "cdCat01": "040040000",
+                "cdCat02": "13"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086672",
+                "cdCat01": "040040000",
+                "cdCat02": "13"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031588",
+                "cdCat01": "040040000",
+                "cdCat02": "13"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014160",
+                "cdCat01": "040040000",
+                "cdCat02": "14"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8b284b131829b834"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:furniture-manufacturing-shipment-location-quotient",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "game-facility-waste-cost-per-facility",
       "pageId": "ranking:game-facility-waste-cost-per-facility",
       "title": "ジビエ処理施設の廃棄物処理費",
@@ -7226,6 +7861,42 @@
       "themes": []
     },
     {
+      "metricKey": "health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "pageId": null,
+      "title": "国民健康保険の直診勘定の元利償還金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003173041",
+          "filters": {
+            "cdTab": "127900"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003173041",
+          "cdTab": "127900"
+        },
+        "derived": false,
+        "configHash": "ab35214708dcbdb2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hiking-boots-price",
       "pageId": "ranking:hiking-boots-price",
       "title": "登山靴の価格",
@@ -7684,6 +8355,110 @@
       "themes": [
         "cultural-participation"
       ]
+    },
+    {
+      "metricKey": "hospital-female-physician-count-breast-surgery",
+      "pageId": null,
+      "title": "診療科ごとの病院の女性医師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300514",
+          "filters": {
+            "cdTab": "45",
+            "cdCat01": "19",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat03": "2"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003026946",
+          "filters": {
+            "cdTab": "45",
+            "cdCat01": "19",
+            "cdCat02": "2",
+            "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124674",
+          "filters": {
+            "cdTab": "45",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "2",
+            "cdCat03": "19"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300514",
+          "cdCat01": "19",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdCat03": "2",
+          "cdTab": "45"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003026946",
+                "cdCat01": "19",
+                "cdCat02": "2",
+                "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "45"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124674",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "2",
+                "cdCat03": "19",
+                "cdTab": "45"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "dda330291938f40c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-female-physician-count-breast-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "hospital-ordering-system-rate",
@@ -8994,6 +9769,82 @@
       "themes": []
     },
     {
+      "metricKey": "land-development-fund-securities-decrease-in-year-municipal",
+      "pageId": null,
+      "title": "土地開発基金の有価証券",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172987",
+          "filters": {
+            "cdTab": "203500",
+            "cdCat03": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172987",
+          "cdCat03": "120",
+          "cdTab": "203500"
+        },
+        "derived": false,
+        "configHash": "f1cedcd38d50f916"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:land-development-fund-securities-decrease-in-year-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:land-development-fund-securities-decrease-in-year-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "land-pre-acquisition-contract-amount-general-account-municipal",
+      "pageId": null,
+      "title": "公共用地先行取得の契約額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172986",
+          "filters": {
+            "cdTab": "201900",
+            "cdCat03": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172986",
+          "cdCat03": "110",
+          "cdTab": "201900"
+        },
+        "derived": false,
+        "configHash": "804514e576207278"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:land-pre-acquisition-contract-amount-general-account-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:land-pre-acquisition-contract-amount-general-account-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "leather-shoe-maker-workers",
       "pageId": "ranking:leather-shoe-maker-workers",
       "title": "革靴の製造所で働く人の数",
@@ -9084,6 +9935,45 @@
           },
           "years": [
             2001
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041486",
+          "filters": {
+            "cdCat01": "112",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "001"
+          },
+          "years": [
+            2001
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041681",
+          "filters": {
+            "cdCat01": "146",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "001"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003000564",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "148",
+            "cdCat03": "000",
+            "cdCat04": "000"
+          },
+          "years": [
+            2006
           ]
         }
       ],
@@ -9193,6 +10083,51 @@
               "entities": [
                 "prefecture"
               ]
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0000041486",
+                "cdCat01": "112",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "001"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0000041681",
+                "cdCat01": "146",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "001"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003000564",
+                "cdCat01": "001",
+                "cdCat02": "148",
+                "cdCat03": "000",
+                "cdCat04": "000"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ],
           "retained": [
@@ -9210,7 +10145,7 @@
           ]
         },
         "derived": true,
-        "configHash": "6ec6b7276974fc50"
+        "configHash": "4a3253fd62156cba"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9223,6 +10158,108 @@
         },
         {
           "pageId": "ranking:leather-shoe-maker-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lifelong-learning-center-meeting-count",
+      "pageId": null,
+      "title": "生涯学習センターの集会や行事の開催件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003366270",
+          "filters": {
+            "cdCat01": "310"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003366270",
+          "filters": {
+            "cdCat01": "310"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003080130",
+          "filters": {
+            "cdCat01": "310"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022670",
+          "filters": {
+            "cdCat01": "310"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003366270",
+          "cdCat01": "310"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003080130",
+                "cdCat01": "310"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003022670",
+                "cdCat01": "310"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name",
+                "yearOffset": -1
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "37b8d47a862761f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:lifelong-learning-center-meeting-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:lifelong-learning-center-meeting-count",
           "kind": "ranking"
         }
       ],
@@ -9467,6 +10504,170 @@
       ]
     },
     {
+      "metricKey": "lumber-wood-manufacturing-shipment-share",
+      "pageId": null,
+      "title": "製造業の出荷額に占める木材・木製品製造業の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003145990",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "12"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131538",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "12"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097942",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "12"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094951",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "12"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086672",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "12"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031588",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "12"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014160",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "13"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003145990",
+          "cdCat01": "040020000",
+          "cdCat02": "12"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003131538",
+                "cdCat01": "040020000",
+                "cdCat02": "12"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097942",
+                "cdCat01": "040020000",
+                "cdCat02": "12"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094951",
+                "cdCat01": "040020000",
+                "cdCat02": "12"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086672",
+                "cdCat01": "040020000",
+                "cdCat02": "12"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031588",
+                "cdCat01": "040020000",
+                "cdCat02": "12"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014160",
+                "cdCat01": "040020000",
+                "cdCat02": "13"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "de57e07084867be3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lumber-wood-manufacturing-shipment-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "made-on-site-bread-retail-goods-seller-count",
       "pageId": "ranking:made-on-site-bread-retail-goods-seller-count",
       "title": "店で焼いたパンを売る店の数",
@@ -9695,6 +10896,54 @@
       "consumers": [
         {
           "pageId": "ranking:mens-clothing-wholesale-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mixed-use-residential-building-planned-construction-cost-calendar-city",
+      "pageId": null,
+      "title": "1〜12月に着工した住まいと事業所を兼ねる建物の工事費予定額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003114492",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "14"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003114492",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "14"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003114492",
+          "cdCat01": "14",
+          "cdTab": "14"
+        },
+        "derived": false,
+        "configHash": "8c4863452effd596"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:mixed-use-residential-building-planned-construction-cost-calendar-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:mixed-use-residential-building-planned-construction-cost-calendar-city",
           "kind": "ranking"
         }
       ],
@@ -10141,6 +11390,132 @@
       ]
     },
     {
+      "metricKey": "municipal-general-staff-regional-allowance",
+      "pageId": null,
+      "title": "一般職員 地域手当",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003132239",
+          "filters": {
+            "cdTab": "240",
+            "cdCat01": "20"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131741",
+          "filters": {
+            "cdTab": "240",
+            "cdCat01": "20"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003132239",
+          "cdCat01": "20",
+          "cdTab": "240"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003131741",
+                "cdCat01": "20",
+                "cdTab": "240"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b81de3a8e411758b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:municipal-general-staff-regional-allowance",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:municipal-general-staff-regional-allowance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-skilled-labor-regional-allowance-bus-drivers",
+      "pageId": null,
+      "title": "技能労務職員（用務員・運転手など） 地域手当",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003133004",
+          "filters": {
+            "cdTab": "590",
+            "cdCat01": "90"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131765",
+          "filters": {
+            "cdTab": "590",
+            "cdCat01": "90"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003133004",
+          "cdCat01": "90",
+          "cdTab": "590"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003131765",
+                "cdCat01": "90",
+                "cdTab": "590"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "262d1793fb75bc22"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:municipal-skilled-labor-regional-allowance-bus-drivers",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:municipal-skilled-labor-regional-allowance-bus-drivers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "music-school-establishments",
       "pageId": "ranking:music-school-establishments",
       "title": "音楽教室の数",
@@ -10252,6 +11627,44 @@
           },
           "years": [
             2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041486",
+          "filters": {
+            "cdCat01": "437",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "000"
+          },
+          "years": [
+            2001
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041680",
+          "filters": {
+            "cdCat01": "494",
+            "cdCat02": "000",
+            "cdCat03": "000"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003000564",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "496",
+            "cdCat03": "000",
+            "cdCat04": "000"
+          },
+          "years": [
+            2006
           ]
         }
       ],
@@ -10382,11 +11795,55 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0000041486",
+                "cdCat01": "437",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "000"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0000041680",
+                "cdCat01": "494",
+                "cdCat02": "000",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003000564",
+                "cdCat01": "000",
+                "cdCat02": "496",
+                "cdCat03": "000",
+                "cdCat04": "000"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "74d0f5df94e47a38"
+        "configHash": "3262cf124eedf2a9"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10979,6 +12436,78 @@
           "years": [
             1994
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000040870",
+          "filters": {
+            "cdCat01": "154",
+            "cdCat02": "002"
+          },
+          "years": [
+            1994
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041030",
+          "filters": {
+            "cdCat01": "154",
+            "cdCat02": "002"
+          },
+          "years": [
+            1996
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041318",
+          "filters": {
+            "cdCat01": "154",
+            "cdCat02": "002"
+          },
+          "years": [
+            1999
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041486",
+          "filters": {
+            "cdCat01": "141",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "001"
+          },
+          "years": [
+            2001
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041681",
+          "filters": {
+            "cdCat01": "174",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "001"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003000564",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "176",
+            "cdCat03": "000",
+            "cdCat04": "000"
+          },
+          "years": [
+            2006
+          ]
         }
       ],
       "recipe": {
@@ -11175,11 +12704,95 @@
               "entities": [
                 "prefecture"
               ]
+            },
+            {
+              "years": [
+                1994
+              ],
+              "estatParams": {
+                "statsDataId": "0000040870",
+                "cdCat01": "154",
+                "cdCat02": "002"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                1996
+              ],
+              "estatParams": {
+                "statsDataId": "0000041030",
+                "cdCat01": "154",
+                "cdCat02": "002"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                1999
+              ],
+              "estatParams": {
+                "statsDataId": "0000041318",
+                "cdCat01": "154",
+                "cdCat02": "002"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0000041486",
+                "cdCat01": "141",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "001"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0000041681",
+                "cdCat01": "174",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "001"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003000564",
+                "cdCat01": "001",
+                "cdCat02": "176",
+                "cdCat03": "000",
+                "cdCat04": "000"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "2ba1c3b83da53dcb"
+        "configHash": "26dec342b9d710fd"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -11959,6 +13572,38 @@
       "consumers": [
         {
           "pageId": "ranking:physical-disability-certificates-internal-age-18-over",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pickling-greens-with-komatsuna-planted-area-third-municipality-share",
+      "pageId": null,
+      "title": "漬け菜（こまつなを含む）の作付面積に占める上位市町村の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003366236",
+          "filters": {
+            "cdCat01": "006"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003366236",
+          "cdCat01": "006"
+        },
+        "derived": false,
+        "configHash": "03e0f11cf61b6c1f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pickling-greens-with-komatsuna-planted-area-third-municipality-share",
           "kind": "ranking"
         }
       ],
@@ -12769,8 +14414,27 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0003132239",
+          "filters": {
+            "cdTab": "240",
+            "cdCat01": "30"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003131757",
+          "filters": {
+            "cdTab": "240",
+            "cdCat01": "30"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131741",
           "filters": {
             "cdTab": "240",
             "cdCat01": "30"
@@ -12797,16 +14461,36 @@
                 "statsDataId": "0003131757",
                 "cdCat01": "30",
                 "cdTab": "240"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003131741",
+                "cdCat01": "30",
+                "cdTab": "240"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "ae3e6d777a4ae97a"
+        "configHash": "fa157489d040e91a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:regional-allowance-admin-prefecture",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:regional-allowance-admin-prefecture",
           "kind": "ranking"
@@ -14481,6 +16165,232 @@
       "themes": []
     },
     {
+      "metricKey": "single-department-clinic-first-visit-count-dermatology",
+      "pageId": null,
+      "title": "診療科が1つの診療所の初診患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300517",
+          "filters": {
+            "cdTab": "77",
+            "cdCat01": "300",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003028841",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "39",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003074534",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "39",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124691",
+          "filters": {
+            "cdTab": "77",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "39"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300517",
+          "cdCat01": "300",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "77"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003028841",
+                "cdCat01": "39",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "14"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003074534",
+                "cdCat01": "39",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "14"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124691",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "39",
+                "cdTab": "77"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "df0d4094ef5639cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:single-department-clinic-first-visit-count-dermatology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sports-facility-all-instruction-staff",
+      "pageId": null,
+      "title": "社会体育施設と民間体育施設の職員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003348925",
+          "filters": {
+            "cdCat01": "220"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003348925",
+          "filters": {
+            "cdCat01": "220"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003080091",
+          "filters": {
+            "cdCat01": "220"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022668",
+          "filters": {
+            "cdCat01": "220"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003348925",
+          "cdCat01": "220"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003080091",
+                "cdCat01": "220"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003022668",
+                "cdCat01": "220"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8906c4f02473b6e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:sports-facility-all-instruction-staff",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:sports-facility-all-instruction-staff",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sports-toy-instrument-store-establishments",
       "pageId": "ranking:sports-toy-instrument-store-establishments",
       "title": "スポーツ用品・おもちゃ・楽器の店の数",
@@ -14688,6 +16598,94 @@
         },
         {
           "pageId": "ranking:sports-toy-instrument-store-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "pageId": null,
+      "title": "職員給",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172948",
+          "filters": {
+            "cdTab": "100100",
+            "cdCat01": "130",
+            "cdCat03": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172948",
+          "cdCat01": "130",
+          "cdCat03": "120",
+          "cdTab": "100100"
+        },
+        "derived": false,
+        "configHash": "d10d9af29e140eb1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:staff-salary-tax-administration-staff-salaries-head-office-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:staff-salary-tax-administration-staff-salaries-head-office-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "pageId": null,
+      "title": "1〜12月に着工した鉄骨造の建築物の工事費予定額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003114548",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "15"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003114548",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "15"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003114548",
+          "cdCat01": "15",
+          "cdTab": "14"
+        },
+        "derived": false,
+        "configHash": "e566537ed4eef021"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:steel-frame-structure-building-planned-construction-cost-calendar-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:steel-frame-structure-building-planned-construction-cost-calendar-city",
           "kind": "ranking"
         }
       ],
@@ -15702,6 +17700,95 @@
         },
         {
           "pageId": "ranking:unclassifiable-occupation-workers-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "unclassified-use-building-count-calendar-city",
+      "pageId": null,
+      "title": "1〜12月に着工した用途が分類されない建築物の棟数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004019181",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "75"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004019181",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "75"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003114492",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "75"
+          },
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004019181",
+          "cdCat01": "75",
+          "cdTab": "12"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003114492",
+                "cdCat01": "75",
+                "cdTab": "12"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6781652993e6a7f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:unclassified-use-building-count-calendar-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:unclassified-use-building-count-calendar-city",
           "kind": "ranking"
         }
       ],

@@ -5,7 +5,7 @@ export const manufacturingEstablishments300PlusEmployees: MetricConfig = {
   "key": "manufacturing-establishments-300-plus-employees",
   "title": "従業者300人以上の工場の数",
   "description": "従業者が300人以上の製造業の事業所の数。",
-  "note": "2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。従業者4人以上の事業所のうち、規模の区分に当てはまる事業所の値。個人経営は2021年から含まない。",
+  "note": "2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。従業者4人以上の事業所のうち、規模の区分に当てはまる事業所の値。個人経営は2021年から含まない。市区町村の値は、2016年は経済センサス‐活動調査、ほかの年は工業統計調査の値。工業統計調査の年の市区町村は調査当時の区域で、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
   "unit": "事業所",
   "category": "miningindustry",
   "source": {
@@ -372,6 +372,125 @@ export const manufacturingEstablishments300PlusEmployees: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014159",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014159"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031587",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031587"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086651",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086651"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094938",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094938"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097908",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097908"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130747",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144102",
+        "cdCat01": "010020000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
@@ -403,7 +522,7 @@ export const manufacturingEstablishments300PlusEmployees: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

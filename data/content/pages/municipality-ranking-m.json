@@ -426,6 +426,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:management-position-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "management-position-allowance-admin-prefecture",
+      "title": "一般行政職 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/management-position-allowance-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manager-special-duty-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "manager-special-duty-allowance-admin-prefecture",
+      "title": "一般行政職 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/manager-special-duty-allowance-admin-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:managerial-worker-average-age",
       "kind": "municipality-ranking",
       "key": "managerial-worker-average-age",
@@ -482,6 +498,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-establishments-30-299-employees",
+      "title": "製造業事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:manufacturing-establishments-300-plus-employees",
       "kind": "municipality-ranking",
       "key": "manufacturing-establishments-300-plus-employees",
@@ -498,12 +522,76 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:manufacturing-gross-value-added-industrial-statistics",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-gross-value-added-industrial-statistics",
+      "title": "製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-gross-value-added-industrial-statistics",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manufacturing-industry-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-industry-building-count-calendar-city",
+      "title": "1〜12月に着工した製造業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-industry-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manufacturing-industry-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-industry-building-count-starts",
+      "title": "製造業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-industry-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manufacturing-industry-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-industry-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した製造業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-industry-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manufacturing-industry-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-industry-building-floor-area-starts",
+      "title": "製造業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-industry-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manufacturing-industry-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-industry-building-planned-construction-cost",
+      "title": "製造業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-industry-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:manufacturing-industry-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-industry-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した製造業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-industry-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:manufacturing-net-value-added-private",
       "kind": "municipality-ranking",
       "key": "manufacturing-net-value-added-private",
       "title": "純付加価値額の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-net-value-added-private",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-other-revenue",
+      "title": "製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-other-revenue",
+      "published": false
     },
     {
       "id": "municipality-ranking:manufacturing-private-employees",
@@ -560,6 +648,14 @@
       "title": "製造品出荷額等（1事業所当たり）の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-shipment-amount-per-establishment-city",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "manufacturing-tangible-fixed-assets",
+      "title": "製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:manufacturing-value-added-ratio",
@@ -1178,6 +1274,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:medical-welfare-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "medical-welfare-building-count-calendar-city",
+      "title": "1〜12月に着工した医療・福祉用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-welfare-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-welfare-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "medical-welfare-building-count-starts",
+      "title": "医療・福祉用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-welfare-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-welfare-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "medical-welfare-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した医療・福祉用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-welfare-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-welfare-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "medical-welfare-building-floor-area-starts",
+      "title": "医療・福祉用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-welfare-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-welfare-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "medical-welfare-building-planned-construction-cost",
+      "title": "医療・福祉用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-welfare-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:medical-welfare-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "medical-welfare-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した医療・福祉用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/medical-welfare-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:medical-welfare-employed-ratio",
       "kind": "municipality-ranking",
       "key": "medical-welfare-employed-ratio",
@@ -1482,6 +1626,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:mining-construction-industry-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "mining-construction-industry-building-count-calendar-city",
+      "title": "1〜12月に着工した鉱業・建設業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/mining-construction-industry-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mining-construction-industry-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "mining-construction-industry-building-count-starts",
+      "title": "鉱業・建設業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/mining-construction-industry-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mining-construction-industry-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "mining-construction-industry-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した鉱業・建設業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/mining-construction-industry-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mining-construction-industry-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "mining-construction-industry-building-floor-area-starts",
+      "title": "鉱業・建設業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/mining-construction-industry-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mining-construction-industry-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "mining-construction-industry-building-planned-construction-cost",
+      "title": "鉱業・建設業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/mining-construction-industry-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mining-construction-industry-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "mining-construction-industry-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した鉱業・建設業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/mining-construction-industry-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:mining-private-employees",
       "kind": "municipality-ranking",
       "key": "mining-private-employees",
@@ -1576,6 +1768,54 @@
       "title": "店舗などと併用する住宅の着工戸数の市区町村ランキング",
       "href": "/municipalities/ranking/mixed-use-dwelling-housing-starts",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:mixed-use-residential-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "mixed-use-residential-building-count-calendar-city",
+      "title": "1〜12月に着工した住まいと事業所を兼ねる建物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/mixed-use-residential-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mixed-use-residential-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "mixed-use-residential-building-count-starts",
+      "title": "住まいと事業所を兼ねる建物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/mixed-use-residential-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mixed-use-residential-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "mixed-use-residential-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した住まいと事業所を兼ねる建物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/mixed-use-residential-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mixed-use-residential-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "mixed-use-residential-building-planned-construction-cost",
+      "title": "住まいと事業所を兼ねる建物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/mixed-use-residential-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mixed-use-residential-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "mixed-use-residential-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した住まいと事業所を兼ねる建物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/mixed-use-residential-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:mixed-use-residential-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "mixed-use-residential-floor-area-starts",
+      "title": "住まいと事業所を兼ねる建物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/mixed-use-residential-floor-area-starts",
+      "published": false
     },
     {
       "id": "municipality-ranking:mobile-phone-ownership-multi-person-households-per-1000",
@@ -1978,12 +2218,340 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:municipal-admin-cold-district-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-admin-cold-district-allowance",
+      "title": "一般行政職 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-admin-cold-district-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-admin-starting-salary-adjustment-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-admin-starting-salary-adjustment-allowance",
+      "title": "一般行政職 初任給調整手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-admin-starting-salary-adjustment-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-cold-district-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-cold-district-allowance",
+      "title": "全職種の職員 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-cold-district-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-commuting-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-commuting-allowance",
+      "title": "全職種の職員 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-commuting-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-compulsory-education-special-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-compulsory-education-special-allowance",
+      "title": "全職種の職員 義務教育等教員特別手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-compulsory-education-special-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-dependent-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-dependent-allowance",
+      "title": "全職種の職員 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-dependent-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-diligence-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-diligence-allowance",
+      "title": "全職種の職員 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-diligence-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-holiday-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-holiday-work-allowance",
+      "title": "全職種の職員 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-holiday-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-housing-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-housing-allowance",
+      "title": "全職種の職員 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-housing-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-industrial-education-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-industrial-education-allowance",
+      "title": "全職種の職員 産業教育手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-industrial-education-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-isolated-school-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-isolated-school-allowance",
+      "title": "全職種の職員 へき地手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-isolated-school-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-management-position-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-management-position-allowance",
+      "title": "全職種の職員 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-management-position-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-manager-special-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-manager-special-duty-allowance",
+      "title": "全職種の職員 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-manager-special-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-night-and-day-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-night-and-day-duty-allowance",
+      "title": "全職種の職員 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-night-and-day-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-night-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-night-work-allowance",
+      "title": "全職種の職員 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-night-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-overtime-pay",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-overtime-pay",
+      "title": "全職種の職員 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-overtime-pay",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-part-time-school-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-part-time-school-allowance",
+      "title": "全職種の職員 定時制通信教育手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-part-time-school-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-regional-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-regional-allowance",
+      "title": "全職種の職員 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-regional-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-remote-area-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-remote-area-allowance",
+      "title": "全職種の職員 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-remote-area-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-special-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-special-work-allowance",
+      "title": "全職種の職員 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-special-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-starting-salary-adjustment-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-starting-salary-adjustment-allowance",
+      "title": "全職種の職員 初任給調整手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-starting-salary-adjustment-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-term-end-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-term-end-allowance",
+      "title": "全職種の職員 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-term-end-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-all-unaccompanied-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-all-unaccompanied-duty-allowance",
+      "title": "全職種の職員 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-all-unaccompanied-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-board-social-education-staff-concurrent",
+      "kind": "municipality-ranking",
+      "key": "municipal-board-social-education-staff-concurrent",
+      "title": "市町村教育委員会の社会教育関係の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-board-social-education-staff-concurrent",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:municipal-bonds-outstanding",
       "kind": "municipality-ranking",
       "key": "municipal-bonds-outstanding",
       "title": "地方債の市区町村ランキング",
       "href": "/municipalities/ranking/municipal-bonds-outstanding",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:municipal-deputy-mayor-salary",
+      "kind": "municipality-ranking",
+      "key": "municipal-deputy-mayor-salary",
+      "title": "副市区町村長の平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-deputy-mayor-salary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-cold-district-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-cold-district-allowance",
+      "title": "教育公務員（教員など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-cold-district-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-commuting-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-commuting-allowance",
+      "title": "教育公務員（教員など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-commuting-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-dependent-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-dependent-allowance",
+      "title": "教育公務員（教員など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-dependent-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-diligence-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-diligence-allowance",
+      "title": "教育公務員（教員など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-diligence-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-holiday-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-holiday-work-allowance",
+      "title": "教育公務員（教員など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-holiday-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-housing-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-housing-allowance",
+      "title": "教育公務員（教員など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-housing-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-management-position-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-management-position-allowance",
+      "title": "教育公務員（教員など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-management-position-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-manager-special-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-manager-special-duty-allowance",
+      "title": "教育公務員（教員など） 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-manager-special-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-night-and-day-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-night-and-day-duty-allowance",
+      "title": "教育公務員（教員など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-night-and-day-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-night-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-night-work-allowance",
+      "title": "教育公務員（教員など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-night-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-overtime-pay",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-overtime-pay",
+      "title": "教育公務員（教員など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-overtime-pay",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-regional-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-regional-allowance",
+      "title": "教育公務員（教員など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-regional-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-remote-area-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-remote-area-allowance",
+      "title": "教育公務員（教員など） 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-remote-area-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-starting-salary-adjustment-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-starting-salary-adjustment-allowance",
+      "title": "教育公務員（教員など） 初任給調整手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-starting-salary-adjustment-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-term-end-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-term-end-allowance",
+      "title": "教育公務員（教員など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-term-end-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-education-unaccompanied-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-education-unaccompanied-duty-allowance",
+      "title": "教育公務員（教員など） 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-education-unaccompanied-duty-allowance",
+      "published": false
     },
     {
       "id": "municipality-ranking:municipal-forest-area",
@@ -2002,12 +2570,1684 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:municipal-general-staff-average-age",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-average-age",
+      "title": "一般職員 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-average-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-average-allowance",
+      "title": "一般職員 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-average-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-average-base-salary",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-average-base-salary",
+      "title": "一般職員 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-average-base-salary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-average-salary",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-average-salary",
+      "title": "一般職員 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-average-salary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-average-salary-national-basis",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-average-salary-national-basis",
+      "title": "国と同じ基準で比べた一般職員の平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-average-salary-national-basis",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-bonus",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-bonus",
+      "title": "一般職員 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-bonus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-cold-district-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-cold-district-allowance",
+      "title": "一般職員 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-cold-district-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-commuting-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-commuting-allowance",
+      "title": "一般職員 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-commuting-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-dependent-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-dependent-allowance",
+      "title": "一般職員 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-dependent-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-diligence-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-diligence-allowance",
+      "title": "一般職員 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-diligence-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-holiday-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-holiday-work-allowance",
+      "title": "一般職員 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-holiday-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-housing-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-housing-allowance",
+      "title": "一般職員 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-housing-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-isolated-school-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-isolated-school-allowance",
+      "title": "一般職員 へき地手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-isolated-school-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-management-position-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-management-position-allowance",
+      "title": "一般職員 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-management-position-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-manager-special-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-manager-special-duty-allowance",
+      "title": "一般職員 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-manager-special-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-night-and-day-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-night-and-day-duty-allowance",
+      "title": "一般職員 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-night-and-day-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-night-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-night-work-allowance",
+      "title": "一般職員 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-night-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-overtime-pay",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-overtime-pay",
+      "title": "一般職員 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-overtime-pay",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-regional-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-regional-allowance",
+      "title": "一般職員 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-regional-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-remote-area-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-remote-area-allowance",
+      "title": "一般職員 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-remote-area-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-retirement-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-retirement-allowance",
+      "title": "一般職員 定年退職者の平均退職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-retirement-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-retirement-allowance-all-retirees",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-retirement-allowance-all-retirees",
+      "title": "一般職員 全退職者の平均退職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-retirement-allowance-all-retirees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-special-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-special-work-allowance",
+      "title": "一般職員 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-special-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-starting-salary-adjustment-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-starting-salary-adjustment-allowance",
+      "title": "一般職員 初任給調整手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-starting-salary-adjustment-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-term-end-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-term-end-allowance",
+      "title": "一般職員 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-term-end-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-general-staff-unaccompanied-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-general-staff-unaccompanied-duty-allowance",
+      "title": "一般職員 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-general-staff-unaccompanied-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-mayor-salary",
+      "kind": "municipality-ranking",
+      "key": "municipal-mayor-salary",
+      "title": "市区町村長の給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-mayor-salary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-regional-allowance-adjusted-laspeyres-index-at-completion",
+      "kind": "municipality-ranking",
+      "key": "municipal-regional-allowance-adjusted-laspeyres-index-at-completion",
+      "title": "地域手当を含めた給与水準の指数（ラスパイレス指数）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-regional-allowance-adjusted-laspeyres-index-at-completion",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-regional-allowance-adjusted-laspeyres-index-without-pay-cut",
+      "kind": "municipality-ranking",
+      "key": "municipal-regional-allowance-adjusted-laspeyres-index-without-pay-cut",
+      "title": "地域手当を含めた給与水準の指数（ラスパイレス指数）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-regional-allowance-adjusted-laspeyres-index-without-pay-cut",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-regional-allowance-national-rate-at-completion",
+      "kind": "municipality-ranking",
+      "key": "municipal-regional-allowance-national-rate-at-completion",
+      "title": "地域手当の国基準の支給率の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-regional-allowance-national-rate-at-completion",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-regional-allowance-paid-rate",
+      "kind": "municipality-ranking",
+      "key": "municipal-regional-allowance-paid-rate",
+      "title": "地域手当の支給率の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-regional-allowance-paid-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:municipal-resident-tax",
       "kind": "municipality-ranking",
       "key": "municipal-resident-tax",
       "title": "市町村民税の市区町村ランキング",
       "href": "/municipalities/ranking/municipal-resident-tax",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-age-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-age-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-age-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-base-salary-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-base-salary-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-base-salary-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-drivers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-national-basis-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-national-basis-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-national-basis-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-average-salary-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-average-salary-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-average-salary-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-months-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-months-drivers",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当の支給月数の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-months-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-months-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-months-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当の支給月数の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-months-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-bonus-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-bonus-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-bonus-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-cold-district-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-cold-district-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 寒冷地手当（年額）の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-cold-district-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-commuting-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-commuting-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-commuting-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-dependent-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-dependent-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-dependent-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-diligence-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-diligence-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-diligence-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-holiday-work-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-holiday-work-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-holiday-work-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-housing-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-housing-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-housing-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-management-position-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-management-position-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 管理職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-management-position-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-manager-special-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-manager-special-duty-allowance",
+      "title": "技能労務職員（用務員・運転手など） 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-manager-special-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-manager-special-duty-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-manager-special-duty-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-manager-special-duty-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-manager-special-duty-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-manager-special-duty-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 管理職員特別勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-manager-special-duty-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-and-day-duty-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-and-day-duty-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-and-day-duty-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-night-work-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-night-work-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-night-work-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-drivers",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-overtime-pay-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-overtime-pay-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-overtime-pay-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-regional-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-regional-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 地域手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-regional-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-remote-area-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-remote-area-allowance",
+      "title": "技能労務職員（用務員・運転手など） 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-remote-area-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-remote-area-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-remote-area-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-remote-area-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-remote-area-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-remote-area-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-remote-area-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-remote-area-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-remote-area-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-remote-area-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-remote-area-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-remote-area-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 特地勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-remote-area-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-retirement-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-retirement-allowance",
+      "title": "技能労務職員（用務員・運転手など） 定年退職者の平均退職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-retirement-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-retirement-allowance-all-retirees",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-retirement-allowance-all-retirees",
+      "title": "技能労務職員（用務員・運転手など） 全退職者の平均退職手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-retirement-allowance-all-retirees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-special-work-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-special-work-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-special-work-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-bus-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-bus-drivers",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-bus-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-drivers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-drivers",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-drivers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-sanitation-workers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-sanitation-workers",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-sanitation-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-security-guards",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-security-guards",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-security-guards",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-term-end-allowance-telephone-operators",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-term-end-allowance-telephone-operators",
+      "title": "技能労務職員（用務員・運転手など） 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-term-end-allowance-telephone-operators",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-unaccompanied-duty-allowance",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-unaccompanied-duty-allowance",
+      "title": "技能労務職員（用務員・運転手など） 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-unaccompanied-duty-allowance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-unaccompanied-duty-allowance-other-jobs",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-unaccompanied-duty-allowance-other-jobs",
+      "title": "技能労務職員（用務員・運転手など） 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-unaccompanied-duty-allowance-other-jobs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-unaccompanied-duty-allowance-school-caretakers",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-unaccompanied-duty-allowance-school-caretakers",
+      "title": "技能労務職員（用務員・運転手など） 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-unaccompanied-duty-allowance-school-caretakers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:municipal-skilled-labor-unaccompanied-duty-allowance-school-lunch-cooks",
+      "kind": "municipality-ranking",
+      "key": "municipal-skilled-labor-unaccompanied-duty-allowance-school-lunch-cooks",
+      "title": "技能労務職員（用務員・運転手など） 単身赴任手当の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-skilled-labor-unaccompanied-duty-allowance-school-lunch-cooks",
+      "published": false
     },
     {
       "id": "municipality-ranking:municipal-tax-assessed",
@@ -2026,6 +4266,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:municipal-treasurer-salary",
+      "kind": "municipality-ranking",
+      "key": "municipal-treasurer-salary",
+      "title": "市区町村の収入役の給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/municipal-treasurer-salary",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:municipal-waste-disposal-employee-count",
       "kind": "municipality-ranking",
       "key": "municipal-waste-disposal-employee-count",
@@ -2040,6 +4288,198 @@
       "title": "家庭ごみなど一般廃棄物の処理業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/municipal-waste-disposal-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:museum-and-similar-facility-count",
+      "kind": "municipality-ranking",
+      "key": "museum-and-similar-facility-count",
+      "title": "博物館と博物館類似施設の数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-and-similar-facility-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-and-similar-facility-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-and-similar-facility-instruction-staff",
+      "title": "博物館と博物館類似施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-and-similar-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-and-similar-facility-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "museum-and-similar-facility-meeting-count",
+      "title": "博物館と博物館類似施設の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-and-similar-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-and-similar-facility-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "museum-and-similar-facility-meeting-participants",
+      "title": "博物館と博物館類似施設の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-and-similar-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-and-similar-facility-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-and-similar-facility-staff",
+      "title": "博物館と博物館類似施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-and-similar-facility-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-and-similar-facility-users",
+      "kind": "municipality-ranking",
+      "key": "museum-and-similar-facility-users",
+      "title": "博物館と博物館類似施設の入館者数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-and-similar-facility-users",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-concurrent-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-concurrent-staff",
+      "title": "博物館の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-designated-manager-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-designated-manager-staff",
+      "title": "博物館の指定管理者の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-instruction-staff",
+      "title": "博物館職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-concurrent-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-concurrent-staff",
+      "title": "博物館類似施設の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-count",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-count",
+      "title": "博物館類似施設数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-designated-manager-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-designated-manager-staff",
+      "title": "博物館類似施設の指定管理者の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-full-time-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-full-time-staff",
+      "title": "博物館類似施設の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-instruction-staff",
+      "title": "博物館類似施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-meeting-count",
+      "title": "博物館類似施設の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-meeting-participants",
+      "title": "博物館類似施設の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-part-time-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-part-time-staff",
+      "title": "博物館類似施設の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-staff",
+      "title": "博物館類似施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-like-facility-visitors",
+      "kind": "municipality-ranking",
+      "key": "museum-like-facility-visitors",
+      "title": "博物館類似施設の入館者数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-like-facility-visitors",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "museum-meeting-count",
+      "title": "博物館の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "museum-meeting-participants",
+      "title": "博物館の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-part-time-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-part-time-staff",
+      "title": "博物館の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-staff",
+      "kind": "municipality-ranking",
+      "key": "museum-staff",
+      "title": "博物館職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:museum-staff-full-time",
+      "kind": "municipality-ranking",
+      "key": "museum-staff-full-time",
+      "title": "博物館職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/museum-staff-full-time",
+      "published": false
     },
     {
       "id": "municipality-ranking:mushroom-growing-farm-entity-count",

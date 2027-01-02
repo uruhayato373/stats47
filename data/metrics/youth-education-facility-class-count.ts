@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const youthEducationFacilityClassCount: MetricConfig = {
   "key": "youth-education-facility-class-count",
   "title": "青少年教育施設の学級・講座の件数",
+  "subtitle": "都道府県別の集計表",
   "description": "青少年教育施設が実施した学級・講座の件数。",
   "note": "青少年教育施設（少年自然の家・青年の家など）が対象。調査の前年度1年間の実績。",
   "unit": "件",

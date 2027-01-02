@@ -146,6 +146,30 @@
       "published": true
     },
     {
+      "id": "ranking:wakegi-onion-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "wakegi-onion-planted-area-second-municipality-share",
+      "title": "わけぎの作付面積に占める上位市町村の割合",
+      "href": "/ranking/wakegi-onion-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:wakegi-onion-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "wakegi-onion-planted-area-third-municipality-share",
+      "title": "わけぎの作付面積に占める上位市町村の割合",
+      "href": "/ranking/wakegi-onion-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:wakegi-onion-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "wakegi-onion-planted-area-top-municipality-share",
+      "title": "わけぎの作付面積に占める上位市町村の割合",
+      "href": "/ranking/wakegi-onion-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:wakegi-onion-shipment-volume",
       "kind": "ranking",
       "key": "wakegi-onion-shipment-volume",
@@ -514,6 +538,70 @@
       "published": true
     },
     {
+      "id": "ranking:waste-outsourcing-garbage-collection-fee-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-garbage-collection-fee-municipal",
+      "title": "ごみの収集の委託料",
+      "href": "/ranking/waste-outsourcing-garbage-collection-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-garbage-collection-volume-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-garbage-collection-volume-municipal",
+      "title": "ごみの収集委託の年間総収集量",
+      "href": "/ranking/waste-outsourcing-garbage-collection-volume-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-garbage-processing-fee-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-garbage-processing-fee-municipal",
+      "title": "ごみの処理の委託料",
+      "href": "/ranking/waste-outsourcing-garbage-processing-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-garbage-processing-volume-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-garbage-processing-volume-municipal",
+      "title": "ごみの処理委託の年間総処理量",
+      "href": "/ranking/waste-outsourcing-garbage-processing-volume-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-night-soil-collection-fee-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-night-soil-collection-fee-municipal",
+      "title": "し尿の収集の委託料",
+      "href": "/ranking/waste-outsourcing-night-soil-collection-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-night-soil-collection-volume-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-night-soil-collection-volume-municipal",
+      "title": "し尿の収集委託の年間総収集量",
+      "href": "/ranking/waste-outsourcing-night-soil-collection-volume-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-night-soil-processing-fee-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-night-soil-processing-fee-municipal",
+      "title": "し尿の処理の委託料",
+      "href": "/ranking/waste-outsourcing-night-soil-processing-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:waste-outsourcing-night-soil-processing-volume-municipal",
+      "kind": "ranking",
+      "key": "waste-outsourcing-night-soil-processing-volume-municipal",
+      "title": "し尿の処理委託の年間総処理量",
+      "href": "/ranking/waste-outsourcing-night-soil-processing-volume-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:waste-paper-wholesale-establishments",
       "kind": "ranking",
       "key": "waste-paper-wholesale-establishments",
@@ -738,12 +826,60 @@
       "published": true
     },
     {
+      "id": "ranking:water-dropwort-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "water-dropwort-planted-area-second-municipality-share",
+      "title": "せりの作付面積に占める上位市町村の割合",
+      "href": "/ranking/water-dropwort-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:water-dropwort-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "water-dropwort-planted-area-third-municipality-share",
+      "title": "せりの作付面積に占める上位市町村の割合",
+      "href": "/ranking/water-dropwort-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:water-dropwort-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "water-dropwort-planted-area-top-municipality-share",
+      "title": "せりの作付面積に占める上位市町村の割合",
+      "href": "/ranking/water-dropwort-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:water-heater-ownership-all-households",
       "kind": "ranking",
       "key": "water-heater-ownership-all-households",
       "title": "給湯器（ガス瞬間湯沸器を除く）所有数量",
       "href": "/ranking/water-heater-ownership-all-households",
       "published": true
+    },
+    {
+      "id": "ranking:water-pepper-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "water-pepper-planted-area-second-municipality-share",
+      "title": "たでの作付面積に占める上位市町村の割合",
+      "href": "/ranking/water-pepper-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:water-pepper-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "water-pepper-planted-area-third-municipality-share",
+      "title": "たでの作付面積に占める上位市町村の割合",
+      "href": "/ranking/water-pepper-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:water-pepper-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "water-pepper-planted-area-top-municipality-share",
+      "title": "たでの作付面積に占める上位市町村の割合",
+      "href": "/ranking/water-pepper-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:water-pollution-control-law-facility-count",
@@ -1024,6 +1160,30 @@
       "title": "クレソンの作付面積",
       "href": "/ranking/watercress-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:watercress-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "watercress-planted-area-second-municipality-share",
+      "title": "クレソンの作付面積に占める上位市町村の割合",
+      "href": "/ranking/watercress-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:watercress-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "watercress-planted-area-third-municipality-share",
+      "title": "クレソンの作付面積に占める上位市町村の割合",
+      "href": "/ranking/watercress-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:watercress-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "watercress-planted-area-top-municipality-share",
+      "title": "クレソンの作付面積に占める上位市町村の割合",
+      "href": "/ranking/watercress-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:watercress-shipment-volume",
@@ -1512,6 +1672,86 @@
       "title": "保護施設従事者数",
       "href": "/ranking/welfare-facility-staff-per-1000-on-assistance",
       "published": true
+    },
+    {
+      "id": "ranking:welfare-fund-health-and-purpose-promotion-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金の額",
+      "href": "/ranking/welfare-fund-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-invest-income-incl-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金の額",
+      "href": "/ranking/welfare-fund-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-invest-income-invest-income-incl-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-invest-income-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金の運用益",
+      "href": "/ranking/welfare-fund-invest-income-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費",
+      "href": "/ranking/welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-count-invest-income-incl-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-count-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金を使うソフト事業の数",
+      "href": "/ranking/welfare-fund-soft-project-count-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-invest-income-health-and-purpose-promotion-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-invest-income-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分",
+      "href": "/ranking/welfare-fund-soft-project-invest-income-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-invest-income-home-welfare-promotion-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-invest-income-home-welfare-promotion-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分",
+      "href": "/ranking/welfare-fund-soft-project-invest-income-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-invest-income-incl-fund-transfers-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-invest-income-incl-fund-transfers-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分",
+      "href": "/ranking/welfare-fund-soft-project-invest-income-incl-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-invest-income-invest-income-incl-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-invest-income-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分",
+      "href": "/ranking/welfare-fund-soft-project-invest-income-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:welfare-fund-soft-project-invest-income-volunteer-promotion-municipal",
+      "kind": "ranking",
+      "key": "welfare-fund-soft-project-invest-income-volunteer-promotion-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分",
+      "href": "/ranking/welfare-fund-soft-project-invest-income-volunteer-promotion-municipal",
+      "published": false
     },
     {
       "id": "ranking:welfare-office-commissioned-doctor-count",
@@ -2232,6 +2472,54 @@
       "title": "卸売の仕入れに占める生産者からの直接仕入れの割合",
       "href": "/ranking/wholesale-producer-direct-purchase-share",
       "published": true
+    },
+    {
+      "id": "ranking:wholesale-retail-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "wholesale-retail-building-count-calendar-city",
+      "title": "1〜12月に着工した卸売業・小売業用の建築物の棟数",
+      "href": "/ranking/wholesale-retail-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:wholesale-retail-building-count-starts",
+      "kind": "ranking",
+      "key": "wholesale-retail-building-count-starts",
+      "title": "卸売業・小売業用の建築物の着工棟数",
+      "href": "/ranking/wholesale-retail-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:wholesale-retail-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "wholesale-retail-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した卸売業・小売業用の建築物の床面積",
+      "href": "/ranking/wholesale-retail-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:wholesale-retail-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "wholesale-retail-building-floor-area-starts",
+      "title": "卸売業・小売業用の建築物の着工床面積",
+      "href": "/ranking/wholesale-retail-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:wholesale-retail-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "wholesale-retail-building-planned-construction-cost",
+      "title": "卸売業・小売業用の建築物の工事費予定額",
+      "href": "/ranking/wholesale-retail-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wholesale-retail-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "wholesale-retail-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した卸売業・小売業用の建築物の工事費予定額",
+      "href": "/ranking/wholesale-retail-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:wholesale-retail-continuous-employment-years",
@@ -3146,6 +3434,30 @@
       "published": true
     },
     {
+      "id": "ranking:winter-melon-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "winter-melon-planted-area-second-municipality-share",
+      "title": "とうがんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/winter-melon-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:winter-melon-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "winter-melon-planted-area-third-municipality-share",
+      "title": "とうがんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/winter-melon-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:winter-melon-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "winter-melon-planted-area-top-municipality-share",
+      "title": "とうがんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/winter-melon-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:winter-melon-shipment-volume",
       "kind": "ranking",
       "key": "winter-melon-shipment-volume",
@@ -3514,6 +3826,14 @@
       "published": true
     },
     {
+      "id": "ranking:women-education-facility-concurrent-staff",
+      "kind": "ranking",
+      "key": "women-education-facility-concurrent-staff",
+      "title": "女性教育施設の兼任職員数",
+      "href": "/ranking/women-education-facility-concurrent-staff",
+      "published": false
+    },
+    {
       "id": "ranking:women-education-facility-consultation-count",
       "kind": "ranking",
       "key": "women-education-facility-consultation-count",
@@ -3538,6 +3858,30 @@
       "published": true
     },
     {
+      "id": "ranking:women-education-facility-designated-manager-staff",
+      "kind": "ranking",
+      "key": "women-education-facility-designated-manager-staff",
+      "title": "女性教育施設の指定管理者の職員数",
+      "href": "/ranking/women-education-facility-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:women-education-facility-full-time-staff",
+      "kind": "ranking",
+      "key": "women-education-facility-full-time-staff",
+      "title": "女性教育施設の専任職員数",
+      "href": "/ranking/women-education-facility-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:women-education-facility-instruction-staff",
+      "kind": "ranking",
+      "key": "women-education-facility-instruction-staff",
+      "title": "女性教育施設の職員数",
+      "href": "/ranking/women-education-facility-instruction-staff",
+      "published": false
+    },
+    {
       "id": "ranking:women-education-facility-lecture-count",
       "kind": "ranking",
       "key": "women-education-facility-lecture-count",
@@ -3552,6 +3896,30 @@
       "title": "女性教育施設の講演会や講習会の参加者数",
       "href": "/ranking/women-education-facility-lecture-participants",
       "published": true
+    },
+    {
+      "id": "ranking:women-education-facility-meeting-count",
+      "kind": "ranking",
+      "key": "women-education-facility-meeting-count",
+      "title": "女性教育施設の集会や行事の開催件数",
+      "href": "/ranking/women-education-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:women-education-facility-meeting-participants",
+      "kind": "ranking",
+      "key": "women-education-facility-meeting-participants",
+      "title": "女性教育施設の集会や行事の参加者数",
+      "href": "/ranking/women-education-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:women-education-facility-part-time-staff",
+      "kind": "ranking",
+      "key": "women-education-facility-part-time-staff",
+      "title": "女性教育施設の非常勤職員数",
+      "href": "/ranking/women-education-facility-part-time-staff",
+      "published": false
     },
     {
       "id": "ranking:women-education-facility-staff",
@@ -4674,12 +5042,52 @@
       "published": true
     },
     {
+      "id": "ranking:wooden-structure-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "wooden-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した木造の建築物の棟数",
+      "href": "/ranking/wooden-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-structure-building-count-starts",
+      "kind": "ranking",
+      "key": "wooden-structure-building-count-starts",
+      "title": "木造の建築物の着工棟数",
+      "href": "/ranking/wooden-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-structure-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "wooden-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した木造の建築物の床面積",
+      "href": "/ranking/wooden-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:wooden-structure-building-floor-area-starts",
       "kind": "ranking",
       "key": "wooden-structure-building-floor-area-starts",
       "title": "木造の建築物の着工床面積",
       "href": "/ranking/wooden-structure-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:wooden-structure-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "wooden-structure-building-planned-construction-cost",
+      "title": "木造の建築物の工事費予定額",
+      "href": "/ranking/wooden-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:wooden-structure-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "wooden-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した木造の建築物の工事費予定額",
+      "href": "/ranking/wooden-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:wooden-structure-floor-area-share",

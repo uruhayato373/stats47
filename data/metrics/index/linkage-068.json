@@ -108,6 +108,89 @@
       "themes": []
     },
     {
+      "metricKey": "apparel-textile-products-manufacturing-raw-material-cost",
+      "pageId": null,
+      "title": "衣服・その他の繊維製品製造業の原材料使用額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003014158",
+          "filters": {
+            "cdCat01": "040000000",
+            "cdCat02": "12"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003014159",
+          "filters": {
+            "cdCat01": "040000000",
+            "cdCat02": "12"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003014158",
+          "cdCat01": "040000000",
+          "cdCat02": "12"
+        },
+        "ops": {
+          "valueScale": 0.01
+        },
+        "derived": true,
+        "configHash": "dd10444cc84092af"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:apparel-textile-products-manufacturing-raw-material-cost",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:apparel-textile-products-manufacturing-raw-material-cost",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "apparel-textile-products-manufacturing-shipment-amount-per-employee",
+      "pageId": null,
+      "title": "衣服・その他の繊維製品製造業の従業者1人当たり出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003014160",
+          "filters": {
+            "cdCat01": "040030000",
+            "cdCat02": "12"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003014160",
+          "cdCat01": "040030000",
+          "cdCat02": "12"
+        },
+        "derived": false,
+        "configHash": "4fd483092b9bc668"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apparel-textile-products-manufacturing-shipment-amount-per-employee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "asbestos-special-survivor-pension-recipients",
       "pageId": null,
       "title": "石綿（アスベスト）の特別遺族年金を受けている人の数",
@@ -745,6 +828,78 @@
           "years": [
             1991
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000040870",
+          "filters": {
+            "cdCat01": "513",
+            "cdCat02": "002"
+          },
+          "years": [
+            1994
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041030",
+          "filters": {
+            "cdCat01": "520",
+            "cdCat02": "002"
+          },
+          "years": [
+            1996
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041318",
+          "filters": {
+            "cdCat01": "520",
+            "cdCat02": "002"
+          },
+          "years": [
+            1999
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041486",
+          "filters": {
+            "cdCat01": "513",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "001"
+          },
+          "years": [
+            2001
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041681",
+          "filters": {
+            "cdCat01": "622",
+            "cdCat02": "000",
+            "cdCat03": "000",
+            "cdCat04": "001"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003000564",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "624",
+            "cdCat03": "000",
+            "cdCat04": "000"
+          },
+          "years": [
+            2006
+          ]
         }
       ],
       "recipe": {
@@ -941,11 +1096,95 @@
               "entities": [
                 "prefecture"
               ]
+            },
+            {
+              "years": [
+                1994
+              ],
+              "estatParams": {
+                "statsDataId": "0000040870",
+                "cdCat01": "513",
+                "cdCat02": "002"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                1996
+              ],
+              "estatParams": {
+                "statsDataId": "0000041030",
+                "cdCat01": "520",
+                "cdCat02": "002"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                1999
+              ],
+              "estatParams": {
+                "statsDataId": "0000041318",
+                "cdCat01": "520",
+                "cdCat02": "002"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0000041486",
+                "cdCat01": "513",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "001"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0000041681",
+                "cdCat01": "622",
+                "cdCat02": "000",
+                "cdCat03": "000",
+                "cdCat04": "001"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003000564",
+                "cdCat01": "001",
+                "cdCat02": "624",
+                "cdCat03": "000",
+                "cdCat04": "000"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "a131fd2ab557141d"
+        "configHash": "79f9016edd5644a5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -2560,6 +2799,291 @@
       "themes": []
     },
     {
+      "metricKey": "chemical-manufacturing-tangible-fixed-assets",
+      "pageId": null,
+      "title": "化学工業の有形固定資産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003097907",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003097908",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014158",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "17"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014159",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "17"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031586",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031587",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086631",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086651",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094919",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094938",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003130747",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003144102",
+          "filters": {
+            "cdCat01": "070000000",
+            "cdCat02": "16"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003097907",
+          "cdCat01": "070000000",
+          "cdCat02": "16"
+        },
+        "ops": {
+          "valueScale": 0.01,
+          "supplements": [
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014158",
+                "cdCat01": "070000000",
+                "cdCat02": "17"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014159",
+                "cdCat01": "070000000",
+                "cdCat02": "17"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031586",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031587",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086631",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086651",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094919",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094938",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003130747",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003144102",
+                "cdCat01": "070000000",
+                "cdCat02": "16"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "fb0df924628a003f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:chemical-manufacturing-tangible-fixed-assets",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:chemical-manufacturing-tangible-fixed-assets",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "chestnut-farm-entity-count",
       "pageId": "ranking:chestnut-farm-entity-count",
       "title": "くりを栽培する農業経営体の数",
@@ -3622,6 +4146,330 @@
       "consumers": [
         {
           "pageId": "ranking:clinic-saturday-afternoon-open-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-worker-count-health-laboratory-technician",
+      "pageId": null,
+      "title": "診療所で働く衛生検査技師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300545",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "24",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003026919",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "28",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003078618",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "24",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124698",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "24"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300545",
+          "cdCat01": "24",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "4"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003026919",
+                "cdCat01": "28",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "4"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003078618",
+                "cdCat01": "24",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "4"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124698",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "24",
+                "cdTab": "4"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6f5c4ca43751648f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-worker-count-health-laboratory-technician",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-worker-count-physician-parttime",
+      "pageId": null,
+      "title": "診療所で働く非常勤の医師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300545",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "4",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003026919",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "4",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003078618",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "4",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124698",
+          "filters": {
+            "cdTab": "4",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "4"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300545",
+          "cdCat01": "4",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "4"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003026919",
+                "cdCat01": "4",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "4"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003078618",
+                "cdCat01": "4",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "4"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124698",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "4",
+                "cdTab": "4"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8605174a164b0ff5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-worker-count-physician-parttime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "closed-private-establishments-including-unknown-3years",
+      "pageId": null,
+      "title": "なくなった事業所の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000041656",
+          "filters": {
+            "cdCat01": "007"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000041656",
+          "cdCat01": "007"
+        },
+        "derived": false,
+        "configHash": "50ecd3ec2cd45957"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:closed-private-establishments-including-unknown-3years",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:closed-private-establishments-including-unknown-3years",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "community-welfare-fund-project-count-health-and-purpose-promotion-municipal",
+      "pageId": null,
+      "title": "地域福祉基金を使う事業の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172919",
+          "filters": {
+            "cdTab": "108700",
+            "cdCat01": "140"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172919",
+          "cdCat01": "140",
+          "cdTab": "108700"
+        },
+        "derived": false,
+        "configHash": "d2d93f762be51459"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:community-welfare-fund-project-count-health-and-purpose-promotion-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:community-welfare-fund-project-count-health-and-purpose-promotion-municipal",
           "kind": "ranking"
         }
       ],
@@ -4800,6 +5648,131 @@
       "themes": []
     },
     {
+      "metricKey": "dental-clinic-open-hours-count-mon-pm",
+      "pageId": null,
+      "title": "診療時間を表示している歯科診療所の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300527",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "3",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003027097",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "3",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003075554",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "3",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124677",
+          "filters": {
+            "cdTab": "31",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "3"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300527",
+          "cdCat01": "3",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "31"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003027097",
+                "cdCat01": "3",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "31"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003075554",
+                "cdCat01": "3",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "31"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124677",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "3",
+                "cdTab": "31"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f5b6740dfeaa8518"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-clinic-open-hours-count-mon-pm",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "disaster-park-restoration-site-count",
       "pageId": "ranking:disaster-park-restoration-site-count",
       "title": "公園の災害復旧工事の箇所数",
@@ -4901,6 +5874,131 @@
         },
         {
           "pageId": "ranking:disaster-recovery-project-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dsa-hospital-count",
+      "pageId": null,
+      "title": "DSA（血管だけを写す撮影）をする病院の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300541",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "12",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003027616",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "12",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003078110",
+          "filters": {
+            "cdTab": "51",
+            "cdCat01": "12",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124680",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "12"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300541",
+          "cdCat01": "12",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "53"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003027616",
+                "cdCat01": "12",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "53"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003078110",
+                "cdCat01": "12",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "51"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124680",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "12",
+                "cdTab": "53"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "1aefb383459fba2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dsa-hospital-count",
           "kind": "ranking"
         }
       ],
@@ -6345,6 +7443,100 @@
       "themes": []
     },
     {
+      "metricKey": "exclusive-residential-building-floor-area-starts",
+      "pageId": null,
+      "title": "居住専用住宅の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003119730",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "12"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004019381",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "12"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003117502",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "12"
+          },
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003119730",
+          "cdCat01": "11",
+          "cdCat02": "12",
+          "cdTab": "13"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003117502",
+                "cdCat01": "12",
+                "cdTab": "13"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6805fe955d4221da"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:exclusive-residential-building-floor-area-starts",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:exclusive-residential-building-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fabricated-metal-manufacturing-shipment-amount",
       "pageId": "ranking:fabricated-metal-manufacturing-shipment-amount",
       "title": "金属製品製造業の出荷額",
@@ -6354,6 +7546,14 @@
           "statsDataId": "0004068336",
           "filters": {
             "cdCat01": "000004010050"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003097908",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "24"
           }
         },
         {
@@ -6538,6 +7738,72 @@
           "years": [
             2020
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014159",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "25"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031587",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "24"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086651",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "24"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094938",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "24"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003130747",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "24"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003144102",
+          "filters": {
+            "cdCat01": "050000000",
+            "cdCat02": "24"
+          },
+          "years": [
+            2014
+          ]
         }
       ],
       "recipe": {
@@ -6583,7 +7849,10 @@
                   "areaName"
                 ],
                 "classCode": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6606,7 +7875,10 @@
                   "areaName"
                 ],
                 "classCode": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6629,7 +7901,10 @@
                   "areaName"
                 ],
                 "classCode": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6644,7 +7919,10 @@
                 "axis": "area",
                 "scheme": "name",
                 "yearOffset": -1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6659,7 +7937,10 @@
                 "axis": "area",
                 "scheme": "name",
                 "yearOffset": -1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6674,7 +7955,10 @@
                 "axis": "area",
                 "scheme": "name",
                 "yearOffset": -1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6689,7 +7973,10 @@
                 "axis": "area",
                 "scheme": "name",
                 "yearOffset": -1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6699,7 +7986,10 @@
                 "statsDataId": "0003144078",
                 "cdCat01": "06000000",
                 "cdCat02": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6709,7 +7999,10 @@
                 "statsDataId": "0003127833",
                 "cdCat01": "06000000",
                 "cdCat02": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6719,7 +8012,10 @@
                 "statsDataId": "0003097829",
                 "cdCat01": "06000000",
                 "cdCat02": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6729,7 +8025,10 @@
                 "statsDataId": "0003094710",
                 "cdCat01": "06000000",
                 "cdCat02": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6739,7 +8038,10 @@
                 "statsDataId": "0003085471",
                 "cdCat01": "06000000",
                 "cdCat02": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6749,7 +8051,10 @@
                 "statsDataId": "0003090052",
                 "cdCat01": "06000000",
                 "cdCat02": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6759,7 +8064,10 @@
                 "statsDataId": "0003092814",
                 "cdCat01": "06000000",
                 "cdCat02": "25"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6775,7 +8083,10 @@
                 "scheme": "name",
                 "yearOffset": -1
               },
-              "valueScale": 0.01
+              "valueScale": 0.01,
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6790,7 +8101,10 @@
                 "axis": "area",
                 "scheme": "name",
                 "yearOffset": -1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -6813,20 +8127,184 @@
                   "areaName"
                 ],
                 "classCode": "24"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014159",
+                "cdCat01": "050000000",
+                "cdCat02": "25"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031587",
+                "cdCat01": "050000000",
+                "cdCat02": "24"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086651",
+                "cdCat01": "050000000",
+                "cdCat02": "24"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094938",
+                "cdCat01": "050000000",
+                "cdCat02": "24"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003130747",
+                "cdCat01": "050000000",
+                "cdCat02": "24"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003144102",
+                "cdCat01": "050000000",
+                "cdCat02": "24"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "7b379414fe50096f"
+        "configHash": "0273408ea76cfc9d"
       },
       "dependencies": [],
       "normalizationDependencies": [
+        "fabricated-metal-manufacturing-shipment-amount-per-employee",
+        "fabricated-metal-manufacturing-shipment-location-quotient",
+        "fabricated-metal-manufacturing-shipment-share",
         "total-population"
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:fabricated-metal-manufacturing-shipment-amount",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:fabricated-metal-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "facility-fee-base-fee-athletics-field-municipal",
+      "pageId": null,
+      "title": "陸上競技場の使用料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172988",
+          "filters": {
+            "cdTab": "180300",
+            "cdCat01": "400"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172988",
+          "cdCat01": "400",
+          "cdTab": "180300"
+        },
+        "derived": false,
+        "configHash": "69dbb12389d25b5e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:facility-fee-base-fee-athletics-field-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:facility-fee-base-fee-athletics-field-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "pageId": null,
+      "title": "保育所の使用料・手数料収入",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172988",
+          "filters": {
+            "cdTab": "180400",
+            "cdCat01": "190"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172988",
+          "cdCat01": "190",
+          "cdTab": "180400"
+        },
+        "derived": false,
+        "configHash": "4cd7f872d41f9771"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
           "kind": "ranking"
         }
       ],
@@ -7839,6 +9317,97 @@
       "themes": []
     },
     {
+      "metricKey": "goods-services-detail-wages-settled-amount-municipal",
+      "pageId": null,
+      "title": "物件費の賃金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172931",
+          "filters": {
+            "cdTab": "100100",
+            "cdCat01": "110",
+            "cdCat03": "100"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003172950",
+          "filters": {
+            "cdTab": "109510"
+          },
+          "years": [
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172931",
+          "cdCat01": "110",
+          "cdCat03": "100",
+          "cdTab": "100100"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003172950",
+                "cdTab": "109510"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5df7ba0995d52fe4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:goods-services-detail-wages-settled-amount-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:goods-services-detail-wages-settled-amount-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "greenhouse-insurance-payout-per-household",
       "pageId": "ranking:greenhouse-insurance-payout-per-household",
       "title": "園芸施設共済の1戸当たり支払額",
@@ -8204,6 +9773,104 @@
       "consumers": [
         {
           "pageId": "ranking:home-visit-care-patient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-open-hours-count-tue-18-19",
+      "pageId": null,
+      "title": "診療時間を表示している病院の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300525",
+          "filters": {
+            "cdTab": "51",
+            "cdCat01": "11",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003075527",
+          "filters": {
+            "cdTab": "51",
+            "cdCat01": "11",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124665",
+          "filters": {
+            "cdTab": "51",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "11"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300525",
+          "cdCat01": "11",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "51"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003075527",
+                "cdCat01": "11",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "51"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124665",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "11",
+                "cdTab": "51"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4c0d87fd95796f28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-open-hours-count-tue-18-19",
           "kind": "ranking"
         }
       ],
@@ -8993,6 +10660,291 @@
       "consumers": [
         {
           "pageId": "ranking:instant-coffee-former-spec-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "iron-steel-manufacturing-gross-value-added",
+      "pageId": null,
+      "title": "鉄鋼業の粗付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003097907",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003097908",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014158",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "23"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014159",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "23"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031586",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031587",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086631",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086651",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094919",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094938",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003130747",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003144102",
+          "filters": {
+            "cdCat01": "060000000",
+            "cdCat02": "22"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003097907",
+          "cdCat01": "060000000",
+          "cdCat02": "22"
+        },
+        "ops": {
+          "valueScale": 0.01,
+          "supplements": [
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014158",
+                "cdCat01": "060000000",
+                "cdCat02": "23"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014159",
+                "cdCat01": "060000000",
+                "cdCat02": "23"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031586",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031587",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086631",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086651",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094919",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094938",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003130747",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003144102",
+                "cdCat01": "060000000",
+                "cdCat02": "22"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ba1810e44a4339e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:iron-steel-manufacturing-gross-value-added",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:iron-steel-manufacturing-gross-value-added",
           "kind": "ranking"
         }
       ],
@@ -10390,6 +12342,7 @@
       },
       "dependencies": [],
       "normalizationDependencies": [
+        "lumber-wood-manufacturing-value-added-per-employee",
         "total-population"
       ],
       "consumers": [
@@ -10914,6 +12867,140 @@
       "themes": []
     },
     {
+      "metricKey": "mri-1-5t-to-3t-hospital-count",
+      "pageId": null,
+      "title": "1.5テスラ以上3テスラ未満のMRI検査をする病院の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300541",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "40",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124680",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "40"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300541",
+          "cdCat01": "40",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "53"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124680",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "40",
+                "cdTab": "53"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2ff68a43688d962e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mri-1-5t-to-3t-hospital-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "municipal-skilled-labor-commuting-allowance-telephone-operators",
+      "pageId": null,
+      "title": "技能労務職員（用務員・運転手など） 通勤手当",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003133004",
+          "filters": {
+            "cdTab": "620",
+            "cdCat01": "70"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131765",
+          "filters": {
+            "cdTab": "620",
+            "cdCat01": "70"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003133004",
+          "cdCat01": "70",
+          "cdTab": "620"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003131765",
+                "cdCat01": "70",
+                "cdTab": "620"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e6bafc1f24f61056"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:municipal-skilled-labor-commuting-allowance-telephone-operators",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:municipal-skilled-labor-commuting-allowance-telephone-operators",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-pension-enrollees-type3-per-1000-20-59",
       "pageId": "ranking:national-pension-enrollees-type3-per-1000-20-59",
       "title": "第3号国民年金被保険者数",
@@ -11253,6 +13340,156 @@
       "themes": [
         "labor-wages"
       ]
+    },
+    {
+      "metricKey": "night-emergency-hospital-count-neurosurgical-almost-daily",
+      "pageId": null,
+      "title": "夜間の救急対応の状況別の病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003074535",
+          "filters": {
+            "cdTab": "51",
+            "cdCat01": "1",
+            "cdCat02": "4",
+            "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003027780",
+          "filters": {
+            "cdTab": "50",
+            "cdCat01": "1",
+            "cdCat02": "4",
+            "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003074535",
+          "cdCat01": "1",
+          "cdCat02": "4",
+          "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+          "cdTab": "51"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003027780",
+                "cdCat01": "1",
+                "cdCat02": "4",
+                "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "50"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b676519b5b683ff2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:night-emergency-hospital-count-neurosurgical-almost-daily",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "night-emergency-hospital-count-trauma-1-2-days",
+      "pageId": null,
+      "title": "夜間の救急対応の状況別の病院数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003074535",
+          "filters": {
+            "cdTab": "51",
+            "cdCat01": "3",
+            "cdCat02": "6",
+            "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003027780",
+          "filters": {
+            "cdTab": "50",
+            "cdCat01": "3",
+            "cdCat02": "6",
+            "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003074535",
+          "cdCat01": "3",
+          "cdCat02": "6",
+          "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+          "cdTab": "51"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003027780",
+                "cdCat01": "3",
+                "cdCat02": "6",
+                "cdCat03": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "50"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "7985d69b2f4ffdf2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:night-emergency-hospital-count-trauma-1-2-days",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "non-workers-attending-school-female",
@@ -12159,6 +14396,103 @@
       "themes": []
     },
     {
+      "metricKey": "pickling-melon-planted-area-third-municipality-share",
+      "pageId": null,
+      "title": "しろうりの作付面積に占める上位市町村の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001874439",
+          "filters": {
+            "cdCat02": "006"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003321034",
+          "filters": {
+            "cdCat01": "006"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003366145",
+          "filters": {
+            "cdCat01": "006"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003366230",
+          "filters": {
+            "cdCat01": "006"
+          },
+          "years": [
+            2012
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001874439",
+          "cdCat02": "006"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003321034",
+                "cdCat01": "006"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003366145",
+                "cdCat01": "006"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003366230",
+                "cdCat01": "006"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c674d3ee6a6c29e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pickling-melon-planted-area-third-municipality-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pickpocketing-recognized-count",
       "pageId": "ranking:pickpocketing-recognized-count",
       "title": "すりの認知件数",
@@ -12354,6 +14688,42 @@
         },
         {
           "pageId": "ranking:primary-industry-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-establishment-change-rate-2years-to-2001",
+      "pageId": null,
+      "title": "民営の事業所の数の増え方",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000041613",
+          "filters": {
+            "cdCat01": "004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000041613",
+          "cdCat01": "004"
+        },
+        "derived": false,
+        "configHash": "afcecdd484e3a377"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:private-establishment-change-rate-2years-to-2001",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:private-establishment-change-rate-2years-to-2001",
           "kind": "ranking"
         }
       ],
@@ -13018,6 +15388,200 @@
       "themes": []
     },
     {
+      "metricKey": "rakkyo-planted-area-top-municipality-share",
+      "pageId": null,
+      "title": "らっきょうの作付面積に占める上位市町村の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001874462",
+          "filters": {
+            "cdCat02": "002"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003321058",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003366169",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003366255",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2012
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001874462",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003321058",
+                "cdCat01": "002"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003366169",
+                "cdCat01": "002"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003366255",
+                "cdCat01": "002"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f2b4dc215d0fe368"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "rakkyo-planted-area-second-municipality-share",
+        "rakkyo-planted-area-third-municipality-share"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:rakkyo-planted-area-top-municipality-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "real-estate-business-building-count-starts",
+      "pageId": null,
+      "title": "不動産業用の建築物の着工棟数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003119730",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "11",
+            "cdCat02": "53"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004019381",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "53"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003117502",
+          "filters": {
+            "cdTab": "12",
+            "cdCat01": "53"
+          },
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003119730",
+          "cdCat01": "11",
+          "cdCat02": "53",
+          "cdTab": "12"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003117502",
+                "cdCat01": "53",
+                "cdTab": "12"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a760869d6942a8a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:real-estate-business-building-count-starts",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:real-estate-business-building-count-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "remote-area-nursery-count",
       "pageId": "ranking:remote-area-nursery-count",
       "title": "へき地保育所数",
@@ -13145,6 +15709,44 @@
       "consumers": [
         {
           "pageId": "ranking:rice-normal-yield-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "road-funding-general-revenue-other-municipal",
+      "pageId": null,
+      "title": "道路関係経費の財源",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172970",
+          "filters": {
+            "cdTab": "100100",
+            "cdCat01": "320"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172970",
+          "cdCat01": "320",
+          "cdTab": "100100"
+        },
+        "derived": false,
+        "configHash": "e4b0c5250505ff90"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:road-funding-general-revenue-other-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:road-funding-general-revenue-other-municipal",
           "kind": "ranking"
         }
       ],
@@ -13816,6 +16418,256 @@
       "consumers": [
         {
           "pageId": "ranking:shopping-avg-time-female-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-department-clinic-visit-count-diabetes-medicine",
+      "pageId": null,
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300517",
+          "filters": {
+            "cdTab": "77",
+            "cdCat01": "250",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003028841",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "30",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003074534",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "30",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124691",
+          "filters": {
+            "cdTab": "77",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "30"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300517",
+          "cdCat01": "250",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "77"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003028841",
+                "cdCat01": "30",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "14"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003074534",
+                "cdCat01": "30",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "14"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124691",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "30",
+                "cdTab": "77"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "4a659d6fb9182cc8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:single-department-clinic-visit-count-diabetes-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "single-department-clinic-visit-count-pediatric-surgery",
+      "pageId": null,
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003300517",
+          "filters": {
+            "cdTab": "77",
+            "cdCat01": "710",
+            "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003028841",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "122",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003074534",
+          "filters": {
+            "cdTab": "14",
+            "cdCat01": "122",
+            "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124691",
+          "filters": {
+            "cdTab": "77",
+            "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+            "cdCat02": "122"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003300517",
+          "cdCat01": "710",
+          "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+          "cdTab": "77"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003028841",
+                "cdCat01": "122",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+                "cdTab": "14"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003074534",
+                "cdCat01": "122",
+                "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+                "cdTab": "14"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124691",
+                "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+                "cdCat02": "122",
+                "cdTab": "77"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3f4a31a05e67d533"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:single-department-clinic-visit-count-pediatric-surgery",
           "kind": "ranking"
         }
       ],
@@ -15218,6 +18070,46 @@
       "themes": []
     },
     {
+      "metricKey": "staff-salary-sanitation-project-funded-salaries-municipal",
+      "pageId": null,
+      "title": "職員給",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172948",
+          "filters": {
+            "cdTab": "100100",
+            "cdCat01": "150",
+            "cdCat03": "150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172948",
+          "cdCat01": "150",
+          "cdCat03": "150",
+          "cdTab": "100100"
+        },
+        "derived": false,
+        "configHash": "ee18be1f43c301fa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:staff-salary-sanitation-project-funded-salaries-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:staff-salary-sanitation-project-funded-salaries-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "steel-material-seaborne-cargo",
       "pageId": "ranking:steel-material-seaborne-cargo",
       "title": "鋼材の海上出入貨物量",
@@ -16517,6 +19409,80 @@
       "themes": []
     },
     {
+      "metricKey": "traffic-accident-mutual-aid-account-personnel-retirement-pay-municipal",
+      "pageId": null,
+      "title": "交通災害共済事業会計の退職金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003173045",
+          "filters": {
+            "cdTab": "149000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003173045",
+          "cdTab": "149000"
+        },
+        "derived": false,
+        "configHash": "3b069be2e346713d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:traffic-accident-mutual-aid-account-personnel-retirement-pay-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:traffic-accident-mutual-aid-account-personnel-retirement-pay-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "traffic-facility-repair-road-admin-road-mirrors-own-municipal",
+      "pageId": null,
+      "title": "交通安全施設の補修費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003172966",
+          "filters": {
+            "cdTab": "176800",
+            "cdCat03": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003172966",
+          "cdCat03": "120",
+          "cdTab": "176800"
+        },
+        "derived": false,
+        "configHash": "907501ba9797ea69"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:traffic-facility-repair-road-admin-road-mirrors-own-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:traffic-facility-repair-road-admin-road-mirrors-own-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "transport-equipment-manufacturing-cash-wages",
       "pageId": "ranking:transport-equipment-manufacturing-cash-wages",
       "title": "輸送用機械製造業の現金給与総額",
@@ -16526,6 +19492,14 @@
           "statsDataId": "0003448119",
           "filters": {
             "cdCat01": "20000000",
+            "cdCat02": "31"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003097908",
+          "filters": {
+            "cdCat01": "030000000",
             "cdCat02": "31"
           }
         },
@@ -16710,6 +19684,72 @@
           "years": [
             2025
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014159",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "30"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031587",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086651",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094938",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003130747",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003144102",
+          "filters": {
+            "cdCat01": "030000000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2014
+          ]
         }
       ],
       "recipe": {
@@ -16731,7 +19771,10 @@
                 "cdCat01": "20000000",
                 "cdCat02": "31"
               },
-              "areaRemap": "prefecture-code-offset-2"
+              "areaRemap": "prefecture-code-offset-2",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16742,7 +19785,10 @@
                 "cdCat01": "20000000",
                 "cdCat02": "31"
               },
-              "areaRemap": "prefecture-code-offset-2"
+              "areaRemap": "prefecture-code-offset-2",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16753,7 +19799,10 @@
                 "cdCat01": "20000000",
                 "cdCat02": "31"
               },
-              "areaRemap": "prefecture-code-offset-2"
+              "areaRemap": "prefecture-code-offset-2",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16763,7 +19812,10 @@
                 "statsDataId": "0003144078",
                 "cdCat01": "04000000",
                 "cdCat02": "31"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16773,7 +19825,10 @@
                 "statsDataId": "0003127833",
                 "cdCat01": "04000000",
                 "cdCat02": "31"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16783,7 +19838,10 @@
                 "statsDataId": "0003097829",
                 "cdCat01": "04000000",
                 "cdCat02": "31"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16793,7 +19851,10 @@
                 "statsDataId": "0003094710",
                 "cdCat01": "04000000",
                 "cdCat02": "31"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16803,7 +19864,10 @@
                 "statsDataId": "0003085471",
                 "cdCat01": "04000000",
                 "cdCat02": "31"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16813,7 +19877,10 @@
                 "statsDataId": "0003090052",
                 "cdCat01": "04000000",
                 "cdCat02": "31"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16823,7 +19890,10 @@
                 "statsDataId": "0003092814",
                 "cdCat01": "04000000",
                 "cdCat02": "30"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16839,7 +19909,10 @@
                 "scheme": "name",
                 "yearOffset": -1
               },
-              "valueScale": 0.01
+              "valueScale": 0.01,
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16849,7 +19922,10 @@
                 "statsDataId": "0003389393",
                 "cdCat01": "08750",
                 "cdTab": "9640"
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16873,7 +19949,10 @@
                 ],
                 "classCode": "31",
                 "yearOffset": 1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16897,7 +19976,10 @@
                 ],
                 "classCode": "31",
                 "yearOffset": 1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16921,7 +20003,10 @@
                 ],
                 "classCode": "31",
                 "yearOffset": 1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16945,7 +20030,10 @@
                 ],
                 "classCode": "31",
                 "yearOffset": 1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -16969,12 +20057,93 @@
                 ],
                 "classCode": "31",
                 "yearOffset": 1
-              }
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014159",
+                "cdCat01": "030000000",
+                "cdCat02": "30"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031587",
+                "cdCat01": "030000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086651",
+                "cdCat01": "030000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094938",
+                "cdCat01": "030000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003130747",
+                "cdCat01": "030000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003144102",
+                "cdCat01": "030000000",
+                "cdCat02": "31"
+              },
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "0b686984a1ca3cbf"
+        "configHash": "702374daf208f7b5"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16982,7 +20151,175 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:transport-equipment-manufacturing-cash-wages",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:transport-equipment-manufacturing-cash-wages",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "transport-equipment-manufacturing-shipment-share",
+      "pageId": null,
+      "title": "製造業の出荷額に占める輸送用機械製造業の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003145990",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "31"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003131538",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003097942",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094951",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086672",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031588",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "31"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014160",
+          "filters": {
+            "cdCat01": "040020000",
+            "cdCat02": "30"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003145990",
+          "cdCat01": "040020000",
+          "cdCat02": "31"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003131538",
+                "cdCat01": "040020000",
+                "cdCat02": "31"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003097942",
+                "cdCat01": "040020000",
+                "cdCat02": "31"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094951",
+                "cdCat01": "040020000",
+                "cdCat02": "31"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086672",
+                "cdCat01": "040020000",
+                "cdCat02": "31"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031588",
+                "cdCat01": "040020000",
+                "cdCat02": "31"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014160",
+                "cdCat01": "040020000",
+                "cdCat02": "30"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "dc18705744f6aeb0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:transport-equipment-manufacturing-shipment-share",
           "kind": "ranking"
         }
       ],
@@ -18565,6 +21902,70 @@
       "consumers": [
         {
           "pageId": "ranking:womens-t-shirt-long-sleeve-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "youth-education-facility-full-time-staff-by-location",
+      "pageId": null,
+      "title": "青少年教育施設の専任職員数（所在地別）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003348923",
+          "filters": {
+            "cdCat01": "190"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003080129",
+          "filters": {
+            "cdCat01": "190"
+          },
+          "years": [
+            2011
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003348923",
+          "cdCat01": "190"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003080129",
+                "cdCat01": "190"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "bd5bbc1479b2de17"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:youth-education-facility-full-time-staff-by-location",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:youth-education-facility-full-time-staff-by-location",
           "kind": "ranking"
         }
       ],

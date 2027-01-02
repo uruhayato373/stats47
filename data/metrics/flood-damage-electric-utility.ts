@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const floodDamageElectricUtility: MetricConfig = {
   "key": "flood-damage-electric-utility",
   "title": "水害による電力の被害額",
+  "subtitle": "総数",
   "description": "水害で受けた電力の公益事業の被害額。施設などの物の被害と、営業を止めた損失の合計。",
   "note": "その年に起きた水害の被害額。大きな水害があった年と無い年で順位が大きく変わる。",
   "unit": "千円",

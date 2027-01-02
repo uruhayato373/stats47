@@ -4,8 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
   "key": "nonferrous-metal-manufacturing-shipment-amount",
   "title": "非鉄金属製造業の出荷額",
-  "description": "経済構造実態調査の製造業事業所調査で、産業中分類「非鉄金属製造業」に当たる事業所 (非鉄金属の製錬・精製、圧延、電線・ケーブルなど) の1年間の製造品出荷額等 (製品の出荷額に加工賃収入などを加えた金額) を都道府県ごとに合計した値。",
-  "note": "各年の1年間の実績。2020年までは従業者4人以上の事業所、2021年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2020年から含まない。2019年までは主に工業統計調査、2011年・2015年・2020年は経済センサス‐活動調査の値。2024年は、鳥取県・島根県・高知県・沖縄県は秘匿のため値を載せていない。",
+  "description": "経済構造実態調査の製造業事業所調査で、産業中分類「非鉄金属製造業」に当たる事業所 (非鉄金属の製錬・精製、圧延、電線・ケーブルなど) の1年間の製造品出荷額等 (製品の出荷額に加工賃収入などを加えた金額) を地域ごとに合計した値。",
+  "note": "各年の1年間の実績。2020年までは従業者4人以上の事業所、2021年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2020年から含まない。2019年までは主に工業統計調査、2011年・2015年・2020年は経済センサス‐活動調査の値。2024年は、鳥取県・島根県・高知県・沖縄県は秘匿のため値を載せていない。市区町村の値は従業者4人以上の事業所の値で、調査当時の区域のため、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -55,7 +55,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004048581"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -82,7 +85,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004028801"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -109,7 +115,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004035171"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -128,7 +137,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003448119"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -147,7 +159,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003432907"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -166,7 +181,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389992"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -185,7 +203,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003325921"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -199,7 +220,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144078"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -213,7 +237,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003127833"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -227,7 +254,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003097829"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -241,7 +271,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094710"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -255,7 +288,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085471"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -269,7 +305,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090052"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -283,7 +322,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003092814"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -303,7 +345,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389789"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
-      "valueScale": 0.01
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -322,7 +367,10 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389393"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -349,13 +397,119 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004012040"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014159",
+        "cdCat01": "050000000",
+        "cdCat02": "24",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014159"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031587",
+        "cdCat01": "050000000",
+        "cdCat02": "23",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031587"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086651",
+        "cdCat01": "050000000",
+        "cdCat02": "23",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086651"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094938",
+        "cdCat01": "050000000",
+        "cdCat02": "23",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094938"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130747",
+        "cdCat01": "050000000",
+        "cdCat02": "23",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144102",
+        "cdCat01": "050000000",
+        "cdCat02": "23",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "denominator": "none",
   "surveyId": "economic-structure-survey",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2007,
@@ -365,7 +519,7 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
@@ -382,8 +536,31 @@ export const nonferrousMetalManufacturingShipmentAmount: MetricConfig = {
         },
         "unit": "百万円/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "nonferrous-metal-manufacturing-shipment-amount-per-employee"
+      },
+      {
+        "type": "series",
+        "metric": "nonferrous-metal-manufacturing-shipment-share",
+        "label": "出荷額全体に占める割合"
+      },
+      {
+        "type": "series",
+        "metric": "nonferrous-metal-manufacturing-shipment-location-quotient",
+        "label": "特化係数"
       }
     ]
   },
   "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003097908",
+    "cdCat01": "050000000",
+    "cdCat02": "23",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003097908",
+    "valueScale": 0.01
+  }
 };

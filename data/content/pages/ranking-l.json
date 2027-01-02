@@ -298,6 +298,86 @@
       "published": true
     },
     {
+      "id": "ranking:land-acq-area-by-seller-land-development-corporation-municipal",
+      "kind": "ranking",
+      "key": "land-acq-area-by-seller-land-development-corporation-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acq-area-by-seller-land-development-corporation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-area-by-seller-land-development-fund-municipal",
+      "kind": "ranking",
+      "key": "land-acq-area-by-seller-land-development-fund-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acq-area-by-seller-land-development-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-area-by-seller-national-government-municipal",
+      "kind": "ranking",
+      "key": "land-acq-area-by-seller-national-government-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acq-area-by-seller-national-government-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-area-by-seller-peer-governments-municipal",
+      "kind": "ranking",
+      "key": "land-acq-area-by-seller-peer-governments-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acq-area-by-seller-peer-governments-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-by-seller-area-acquired-by-ord-acct-municipal",
+      "kind": "ranking",
+      "key": "land-acq-by-seller-area-acquired-by-ord-acct-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acq-by-seller-area-acquired-by-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-by-seller-cost-acquired-by-ord-acct-municipal",
+      "kind": "ranking",
+      "key": "land-acq-by-seller-cost-acquired-by-ord-acct-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acq-by-seller-cost-acquired-by-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-cost-by-seller-land-development-corporation-municipal",
+      "kind": "ranking",
+      "key": "land-acq-cost-by-seller-land-development-corporation-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acq-cost-by-seller-land-development-corporation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-cost-by-seller-land-development-fund-municipal",
+      "kind": "ranking",
+      "key": "land-acq-cost-by-seller-land-development-fund-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acq-cost-by-seller-land-development-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-cost-by-seller-national-government-municipal",
+      "kind": "ranking",
+      "key": "land-acq-cost-by-seller-national-government-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acq-cost-by-seller-national-government-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acq-cost-by-seller-peer-governments-municipal",
+      "kind": "ranking",
+      "key": "land-acq-cost-by-seller-peer-governments-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acq-cost-by-seller-peer-governments-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:land-acquisition-area-from-land-development-corporation",
       "kind": "ranking",
       "key": "land-acquisition-area-from-land-development-corporation",
@@ -320,6 +400,38 @@
       "title": "国から取得した用地の面積",
       "href": "/ranking/land-acquisition-area-from-national-government",
       "published": true
+    },
+    {
+      "id": "ranking:land-acquisition-by-seller-acquired-land-area-by-seller-other-municipal",
+      "kind": "ranking",
+      "key": "land-acquisition-by-seller-acquired-land-area-by-seller-other-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acquisition-by-seller-acquired-land-area-by-seller-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-by-seller-acquired-land-area-by-seller-prefecture-municipal",
+      "kind": "ranking",
+      "key": "land-acquisition-by-seller-acquired-land-area-by-seller-prefecture-municipal",
+      "title": "取得した用地の面積",
+      "href": "/ranking/land-acquisition-by-seller-acquired-land-area-by-seller-prefecture-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-by-seller-land-acquisition-cost-by-seller-other-municipal",
+      "kind": "ranking",
+      "key": "land-acquisition-by-seller-land-acquisition-cost-by-seller-other-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acquisition-by-seller-land-acquisition-cost-by-seller-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-by-seller-land-acquisition-cost-by-seller-prefecture-municipal",
+      "kind": "ranking",
+      "key": "land-acquisition-by-seller-land-acquisition-cost-by-seller-prefecture-municipal",
+      "title": "用地取得費の決算額",
+      "href": "/ranking/land-acquisition-by-seller-land-acquisition-cost-by-seller-prefecture-municipal",
+      "published": false
     },
     {
       "id": "ranking:land-acquisition-compensation-prefecture",
@@ -386,12 +498,236 @@
       "published": true
     },
     {
+      "id": "ranking:land-development-fund-acquired-land-area-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-acquired-land-area-decrease-in-year-municipal",
+      "title": "土地開発基金の取得用地面積",
+      "href": "/ranking/land-development-fund-acquired-land-area-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-acquired-land-area-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-acquired-land-area-increase-in-year-municipal",
+      "title": "土地開発基金の取得用地面積",
+      "href": "/ranking/land-development-fund-acquired-land-area-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-acquired-land-area-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-acquired-land-area-previous-year-end-balance-municipal",
+      "title": "土地開発基金の取得用地面積",
+      "href": "/ranking/land-development-fund-acquired-land-area-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-acquired-land-area-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-acquired-land-area-year-end-balance-municipal",
+      "title": "土地開発基金の取得用地面積",
+      "href": "/ranking/land-development-fund-acquired-land-area-year-end-balance-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:land-development-fund-balance-prefecture",
       "kind": "ranking",
       "key": "land-development-fund-balance-prefecture",
       "title": "土地開発基金の残高",
       "href": "/ranking/land-development-fund-balance-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:land-development-fund-cash-and-deposits-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-cash-and-deposits-decrease-in-year-municipal",
+      "title": "土地開発基金の現金・預金",
+      "href": "/ranking/land-development-fund-cash-and-deposits-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-cash-and-deposits-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-cash-and-deposits-increase-in-year-municipal",
+      "title": "土地開発基金の現金・預金",
+      "href": "/ranking/land-development-fund-cash-and-deposits-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-cash-and-deposits-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-cash-and-deposits-previous-year-end-balance-municipal",
+      "title": "土地開発基金の現金・預金",
+      "href": "/ranking/land-development-fund-cash-and-deposits-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-cash-and-deposits-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-cash-and-deposits-year-end-balance-municipal",
+      "title": "土地開発基金の現金・預金",
+      "href": "/ranking/land-development-fund-cash-and-deposits-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-land-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-land-decrease-in-year-municipal",
+      "title": "土地開発基金の土地",
+      "href": "/ranking/land-development-fund-land-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-land-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-land-increase-in-year-municipal",
+      "title": "土地開発基金の土地",
+      "href": "/ranking/land-development-fund-land-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-land-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-land-previous-year-end-balance-municipal",
+      "title": "土地開発基金の土地",
+      "href": "/ranking/land-development-fund-land-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-land-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-land-year-end-balance-municipal",
+      "title": "土地開発基金の土地",
+      "href": "/ranking/land-development-fund-land-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-loans-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-loans-decrease-in-year-municipal",
+      "title": "土地開発基金の貸付金",
+      "href": "/ranking/land-development-fund-loans-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-loans-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-loans-increase-in-year-municipal",
+      "title": "土地開発基金の貸付金",
+      "href": "/ranking/land-development-fund-loans-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-loans-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-loans-previous-year-end-balance-municipal",
+      "title": "土地開発基金の貸付金",
+      "href": "/ranking/land-development-fund-loans-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-loans-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-loans-year-end-balance-municipal",
+      "title": "土地開発基金の貸付金",
+      "href": "/ranking/land-development-fund-loans-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-other-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-other-decrease-in-year-municipal",
+      "title": "土地開発基金のその他の資産",
+      "href": "/ranking/land-development-fund-other-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-other-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-other-increase-in-year-municipal",
+      "title": "土地開発基金のその他の資産",
+      "href": "/ranking/land-development-fund-other-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-other-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-other-previous-year-end-balance-municipal",
+      "title": "土地開発基金のその他の資産",
+      "href": "/ranking/land-development-fund-other-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-other-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-other-year-end-balance-municipal",
+      "title": "土地開発基金のその他の資産",
+      "href": "/ranking/land-development-fund-other-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-securities-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-securities-decrease-in-year-municipal",
+      "title": "土地開発基金の有価証券",
+      "href": "/ranking/land-development-fund-securities-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-securities-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-securities-increase-in-year-municipal",
+      "title": "土地開発基金の有価証券",
+      "href": "/ranking/land-development-fund-securities-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-securities-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-securities-previous-year-end-balance-municipal",
+      "title": "土地開発基金の有価証券",
+      "href": "/ranking/land-development-fund-securities-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-securities-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-securities-year-end-balance-municipal",
+      "title": "土地開発基金の有価証券",
+      "href": "/ranking/land-development-fund-securities-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-total-decrease-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-total-decrease-in-year-municipal",
+      "title": "土地開発基金の合計額",
+      "href": "/ranking/land-development-fund-total-decrease-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-total-increase-in-year-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-total-increase-in-year-municipal",
+      "title": "土地開発基金の合計額",
+      "href": "/ranking/land-development-fund-total-increase-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-total-previous-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-total-previous-year-end-balance-municipal",
+      "title": "土地開発基金の合計額",
+      "href": "/ranking/land-development-fund-total-previous-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-total-year-end-balance-municipal",
+      "kind": "ranking",
+      "key": "land-development-fund-total-year-end-balance-municipal",
+      "title": "土地開発基金の合計額",
+      "href": "/ranking/land-development-fund-total-year-end-balance-municipal",
+      "published": false
     },
     {
       "id": "ranking:land-disposition-restriction-registration-count",
@@ -528,6 +864,486 @@
       "title": "農地を持つ非農家の数",
       "href": "/ranking/land-owning-non-farm-household-count",
       "published": true
+    },
+    {
+      "id": "ranking:land-pre-acquisition-contract-amount-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-contract-amount-fund-municipal",
+      "title": "公共用地先行取得の契約額",
+      "href": "/ranking/land-pre-acquisition-contract-amount-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-contract-amount-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-contract-amount-general-account-municipal",
+      "title": "公共用地先行取得の契約額",
+      "href": "/ranking/land-pre-acquisition-contract-amount-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-contract-amount-land-special-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-contract-amount-land-special-account-municipal",
+      "title": "公共用地先行取得の契約額",
+      "href": "/ranking/land-pre-acquisition-contract-amount-land-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-contract-amount-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-contract-amount-total-municipal",
+      "title": "公共用地先行取得の契約額",
+      "href": "/ranking/land-pre-acquisition-contract-amount-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-current-spending-for-current-contracts-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-current-spending-for-current-contracts-fund-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-pre-acquisition-current-spending-for-current-contracts-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-current-spending-for-current-contracts-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-current-spending-for-current-contracts-total-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-pre-acquisition-current-spending-for-current-contracts-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-current-spending-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-current-spending-fund-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-pre-acquisition-current-spending-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-current-spending-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-current-spending-general-account-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-pre-acquisition-current-spending-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-current-spending-land-special-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-current-spending-land-special-account-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-pre-acquisition-current-spending-land-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-current-spending-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-current-spending-total-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-pre-acquisition-current-spending-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-for-current-contracts-land-pre-acquired-area-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-for-current-contracts-land-pre-acquired-area-fund-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-pre-acquisition-for-current-contracts-land-pre-acquired-area-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-future-planned-spending-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-future-planned-spending-fund-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-pre-acquisition-future-planned-spending-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-future-planned-spending-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-future-planned-spending-general-account-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-pre-acquisition-future-planned-spending-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-future-planned-spending-land-special-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-future-planned-spending-land-special-account-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-pre-acquisition-future-planned-spending-land-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-future-planned-spending-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-future-planned-spending-total-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-pre-acquisition-future-planned-spending-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-previous-year-end-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-previous-year-end-fund-municipal",
+      "title": "先行取得した公共用地の前年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-previous-year-end-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-previous-year-end-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-previous-year-end-general-account-municipal",
+      "title": "先行取得した公共用地の前年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-previous-year-end-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-previous-year-end-land-special-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-previous-year-end-land-special-account-municipal",
+      "title": "先行取得した公共用地の前年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-previous-year-end-land-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-previous-year-end-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-previous-year-end-total-municipal",
+      "title": "先行取得した公共用地の前年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-previous-year-end-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-year-end-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-year-end-fund-municipal",
+      "title": "先行取得した公共用地の年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-year-end-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-year-end-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-year-end-general-account-municipal",
+      "title": "先行取得した公共用地の年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-year-end-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-year-end-land-special-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-year-end-land-special-account-municipal",
+      "title": "先行取得した公共用地の年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-year-end-land-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-land-held-year-end-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-land-held-year-end-total-municipal",
+      "title": "先行取得した公共用地の年度末の保有面積",
+      "href": "/ranking/land-pre-acquisition-land-held-year-end-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-general-revenue-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-general-revenue-fund-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-general-revenue-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-general-revenue-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-general-revenue-general-account-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-general-revenue-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-general-revenue-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-general-revenue-total-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-general-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-local-bonds-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-local-bonds-fund-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-local-bonds-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-local-bonds-general-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-local-bonds-general-account-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-local-bonds-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-local-bonds-land-special-account-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-local-bonds-land-special-account-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-local-bonds-land-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-local-bonds-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-local-bonds-total-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-local-bonds-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-national-disbursements-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-national-disbursements-fund-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-national-disbursements-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-national-disbursements-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-national-disbursements-total-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-national-disbursements-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-other-earmarked-sources-fund-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-other-earmarked-sources-fund-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-other-earmarked-sources-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-pre-acquisition-spending-funding-other-earmarked-sources-total-municipal",
+      "kind": "ranking",
+      "key": "land-pre-acquisition-spending-funding-other-earmarked-sources-total-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-pre-acquisition-spending-funding-other-earmarked-sources-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-area-subsidy-plan-fund-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-area-subsidy-plan-fund-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-area-subsidy-plan-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-area-subsidy-plan-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-area-subsidy-plan-general-acct-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-area-subsidy-plan-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-area-subsidy-plan-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-area-subsidy-plan-special-acct-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-area-subsidy-plan-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-area-subsidy-plan-total-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-area-subsidy-plan-total-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-area-subsidy-plan-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-preacq-area-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-preacq-area-general-acct-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-preacq-area-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-preacq-area-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-preacq-area-special-acct-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-preacq-area-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-contracts-preacq-area-total-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-contracts-preacq-area-total-municipal",
+      "title": "公共用地の先行取得面積",
+      "href": "/ranking/land-preacq-current-contracts-preacq-area-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-spending-for-current-contracts-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-spending-for-current-contracts-general-acct-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-preacq-current-spending-for-current-contracts-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-current-spending-for-current-contracts-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-current-spending-for-current-contracts-special-acct-municipal",
+      "title": "公共用地先行取得の支出額",
+      "href": "/ranking/land-preacq-current-spending-for-current-contracts-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-fund-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-fund-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-general-acct-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-special-acct-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-subsidy-plan-fund-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-subsidy-plan-fund-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-subsidy-plan-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-subsidy-plan-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-subsidy-plan-general-acct-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-subsidy-plan-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-subsidy-plan-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-subsidy-plan-special-acct-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-subsidy-plan-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-subsidy-plan-total-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-subsidy-plan-total-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-subsidy-plan-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-held-prev-year-public-use-area-total-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-held-prev-year-public-use-area-total-municipal",
+      "title": "先行取得した用地のうち公共用地として使った面積",
+      "href": "/ranking/land-preacq-held-prev-year-public-use-area-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-planned-for-current-contracts-fund-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-planned-for-current-contracts-fund-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-preacq-planned-for-current-contracts-fund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-planned-for-current-contracts-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-planned-for-current-contracts-general-acct-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-preacq-planned-for-current-contracts-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-planned-for-current-contracts-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-planned-for-current-contracts-special-acct-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-preacq-planned-for-current-contracts-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-planned-for-current-contracts-total-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-planned-for-current-contracts-total-municipal",
+      "title": "公共用地先行取得の翌年度以降の支出予定額",
+      "href": "/ranking/land-preacq-planned-for-current-contracts-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-spending-funding-gen-rev-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-spending-funding-gen-rev-special-acct-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-preacq-spending-funding-gen-rev-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-spending-funding-national-disbursements-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-spending-funding-national-disbursements-general-acct-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-preacq-spending-funding-national-disbursements-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-spending-funding-national-disbursements-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-spending-funding-national-disbursements-special-acct-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-preacq-spending-funding-national-disbursements-special-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-spending-funding-other-earmarked-sources-general-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-spending-funding-other-earmarked-sources-general-acct-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-preacq-spending-funding-other-earmarked-sources-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:land-preacq-spending-funding-other-earmarked-sources-special-acct-municipal",
+      "kind": "ranking",
+      "key": "land-preacq-spending-funding-other-earmarked-sources-special-acct-municipal",
+      "title": "公共用地先行取得の支出額の財源",
+      "href": "/ranking/land-preacq-spending-funding-other-earmarked-sources-special-acct-municipal",
+      "published": false
     },
     {
       "id": "ranking:land-productivity-per-ha",
@@ -1986,6 +2802,22 @@
       "published": true
     },
     {
+      "id": "ranking:ldr-room-bed-count",
+      "kind": "ranking",
+      "key": "ldr-room-bed-count",
+      "title": "病院のLDR室の病床数",
+      "href": "/ranking/ldr-room-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ldr-room-hospital-count",
+      "kind": "ranking",
+      "key": "ldr-room-hospital-count",
+      "title": "LDR室でお産ができる病院の数",
+      "href": "/ranking/ldr-room-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:le-lectier-european-pear-cultivated-area",
       "kind": "ranking",
       "key": "le-lectier-european-pear-cultivated-area",
@@ -2008,6 +2840,30 @@
       "title": "葉しょうがの作付面積",
       "href": "/ranking/leaf-ginger-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:leaf-ginger-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "leaf-ginger-planted-area-second-municipality-share",
+      "title": "葉しょうがの作付面積に占める上位市町村の割合",
+      "href": "/ranking/leaf-ginger-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leaf-ginger-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "leaf-ginger-planted-area-third-municipality-share",
+      "title": "葉しょうがの作付面積に占める上位市町村の割合",
+      "href": "/ranking/leaf-ginger-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leaf-ginger-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "leaf-ginger-planted-area-top-municipality-share",
+      "title": "葉しょうがの作付面積に占める上位市町村の割合",
+      "href": "/ranking/leaf-ginger-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:leaf-ginger-shipment-volume",
@@ -2048,6 +2904,30 @@
       "title": "葉と茎を食べるなばなの作付面積",
       "href": "/ranking/leafy-nabana-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:leafy-nabana-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "leafy-nabana-planted-area-second-municipality-share",
+      "title": "葉と茎を食べるなばなの作付面積に占める上位市町村の割合",
+      "href": "/ranking/leafy-nabana-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leafy-nabana-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "leafy-nabana-planted-area-third-municipality-share",
+      "title": "葉と茎を食べるなばなの作付面積に占める上位市町村の割合",
+      "href": "/ranking/leafy-nabana-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leafy-nabana-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "leafy-nabana-planted-area-top-municipality-share",
+      "title": "葉と茎を食べるなばなの作付面積に占める上位市町村の割合",
+      "href": "/ranking/leafy-nabana-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:leafy-nabana-shipment-volume",
@@ -2186,6 +3066,14 @@
       "published": true
     },
     {
+      "id": "ranking:leather-fur-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-capital-equipment-ratio",
+      "title": "革製品・毛皮製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/leather-fur-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:leather-fur-manufacturing-cash-wages",
       "kind": "ranking",
       "key": "leather-fur-manufacturing-cash-wages",
@@ -2210,6 +3098,30 @@
       "published": true
     },
     {
+      "id": "ranking:leather-fur-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-establishments-30-299-employees",
+      "title": "革製品・毛皮製造業の事業所数",
+      "href": "/ranking/leather-fur-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-gross-value-added",
+      "title": "革製品・毛皮製造業の粗付加価値額",
+      "href": "/ranking/leather-fur-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-other-revenue",
+      "title": "革製品・毛皮製造業のその他収入額",
+      "href": "/ranking/leather-fur-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:leather-fur-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "leather-fur-manufacturing-raw-material-cost",
@@ -2226,12 +3138,52 @@
       "published": true
     },
     {
+      "id": "ranking:leather-fur-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-shipment-amount-per-employee",
+      "title": "革製品・毛皮製造業の従業者1人当たり出荷額",
+      "href": "/ranking/leather-fur-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-shipment-location-quotient",
+      "title": "革製品・毛皮製造業の出荷額の特化係数",
+      "href": "/ranking/leather-fur-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める革製品・毛皮製造業の割合",
+      "href": "/ranking/leather-fur-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-tangible-fixed-assets",
+      "title": "革製品・毛皮製造業の有形固定資産額",
+      "href": "/ranking/leather-fur-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:leather-fur-manufacturing-value-added",
       "kind": "ranking",
       "key": "leather-fur-manufacturing-value-added",
       "title": "革製品・毛皮製造業の付加価値額",
       "href": "/ranking/leather-fur-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-value-added-per-employee",
+      "title": "革製品・毛皮製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/leather-fur-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:leather-glove-manufacturing-employee-count",
@@ -2794,6 +3746,14 @@
       "published": true
     },
     {
+      "id": "ranking:library-concurrent-staff",
+      "kind": "ranking",
+      "key": "library-concurrent-staff",
+      "title": "図書館の兼任職員数",
+      "href": "/ranking/library-concurrent-staff",
+      "published": false
+    },
+    {
       "id": "ranking:library-count-city",
       "kind": "ranking",
       "key": "library-count-city",
@@ -2816,6 +3776,14 @@
       "title": "図書館の指定管理者の司書数",
       "href": "/ranking/library-designated-manager-librarian-count",
       "published": true
+    },
+    {
+      "id": "ranking:library-designated-manager-staff",
+      "kind": "ranking",
+      "key": "library-designated-manager-staff",
+      "title": "図書館の指定管理者の職員数",
+      "href": "/ranking/library-designated-manager-staff",
+      "published": false
     },
     {
       "id": "ranking:library-designated-manager-staff-rate",
@@ -2898,6 +3866,14 @@
       "published": true
     },
     {
+      "id": "ranking:library-instruction-staff",
+      "kind": "ranking",
+      "key": "library-instruction-staff",
+      "title": "図書館職員数",
+      "href": "/ranking/library-instruction-staff",
+      "published": false
+    },
+    {
       "id": "ranking:library-lending-books",
       "kind": "ranking",
       "key": "library-lending-books",
@@ -2946,6 +3922,22 @@
       "published": true
     },
     {
+      "id": "ranking:library-meeting-count",
+      "kind": "ranking",
+      "key": "library-meeting-count",
+      "title": "図書館の集会や行事の開催件数",
+      "href": "/ranking/library-meeting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-meeting-participants",
+      "kind": "ranking",
+      "key": "library-meeting-participants",
+      "title": "図書館の集会や行事の参加者数",
+      "href": "/ranking/library-meeting-participants",
+      "published": false
+    },
+    {
       "id": "ranking:library-new-building-rate",
       "kind": "ranking",
       "key": "library-new-building-rate",
@@ -2976,6 +3968,14 @@
       "title": "図書館の非常勤司書数",
       "href": "/ranking/library-part-time-librarian-count",
       "published": true
+    },
+    {
+      "id": "ranking:library-part-time-staff",
+      "kind": "ranking",
+      "key": "library-part-time-staff",
+      "title": "図書館の非常勤職員数",
+      "href": "/ranking/library-part-time-staff",
+      "published": false
     },
     {
       "id": "ranking:library-part-time-staff-rate",
@@ -3386,6 +4386,14 @@
       "published": true
     },
     {
+      "id": "ranking:lifelong-learning-center-concurrent-staff",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-concurrent-staff",
+      "title": "生涯学習センターの兼任職員数",
+      "href": "/ranking/lifelong-learning-center-concurrent-staff",
+      "published": false
+    },
+    {
       "id": "ranking:lifelong-learning-center-consultation-count",
       "kind": "ranking",
       "key": "lifelong-learning-center-consultation-count",
@@ -3402,6 +4410,30 @@
       "published": true
     },
     {
+      "id": "ranking:lifelong-learning-center-designated-manager-staff",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-designated-manager-staff",
+      "title": "生涯学習センターの指定管理者の職員数",
+      "href": "/ranking/lifelong-learning-center-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-full-time-staff",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-full-time-staff",
+      "title": "生涯学習センターの専任職員数",
+      "href": "/ranking/lifelong-learning-center-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-instruction-staff",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-instruction-staff",
+      "title": "生涯学習センターの職員数",
+      "href": "/ranking/lifelong-learning-center-instruction-staff",
+      "published": false
+    },
+    {
       "id": "ranking:lifelong-learning-center-leader-training-participants",
       "kind": "ranking",
       "key": "lifelong-learning-center-leader-training-participants",
@@ -3410,12 +4442,28 @@
       "published": true
     },
     {
+      "id": "ranking:lifelong-learning-center-meeting-count",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-meeting-count",
+      "title": "生涯学習センターの集会や行事の開催件数",
+      "href": "/ranking/lifelong-learning-center-meeting-count",
+      "published": false
+    },
+    {
       "id": "ranking:lifelong-learning-center-meeting-participants",
       "kind": "ranking",
       "key": "lifelong-learning-center-meeting-participants",
       "title": "生涯学習センターの集会や行事の参加者数",
       "href": "/ranking/lifelong-learning-center-meeting-participants",
       "published": true
+    },
+    {
+      "id": "ranking:lifelong-learning-center-part-time-staff",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-part-time-staff",
+      "title": "生涯学習センターの非常勤職員数",
+      "href": "/ranking/lifelong-learning-center-part-time-staff",
+      "published": false
     },
     {
       "id": "ranking:lifelong-learning-center-staff",
@@ -3752,6 +4800,14 @@
       "title": "有限会社から株式会社への移行の登記件数",
       "href": "/ranking/limited-to-stock-company-conversion-registration-count",
       "published": true
+    },
+    {
+      "id": "ranking:linac-hospital-count",
+      "kind": "ranking",
+      "key": "linac-hospital-count",
+      "title": "リニアックやマイクロトロンがある病院の数",
+      "href": "/ranking/linac-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:linen-supply-establishments-census",
@@ -5290,6 +6346,30 @@
       "published": true
     },
     {
+      "id": "ranking:loose-leaf-lettuce-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "loose-leaf-lettuce-planted-area-second-municipality-share",
+      "title": "玉にならないレタスの作付面積に占める上位市町村の割合",
+      "href": "/ranking/loose-leaf-lettuce-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:loose-leaf-lettuce-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "loose-leaf-lettuce-planted-area-third-municipality-share",
+      "title": "玉にならないレタスの作付面積に占める上位市町村の割合",
+      "href": "/ranking/loose-leaf-lettuce-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:loose-leaf-lettuce-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "loose-leaf-lettuce-planted-area-top-municipality-share",
+      "title": "玉にならないレタスの作付面積に占める上位市町村の割合",
+      "href": "/ranking/loose-leaf-lettuce-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:loquat-bearing-tree-area",
       "kind": "ranking",
       "key": "loquat-bearing-tree-area",
@@ -5336,6 +6416,62 @@
       "title": "びわの10a当たり収量",
       "href": "/ranking/loquat-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:lottery-account-approved-amount-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-approved-amount-municipal",
+      "title": "宝くじの発売の議決額",
+      "href": "/ranking/lottery-account-approved-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-account-issue-count-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-issue-count-municipal",
+      "title": "宝くじの発売回数",
+      "href": "/ranking/lottery-account-issue-count-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-account-profit-current-year-sales-profit-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-profit-current-year-sales-profit-municipal",
+      "title": "宝くじの収益金",
+      "href": "/ranking/lottery-account-profit-current-year-sales-profit-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-account-profit-previous-year-sales-profit-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-profit-previous-year-sales-profit-municipal",
+      "title": "宝くじの収益金",
+      "href": "/ranking/lottery-account-profit-previous-year-sales-profit-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-account-profit-total-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-profit-total-municipal",
+      "title": "宝くじの収益金",
+      "href": "/ranking/lottery-account-profit-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-account-sales-amount-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-sales-amount-municipal",
+      "title": "宝くじの発売額",
+      "href": "/ranking/lottery-account-sales-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-account-sold-amount-municipal",
+      "kind": "ranking",
+      "key": "lottery-account-sold-amount-municipal",
+      "title": "宝くじの消化額",
+      "href": "/ranking/lottery-account-sold-amount-municipal",
+      "published": false
     },
     {
       "id": "ranking:lottery-profit-prefecture",
@@ -5794,6 +6930,14 @@
       "published": true
     },
     {
+      "id": "ranking:lumber-wood-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-capital-equipment-ratio",
+      "title": "木材・木製品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/lumber-wood-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:lumber-wood-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "lumber-wood-manufacturing-capital-investment",
@@ -5826,6 +6970,38 @@
       "published": true
     },
     {
+      "id": "ranking:lumber-wood-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-establishments-30-299-employees",
+      "title": "木材・木製品製造業の事業所数",
+      "href": "/ranking/lumber-wood-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-establishments-300-plus-employees",
+      "title": "木材・木製品製造業の事業所数",
+      "href": "/ranking/lumber-wood-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-gross-value-added",
+      "title": "木材・木製品製造業の粗付加価値額",
+      "href": "/ranking/lumber-wood-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-other-revenue",
+      "title": "木材・木製品製造業のその他収入額",
+      "href": "/ranking/lumber-wood-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:lumber-wood-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "lumber-wood-manufacturing-raw-material-cost",
@@ -5842,12 +7018,52 @@
       "published": true
     },
     {
+      "id": "ranking:lumber-wood-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-shipment-amount-per-employee",
+      "title": "木材・木製品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/lumber-wood-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-shipment-location-quotient",
+      "title": "木材・木製品製造業の出荷額の特化係数",
+      "href": "/ranking/lumber-wood-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める木材・木製品製造業の割合",
+      "href": "/ranking/lumber-wood-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-tangible-fixed-assets",
+      "title": "木材・木製品製造業の有形固定資産額",
+      "href": "/ranking/lumber-wood-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:lumber-wood-manufacturing-value-added",
       "kind": "ranking",
       "key": "lumber-wood-manufacturing-value-added",
       "title": "木材・木製品製造業の付加価値額",
       "href": "/ranking/lumber-wood-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-value-added-per-employee",
+      "title": "木材・木製品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/lumber-wood-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:lung-cancer-average-length-of-stay",

@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const youthEducationFacilityUsers: MetricConfig = {
   "key": "youth-education-facility-users",
   "title": "青少年教育施設の利用者数",
+  "subtitle": "都道府県別の集計表",
   "description": "青少年教育施設を利用した人の延べ人数。団体利用と個人利用の合計。",
   "note": "青少年教育施設（少年自然の家・青年の家など）が対象。調査の前年度1年間の実績。利用者数は延べ人数。",
   "unit": "人",

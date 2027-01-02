@@ -7,6 +7,7 @@ import path from "node:path";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { fetchMetaInfo, listAllTables } from "../../../packages/ops/src/estat/catalog-api.mjs";
 import { CLASS_REASONS, classifyTables, matchRule, smallAreaBundle } from "../../../packages/ops/src/estat/table-classification.mjs";
+import { readTableDecisionRows } from "../../../packages/ops/src/estat/table-decision-rows.mjs";
 import { asArray, summarizeMeta } from "../../../packages/estat-api/src/catalog/normalize.mjs";
 
 /** getStatsList の searchKind。1 が一般の表、2 が小地域・地域メッシュ */
@@ -45,7 +46,7 @@ function classify(rows) {
     if (!file.endsWith(".ts")) continue;
     for (const m of fs.readFileSync(path.join(METRICS_DIR, file), "utf8").matchAll(/["'](\d{10})["']/g)) usedIds.add(m[1]);
   }
-  return classifyTables({ rows, metaById: readMeta(), usedIds, decidedIds: new Set(ledger.tables.map((t) => t.statsDataId)) });
+  return classifyTables({ rows, metaById: readMeta(), usedIds, decidedIds: new Set(readTableDecisionRows().map((t) => t.statsDataId)) });
 }
 
 if (args.includes("--fetch")) {

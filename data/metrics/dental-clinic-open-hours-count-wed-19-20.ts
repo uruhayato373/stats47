@@ -1,0 +1,89 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const dentalClinicOpenHoursCountWed1920: MetricConfig = {
+  "key": "dental-clinic-open-hours-count-wed-19-20",
+  "title": "診療時間を表示している歯科診療所の数",
+  "subtitle": "水曜の19時〜20時",
+  "description": "表示している診療時間に水曜の19時〜20時を含む歯科診療所の数。",
+  "note": "歯科診療所の所在地で数える。3年に1度の詳しい調査の値。",
+  "unit": "施設",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003300527",
+    "cdTab": "31",
+    "cdCat01": "19",
+    "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "name"
+    },
+    "displayName": "医療施設調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003300527"
+  },
+  "surveyId": "medical-facility-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2011,
+      2014,
+      2017
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003075554",
+        "cdTab": "31",
+        "cdCat01": "19",
+        "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124677",
+        "cdTab": "31",
+        "cdCat02": "19",
+        "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

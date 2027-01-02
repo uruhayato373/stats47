@@ -56,6 +56,30 @@
       "title": "ズッキーニの作付面積",
       "href": "/ranking/zucchini-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:zucchini-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "zucchini-planted-area-second-municipality-share",
+      "title": "ズッキーニの作付面積に占める上位市町村の割合",
+      "href": "/ranking/zucchini-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:zucchini-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "zucchini-planted-area-third-municipality-share",
+      "title": "ズッキーニの作付面積に占める上位市町村の割合",
+      "href": "/ranking/zucchini-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:zucchini-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "zucchini-planted-area-top-municipality-share",
+      "title": "ズッキーニの作付面積に占める上位市町村の割合",
+      "href": "/ranking/zucchini-planted-area-top-municipality-share",
+      "published": false
     }
   ]
 }

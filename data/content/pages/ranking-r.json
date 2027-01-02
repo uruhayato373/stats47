@@ -42,6 +42,22 @@
       "published": true
     },
     {
+      "id": "ranking:radiation-therapy-ward-hospital-count",
+      "kind": "ranking",
+      "key": "radiation-therapy-ward-hospital-count",
+      "title": "放射線治療病室がある病院の数",
+      "href": "/ranking/radiation-therapy-ward-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:radiation-therapy-ward-patient-day-count",
+      "kind": "ranking",
+      "key": "radiation-therapy-ward-patient-day-count",
+      "title": "放射線治療病室の患者の延べ数",
+      "href": "/ranking/radiation-therapy-ward-patient-day-count",
+      "published": false
+    },
+    {
       "id": "ranking:radio-advertising-sales",
       "kind": "ranking",
       "key": "radio-advertising-sales",
@@ -66,6 +82,14 @@
       "published": true
     },
     {
+      "id": "ranking:radiotherapy-planning-system-hospital-count",
+      "kind": "ranking",
+      "key": "radiotherapy-planning-system-hospital-count",
+      "title": "放射線治療計画装置がある病院の数",
+      "href": "/ranking/radiotherapy-planning-system-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:radish-harvest-volume",
       "kind": "ranking",
       "key": "radish-harvest-volume",
@@ -82,12 +106,60 @@
       "published": true
     },
     {
+      "id": "ranking:radish-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "radish-planted-area-second-municipality-share",
+      "title": "ラディッシュの作付面積に占める上位市町村の割合",
+      "href": "/ranking/radish-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:radish-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "radish-planted-area-third-municipality-share",
+      "title": "ラディッシュの作付面積に占める上位市町村の割合",
+      "href": "/ranking/radish-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:radish-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "radish-planted-area-top-municipality-share",
+      "title": "ラディッシュの作付面積に占める上位市町村の割合",
+      "href": "/ranking/radish-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:radish-shipment-volume",
       "kind": "ranking",
       "key": "radish-shipment-volume",
       "title": "ラディッシュの出荷量",
       "href": "/ranking/radish-shipment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:radish-sprout-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "radish-sprout-planted-area-second-municipality-share",
+      "title": "かいわれだいこんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/radish-sprout-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:radish-sprout-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "radish-sprout-planted-area-third-municipality-share",
+      "title": "かいわれだいこんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/radish-sprout-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:radish-sprout-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "radish-sprout-planted-area-top-municipality-share",
+      "title": "かいわれだいこんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/radish-sprout-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:rail-travel-cost-to-tokyo",
@@ -248,6 +320,38 @@
       "title": "らっきょうの収穫量",
       "href": "/ranking/rakkyo-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:rakkyo-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "rakkyo-planted-area-second-municipality-share",
+      "title": "らっきょうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/rakkyo-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rakkyo-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "rakkyo-planted-area-third-municipality-share",
+      "title": "らっきょうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/rakkyo-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rakkyo-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "rakkyo-planted-area-top-municipality-share",
+      "title": "らっきょうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/rakkyo-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rals-hospital-count",
+      "kind": "ranking",
+      "key": "rals-hospital-count",
+      "title": "RALS（遠隔操作の小線源治療装置）がある病院の数",
+      "href": "/ranking/rals-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:ramen-dining-consumption-expenditure",
@@ -762,6 +866,14 @@
       "published": true
     },
     {
+      "id": "ranking:real-balance-municipal",
+      "kind": "ranking",
+      "key": "real-balance-municipal",
+      "title": "実質収支",
+      "href": "/ranking/real-balance-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:real-balance-ratio",
       "kind": "ranking",
       "key": "real-balance-ratio",
@@ -775,6 +887,22 @@
       "key": "real-balance-ratio-city",
       "title": "実質収支比率（市町村財政）",
       "href": "/ranking/real-balance-ratio-city",
+      "published": false
+    },
+    {
+      "id": "ranking:real-debt-service-ratio-single-year-old-method-municipal",
+      "kind": "ranking",
+      "key": "real-debt-service-ratio-single-year-old-method-municipal",
+      "title": "実質公債費比率",
+      "href": "/ranking/real-debt-service-ratio-single-year-old-method-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:real-debt-service-ratio-three-year-old-method-municipal",
+      "kind": "ranking",
+      "key": "real-debt-service-ratio-three-year-old-method-municipal",
+      "title": "実質公債費比率",
+      "href": "/ranking/real-debt-service-ratio-three-year-old-method-municipal",
       "published": false
     },
     {
@@ -866,12 +994,52 @@
       "published": true
     },
     {
+      "id": "ranking:real-estate-business-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "real-estate-business-building-count-calendar-city",
+      "title": "1〜12月に着工した不動産業用の建築物の棟数",
+      "href": "/ranking/real-estate-business-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:real-estate-business-building-count-starts",
+      "kind": "ranking",
+      "key": "real-estate-business-building-count-starts",
+      "title": "不動産業用の建築物の着工棟数",
+      "href": "/ranking/real-estate-business-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:real-estate-business-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "real-estate-business-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した不動産業用の建築物の床面積",
+      "href": "/ranking/real-estate-business-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:real-estate-business-building-floor-area-starts",
       "kind": "ranking",
       "key": "real-estate-business-building-floor-area-starts",
       "title": "不動産業用の建築物の着工床面積",
       "href": "/ranking/real-estate-business-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:real-estate-business-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "real-estate-business-building-planned-construction-cost",
+      "title": "不動産業用の建築物の工事費予定額",
+      "href": "/ranking/real-estate-business-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:real-estate-business-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "real-estate-business-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した不動産業用の建築物の工事費予定額",
+      "href": "/ranking/real-estate-business-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:real-estate-industry-employed-persons",
@@ -1063,6 +1231,14 @@
       "key": "real-public-debt-service-ratio-city",
       "title": "実質公債費比率（市町村財政）",
       "href": "/ranking/real-public-debt-service-ratio-city",
+      "published": false
+    },
+    {
+      "id": "ranking:real-single-year-balance-municipal",
+      "kind": "ranking",
+      "key": "real-single-year-balance-municipal",
+      "title": "実質単年度収支",
+      "href": "/ranking/real-single-year-balance-municipal",
       "published": false
     },
     {
@@ -1688,6 +1864,14 @@
       "title": "地域基盤整備の基金残高",
       "href": "/ranking/regional-infrastructure-fund-balance-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:regional-medical-support-hospital-bed-count",
+      "kind": "ranking",
+      "key": "regional-medical-support-hospital-bed-count",
+      "title": "地域医療支援病院の病床数",
+      "href": "/ranking/regional-medical-support-hospital-bed-count",
+      "published": false
     },
     {
       "id": "ranking:regional-medical-support-hospital-count",
@@ -2450,12 +2634,52 @@
       "published": true
     },
     {
+      "id": "ranking:reinforced-concrete-structure-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "reinforced-concrete-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した鉄筋コンクリート造の建築物の棟数",
+      "href": "/ranking/reinforced-concrete-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-concrete-structure-building-count-starts",
+      "kind": "ranking",
+      "key": "reinforced-concrete-structure-building-count-starts",
+      "title": "鉄筋コンクリート造の建築物の着工棟数",
+      "href": "/ranking/reinforced-concrete-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-concrete-structure-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "reinforced-concrete-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した鉄筋コンクリート造の建築物の床面積",
+      "href": "/ranking/reinforced-concrete-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:reinforced-concrete-structure-building-floor-area-starts",
       "kind": "ranking",
       "key": "reinforced-concrete-structure-building-floor-area-starts",
       "title": "鉄筋コンクリート造の建築物の着工床面積",
       "href": "/ranking/reinforced-concrete-structure-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:reinforced-concrete-structure-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "reinforced-concrete-structure-building-planned-construction-cost",
+      "title": "鉄筋コンクリート造の建築物の工事費予定額",
+      "href": "/ranking/reinforced-concrete-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:reinforced-concrete-structure-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "reinforced-concrete-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した鉄筋コンクリート造の建築物の工事費予定額",
+      "href": "/ranking/reinforced-concrete-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:reinforced-plastic-plate-manufacturing-industry-employee-count",
@@ -4277,7 +4501,7 @@
       "id": "ranking:retirement-allowance-all-prefecture",
       "kind": "ranking",
       "key": "retirement-allowance-all-prefecture",
-      "title": "都道府県職員（全職種） 定年退職者の平均退職手当",
+      "title": "全職種の職員 定年退職者の平均退職手当",
       "href": "/ranking/retirement-allowance-all-prefecture",
       "published": true
     },
@@ -4293,7 +4517,7 @@
       "id": "ranking:retirement-allowance-all-retirees-all-prefecture",
       "kind": "ranking",
       "key": "retirement-allowance-all-retirees-all-prefecture",
-      "title": "都道府県職員（全職種） 全退職者の平均退職手当",
+      "title": "全職種の職員 全退職者の平均退職手当",
       "href": "/ranking/retirement-allowance-all-retirees-all-prefecture",
       "published": true
     },
@@ -4383,6 +4607,14 @@
       "key": "reused-soil-use-rate",
       "title": "工事で使う土砂の再生資源利用率",
       "href": "/ranking/reused-soil-use-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:revenue-expenditure-difference-municipal",
+      "kind": "ranking",
+      "key": "revenue-expenditure-difference-municipal",
+      "title": "歳入歳出差引額",
+      "href": "/ranking/revenue-expenditure-difference-municipal",
       "published": false
     },
     {
@@ -5514,6 +5746,230 @@
       "published": true
     },
     {
+      "id": "ranking:road-exp-recurring-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-agriculture-expense-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-city-planning-land-readjustment-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-city-planning-land-readjustment-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-city-planning-land-readjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-city-planning-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-city-planning-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-city-planning-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-city-planning-other-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-city-planning-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-city-planning-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-city-planning-streets-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-city-planning-streets-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-city-planning-streets-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-civil-works-administration-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-civil-works-administration-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-civil-works-administration-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-total-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-total-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-total-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-recurring-unemployment-measures-municipal",
+      "kind": "ranking",
+      "key": "road-exp-recurring-unemployment-measures-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-recurring-unemployment-measures-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-total-city-planning-land-readjustment-municipal",
+      "kind": "ranking",
+      "key": "road-exp-total-city-planning-land-readjustment-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-total-city-planning-land-readjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-total-city-planning-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-exp-total-city-planning-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-total-city-planning-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-total-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-exp-total-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-total-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-exp-total-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-exp-total-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-exp-total-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-recurring-expense-debt-service-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-recurring-expense-debt-service-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-recurring-expense-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-recurring-expense-disaster-recovery-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-recurring-expense-disaster-recovery-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-recurring-expense-disaster-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-recurring-expense-other-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-recurring-expense-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-recurring-expense-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-recurring-expense-roads-and-bridges-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-recurring-expense-roads-and-bridges-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-recurring-expense-roads-and-bridges-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-recurring-expense-total-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-recurring-expense-total-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-recurring-expense-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-agriculture-expense-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-city-planning-other-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-city-planning-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-city-planning-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-city-planning-streets-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-city-planning-streets-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-city-planning-streets-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-civil-works-administration-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-civil-works-administration-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-civil-works-administration-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-debt-service-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-debt-service-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-disaster-recovery-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-disaster-recovery-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-disaster-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-other-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-roads-and-bridges-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-roads-and-bridges-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-roads-and-bridges-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-expense-expenditure-breakdown-total-unemployment-measures-municipal",
+      "kind": "ranking",
+      "key": "road-expense-expenditure-breakdown-total-unemployment-measures-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-expense-expenditure-breakdown-total-unemployment-measures-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:road-expressway-length",
       "kind": "ranking",
       "key": "road-expressway-length",
@@ -5538,6 +5994,174 @@
       "published": true
     },
     {
+      "id": "ranking:road-funding-fees-and-donations-municipal",
+      "kind": "ranking",
+      "key": "road-funding-fees-and-donations-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-fees-and-donations-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-diesel-tax-grant-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-diesel-tax-grant-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-diesel-tax-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-local-gasoline-transfer-tax-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-local-gasoline-transfer-tax-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-local-gasoline-transfer-tax-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-local-road-improvement-grant-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-local-road-improvement-grant-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-local-road-improvement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-local-road-transfer-tax-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-local-road-transfer-tax-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-local-road-transfer-tax-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-lpg-transfer-tax-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-lpg-transfer-tax-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-lpg-transfer-tax-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-other-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-other-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-regional-vitality-grant-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-regional-vitality-grant-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-regional-vitality-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-tax-loss-compensation-grant-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-tax-loss-compensation-grant-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-tax-loss-compensation-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-vehicle-acquisition-tax-grant-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-vehicle-acquisition-tax-grant-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-vehicle-acquisition-tax-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-general-revenue-vehicle-weight-transfer-tax-municipal",
+      "kind": "ranking",
+      "key": "road-funding-general-revenue-vehicle-weight-transfer-tax-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-general-revenue-vehicle-weight-transfer-tax-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-local-bonds-municipal",
+      "kind": "ranking",
+      "key": "road-funding-local-bonds-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-local-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-local-tax-municipal",
+      "kind": "ranking",
+      "key": "road-funding-local-tax-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-local-tax-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-national-disbursements-disaster-recovery-disbursement-municipal",
+      "kind": "ranking",
+      "key": "road-funding-national-disbursements-disaster-recovery-disbursement-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-national-disbursements-disaster-recovery-disbursement-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-national-disbursements-municipal",
+      "kind": "ranking",
+      "key": "road-funding-national-disbursements-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-national-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-national-disbursements-ordinary-construction-disbursement-municipal",
+      "kind": "ranking",
+      "key": "road-funding-national-disbursements-ordinary-construction-disbursement-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-national-disbursements-ordinary-construction-disbursement-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-national-disbursements-other-municipal",
+      "kind": "ranking",
+      "key": "road-funding-national-disbursements-other-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-national-disbursements-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-national-disbursements-unemployment-relief-disbursement-municipal",
+      "kind": "ranking",
+      "key": "road-funding-national-disbursements-unemployment-relief-disbursement-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-national-disbursements-unemployment-relief-disbursement-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-other-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "road-funding-other-earmarked-sources-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-other-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-funding-shares-and-contributions-municipal",
+      "kind": "ranking",
+      "key": "road-funding-shares-and-contributions-municipal",
+      "title": "道路関係経費の財源",
+      "href": "/ranking/road-funding-shares-and-contributions-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:road-general-prefectural-length",
       "kind": "ranking",
       "key": "road-general-prefectural-length",
@@ -5552,6 +6176,342 @@
       "title": "一般道路の12時間大型車混入率",
       "href": "/ranking/road-heavy-vehicle-share",
       "published": true
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-agriculture-expense-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-city-planning-land-readjustment-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-city-planning-land-readjustment-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-city-planning-land-readjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-city-planning-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-city-planning-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-city-planning-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-city-planning-other-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-city-planning-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-city-planning-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-city-planning-streets-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-city-planning-streets-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-city-planning-streets-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-civil-works-administration-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-civil-works-administration-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-civil-works-administration-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-debt-service-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-debt-service-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-disaster-recovery-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-disaster-recovery-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-disaster-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-other-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-roads-and-bridges-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-roads-and-bridges-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-roads-and-bridges-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-total-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-total-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-total-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-total-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-total-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-natl-contrib-unemployment-measures-municipal",
+      "kind": "ranking",
+      "key": "road-investment-natl-contrib-unemployment-measures-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-natl-contrib-unemployment-measures-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-agriculture-expense-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-city-planning-land-readjustment-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-city-planning-land-readjustment-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-city-planning-land-readjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-city-planning-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-city-planning-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-city-planning-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-city-planning-other-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-city-planning-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-city-planning-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-city-planning-streets-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-city-planning-streets-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-city-planning-streets-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-civil-works-administration-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-civil-works-administration-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-civil-works-administration-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-debt-service-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-debt-service-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-disaster-recovery-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-disaster-recovery-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-disaster-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-other-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-roads-and-bridges-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-roads-and-bridges-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-roads-and-bridges-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-total-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-total-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-total-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-total-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-total-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-own-unemployment-measures-municipal",
+      "kind": "ranking",
+      "key": "road-investment-own-unemployment-measures-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-own-unemployment-measures-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-agriculture-expense-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-city-planning-land-readjustment-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-city-planning-land-readjustment-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-city-planning-land-readjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-city-planning-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-city-planning-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-city-planning-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-city-planning-other-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-city-planning-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-city-planning-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-city-planning-streets-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-city-planning-streets-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-city-planning-streets-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-civil-works-administration-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-civil-works-administration-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-civil-works-administration-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-debt-service-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-debt-service-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-disaster-recovery-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-disaster-recovery-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-disaster-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-other-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-other-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-other-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-other-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-other-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-roads-and-bridges-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-roads-and-bridges-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-roads-and-bridges-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-total-incl-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-total-incl-to-other-accts-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-total-incl-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-total-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-total-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:road-investment-subsidized-unemployment-measures-municipal",
+      "kind": "ranking",
+      "key": "road-investment-subsidized-unemployment-measures-municipal",
+      "title": "道路関係経費",
+      "href": "/ranking/road-investment-subsidized-unemployment-measures-municipal",
+      "published": false
     },
     {
       "id": "ranking:road-length-per-km2",
@@ -6458,6 +7418,14 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-products-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-capital-equipment-ratio",
+      "title": "ゴム製品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/rubber-products-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:rubber-products-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "rubber-products-manufacturing-capital-investment",
@@ -6490,6 +7458,38 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-products-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-establishments-30-299-employees",
+      "title": "ゴム製品製造業の事業所数",
+      "href": "/ranking/rubber-products-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-establishments-300-plus-employees",
+      "title": "ゴム製品製造業の事業所数",
+      "href": "/ranking/rubber-products-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-gross-value-added",
+      "title": "ゴム製品製造業の粗付加価値額",
+      "href": "/ranking/rubber-products-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-other-revenue",
+      "title": "ゴム製品製造業のその他収入額",
+      "href": "/ranking/rubber-products-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:rubber-products-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "rubber-products-manufacturing-raw-material-cost",
@@ -6506,12 +7506,52 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-products-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-shipment-amount-per-employee",
+      "title": "ゴム製品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/rubber-products-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-shipment-location-quotient",
+      "title": "ゴム製品製造業の出荷額の特化係数",
+      "href": "/ranking/rubber-products-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占めるゴム製品製造業の割合",
+      "href": "/ranking/rubber-products-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-tangible-fixed-assets",
+      "title": "ゴム製品製造業の有形固定資産額",
+      "href": "/ranking/rubber-products-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:rubber-products-manufacturing-value-added",
       "kind": "ranking",
       "key": "rubber-products-manufacturing-value-added",
       "title": "ゴム製品製造業の付加価値額",
       "href": "/ranking/rubber-products-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-value-added-per-employee",
+      "title": "ゴム製品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/rubber-products-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:running-shoes-price",

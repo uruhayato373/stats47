@@ -122,6 +122,366 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:health-ins-clinic-expenditure-debt-service-temp-loan-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-expenditure-debt-service-temp-loan-interest-municipal",
+      "title": "国民健康保険の直診勘定の一時借入金利子の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-expenditure-debt-service-temp-loan-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-expenditure-prior-year-advance-appropriation-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-expenditure-prior-year-advance-appropriation-municipal",
+      "title": "国民健康保険の直診勘定の前年度繰上充用金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-expenditure-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-expenditure-to-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-expenditure-to-other-accts-municipal",
+      "title": "国民健康保険の直診勘定のその他の会計に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-expenditure-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-expenditure-transfers-out-to-business-account-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-expenditure-transfers-out-to-business-account-municipal",
+      "title": "国民健康保険の直診勘定の事業勘定に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-expenditure-transfers-out-to-business-account-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-expenditure-transfers-out-to-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-expenditure-transfers-out-to-ord-acct-municipal",
+      "title": "国民健康保険の直診勘定の普通会計に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-expenditure-transfers-out-to-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-personnel-mutual-aid-association-contributions-municipal",
+      "title": "国民健康保険の直診勘定の地方公務員共済組合等負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-personnel-other-allowances-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-personnel-other-allowances-municipal",
+      "title": "国民健康保険の直診勘定のその他の手当の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-personnel-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-personnel-staff-next-april-clerical-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-personnel-staff-next-april-clerical-staff-municipal",
+      "title": "国民健康保険の直診勘定の事務職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-personnel-staff-next-april-clerical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-personnel-staff-next-april-medical-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-personnel-staff-next-april-medical-staff-municipal",
+      "title": "国民健康保険の直診勘定の医師・看護師等数の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-personnel-staff-next-april-medical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-personnel-staff-next-april-temporary-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-personnel-staff-next-april-temporary-staff-municipal",
+      "title": "国民健康保険の直診勘定の臨時職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-personnel-staff-next-april-temporary-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "国民健康保険の直診勘定の臨時職員給与の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-revenue-from-other-accts-from-business-account-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-revenue-from-other-accts-from-business-account-municipal",
+      "title": "国民健康保険の直診勘定の事業勘定からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-revenue-from-other-accts-from-business-account-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-revenue-from-other-accts-from-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-revenue-from-other-accts-from-ord-acct-municipal",
+      "title": "国民健康保険の直診勘定の普通会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-revenue-from-other-accts-from-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-revenue-from-other-accts-to-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-revenue-from-other-accts-to-other-accts-municipal",
+      "title": "国民健康保険の直診勘定のその他の会計に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-revenue-from-other-accts-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-ins-clinic-revenue-national-fiscal-adjustment-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-ins-clinic-revenue-national-fiscal-adjustment-grant-municipal",
+      "title": "国民健康保険の直診勘定の財政調整交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-ins-clinic-revenue-national-fiscal-adjustment-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-balance-carryover-or-deferred-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-balance-carryover-or-deferred-municipal",
+      "title": "国民健康保険の直診勘定の繰越又は支払繰延等の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-balance-carryover-or-deferred-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-balance-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-balance-real-balance-municipal",
+      "title": "国民健康保険の直診勘定の実質収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-balance-rebalanced-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-balance-rebalanced-amount-municipal",
+      "title": "国民健康保険の直診勘定の再差引収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-balance-rebalanced-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-balance-unreceived-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-balance-unreceived-earmarked-sources-municipal",
+      "title": "国民健康保険の直診勘定のうち未収入特定財源の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-balance-unreceived-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-debt-service-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-debt-service-municipal",
+      "title": "国民健康保険の直診勘定の公債費の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "title": "国民健康保険の直診勘定の元利償還金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-expenditure-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-expenditure-total-municipal",
+      "title": "国民健康保険の直診勘定の歳出合計の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-facility-construction-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-facility-construction-municipal",
+      "title": "国民健康保険の直診勘定の施設整備費の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-facility-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-fund-reserves-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-fund-reserves-municipal",
+      "title": "国民健康保険の直診勘定の基金積立金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-fund-reserves-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-general-affairs-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-general-affairs-municipal",
+      "title": "国民健康保険の直診勘定の総務費の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-medical-cost-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-medical-cost-municipal",
+      "title": "国民健康保険の直診勘定の医業費の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-medical-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-other-spending-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-other-spending-municipal",
+      "title": "国民健康保険の直診勘定のその他の支出の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-expenditure-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-expenditure-transfers-out-municipal",
+      "title": "国民健康保険の直診勘定の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-personnel-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-personnel-other-municipal",
+      "title": "国民健康保険の直診勘定の人件費の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-personnel-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-personnel-personnel-total-municipal",
+      "title": "国民健康保険の直診勘定の人件費合計の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-personnel-retirement-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-personnel-retirement-pay-municipal",
+      "title": "国民健康保険の直診勘定の退職金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-personnel-staff-next-april-staff-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-personnel-staff-next-april-staff-total-municipal",
+      "title": "国民健康保険の直診勘定の職員数合計の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-personnel-staff-next-april-staff-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "国民健康保険の直診勘定の基本給の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-personnel-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-personnel-staff-salaries-municipal",
+      "title": "国民健康保険の直診勘定の職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-reference-wages-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-reference-wages-municipal",
+      "title": "国民健康保険の直診勘定の賃金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-carried-over-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-carried-over-municipal",
+      "title": "国民健康保険の直診勘定の繰越金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-clinical-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-clinical-revenue-municipal",
+      "title": "国民健康保険の直診勘定の診療収入の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-clinical-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-fund-withdrawals-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-fund-withdrawals-municipal",
+      "title": "国民健康保険の直診勘定の基金繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-fund-withdrawals-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-local-bonds-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-local-bonds-municipal",
+      "title": "国民健康保険の直診勘定の地方債の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-local-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-national-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-national-disbursements-municipal",
+      "title": "国民健康保険の直診勘定の国庫支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-national-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-national-disbursements-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-national-disbursements-other-municipal",
+      "title": "国民健康保険の直診勘定の国庫支出金のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-national-disbursements-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-other-income-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-other-income-municipal",
+      "title": "国民健康保険の直診勘定のその他の収入の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-prefectural-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-prefectural-disbursements-municipal",
+      "title": "国民健康保険の直診勘定の都道府県支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-revenue-total-municipal",
+      "title": "国民健康保険の直診勘定の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-insurance-clinic-account-revenue-transfers-from-other-accounts-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-insurance-clinic-account-revenue-transfers-from-other-accounts-municipal",
+      "title": "国民健康保険の直診勘定の他会計繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/health-insurance-clinic-account-revenue-transfers-from-other-accounts-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:health-physical-education-expense-municipal",
       "kind": "municipality-ranking",
       "key": "health-physical-education-expense-municipal",
@@ -328,6 +688,14 @@
       "title": "蛍光ペンの価格の市区町村ランキング",
       "href": "/municipalities/ranking/highlighter-pen-price",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:holiday-work-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "holiday-work-allowance-admin-prefecture",
+      "title": "一般行政職 休日勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/holiday-work-allowance-admin-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:home-appliance-manufacturing-employee-count",
@@ -808,6 +1176,14 @@
       "title": "住宅金融支援機構の融資を使う住宅の着工戸数の市区町村ランキング",
       "href": "/municipalities/ranking/housing-agency-financed-housing-starts",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:housing-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "housing-allowance-admin-prefecture",
+      "title": "一般行政職 住居手当の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-allowance-admin-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:housing-cost-all-households",

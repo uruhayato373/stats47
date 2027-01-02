@@ -364,7 +364,7 @@ export const ironSteelManufacturingValueAdded: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
@@ -381,8 +381,12 @@ export const ironSteelManufacturingValueAdded: MetricConfig = {
         },
         "unit": "百万円/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "iron-steel-manufacturing-value-added-per-employee"
       }
     ]
   },
-  "isActive": true,
+  "isActive": true
 };

@@ -5,7 +5,7 @@ export const womenEducationFacilityUsers: MetricConfig = {
   "key": "women-education-facility-users",
   "title": "女性教育施設の利用者数",
   "description": "女性教育施設を利用した人の延べ人数。団体利用と個人利用の合計。",
-  "note": "女性教育施設が対象。調査の前年度1年間の実績。施設が少ない県があり、値が大きく振れる。",
+  "note": "女性教育施設が対象。調査の前年度1年間の実績。施設が少ない県があり、値が大きく振れる。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -41,7 +41,10 @@ export const womenEducationFacilityUsers: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003080024"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -60,7 +63,10 @@ export const womenEducationFacilityUsers: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021039"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -68,7 +74,8 @@ export const womenEducationFacilityUsers: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -81,7 +88,7 @@ export const womenEducationFacilityUsers: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -100,5 +107,12 @@ export const womenEducationFacilityUsers: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366271",
+    "cdCat01": "230",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366271"
+  }
 };

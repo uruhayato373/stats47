@@ -5,6 +5,7 @@
 //         npm run estat:pending -- --strict … pending が 1 件でもあれば失敗 (展開をやりきったかの確認)
 import fs from "node:fs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { readTableDecisionRows } from "../../../packages/ops/src/estat/table-decision-rows.mjs";
 
 const KINDS = new Set(["different-definition", "value-error", "no-value"]);
 const read = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
@@ -19,7 +20,7 @@ const add = (name, row, weight = 1) => {
 const tables = read(datasetPath("estat.table-decisions"));
 for (const row of tables.rules) add("データベースの表 (新しい年)", row, row.count);
 for (const row of tables.oldRules) add("データベースの表 (古い年)", row, row.count);
-for (const row of tables.tables) add("データベースの表 (個別)", row);
+for (const row of readTableDecisionRows()) add("データベースの表 (個別)", row);
 for (const row of tables.smallArea) add("小地域の表", row, row.count);
 for (const row of tables.files.classes) add("ファイルだけの調査", row, row.statCodes.length);
 for (const row of tables.files.surveys) add("ファイルだけの調査", row);

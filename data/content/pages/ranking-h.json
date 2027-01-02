@@ -1162,12 +1162,372 @@
       "published": true
     },
     {
+      "id": "ranking:health-ins-clinic-expenditure-debt-service-temp-loan-interest-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-expenditure-debt-service-temp-loan-interest-municipal",
+      "title": "国民健康保険の直診勘定の一時借入金利子",
+      "href": "/ranking/health-ins-clinic-expenditure-debt-service-temp-loan-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-expenditure-prior-year-advance-appropriation-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-expenditure-prior-year-advance-appropriation-municipal",
+      "title": "国民健康保険の直診勘定の前年度繰上充用金",
+      "href": "/ranking/health-ins-clinic-expenditure-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-expenditure-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-expenditure-to-other-accts-municipal",
+      "title": "国民健康保険の直診勘定のその他の会計に対するもの",
+      "href": "/ranking/health-ins-clinic-expenditure-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-expenditure-transfers-out-to-business-account-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-expenditure-transfers-out-to-business-account-municipal",
+      "title": "国民健康保険の直診勘定の事業勘定に対するもの",
+      "href": "/ranking/health-ins-clinic-expenditure-transfers-out-to-business-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-expenditure-transfers-out-to-ord-acct-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-expenditure-transfers-out-to-ord-acct-municipal",
+      "title": "国民健康保険の直診勘定の普通会計に対するもの",
+      "href": "/ranking/health-ins-clinic-expenditure-transfers-out-to-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-personnel-mutual-aid-association-contributions-municipal",
+      "title": "国民健康保険の直診勘定の地方公務員共済組合等負担金",
+      "href": "/ranking/health-ins-clinic-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-personnel-other-allowances-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-personnel-other-allowances-municipal",
+      "title": "国民健康保険の直診勘定のその他の手当",
+      "href": "/ranking/health-ins-clinic-personnel-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-personnel-staff-next-april-clerical-staff-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-personnel-staff-next-april-clerical-staff-municipal",
+      "title": "国民健康保険の直診勘定の事務職員数",
+      "href": "/ranking/health-ins-clinic-personnel-staff-next-april-clerical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-personnel-staff-next-april-medical-staff-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-personnel-staff-next-april-medical-staff-municipal",
+      "title": "国民健康保険の直診勘定の医師・看護師等数",
+      "href": "/ranking/health-ins-clinic-personnel-staff-next-april-medical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-personnel-staff-next-april-temporary-staff-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-personnel-staff-next-april-temporary-staff-municipal",
+      "title": "国民健康保険の直診勘定の臨時職員数",
+      "href": "/ranking/health-ins-clinic-personnel-staff-next-april-temporary-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "国民健康保険の直診勘定の臨時職員給与",
+      "href": "/ranking/health-ins-clinic-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-revenue-from-other-accts-from-business-account-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-revenue-from-other-accts-from-business-account-municipal",
+      "title": "国民健康保険の直診勘定の事業勘定からのもの",
+      "href": "/ranking/health-ins-clinic-revenue-from-other-accts-from-business-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-revenue-from-other-accts-from-ord-acct-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-revenue-from-other-accts-from-ord-acct-municipal",
+      "title": "国民健康保険の直診勘定の普通会計からのもの",
+      "href": "/ranking/health-ins-clinic-revenue-from-other-accts-from-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-revenue-from-other-accts-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-revenue-from-other-accts-to-other-accts-municipal",
+      "title": "国民健康保険の直診勘定のその他の会計に対するもの",
+      "href": "/ranking/health-ins-clinic-revenue-from-other-accts-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-ins-clinic-revenue-national-fiscal-adjustment-grant-municipal",
+      "kind": "ranking",
+      "key": "health-ins-clinic-revenue-national-fiscal-adjustment-grant-municipal",
+      "title": "国民健康保険の直診勘定の財政調整交付金",
+      "href": "/ranking/health-ins-clinic-revenue-national-fiscal-adjustment-grant-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:health-insurance-association-medical-cost-gap",
       "kind": "ranking",
       "key": "health-insurance-association-medical-cost-gap",
       "title": "協会けんぽの1人当たり医療費",
       "href": "/ranking/health-insurance-association-medical-cost-gap",
       "published": true
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-balance-carryover-or-deferred-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-balance-carryover-or-deferred-municipal",
+      "title": "国民健康保険の直診勘定の繰越又は支払繰延等",
+      "href": "/ranking/health-insurance-clinic-account-balance-carryover-or-deferred-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-balance-real-balance-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-balance-real-balance-municipal",
+      "title": "国民健康保険の直診勘定の実質収支額",
+      "href": "/ranking/health-insurance-clinic-account-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-balance-rebalanced-amount-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-balance-rebalanced-amount-municipal",
+      "title": "国民健康保険の直診勘定の再差引収支額",
+      "href": "/ranking/health-insurance-clinic-account-balance-rebalanced-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-balance-unreceived-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-balance-unreceived-earmarked-sources-municipal",
+      "title": "国民健康保険の直診勘定のうち未収入特定財源",
+      "href": "/ranking/health-insurance-clinic-account-balance-unreceived-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-debt-service-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-debt-service-municipal",
+      "title": "国民健康保険の直診勘定の公債費",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "title": "国民健康保険の直診勘定の元利償還金",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-debt-service-redemption-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-expenditure-total-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-expenditure-total-municipal",
+      "title": "国民健康保険の直診勘定の歳出合計",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-facility-construction-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-facility-construction-municipal",
+      "title": "国民健康保険の直診勘定の施設整備費",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-facility-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-fund-reserves-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-fund-reserves-municipal",
+      "title": "国民健康保険の直診勘定の基金積立金",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-fund-reserves-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-general-affairs-municipal",
+      "title": "国民健康保険の直診勘定の総務費",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-medical-cost-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-medical-cost-municipal",
+      "title": "国民健康保険の直診勘定の医業費",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-medical-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-other-spending-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-other-spending-municipal",
+      "title": "国民健康保険の直診勘定のその他の支出",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-expenditure-transfers-out-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-expenditure-transfers-out-municipal",
+      "title": "国民健康保険の直診勘定の繰出金",
+      "href": "/ranking/health-insurance-clinic-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-personnel-other-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-personnel-other-municipal",
+      "title": "国民健康保険の直診勘定の人件費の状況のその他",
+      "href": "/ranking/health-insurance-clinic-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-personnel-personnel-total-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-personnel-personnel-total-municipal",
+      "title": "国民健康保険の直診勘定の人件費合計",
+      "href": "/ranking/health-insurance-clinic-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-personnel-retirement-pay-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-personnel-retirement-pay-municipal",
+      "title": "国民健康保険の直診勘定の退職金",
+      "href": "/ranking/health-insurance-clinic-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-personnel-staff-next-april-staff-total-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-personnel-staff-next-april-staff-total-municipal",
+      "title": "国民健康保険の直診勘定の職員数合計",
+      "href": "/ranking/health-insurance-clinic-account-personnel-staff-next-april-staff-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "国民健康保険の直診勘定の基本給",
+      "href": "/ranking/health-insurance-clinic-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-personnel-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-personnel-staff-salaries-municipal",
+      "title": "国民健康保険の直診勘定の職員給",
+      "href": "/ranking/health-insurance-clinic-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-reference-wages-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-reference-wages-municipal",
+      "title": "国民健康保険の直診勘定の賃金",
+      "href": "/ranking/health-insurance-clinic-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-carried-over-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-carried-over-municipal",
+      "title": "国民健康保険の直診勘定の繰越金",
+      "href": "/ranking/health-insurance-clinic-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-clinical-revenue-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-clinical-revenue-municipal",
+      "title": "国民健康保険の直診勘定の診療収入",
+      "href": "/ranking/health-insurance-clinic-account-revenue-clinical-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-fund-withdrawals-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-fund-withdrawals-municipal",
+      "title": "国民健康保険の直診勘定の基金繰入金",
+      "href": "/ranking/health-insurance-clinic-account-revenue-fund-withdrawals-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-local-bonds-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-local-bonds-municipal",
+      "title": "国民健康保険の直診勘定の地方債",
+      "href": "/ranking/health-insurance-clinic-account-revenue-local-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-national-disbursements-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-national-disbursements-municipal",
+      "title": "国民健康保険の直診勘定の国庫支出金",
+      "href": "/ranking/health-insurance-clinic-account-revenue-national-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-national-disbursements-other-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-national-disbursements-other-municipal",
+      "title": "国民健康保険の直診勘定の国庫支出金のその他",
+      "href": "/ranking/health-insurance-clinic-account-revenue-national-disbursements-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-other-income-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-other-income-municipal",
+      "title": "国民健康保険の直診勘定のその他の収入",
+      "href": "/ranking/health-insurance-clinic-account-revenue-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-prefectural-disbursements-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-prefectural-disbursements-municipal",
+      "title": "国民健康保険の直診勘定の都道府県支出金",
+      "href": "/ranking/health-insurance-clinic-account-revenue-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-revenue-total-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-revenue-total-municipal",
+      "title": "国民健康保険の直診勘定の歳入合計",
+      "href": "/ranking/health-insurance-clinic-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:health-insurance-clinic-account-revenue-transfers-from-other-accounts-municipal",
+      "kind": "ranking",
+      "key": "health-insurance-clinic-account-revenue-transfers-from-other-accounts-municipal",
+      "title": "国民健康保険の直診勘定の他会計繰入金",
+      "href": "/ranking/health-insurance-clinic-account-revenue-transfers-from-other-accounts-municipal",
+      "published": false
     },
     {
       "id": "ranking:health-insurance-premium-consumption-expenditure",
@@ -4250,6 +4610,14 @@
       "published": true
     },
     {
+      "id": "ranking:home-care-support-clinic-partner-count",
+      "kind": "ranking",
+      "key": "home-care-support-clinic-partner-count",
+      "title": "在宅療養支援診療所が連携する医療機関の数",
+      "href": "/ranking/home-care-support-clinic-partner-count",
+      "published": false
+    },
+    {
       "id": "ranking:home-care-support-clinic-patient-count",
       "kind": "ranking",
       "key": "home-care-support-clinic-patient-count",
@@ -5178,6 +5546,38 @@
       "published": true
     },
     {
+      "id": "ranking:horseradish-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "horseradish-planted-area-second-municipality-share",
+      "title": "わさびだいこんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/horseradish-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:horseradish-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "horseradish-planted-area-third-municipality-share",
+      "title": "わさびだいこんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/horseradish-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:horseradish-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "horseradish-planted-area-top-municipality-share",
+      "title": "わさびだいこんの作付面積に占める上位市町村の割合",
+      "href": "/ranking/horseradish-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-3d-imaging-patient-count",
+      "kind": "ranking",
+      "key": "hospital-3d-imaging-patient-count",
+      "title": "病院で3D画像処理を受けた患者数",
+      "href": "/ranking/hospital-3d-imaging-patient-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-3tesla-mri-count",
       "kind": "ranking",
       "key": "hospital-3tesla-mri-count",
@@ -5306,6 +5706,206 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-cancer-surgery-case-count-breast",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-breast",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-breast",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-colorectal",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-colorectal",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-colorectal",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-esophagus",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-esophagus",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-esophagus",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-gallbladder",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-gallbladder",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-gallbladder",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-kidney",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-kidney",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-kidney",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-liver",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-liver",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-liver",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-lung",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-lung",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-lung",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-pancreas",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-pancreas",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-pancreas",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-prostate",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-prostate",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-prostate",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-stomach",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-stomach",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-stomach",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-case-count-uterus",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-case-count-uterus",
+      "title": "病院のがんの手術の件数",
+      "href": "/ranking/hospital-cancer-surgery-case-count-uterus",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-all",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-all",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-all",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-breast",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-breast",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-breast",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-colorectal",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-colorectal",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-colorectal",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-esophagus",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-esophagus",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-esophagus",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-gallbladder",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-gallbladder",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-gallbladder",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-kidney",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-kidney",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-kidney",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-liver",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-liver",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-liver",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-lung",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-lung",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-lung",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-pancreas",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-pancreas",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-pancreas",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-prostate",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-prostate",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-prostate",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-stomach",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-stomach",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-stomach",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cancer-surgery-provider-count-uterus",
+      "kind": "ranking",
+      "key": "hospital-cancer-surgery-provider-count-uterus",
+      "title": "がんの手術をした病院の数",
+      "href": "/ranking/hospital-cancer-surgery-provider-count-uterus",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cardiac-3d-imaging-patient-count",
+      "kind": "ranking",
+      "key": "hospital-cardiac-3d-imaging-patient-count",
+      "title": "病院で心臓の3D画像処理（冠動脈CT・心臓MRI）を受けた患者数",
+      "href": "/ranking/hospital-cardiac-3d-imaging-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cardiac-dr-patient-count",
+      "kind": "ranking",
+      "key": "hospital-cardiac-dr-patient-count",
+      "title": "病院で心臓や血管の連続撮影（循環器DR）を受けた患者数",
+      "href": "/ranking/hospital-cardiac-dr-patient-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-care-insurance-home-nursing-provider-count",
       "kind": "ranking",
       "key": "hospital-care-insurance-home-nursing-provider-count",
@@ -5352,6 +5952,22 @@
       "title": "病院で働く公認心理師の数",
       "href": "/ranking/hospital-certified-psychologist-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-cesarean-case-count",
+      "kind": "ranking",
+      "key": "hospital-cesarean-case-count",
+      "title": "病院の帝王切開の件数",
+      "href": "/ranking/hospital-cesarean-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-cesarean-provider-count",
+      "kind": "ranking",
+      "key": "hospital-cesarean-provider-count",
+      "title": "帝王切開をした病院の数",
+      "href": "/ranking/hospital-cesarean-provider-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-clinic-floor-area-starts",
@@ -5450,6 +6066,246 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-count-by-department-allergy",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-allergy",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-anal-surgery",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-anal-surgery",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-anesthesiology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-anesthesiology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-cardiovascular-medicine",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-dentistry",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-dentistry",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-dermatology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-dermatology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-gastroenterological-surgery",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-gastroenterology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-gastroenterology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-gynecology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-gynecology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-hematology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-hematology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-hematology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-internal-medicine",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-internal-medicine",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-nephrology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-nephrology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-neurology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-neurology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-neurology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-neurosurgery",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-neurosurgery",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-ophthalmology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-ophthalmology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-oral-surgery",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-oral-surgery",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-oral-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-orthodontics",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-orthodontics",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-orthodontics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-orthopedics",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-orthopedics",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-otolaryngology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-otolaryngology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-pediatric-dentistry",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-pediatric-dentistry",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-pediatric-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-pediatrics",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-pediatrics",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-plastic-surgery",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-plastic-surgery",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-psychiatry",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-psychiatry",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-psychosomatic-medicine",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-radiology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-radiology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-rehabilitation",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-rehabilitation",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-respiratory-medicine",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-respiratory-medicine",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-rheumatology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-rheumatology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-surgery",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-surgery",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-count-by-department-urology",
+      "kind": "ranking",
+      "key": "hospital-count-by-department-urology",
+      "title": "診療科目ごとの病院数",
+      "href": "/ranking/hospital-count-by-department-urology",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-count-city",
       "kind": "ranking",
       "key": "hospital-count-city",
@@ -5480,6 +6336,22 @@
       "title": "病院でCT検査を受けた患者数",
       "href": "/ranking/hospital-ct-patient-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-ct-simulator-patient-count",
+      "kind": "ranking",
+      "key": "hospital-ct-simulator-patient-count",
+      "title": "病院のCTシミュレーターの患者数",
+      "href": "/ranking/hospital-ct-simulator-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-ct-simulator-unit-count",
+      "kind": "ranking",
+      "key": "hospital-ct-simulator-unit-count",
+      "title": "病院のCTシミュレーターの台数",
+      "href": "/ranking/hospital-ct-simulator-unit-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-ct-unit-count",
@@ -5522,6 +6394,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-delivery-provider-count",
+      "kind": "ranking",
+      "key": "hospital-delivery-provider-count",
+      "title": "分娩があった病院の数",
+      "href": "/ranking/hospital-delivery-provider-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-dentist-count-fulltime",
       "kind": "ranking",
       "key": "hospital-dentist-count-fulltime",
@@ -5546,12 +6426,172 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-dialysis-provider-count",
+      "kind": "ranking",
+      "key": "hospital-dialysis-provider-count",
+      "title": "人工透析をした病院の数",
+      "href": "/ranking/hospital-dialysis-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-dsa-patient-count",
+      "kind": "ranking",
+      "key": "hospital-dsa-patient-count",
+      "title": "病院でDSA（血管だけを写す撮影）を受けた患者数",
+      "href": "/ranking/hospital-dsa-patient-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-electronic-data-provision-rate",
       "kind": "ranking",
       "key": "hospital-electronic-data-provision-rate",
       "title": "患者にデータのまま情報を渡す病院の割合",
       "href": "/ranking/hospital-electronic-data-provision-rate",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-no-plan",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-no-plan",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-no-plan",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-partial-all",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-partial-all",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-partial-all",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-partial-internal",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-partial-internal",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-partial-internal",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-partial-partner",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-partial-partner",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-partial-partner",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-partial-patient",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-partial-patient",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-partial-patient",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-all",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-all",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-all",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2008",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2008",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2008",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2009",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2009",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2009",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2010",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2010",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2010",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2011",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2011",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2011",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2011-or-later",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2011-or-later",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2011-or-later",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2012",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2012",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2012",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2013",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2013",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2013",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-planned-fy2014-or-later",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-planned-fy2014-or-later",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-planned-fy2014-or-later",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-whole-all",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-whole-all",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-whole-all",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-whole-internal",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-whole-internal",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-whole-internal",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-whole-partner",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-whole-partner",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-whole-partner",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-emr-adoption-count-whole-patient",
+      "kind": "ranking",
+      "key": "hospital-emr-adoption-count-whole-patient",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-emr-adoption-count-whole-patient",
+      "published": false
     },
     {
       "id": "ranking:hospital-emr-adoption-rate",
@@ -5562,6 +6602,22 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-endoscopic-gi-surgery-case-count",
+      "kind": "ranking",
+      "key": "hospital-endoscopic-gi-surgery-case-count",
+      "title": "病院の内視鏡を使う消化管の手術の件数",
+      "href": "/ranking/hospital-endoscopic-gi-surgery-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-endoscopic-gi-surgery-provider-count",
+      "kind": "ranking",
+      "key": "hospital-endoscopic-gi-surgery-provider-count",
+      "title": "内視鏡を使う消化管の手術をした病院の数",
+      "href": "/ranking/hospital-endoscopic-gi-surgery-provider-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-external-beam-radiotherapy-patient-count",
       "kind": "ranking",
       "key": "hospital-external-beam-radiotherapy-patient-count",
@@ -5570,12 +6626,404 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-female-physician-count-allergy",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-allergy",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-anal-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-anal-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-anesthesiology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-anesthesiology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-breast-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-breast-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-breast-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-bronchoesophageal-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-bronchoesophageal-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-bronchoesophageal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-cardiovascular-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-cardiovascular-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-cardiovascular-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-cardiovascular-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-clinical-laboratory",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-clinical-laboratory",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-clinical-laboratory",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-cosmetic-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-cosmetic-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-cosmetic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-dentistry",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-dentistry",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-dermatology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-dermatology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-diabetes-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-diabetes-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-diabetes-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-emergency-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-emergency-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-emergency-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-gastroenterological-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-gastroenterology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-gastroenterology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-gynecology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-gynecology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-hematology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-hematology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-hematology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-infectious-disease-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-infectious-disease-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-infectious-disease-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-internal-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-internal-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-nephrology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-nephrology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-neurology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-neurology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-neurology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-neurosurgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-neurosurgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-obstetrics",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-obstetrics",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-obstetrics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-obstetrics-gynecology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-obstetrics-gynecology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-obstetrics-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-ophthalmology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-ophthalmology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-oral-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-oral-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-oral-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-orthodontics",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-orthodontics",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-orthodontics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-orthopedics",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-orthopedics",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-other-department",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-other-department",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-other-department",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-otolaryngology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-otolaryngology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-pathology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-pathology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-pathology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-pediatric-dentistry",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-pediatric-dentistry",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-pediatric-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-pediatric-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-pediatric-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-pediatric-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-pediatrics",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-pediatrics",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-plastic-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-plastic-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-psychiatry",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-psychiatry",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-psychosomatic-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-radiology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-radiology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-rehabilitation",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-rehabilitation",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-respiratory-medicine",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-respiratory-medicine",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-respiratory-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-respiratory-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-respiratory-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-rheumatology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-rheumatology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-surgery",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-surgery",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-female-physician-count-urology",
+      "kind": "ranking",
+      "key": "hospital-female-physician-count-urology",
+      "title": "診療科ごとの病院の女性医師数",
+      "href": "/ranking/hospital-female-physician-count-urology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-gamma-knife-cyber-knife-patient-count",
+      "kind": "ranking",
+      "key": "hospital-gamma-knife-cyber-knife-patient-count",
+      "title": "病院のガンマナイフやサイバーナイフの患者数",
+      "href": "/ranking/hospital-gamma-knife-cyber-knife-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-gamma-knife-cyber-knife-unit-count",
+      "kind": "ranking",
+      "key": "hospital-gamma-knife-cyber-knife-unit-count",
+      "title": "病院のガンマナイフやサイバーナイフの台数",
+      "href": "/ranking/hospital-gamma-knife-cyber-knife-unit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-general-anesthesia-case-count",
+      "kind": "ranking",
+      "key": "hospital-general-anesthesia-case-count",
+      "title": "病院の全身麻酔の件数",
+      "href": "/ranking/hospital-general-anesthesia-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-general-anesthesia-provider-count",
+      "kind": "ranking",
+      "key": "hospital-general-anesthesia-provider-count",
+      "title": "全身麻酔をした病院の数",
+      "href": "/ranking/hospital-general-anesthesia-provider-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-holiday-morning-open-rate",
       "kind": "ranking",
       "key": "hospital-holiday-morning-open-rate",
       "title": "祝日の午前に診療する病院の割合",
       "href": "/ranking/hospital-holiday-morning-open-rate",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-home-care-case-count-dental-visit",
+      "kind": "ranking",
+      "key": "hospital-home-care-case-count-dental-visit",
+      "title": "病院の在宅医療の実施件数",
+      "href": "/ranking/hospital-home-care-case-count-dental-visit",
+      "published": false
     },
     {
       "id": "ranking:hospital-home-care-management-count",
@@ -5592,6 +7040,54 @@
       "title": "介護保険の居宅療養管理指導をする病院数",
       "href": "/ranking/hospital-home-care-management-provider-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-home-care-provider-count-care-insurance",
+      "kind": "ranking",
+      "key": "hospital-home-care-provider-count-care-insurance",
+      "title": "在宅医療に取り組む病院の数",
+      "href": "/ranking/hospital-home-care-provider-count-care-insurance",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-care-provider-count-dental-visit",
+      "kind": "ranking",
+      "key": "hospital-home-care-provider-count-dental-visit",
+      "title": "在宅医療に取り組む病院の数",
+      "href": "/ranking/hospital-home-care-provider-count-dental-visit",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-care-provider-count-emergency-transport-care",
+      "kind": "ranking",
+      "key": "hospital-home-care-provider-count-emergency-transport-care",
+      "title": "在宅医療に取り組む病院の数",
+      "href": "/ranking/hospital-home-care-provider-count-emergency-transport-care",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-care-provider-count-home-nursing",
+      "kind": "ranking",
+      "key": "hospital-home-care-provider-count-home-nursing",
+      "title": "在宅医療に取り組む病院の数",
+      "href": "/ranking/hospital-home-care-provider-count-home-nursing",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-care-provider-count-home-visit",
+      "kind": "ranking",
+      "key": "hospital-home-care-provider-count-home-visit",
+      "title": "在宅医療に取り組む病院の数",
+      "href": "/ranking/hospital-home-care-provider-count-home-visit",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-care-provider-count-house-call",
+      "kind": "ranking",
+      "key": "hospital-home-care-provider-count-house-call",
+      "title": "在宅医療に取り組む病院の数",
+      "href": "/ranking/hospital-home-care-provider-count-house-call",
+      "published": false
     },
     {
       "id": "ranking:hospital-home-dental-acceptance-rate",
@@ -5730,12 +7226,380 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-linac-patient-count",
+      "kind": "ranking",
+      "key": "hospital-linac-patient-count",
+      "title": "病院のリニアックやマイクロトロンの患者数",
+      "href": "/ranking/hospital-linac-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-long-term-care-bed-count",
+      "kind": "ranking",
+      "key": "hospital-long-term-care-bed-count",
+      "title": "病院の療養病床の数",
+      "href": "/ranking/hospital-long-term-care-bed-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-long-term-inpatient-residents",
       "kind": "ranking",
       "key": "hospital-long-term-inpatient-residents",
       "title": "病院・療養所に長期入院している人の数",
       "href": "/ranking/hospital-long-term-inpatient-residents",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-allergy",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-allergy",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-anal-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-anal-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-anesthesiology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-anesthesiology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-breast-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-breast-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-breast-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-bronchoesophageal-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-bronchoesophageal-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-bronchoesophageal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-cardiovascular-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-cardiovascular-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-cardiovascular-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-cardiovascular-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-clinical-laboratory",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-clinical-laboratory",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-clinical-laboratory",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-cosmetic-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-cosmetic-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-cosmetic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-dentistry",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-dentistry",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-dermatology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-dermatology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-diabetes-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-diabetes-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-diabetes-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-emergency-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-emergency-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-emergency-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-gastroenterological-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-gastroenterology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-gastroenterology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-gynecology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-gynecology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-hematology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-hematology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-hematology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-infectious-disease-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-infectious-disease-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-infectious-disease-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-internal-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-internal-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-nephrology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-nephrology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-neurology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-neurology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-neurology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-neurosurgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-neurosurgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-obstetrics",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-obstetrics",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-obstetrics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-obstetrics-gynecology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-obstetrics-gynecology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-obstetrics-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-ophthalmology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-ophthalmology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-oral-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-oral-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-oral-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-orthodontics",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-orthodontics",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-orthodontics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-orthopedics",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-orthopedics",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-other-department",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-other-department",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-other-department",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-otolaryngology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-otolaryngology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-pathology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-pathology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-pathology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-pediatric-dentistry",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-pediatric-dentistry",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-pediatric-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-pediatric-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-pediatric-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-pediatric-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-pediatrics",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-pediatrics",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-plastic-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-plastic-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-psychiatry",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-psychiatry",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-psychosomatic-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-radiology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-radiology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-rehabilitation",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-rehabilitation",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-respiratory-medicine",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-respiratory-medicine",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-respiratory-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-respiratory-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-respiratory-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-rheumatology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-rheumatology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-surgery",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-surgery",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-male-physician-count-urology",
+      "kind": "ranking",
+      "key": "hospital-male-physician-count-urology",
+      "title": "診療科ごとの病院の男性医師数",
+      "href": "/ranking/hospital-male-physician-count-urology",
+      "published": false
     },
     {
       "id": "ranking:hospital-mammography-patient-count",
@@ -5770,6 +7634,102 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-medical-record-digitization-count-no-plan",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-no-plan",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-no-plan",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-partial",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-partial",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-partial",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-all",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-all",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-all",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2014",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2014",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2014",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2015",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2015",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2015",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2016",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2016",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2016",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2017",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2017",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2017",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2017-or-later",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2017-or-later",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2017-or-later",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2018",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2018",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2018",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2019",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2019",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2019",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-planned-fy2020-or-later",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-planned-fy2020-or-later",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-planned-fy2020-or-later",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-medical-record-digitization-count-whole",
+      "kind": "ranking",
+      "key": "hospital-medical-record-digitization-count-whole",
+      "title": "電子カルテの導入状況別の病院数",
+      "href": "/ranking/hospital-medical-record-digitization-count-whole",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-midwife-outpatient-rate",
       "kind": "ranking",
       "key": "hospital-midwife-outpatient-rate",
@@ -5786,6 +7746,46 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-mri-1-5t-plus-patient-count",
+      "kind": "ranking",
+      "key": "hospital-mri-1-5t-plus-patient-count",
+      "title": "病院で1.5テスラ以上のMRI検査を受けた患者数",
+      "href": "/ranking/hospital-mri-1-5t-plus-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-mri-1-5t-plus-unit-count",
+      "kind": "ranking",
+      "key": "hospital-mri-1-5t-plus-unit-count",
+      "title": "病院の1.5テスラ以上のMRIの台数",
+      "href": "/ranking/hospital-mri-1-5t-plus-unit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-mri-1-5t-to-3t-patient-count",
+      "kind": "ranking",
+      "key": "hospital-mri-1-5t-to-3t-patient-count",
+      "title": "病院で1.5テスラ以上3テスラ未満のMRI検査を受けた患者数",
+      "href": "/ranking/hospital-mri-1-5t-to-3t-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-mri-1-5t-to-3t-unit-count",
+      "kind": "ranking",
+      "key": "hospital-mri-1-5t-to-3t-unit-count",
+      "title": "病院の1.5テスラ以上3テスラ未満のMRIの台数",
+      "href": "/ranking/hospital-mri-1-5t-to-3t-unit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-mri-3t-plus-patient-count",
+      "kind": "ranking",
+      "key": "hospital-mri-3t-plus-patient-count",
+      "title": "病院で3テスラ以上のMRI検査を受けた患者数",
+      "href": "/ranking/hospital-mri-3t-plus-patient-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-mri-patient-count",
       "kind": "ranking",
       "key": "hospital-mri-patient-count",
@@ -5794,12 +7794,44 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-mri-under-1-5t-patient-count",
+      "kind": "ranking",
+      "key": "hospital-mri-under-1-5t-patient-count",
+      "title": "病院で1.5テスラ未満のMRI検査を受けた患者数",
+      "href": "/ranking/hospital-mri-under-1-5t-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-mri-under-1-5t-unit-count",
+      "kind": "ranking",
+      "key": "hospital-mri-under-1-5t-unit-count",
+      "title": "病院の1.5テスラ未満のMRIの台数",
+      "href": "/ranking/hospital-mri-under-1-5t-unit-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-mri-unit-count",
       "kind": "ranking",
       "key": "hospital-mri-unit-count",
       "title": "病院のMRIの台数",
       "href": "/ranking/hospital-mri-unit-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-multislice-ct-patient-count",
+      "kind": "ranking",
+      "key": "hospital-multislice-ct-patient-count",
+      "title": "病院でマルチスライスCT検査を受けた患者数",
+      "href": "/ranking/hospital-multislice-ct-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-multislice-ct-unit-count",
+      "kind": "ranking",
+      "key": "hospital-multislice-ct-unit-count",
+      "title": "病院のマルチスライスCTの台数",
+      "href": "/ranking/hospital-multislice-ct-unit-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-new-nurse-training-rate",
@@ -5874,6 +7906,518 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-open-hours-count-fri-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-fri-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-fri-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-fri-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-holiday-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-holiday-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-holiday-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-mon-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-mon-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-mon-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sat-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sat-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sat-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-sun-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-sun-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-sun-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-thu-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-thu-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-thu-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-tue-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-tue-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-tue-pm",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-18-19",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-18-19",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-18-19",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-19-20",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-19-20",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-19-20",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-20-21",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-20-21",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-20-21",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-21-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-21-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-21-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-after-18",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-after-18",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-after-18",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-after-22",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-after-22",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-after-22",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-am",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-am",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-am",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-open-hours-count-wed-pm",
+      "kind": "ranking",
+      "key": "hospital-open-hours-count-wed-pm",
+      "title": "診療時間を表示している病院の数",
+      "href": "/ranking/hospital-open-hours-count-wed-pm",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-opening-bed-count",
       "kind": "ranking",
       "key": "hospital-opening-bed-count",
@@ -5904,6 +8448,22 @@
       "title": "病院で働く視能訓練士の数",
       "href": "/ranking/hospital-orthoptist-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-other-ct-patient-count",
+      "kind": "ranking",
+      "key": "hospital-other-ct-patient-count",
+      "title": "病院でマルチスライス以外のCT検査を受けた患者数",
+      "href": "/ranking/hospital-other-ct-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-other-ct-unit-count",
+      "kind": "ranking",
+      "key": "hospital-other-ct-unit-count",
+      "title": "病院のマルチスライス以外のCTの台数",
+      "href": "/ranking/hospital-other-ct-unit-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-outpatient-referral-rate",
@@ -5994,12 +8554,44 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-pet-ct-patient-count",
+      "kind": "ranking",
+      "key": "hospital-pet-ct-patient-count",
+      "title": "病院でPET-CT検査を受けた患者数",
+      "href": "/ranking/hospital-pet-ct-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-pet-ct-unit-count",
+      "kind": "ranking",
+      "key": "hospital-pet-ct-unit-count",
+      "title": "病院のPET-CTの台数",
+      "href": "/ranking/hospital-pet-ct-unit-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-pet-patient-count",
       "kind": "ranking",
       "key": "hospital-pet-patient-count",
       "title": "病院でPET検査を受けた患者数",
       "href": "/ranking/hospital-pet-patient-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-pet-standalone-patient-count",
+      "kind": "ranking",
+      "key": "hospital-pet-standalone-patient-count",
+      "title": "病院でPET検査を受けた患者数",
+      "href": "/ranking/hospital-pet-standalone-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-pet-standalone-unit-count",
+      "kind": "ranking",
+      "key": "hospital-pet-standalone-unit-count",
+      "title": "病院のPETの装置（PET-CTを除く）の台数",
+      "href": "/ranking/hospital-pet-standalone-unit-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-pet-unit-count",
@@ -6074,6 +8666,38 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-radiotherapy-planning-system-patient-count",
+      "kind": "ranking",
+      "key": "hospital-radiotherapy-planning-system-patient-count",
+      "title": "病院の放射線治療計画装置の患者数",
+      "href": "/ranking/hospital-radiotherapy-planning-system-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-radiotherapy-planning-system-unit-count",
+      "kind": "ranking",
+      "key": "hospital-radiotherapy-planning-system-unit-count",
+      "title": "病院の放射線治療計画装置の台数",
+      "href": "/ranking/hospital-radiotherapy-planning-system-unit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-rals-patient-count",
+      "kind": "ranking",
+      "key": "hospital-rals-patient-count",
+      "title": "病院のRALS（遠隔操作の小線源治療装置）の患者数",
+      "href": "/ranking/hospital-rals-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-rals-unit-count",
+      "kind": "ranking",
+      "key": "hospital-rals-unit-count",
+      "title": "病院のRALS（遠隔操作の小線源治療装置）の台数",
+      "href": "/ranking/hospital-rals-unit-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-recovered-discharge-rate",
       "kind": "ranking",
       "key": "hospital-recovered-discharge-rate",
@@ -6136,6 +8760,22 @@
       "title": "病院で働く社会福祉士の数",
       "href": "/ranking/hospital-social-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-spect-patient-count",
+      "kind": "ranking",
+      "key": "hospital-spect-patient-count",
+      "title": "病院でSPECT検査を受けた患者数",
+      "href": "/ranking/hospital-spect-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-spect-unit-count",
+      "kind": "ranking",
+      "key": "hospital-spect-unit-count",
+      "title": "病院のSPECTの装置の台数",
+      "href": "/ranking/hospital-spect-unit-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-speech-therapist-count",
@@ -6224,6 +8864,214 @@
       "title": "月曜の午後6時台も診療する病院の割合",
       "href": "/ranking/hospital-weekday-evening-open-rate",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-worker-count-assistant-nurse",
+      "kind": "ranking",
+      "key": "hospital-worker-count-assistant-nurse",
+      "title": "病院で働く准看護師の数",
+      "href": "/ranking/hospital-worker-count-assistant-nurse",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-clerical-staff",
+      "kind": "ranking",
+      "key": "hospital-worker-count-clerical-staff",
+      "title": "病院で働く事務職員の数",
+      "href": "/ranking/hospital-worker-count-clerical-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-dental-hygienist",
+      "kind": "ranking",
+      "key": "hospital-worker-count-dental-hygienist",
+      "title": "病院で働く歯科衛生士の数",
+      "href": "/ranking/hospital-worker-count-dental-hygienist",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-dental-technician",
+      "kind": "ranking",
+      "key": "hospital-worker-count-dental-technician",
+      "title": "病院で働く歯科技工士の数",
+      "href": "/ranking/hospital-worker-count-dental-technician",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-dentist",
+      "kind": "ranking",
+      "key": "hospital-worker-count-dentist",
+      "title": "病院で働く歯科医師の数",
+      "href": "/ranking/hospital-worker-count-dentist",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-dentist-parttime",
+      "kind": "ranking",
+      "key": "hospital-worker-count-dentist-parttime",
+      "title": "病院で働く非常勤の歯科医師の数",
+      "href": "/ranking/hospital-worker-count-dentist-parttime",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-dietitian-excl-registered",
+      "kind": "ranking",
+      "key": "hospital-worker-count-dietitian-excl-registered",
+      "title": "病院で働く栄養士の数",
+      "href": "/ranking/hospital-worker-count-dietitian-excl-registered",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-health-laboratory-technician",
+      "kind": "ranking",
+      "key": "hospital-worker-count-health-laboratory-technician",
+      "title": "病院で働く衛生検査技師の数",
+      "href": "/ranking/hospital-worker-count-health-laboratory-technician",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-massage-therapist",
+      "kind": "ranking",
+      "key": "hospital-worker-count-massage-therapist",
+      "title": "病院で働くあん摩マッサージ指圧師の数",
+      "href": "/ranking/hospital-worker-count-massage-therapist",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-medical-social-work-staff",
+      "kind": "ranking",
+      "key": "hospital-worker-count-medical-social-work-staff",
+      "title": "病院で働く医療ソーシャルワーカーなどの数",
+      "href": "/ranking/hospital-worker-count-medical-social-work-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-midwife",
+      "kind": "ranking",
+      "key": "hospital-worker-count-midwife",
+      "title": "病院で働く助産師の数",
+      "href": "/ranking/hospital-worker-count-midwife",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-midwife-headcount",
+      "kind": "ranking",
+      "key": "hospital-worker-count-midwife-headcount",
+      "title": "病院で働く助産師の実人数",
+      "href": "/ranking/hospital-worker-count-midwife-headcount",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-nurse",
+      "kind": "ranking",
+      "key": "hospital-worker-count-nurse",
+      "title": "病院で働く看護師の数",
+      "href": "/ranking/hospital-worker-count-nurse",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-other-staff",
+      "kind": "ranking",
+      "key": "hospital-worker-count-other-staff",
+      "title": "病院で働くその他の職員の数",
+      "href": "/ranking/hospital-worker-count-other-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-other-technician",
+      "kind": "ranking",
+      "key": "hospital-worker-count-other-technician",
+      "title": "病院で働くその他の技術職員の数",
+      "href": "/ranking/hospital-worker-count-other-technician",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-pharmacist",
+      "kind": "ranking",
+      "key": "hospital-worker-count-pharmacist",
+      "title": "病院で働く薬剤師の数",
+      "href": "/ranking/hospital-worker-count-pharmacist",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-pharmacist-headcount",
+      "kind": "ranking",
+      "key": "hospital-worker-count-pharmacist-headcount",
+      "title": "病院で働く薬剤師の実人数",
+      "href": "/ranking/hospital-worker-count-pharmacist-headcount",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-physician",
+      "kind": "ranking",
+      "key": "hospital-worker-count-physician",
+      "title": "病院で働く医師の数",
+      "href": "/ranking/hospital-worker-count-physician",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-physician-parttime",
+      "kind": "ranking",
+      "key": "hospital-worker-count-physician-parttime",
+      "title": "病院で働く非常勤の医師の数",
+      "href": "/ranking/hospital-worker-count-physician-parttime",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-prosthetist",
+      "kind": "ranking",
+      "key": "hospital-worker-count-prosthetist",
+      "title": "病院で働く義肢装具士の数",
+      "href": "/ranking/hospital-worker-count-prosthetist",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-public-health-nurse",
+      "kind": "ranking",
+      "key": "hospital-worker-count-public-health-nurse",
+      "title": "病院で働く保健師の数",
+      "href": "/ranking/hospital-worker-count-public-health-nurse",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-public-health-nurse-headcount",
+      "kind": "ranking",
+      "key": "hospital-worker-count-public-health-nurse-headcount",
+      "title": "病院で働く保健師の実人数",
+      "href": "/ranking/hospital-worker-count-public-health-nurse-headcount",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-staff",
+      "kind": "ranking",
+      "key": "hospital-worker-count-staff",
+      "title": "病院で働く職員の数",
+      "href": "/ranking/hospital-worker-count-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-worker-count-x-ray-technician",
+      "kind": "ranking",
+      "key": "hospital-worker-count-x-ray-technician",
+      "title": "病院で働く診療エックス線技師の数",
+      "href": "/ranking/hospital-worker-count-x-ray-technician",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-x-ray-simulator-patient-count",
+      "kind": "ranking",
+      "key": "hospital-x-ray-simulator-patient-count",
+      "title": "病院のX線シミュレーターの患者数",
+      "href": "/ranking/hospital-x-ray-simulator-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-x-ray-simulator-unit-count",
+      "kind": "ranking",
+      "key": "hospital-x-ray-simulator-unit-count",
+      "title": "病院のX線シミュレーターの台数",
+      "href": "/ranking/hospital-x-ray-simulator-unit-count",
+      "published": false
     },
     {
       "id": "ranking:hospitality-service-worker-count",

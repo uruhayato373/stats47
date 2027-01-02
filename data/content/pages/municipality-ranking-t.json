@@ -218,6 +218,118 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:taxation-city-planning-tax-rate-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-city-planning-tax-rate-municipal",
+      "title": "都市計画税の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-city-planning-tax-rate-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-eight-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-eight-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-eight-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-five-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-five-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-five-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-four-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-four-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-four-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-nine-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-nine-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-nine-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-one-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-one-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-one-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-seven-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-seven-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-seven-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-six-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-six-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-six-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-three-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-three-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-three-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-per-capita-rate-class-two-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-per-capita-rate-class-two-municipal",
+      "title": "法人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-per-capita-rate-class-two-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-corporate-tax-levy-rate-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-corporate-tax-levy-rate-municipal",
+      "title": "法人住民税の法人税割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-corporate-tax-levy-rate-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-fixed-asset-tax-rate-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-fixed-asset-tax-rate-municipal",
+      "title": "固定資産税の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-fixed-asset-tax-rate-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-individual-income-tax-rate-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-individual-income-tax-rate-municipal",
+      "title": "個人住民税の所得割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-individual-income-tax-rate-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:taxation-individual-per-capita-tax-rate-municipal",
+      "kind": "municipality-ranking",
+      "key": "taxation-individual-per-capita-tax-rate-municipal",
+      "title": "個人住民税の均等割の税率の市区町村ランキング",
+      "href": "/municipalities/ranking/taxation-individual-per-capita-tax-rate-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:taxi-operator-establishments",
       "kind": "municipality-ranking",
       "key": "taxi-operator-establishments",
@@ -410,6 +522,182 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:temp-loan-all-accounts-limit-final-budget-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-all-accounts-limit-final-budget-std-scale-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-all-accounts-limit-final-budget-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-all-accounts-limit-initial-budget-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-all-accounts-limit-initial-budget-std-scale-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-all-accounts-limit-initial-budget-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-all-accounts-peak-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-all-accounts-peak-std-scale-ratio-municipal",
+      "title": "一時借入金の残高のピークの標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-all-accounts-peak-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-non-enterprise-public-biz-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-non-enterprise-public-biz-revenue-total-municipal",
+      "title": "公営事業会計の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-non-enterprise-public-biz-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-ord-acct-limit-final-budget-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-ord-acct-limit-final-budget-std-scale-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-ord-acct-limit-final-budget-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-ord-acct-limit-initial-budget-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-ord-acct-limit-initial-budget-std-scale-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-ord-acct-limit-initial-budget-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-ord-acct-peak-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-ord-acct-peak-std-scale-ratio-municipal",
+      "title": "一時借入金の残高のピークの標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-ord-acct-peak-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-public-biz-limit-final-budget-revenue-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-public-biz-limit-final-budget-revenue-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の歳入合計に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-public-biz-limit-final-budget-revenue-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-public-biz-limit-final-budget-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-public-biz-limit-final-budget-std-scale-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-public-biz-limit-final-budget-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-public-biz-limit-initial-budget-revenue-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-public-biz-limit-initial-budget-revenue-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の歳入合計に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-public-biz-limit-initial-budget-revenue-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-public-biz-limit-initial-budget-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-public-biz-limit-initial-budget-std-scale-ratio-municipal",
+      "title": "一時借入金の借入れの最高額の標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-public-biz-limit-initial-budget-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temp-loan-public-biz-peak-std-scale-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "temp-loan-public-biz-peak-std-scale-ratio-municipal",
+      "title": "一時借入金の残高のピークの標準財政規模に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temp-loan-public-biz-peak-std-scale-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-all-accounts-borrowing-limit-final-budget-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-all-accounts-borrowing-limit-final-budget-municipal",
+      "title": "一時借入金の借入れの最高額（予算で定めた額）の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-all-accounts-borrowing-limit-final-budget-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-all-accounts-borrowing-limit-initial-budget-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-all-accounts-borrowing-limit-initial-budget-municipal",
+      "title": "一時借入金の借入れの最高額（予算で定めた額）の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-all-accounts-borrowing-limit-initial-budget-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-all-accounts-borrowing-peak-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-all-accounts-borrowing-peak-municipal",
+      "title": "一時借入金の残高のピークの市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-all-accounts-borrowing-peak-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-ordinary-account-borrowing-limit-final-budget-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-ordinary-account-borrowing-limit-final-budget-municipal",
+      "title": "一時借入金の借入れの最高額（予算で定めた額）の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-ordinary-account-borrowing-limit-final-budget-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-ordinary-account-borrowing-limit-initial-budget-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-ordinary-account-borrowing-limit-initial-budget-municipal",
+      "title": "一時借入金の借入れの最高額（予算で定めた額）の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-ordinary-account-borrowing-limit-initial-budget-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-ordinary-account-borrowing-peak-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-ordinary-account-borrowing-peak-municipal",
+      "title": "一時借入金の残高のピークの市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-ordinary-account-borrowing-peak-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-public-business-borrowing-limit-final-budget-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-public-business-borrowing-limit-final-budget-municipal",
+      "title": "一時借入金の借入れの最高額（予算で定めた額）の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-public-business-borrowing-limit-final-budget-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-public-business-borrowing-limit-initial-budget-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-public-business-borrowing-limit-initial-budget-municipal",
+      "title": "一時借入金の借入れの最高額（予算で定めた額）の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-public-business-borrowing-limit-initial-budget-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-public-business-borrowing-peak-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-public-business-borrowing-peak-municipal",
+      "title": "一時借入金の残高のピークの市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-public-business-borrowing-peak-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:temporary-borrowing-public-business-borrowing-peak-ratio-to-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "temporary-borrowing-public-business-borrowing-peak-ratio-to-revenue-municipal",
+      "title": "一時借入金の残高のピークの歳入合計に対する割合の市区町村ランキング",
+      "href": "/municipalities/ranking/temporary-borrowing-public-business-borrowing-peak-ratio-to-revenue-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:temporary-occupant-dwellings",
       "kind": "municipality-ranking",
       "key": "temporary-occupant-dwellings",
@@ -432,6 +720,14 @@
       "title": "民営のテニス場で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/tennis-court-business-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:term-end-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "term-end-allowance-admin-prefecture",
+      "title": "一般行政職 期末手当の市区町村ランキング",
+      "href": "/municipalities/ranking/term-end-allowance-admin-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:tertiary-industry-employees-economic-census-basic",
@@ -506,6 +802,78 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-cash-wages",
+      "title": "繊維工業（衣服などを除く）の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-employee-count",
+      "title": "繊維工業（衣服などを除く）の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-establishment-count",
+      "title": "繊維工業（衣服などを除く）の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-establishments-30-299-employees",
+      "title": "繊維工業（衣服などを除く）の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-gross-value-added",
+      "title": "繊維工業（衣服などを除く）の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-other-revenue",
+      "title": "繊維工業（衣服などを除く）のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-raw-material-cost",
+      "title": "繊維工業（衣服などを除く）の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-shipment-amount",
+      "title": "繊維工業（衣服などを除く）の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-excluding-apparel-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "textile-excluding-apparel-manufacturing-tangible-fixed-assets",
+      "title": "繊維工業（衣服などを除く）の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-excluding-apparel-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-machinery-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "textile-machinery-manufacturing-employee-count",
@@ -530,6 +898,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:textile-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-cash-wages",
+      "title": "繊維工業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-employee-count",
+      "title": "繊維工業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-establishment-count",
+      "title": "繊維工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-establishments-30-299-employees",
+      "title": "繊維工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-establishments-300-plus-employees",
+      "title": "繊維工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-gross-value-added",
+      "title": "繊維工業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-other-revenue",
+      "title": "繊維工業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-raw-material-cost",
+      "title": "繊維工業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-shipment-amount",
+      "title": "繊維工業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "textile-manufacturing-tangible-fixed-assets",
+      "title": "繊維工業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-material-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "textile-material-wholesale-establishments",
@@ -552,6 +1000,14 @@
       "title": "繊維品（衣服を除く）の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-material-wholesale-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:theater-music-hall",
+      "kind": "municipality-ranking",
+      "key": "theater-music-hall",
+      "title": "劇場・音楽堂等数の市区町村ランキング",
+      "href": "/municipalities/ranking/theater-music-hall",
+      "published": false
     },
     {
       "id": "municipality-ranking:three-generation-household-members",
@@ -754,6 +1210,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:total-museum-count",
+      "kind": "municipality-ranking",
+      "key": "total-museum-count",
+      "title": "博物館総数の市区町村ランキング",
+      "href": "/municipalities/ranking/total-museum-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:total-population",
       "kind": "municipality-ranking",
       "key": "total-population",
@@ -842,6 +1306,230 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-balance-adjusted-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-balance-adjusted-balance-municipal",
+      "title": "交通災害共済事業会計の再差引の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-balance-adjusted-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-balance-payables-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-balance-payables-municipal",
+      "title": "交通災害共済事業会計の未払金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-balance-payables-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-balance-receivables-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-balance-receivables-municipal",
+      "title": "交通災害共済事業会計の未収金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-balance-receivables-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-balance-unearned-premiums-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-balance-unearned-premiums-municipal",
+      "title": "交通災害共済事業会計の未経過共済掛金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-balance-unearned-premiums-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-benefit-payments-other-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-benefit-payments-other-amount-municipal",
+      "title": "交通災害共済事業会計の金額の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-benefit-payments-other-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-benefit-payments-other-persons-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-benefit-payments-other-persons-municipal",
+      "title": "交通災害共済事業会計の人員の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-benefit-payments-other-persons-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-benefit-payments-total-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-benefit-payments-total-amount-municipal",
+      "title": "交通災害共済事業会計の金額の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-benefit-payments-total-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-benefit-payments-total-persons-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-benefit-payments-total-persons-municipal",
+      "title": "交通災害共済事業会計の人員の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-benefit-payments-total-persons-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-expenditure-expenditure-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-expenditure-expenditure-total-municipal",
+      "title": "交通災害共済事業会計の歳出合計の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-expenditure-mutual-aid-payments-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-expenditure-mutual-aid-payments-municipal",
+      "title": "交通災害共済事業会計の共済見舞金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-expenditure-mutual-aid-payments-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-expenditure-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-expenditure-other-municipal",
+      "title": "交通災害共済事業会計の歳出のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-expenditure-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-expenditure-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-expenditure-transfers-out-municipal",
+      "title": "交通災害共済事業会計の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-personnel-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-personnel-other-municipal",
+      "title": "交通災害共済事業会計の人件費の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-personnel-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-personnel-personnel-total-municipal",
+      "title": "交通災害共済事業会計の人件費合計の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-personnel-retirement-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-personnel-retirement-pay-municipal",
+      "title": "交通災害共済事業会計の退職金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-personnel-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-personnel-staff-salaries-municipal",
+      "title": "交通災害共済事業会計の職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-reference-members-as-of-march-end-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-reference-members-as-of-march-end-municipal",
+      "title": "交通災害共済事業会計の当年度3月31日現在の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-reference-members-as-of-march-end-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-reference-members-as-of-next-march-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-reference-members-as-of-next-march-municipal",
+      "title": "交通災害共済事業会計の次年度3月31日現在の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-reference-members-as-of-next-march-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-reference-wages-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-reference-wages-municipal",
+      "title": "交通災害共済事業会計の賃金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-carried-over-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-carried-over-municipal",
+      "title": "交通災害共済事業会計の繰越金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-deposit-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-deposit-interest-municipal",
+      "title": "交通災害共済事業会計の預金利子等の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-deposit-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-other-municipal",
+      "title": "交通災害共済事業会計の歳入のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-premium-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-premium-revenue-municipal",
+      "title": "交通災害共済事業会計の共済掛金収入の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-premium-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-revenue-total-municipal",
+      "title": "交通災害共済事業会計の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-shares-and-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-shares-and-contributions-municipal",
+      "title": "交通災害共済事業会計の分担金及び負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-shares-and-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-transfers-in-from-others-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-transfers-in-from-others-municipal",
+      "title": "交通災害共済事業会計のその他からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-transfers-in-from-others-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-revenue-transfers-in-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-revenue-transfers-in-municipal",
+      "title": "交通災害共済事業会計の繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-revenue-transfers-in-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-accident-mutual-aid-account-transfers-in-breakdown-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-mutual-aid-account-transfers-in-breakdown-other-municipal",
+      "title": "交通災害共済事業会計の繰入金の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-mutual-aid-account-transfers-in-breakdown-other-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:traffic-accident-per-100k",
       "kind": "municipality-ranking",
       "key": "traffic-accident-per-100k",
@@ -850,12 +1538,900 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-other-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-other-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-other-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-other-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-other-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-other-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-other-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-pedestrian-bridges-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-pedestrian-bridges-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-pedestrian-bridges-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-pedestrian-bridges-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-pedestrian-bridges-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-pedestrian-bridges-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-pedestrian-bridges-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-pedestrian-bridges-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-pedestrian-bridges-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-sidewalks-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-sidewalks-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-sidewalks-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-sidewalks-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-sidewalks-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-sidewalks-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-sidewalks-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-sidewalks-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-sidewalks-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-total-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-total-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-total-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-one-total-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-one-total-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-one-total-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-fences-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-fences-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-fences-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-fences-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-fences-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-fences-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-fences-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-fences-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-fences-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-other-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-other-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-other-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-other-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-other-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-other-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-other-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-total-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-total-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-total-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-admin-type-two-total-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-admin-type-two-total-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-admin-type-two-total-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-ambulances-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-ambulances-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-ambulances-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-ambulances-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-ambulances-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-ambulances-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-level-crossings-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-level-crossings-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-level-crossings-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-level-crossings-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-level-crossings-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-level-crossings-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-level-crossings-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-level-crossings-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-level-crossings-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-other-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-other-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-other-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-other-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-other-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-other-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-road-admin-other-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-road-admin-other-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-road-admin-other-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-road-admin-other-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-road-admin-other-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-road-admin-other-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-road-admin-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-road-admin-other-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-road-admin-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-road-admin-subtotal-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-road-admin-subtotal-own-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-road-admin-subtotal-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-road-admin-subtotal-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-road-admin-subtotal-subsidized-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-road-admin-subtotal-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-install-road-admin-subtotal-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-install-road-admin-subtotal-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-install-road-admin-subtotal-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-other-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-other-subsidized-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-other-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-other-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-other-own-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-other-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-other-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-other-subsidized-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-other-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-other-total-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-road-mirrors-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-road-mirrors-own-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-road-mirrors-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-road-mirrors-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-road-mirrors-subsidized-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-road-mirrors-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-road-mirrors-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-road-mirrors-total-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-road-mirrors-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-total-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-total-own-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-total-own-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-total-own-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-facility-repair-road-admin-total-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-facility-repair-road-admin-total-subsidized-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-facility-repair-road-admin-total-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-annual-premium-per-head-general-members-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-annual-premium-per-head-general-members-municipal",
+      "title": "交通災害共済事業会計の一般加入者の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-annual-premium-per-head-general-members-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-annual-premium-per-head-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-annual-premium-per-head-other-municipal",
+      "title": "交通災害共済事業会計の共済掛金額の状況（一人当たり年額）のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-annual-premium-per-head-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-annual-premium-per-head-school-children-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-annual-premium-per-head-school-children-municipal",
+      "title": "交通災害共済事業会計の小・中学校児童・生徒の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-annual-premium-per-head-school-children-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-annual-premium-per-head-welfare-recipients-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-annual-premium-per-head-welfare-recipients-municipal",
+      "title": "交通災害共済事業会計の生活保護法適用者の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-annual-premium-per-head-welfare-recipients-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-benefit-payments-death-benefit-standard-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-benefit-payments-death-benefit-standard-amount-municipal",
+      "title": "交通災害共済事業会計の金額の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-benefit-payments-death-benefit-standard-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-benefit-payments-death-benefit-standard-persons-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-benefit-payments-death-benefit-standard-persons-municipal",
+      "title": "交通災害共済事業会計の人員の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-benefit-payments-death-benefit-standard-persons-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-benefit-payments-non-member-death-standard-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-benefit-payments-non-member-death-standard-amount-municipal",
+      "title": "交通災害共済事業会計の金額の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-benefit-payments-non-member-death-standard-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-benefit-payments-non-member-death-standard-persons-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-benefit-payments-non-member-death-standard-persons-municipal",
+      "title": "交通災害共済事業会計の人員の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-benefit-payments-non-member-death-standard-persons-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-expenditure-general-ops-goods-services-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-expenditure-general-ops-goods-services-municipal",
+      "title": "交通災害共済事業会計の物件費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-expenditure-general-ops-goods-services-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-expenditure-general-ops-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-expenditure-general-ops-municipal",
+      "title": "交通災害共済事業会計の総務及び業務費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-expenditure-general-ops-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-expenditure-general-ops-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-expenditure-general-ops-other-municipal",
+      "title": "交通災害共済事業会計の総務及び業務費のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-expenditure-general-ops-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-expenditure-general-ops-personnel-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-expenditure-general-ops-personnel-municipal",
+      "title": "交通災害共済事業会計の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-expenditure-general-ops-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-expenditure-transfers-out-to-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-expenditure-transfers-out-to-ord-acct-municipal",
+      "title": "交通災害共済事業会計の普通会計へのものの市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-expenditure-transfers-out-to-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-expenditure-transfers-out-to-others-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-expenditure-transfers-out-to-others-municipal",
+      "title": "交通災害共済事業会計のその他へのものの市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-expenditure-transfers-out-to-others-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-personnel-mutual-aid-association-contributions-municipal",
+      "title": "交通災害共済事業会計の地方公務員共済組合等負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-personnel-other-allowances-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-personnel-other-allowances-municipal",
+      "title": "交通災害共済事業会計のその他の手当の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-personnel-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-personnel-staff-salaries-basic-salary-municipal",
+      "title": "交通災害共済事業会計の基本給の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "交通災害共済事業会計の臨時職員給与の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reference-account-staff-concurrent-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reference-account-staff-concurrent-staff-municipal",
+      "title": "交通災害共済事業会計の兼務者の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reference-account-staff-concurrent-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reference-account-staff-dedicated-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reference-account-staff-dedicated-staff-municipal",
+      "title": "交通災害共済事業会計の専任者の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reference-account-staff-dedicated-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-holding-form-bank-deposits-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-holding-form-bank-deposits-municipal",
+      "title": "交通災害共済事業会計の銀行等預金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-holding-form-bank-deposits-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-holding-form-loans-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-holding-form-loans-municipal",
+      "title": "交通災害共済事業会計の貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-holding-form-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-holding-form-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-holding-form-other-municipal",
+      "title": "交通災害共済事業会計の管理状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-holding-form-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-holding-form-securities-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-holding-form-securities-municipal",
+      "title": "交通災害共済事業会計の有価証券の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-holding-form-securities-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-holding-form-trust-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-holding-form-trust-municipal",
+      "title": "交通災害共済事業会計の信託の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-holding-form-trust-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-prev-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-prev-year-end-balance-municipal",
+      "title": "交通災害共済事業会計の前年度末現在高の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-prev-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-reserve-in-year-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-reserve-in-year-municipal",
+      "title": "交通災害共済事業会計の当年度積立金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-reserve-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-withdrawal-in-year-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-withdrawal-in-year-municipal",
+      "title": "交通災害共済事業会計の当年度取崩し額の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-withdrawal-in-year-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-reserve-fund-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-reserve-fund-year-end-balance-municipal",
+      "title": "交通災害共済事業会計の当年度末残高の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-reserve-fund-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-revenue-shares-municipal-assessments-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-revenue-shares-municipal-assessments-municipal",
+      "title": "交通災害共済事業会計の市町村分賦金の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-revenue-shares-municipal-assessments-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-revenue-shares-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-revenue-shares-other-municipal",
+      "title": "交通災害共済事業会計の分担金及び負担金のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-revenue-shares-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-transfers-in-breakdown-for-non-members-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-transfers-in-breakdown-for-non-members-municipal",
+      "title": "交通災害共済事業会計の非加入者に係る分の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-transfers-in-breakdown-for-non-members-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-transfers-in-breakdown-for-other-operating-costs-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-transfers-in-breakdown-for-other-operating-costs-municipal",
+      "title": "交通災害共済事業会計のその他業務費に係る分の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-transfers-in-breakdown-for-other-operating-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-transfers-in-breakdown-for-personnel-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-transfers-in-breakdown-for-personnel-municipal",
+      "title": "交通災害共済事業会計の人件費に係る分の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-transfers-in-breakdown-for-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-transfers-in-breakdown-for-premium-exempt-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-transfers-in-breakdown-for-premium-exempt-municipal",
+      "title": "交通災害共済事業会計の掛金減免者に係る分の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-transfers-in-breakdown-for-premium-exempt-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-mutual-aid-transfers-in-from-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-mutual-aid-transfers-in-from-ord-acct-municipal",
+      "title": "交通災害共済事業会計の普通会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-mutual-aid-transfers-in-from-ord-acct-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:traffic-safety-grant-municipal",
       "kind": "municipality-ranking",
       "key": "traffic-safety-grant-municipal",
       "title": "交通安全対策特別交付金の市区町村ランキング",
       "href": "/municipalities/ranking/traffic-safety-grant-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-dedicated-staff-count-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-dedicated-staff-count-own-projects-municipal",
+      "title": "交通安全対策の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-dedicated-staff-count-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-dedicated-staff-count-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-dedicated-staff-count-subsidized-projects-municipal",
+      "title": "交通安全対策の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-dedicated-staff-count-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-dedicated-staff-count-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-dedicated-staff-count-total-municipal",
+      "title": "交通安全対策の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-dedicated-staff-count-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-grand-total-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-grand-total-own-projects-municipal",
+      "title": "交通安全対策の経費の総計の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-grand-total-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-grand-total-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-grand-total-subsidized-projects-municipal",
+      "title": "交通安全対策の経費の総計の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-grand-total-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-grand-total-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-grand-total-total-municipal",
+      "title": "交通安全対策の経費の総計の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-grand-total-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-emergency-service-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-emergency-service-own-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-emergency-service-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-emergency-service-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-emergency-service-subsidized-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-emergency-service-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-emergency-service-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-emergency-service-total-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-emergency-service-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-own-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-safety-campaigns-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-safety-campaigns-own-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-safety-campaigns-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-safety-campaigns-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-safety-campaigns-subsidized-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-safety-campaigns-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-safety-campaigns-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-safety-campaigns-total-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-safety-campaigns-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-subsidized-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-subtotal-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-subtotal-own-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-subtotal-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-subtotal-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-subtotal-subsidized-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-subtotal-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-subtotal-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-subtotal-total-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-subtotal-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-total-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-traffic-accident-counseling-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-traffic-accident-counseling-own-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-traffic-accident-counseling-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-traffic-accident-counseling-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-traffic-accident-counseling-total-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-traffic-accident-counseling-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-traffic-wardens-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-traffic-wardens-own-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-traffic-wardens-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-traffic-wardens-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-traffic-wardens-subsidized-projects-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-traffic-wardens-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-other-traffic-wardens-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-other-traffic-wardens-total-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-other-traffic-wardens-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-personnel-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-personnel-own-projects-municipal",
+      "title": "交通安全対策の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-personnel-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-personnel-subsidized-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-personnel-subsidized-projects-municipal",
+      "title": "交通安全対策の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-personnel-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-personnel-total-municipal",
+      "title": "交通安全対策の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-safety-facility-installation-ambulances-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-safety-facility-installation-ambulances-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-safety-facility-installation-ambulances-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-safety-facility-installation-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-safety-facility-installation-other-total-municipal",
+      "title": "交通安全施設の設置費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-safety-facility-installation-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-safety-facility-repair-other-own-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-safety-facility-repair-other-own-projects-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-safety-facility-repair-other-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-measures-safety-facility-repair-other-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-measures-safety-facility-repair-other-total-municipal",
+      "title": "交通安全施設の補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-measures-safety-facility-repair-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:traffic-safety-other-traffic-accident-counseling-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "traffic-safety-other-traffic-accident-counseling-subsidized-municipal",
+      "title": "交通安全対策のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-safety-other-traffic-accident-counseling-subsidized-municipal",
+      "published": false
     },
     {
       "id": "municipality-ranking:train-driver-count",
@@ -954,6 +2530,86 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:transport-equipment-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-cash-wages",
+      "title": "輸送用機械製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-employee-count",
+      "title": "輸送用機械製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-establishment-count",
+      "title": "輸送用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-establishments-30-299-employees",
+      "title": "輸送用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-establishments-300-plus-employees",
+      "title": "輸送用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-gross-value-added",
+      "title": "輸送用機械製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-other-revenue",
+      "title": "輸送用機械製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-raw-material-cost",
+      "title": "輸送用機械製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-shipment-amount",
+      "title": "輸送用機械製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-equipment-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "transport-equipment-manufacturing-tangible-fixed-assets",
+      "title": "輸送用機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-equipment-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:transport-facility-provider-employee-count",
       "kind": "municipality-ranking",
       "key": "transport-facility-provider-employee-count",
@@ -968,6 +2624,54 @@
       "title": "有料道路・ターミナルなど運輸施設の運営業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/transport-facility-provider-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:transport-industry-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "transport-industry-building-count-calendar-city",
+      "title": "1〜12月に着工した運輸業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-industry-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-industry-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "transport-industry-building-count-starts",
+      "title": "運輸業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-industry-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-industry-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "transport-industry-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した運輸業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-industry-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-industry-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "transport-industry-building-floor-area-starts",
+      "title": "運輸業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-industry-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-industry-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "transport-industry-building-planned-construction-cost",
+      "title": "運輸業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-industry-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-industry-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "transport-industry-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した運輸業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-industry-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:transport-machine-operation-worker-rate",

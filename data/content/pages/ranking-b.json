@@ -730,6 +730,22 @@
       "published": true
     },
     {
+      "id": "ranking:basic-fiscal-demand-municipal",
+      "kind": "ranking",
+      "key": "basic-fiscal-demand-municipal",
+      "title": "基準財政需要額",
+      "href": "/ranking/basic-fiscal-demand-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:basic-fiscal-revenue-municipal",
+      "kind": "ranking",
+      "key": "basic-fiscal-revenue-municipal",
+      "title": "基準財政収入額",
+      "href": "/ranking/basic-fiscal-revenue-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:basic-machine-design-sales",
       "kind": "ranking",
       "key": "basic-machine-design-sales",
@@ -1986,6 +2002,14 @@
       "published": true
     },
     {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-capital-equipment-ratio",
+      "title": "飲料・たばこ・飼料製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:beverage-tobacco-feed-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "beverage-tobacco-feed-manufacturing-capital-investment",
@@ -2018,6 +2042,38 @@
       "published": true
     },
     {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
+      "title": "飲料・たばこ・飼料製造業の事業所数",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "title": "飲料・たばこ・飼料製造業の事業所数",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-gross-value-added",
+      "title": "飲料・たばこ・飼料製造業の粗付加価値額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-other-revenue",
+      "title": "飲料・たばこ・飼料製造業のその他収入額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:beverage-tobacco-feed-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "beverage-tobacco-feed-manufacturing-raw-material-cost",
@@ -2034,12 +2090,52 @@
       "published": true
     },
     {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-shipment-amount-per-employee",
+      "title": "飲料・たばこ・飼料製造業の従業者1人当たり出荷額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-shipment-location-quotient",
+      "title": "飲料・たばこ・飼料製造業の出荷額の特化係数",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める飲料・たばこ・飼料製造業の割合",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-tangible-fixed-assets",
+      "title": "飲料・たばこ・飼料製造業の有形固定資産額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:beverage-tobacco-feed-manufacturing-value-added",
       "kind": "ranking",
       "key": "beverage-tobacco-feed-manufacturing-value-added",
       "title": "飲料・たばこ・飼料製造業の付加価値額",
       "href": "/ranking/beverage-tobacco-feed-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-value-added-per-employee",
+      "title": "飲料・たばこ・飼料製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:beverage-tobacco-worker-count",
@@ -2826,6 +2922,30 @@
       "published": true
     },
     {
+      "id": "ranking:bitter-gourd-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "bitter-gourd-planted-area-second-municipality-share",
+      "title": "にがうり（ゴーヤー）の作付面積に占める上位市町村の割合",
+      "href": "/ranking/bitter-gourd-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bitter-gourd-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "bitter-gourd-planted-area-third-municipality-share",
+      "title": "にがうり（ゴーヤー）の作付面積に占める上位市町村の割合",
+      "href": "/ranking/bitter-gourd-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bitter-gourd-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "bitter-gourd-planted-area-top-municipality-share",
+      "title": "にがうり（ゴーヤー）の作付面積に占める上位市町村の割合",
+      "href": "/ranking/bitter-gourd-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:bitter-melon-price",
       "kind": "ranking",
       "key": "bitter-melon-price",
@@ -3064,6 +3184,14 @@
       "title": "ブロック積み・タイル張りの職人の人数",
       "href": "/ranking/block-tile-layer-count",
       "published": true
+    },
+    {
+      "id": "ranking:blood-collection-clinic-count",
+      "kind": "ranking",
+      "key": "blood-collection-clinic-count",
+      "title": "採血や血液の供給をする診療所の数",
+      "href": "/ranking/blood-collection-clinic-count",
+      "published": false
     },
     {
       "id": "ranking:blood-donation-donors-count",
@@ -3434,12 +3562,548 @@
       "published": true
     },
     {
+      "id": "ranking:bond-prepayment-current-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-current-redemption-funding-earmarked-sources-municipal",
+      "title": "地方債の元利償還額",
+      "href": "/ranking/bond-prepayment-current-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-current-redemption-interest-municipal",
+      "title": "地方債の元利償還額",
+      "href": "/ranking/bond-prepayment-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-current-redemption-principal-municipal",
+      "title": "地方債の元利償還額",
+      "href": "/ranking/bond-prepayment-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-current-redemption-redemption-funding-general-revenue-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-current-redemption-redemption-funding-general-revenue-municipal",
+      "title": "地方債の元利償還額",
+      "href": "/ranking/bond-prepayment-current-redemption-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-current-redemption-total-municipal",
+      "title": "地方債の元利償還額",
+      "href": "/ranking/bond-prepayment-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-i-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-i-current-redemption-interest-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）",
+      "href": "/ranking/bond-prepayment-difference-i-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-i-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-i-current-redemption-principal-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）",
+      "href": "/ranking/bond-prepayment-difference-i-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-i-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-i-current-redemption-total-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）",
+      "href": "/ranking/bond-prepayment-difference-i-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-i-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-i-redemption-funding-earmarked-sources-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）",
+      "href": "/ranking/bond-prepayment-difference-i-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-i-redemption-funding-general-revenue-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-i-redemption-funding-general-revenue-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）",
+      "href": "/ranking/bond-prepayment-difference-i-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-j-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-j-current-redemption-interest-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）",
+      "href": "/ranking/bond-prepayment-difference-j-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-j-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-j-current-redemption-principal-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）",
+      "href": "/ranking/bond-prepayment-difference-j-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-j-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-j-current-redemption-total-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）",
+      "href": "/ranking/bond-prepayment-difference-j-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-j-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-j-redemption-funding-earmarked-sources-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）",
+      "href": "/ranking/bond-prepayment-difference-j-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-difference-j-redemption-funding-general-revenue-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-difference-j-redemption-funding-general-revenue-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）",
+      "href": "/ranking/bond-prepayment-difference-j-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-enterprise-bond-redemption-current-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-current-principal-municipal",
+      "title": "公営企業債の償還額",
+      "href": "/ranking/bond-prepayment-enterprise-bond-redemption-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-enterprise-bond-redemption-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-current-redemption-interest-municipal",
+      "title": "公営企業債の償還額",
+      "href": "/ranking/bond-prepayment-enterprise-bond-redemption-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-enterprise-bond-redemption-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-current-redemption-total-municipal",
+      "title": "公営企業債の償還額",
+      "href": "/ranking/bond-prepayment-enterprise-bond-redemption-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-enterprise-bond-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-funding-earmarked-sources-municipal",
+      "title": "公営企業債の償還額",
+      "href": "/ranking/bond-prepayment-enterprise-bond-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-enterprise-bond-redemption-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-funding-gen-rev-municipal",
+      "title": "公営企業債の償還額",
+      "href": "/ranking/bond-prepayment-enterprise-bond-redemption-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-onlending-bond-redemption-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-current-redemption-interest-municipal",
+      "title": "転貸債の償還額",
+      "href": "/ranking/bond-prepayment-onlending-bond-redemption-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-onlending-bond-redemption-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-current-redemption-principal-municipal",
+      "title": "転貸債の償還額",
+      "href": "/ranking/bond-prepayment-onlending-bond-redemption-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-onlending-bond-redemption-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-current-redemption-total-municipal",
+      "title": "転貸債の償還額",
+      "href": "/ranking/bond-prepayment-onlending-bond-redemption-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-onlending-bond-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-funding-earmarked-sources-municipal",
+      "title": "転貸債の償還額",
+      "href": "/ranking/bond-prepayment-onlending-bond-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-onlending-bond-redemption-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-funding-gen-rev-municipal",
+      "title": "転貸債の償還額",
+      "href": "/ranking/bond-prepayment-onlending-bond-redemption-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-enterprise-bonds-current-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-current-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-enterprise-bonds-current-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-enterprise-bonds-current-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-current-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-enterprise-bonds-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-enterprise-bonds-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-enterprise-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-enterprise-bonds-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-enterprise-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-enterprise-bonds-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-enterprise-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-land-preacq-bonds-current-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-current-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-land-preacq-bonds-current-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-land-preacq-bonds-current-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-current-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-land-preacq-bonds-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-land-preacq-bonds-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-land-preacq-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-land-preacq-bonds-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-land-preacq-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-land-preacq-bonds-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-land-preacq-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-onlending-bonds-current-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-current-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-onlending-bonds-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-onlending-bonds-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-onlending-bonds-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-onlending-bonds-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-onlending-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-onlending-bonds-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-onlending-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-onlending-bonds-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-onlending-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-other-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-other-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-other-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-other-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-other-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-other-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-other-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-other-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-other-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-other-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-other-redemption-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-other-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-other-redemption-funding-general-revenue-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-other-redemption-funding-general-revenue-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-other-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-quasi-bonds-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-quasi-bonds-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-quasi-bonds-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-quasi-bonds-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-quasi-bonds-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-quasi-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-quasi-bonds-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-quasi-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-quasi-bonds-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-quasi-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-total-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-total-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-total-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-total-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-total-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-total-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-total-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-total-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-total-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-total-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-total-redemption-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-total-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-total-redemption-funding-general-revenue-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-total-redemption-funding-general-revenue-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-total-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-voluntary-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-voluntary-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-voluntary-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-voluntary-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-voluntary-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-voluntary-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-voluntary-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-voluntary-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-voluntary-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-voluntary-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-voluntary-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-voluntary-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-prepayment-voluntary-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-prepayment-voluntary-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額",
+      "href": "/ranking/bond-prepayment-prepayment-voluntary-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-quasi-bond-redemption-current-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-current-redemption-interest-municipal",
+      "title": "準公債の償還額",
+      "href": "/ranking/bond-prepayment-quasi-bond-redemption-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-quasi-bond-redemption-current-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-current-redemption-principal-municipal",
+      "title": "準公債の償還額",
+      "href": "/ranking/bond-prepayment-quasi-bond-redemption-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-quasi-bond-redemption-current-redemption-total-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-current-redemption-total-municipal",
+      "title": "準公債の償還額",
+      "href": "/ranking/bond-prepayment-quasi-bond-redemption-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-quasi-bond-redemption-funding-earmarked-sources-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-funding-earmarked-sources-municipal",
+      "title": "準公債の償還額",
+      "href": "/ranking/bond-prepayment-quasi-bond-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-prepayment-quasi-bond-redemption-funding-gen-rev-municipal",
+      "kind": "ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-funding-gen-rev-municipal",
+      "title": "準公債の償還額",
+      "href": "/ranking/bond-prepayment-quasi-bond-redemption-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:bone-density-clinic-count",
+      "kind": "ranking",
+      "key": "bone-density-clinic-count",
+      "title": "骨密度の検査をする診療所の数",
+      "href": "/ranking/bone-density-clinic-count",
+      "published": false
+    },
+    {
       "id": "ranking:bone-density-disorder-average-length-of-stay",
       "kind": "ranking",
       "key": "bone-density-disorder-average-length-of-stay",
       "title": "骨粗しょう症など骨の病気の平均在院日数",
       "href": "/ranking/bone-density-disorder-average-length-of-stay",
       "published": true
+    },
+    {
+      "id": "ranking:bone-density-hospital-count",
+      "kind": "ranking",
+      "key": "bone-density-hospital-count",
+      "title": "骨密度の検査をする病院の数",
+      "href": "/ranking/bone-density-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:bonito-and-frigate-mackerel-fishery-output-value",
@@ -3509,7 +4173,7 @@
       "id": "ranking:bonus-all-prefecture",
       "kind": "ranking",
       "key": "bonus-all-prefecture",
-      "title": "都道府県職員（全職種） 期末・勤勉手当（ボーナス）",
+      "title": "全職種の職員 期末・勤勉手当（ボーナス）",
       "href": "/ranking/bonus-all-prefecture",
       "published": true
     },
@@ -4064,6 +4728,14 @@
       "title": "子供用下着（男児用半袖シャツ）の価格",
       "href": "/ranking/boys-underwear-price",
       "published": true
+    },
+    {
+      "id": "ranking:brachytherapy-hospital-count",
+      "kind": "ranking",
+      "key": "brachytherapy-hospital-count",
+      "title": "腔内・組織内照射の放射線治療をする病院の数",
+      "href": "/ranking/brachytherapy-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:branch-establishment-share",
@@ -4754,6 +5426,22 @@
       "published": true
     },
     {
+      "id": "ranking:bronchoscopy-clinic-count",
+      "kind": "ranking",
+      "key": "bronchoscopy-clinic-count",
+      "title": "気管支の内視鏡検査をする診療所の数",
+      "href": "/ranking/bronchoscopy-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bronchoscopy-hospital-count",
+      "kind": "ranking",
+      "key": "bronchoscopy-hospital-count",
+      "title": "気管支の内視鏡検査をする病院の数",
+      "href": "/ranking/bronchoscopy-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:broom-brush-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "broom-brush-manufacturing-industry-employee-count",
@@ -4776,6 +5464,30 @@
       "title": "芽キャベツの収穫量",
       "href": "/ranking/brussels-sprout-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:brussels-sprout-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "brussels-sprout-planted-area-second-municipality-share",
+      "title": "芽キャベツの作付面積に占める上位市町村の割合",
+      "href": "/ranking/brussels-sprout-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:brussels-sprout-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "brussels-sprout-planted-area-third-municipality-share",
+      "title": "芽キャベツの作付面積に占める上位市町村の割合",
+      "href": "/ranking/brussels-sprout-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:brussels-sprout-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "brussels-sprout-planted-area-top-municipality-share",
+      "title": "芽キャベツの作付面積に占める上位市町村の割合",
+      "href": "/ranking/brussels-sprout-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:brussels-sprout-shipment-volume",
@@ -5754,6 +6466,30 @@
       "published": true
     },
     {
+      "id": "ranking:burn-icu-bed-count",
+      "kind": "ranking",
+      "key": "burn-icu-bed-count",
+      "title": "重いやけどの集中治療室の病床数",
+      "href": "/ranking/burn-icu-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burn-icu-hospital-count",
+      "kind": "ranking",
+      "key": "burn-icu-hospital-count",
+      "title": "重いやけどの集中治療室がある病院の数",
+      "href": "/ranking/burn-icu-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burn-icu-patient-day-count",
+      "kind": "ranking",
+      "key": "burn-icu-patient-day-count",
+      "title": "重いやけどの集中治療室の患者の延べ数",
+      "href": "/ranking/burn-icu-patient-day-count",
+      "published": false
+    },
+    {
       "id": "ranking:bus-commuter-pass-consumption-expenditure",
       "kind": "ranking",
       "key": "bus-commuter-pass-consumption-expenditure",
@@ -5842,6 +6578,94 @@
       "published": true
     },
     {
+      "id": "ranking:business-conversion-establishment-employees-2years-to-2001",
+      "kind": "ranking",
+      "key": "business-conversion-establishment-employees-2years-to-2001",
+      "title": "事業の中身を変えた事業所で働く人の数",
+      "href": "/ranking/business-conversion-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-establishment-employees-3years",
+      "kind": "ranking",
+      "key": "business-conversion-establishment-employees-3years",
+      "title": "事業の中身を変えた事業所で働く人の数",
+      "href": "/ranking/business-conversion-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-establishment-employees-5years-to-2001",
+      "kind": "ranking",
+      "key": "business-conversion-establishment-employees-5years-to-2001",
+      "title": "事業の中身を変えた事業所で働く人の数",
+      "href": "/ranking/business-conversion-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-establishments-3years",
+      "kind": "ranking",
+      "key": "business-conversion-establishments-3years",
+      "title": "事業の中身を変えた事業所の数",
+      "href": "/ranking/business-conversion-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-establishments-5years-to-2001",
+      "kind": "ranking",
+      "key": "business-conversion-establishments-5years-to-2001",
+      "title": "事業の中身を変えた事業所の数",
+      "href": "/ranking/business-conversion-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-major-industry-employees-3years",
+      "kind": "ranking",
+      "key": "business-conversion-major-industry-employees-3years",
+      "title": "別の大きな業種に移った事業所で働く人の数",
+      "href": "/ranking/business-conversion-major-industry-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-major-industry-establishments-3years",
+      "kind": "ranking",
+      "key": "business-conversion-major-industry-establishments-3years",
+      "title": "別の大きな業種に移った事業所の数",
+      "href": "/ranking/business-conversion-major-industry-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-middle-industry-employees-3years",
+      "kind": "ranking",
+      "key": "business-conversion-middle-industry-employees-3years",
+      "title": "中分類を変えた事業所で働く人の数",
+      "href": "/ranking/business-conversion-middle-industry-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-middle-industry-establishments-3years",
+      "kind": "ranking",
+      "key": "business-conversion-middle-industry-establishments-3years",
+      "title": "同じ大分類の中で中分類を変えた事業所の数",
+      "href": "/ranking/business-conversion-middle-industry-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-minor-industry-employees-3years",
+      "kind": "ranking",
+      "key": "business-conversion-minor-industry-employees-3years",
+      "title": "小分類を変えた事業所で働く人の数",
+      "href": "/ranking/business-conversion-minor-industry-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-conversion-minor-industry-establishments-3years",
+      "kind": "ranking",
+      "key": "business-conversion-minor-industry-establishments-3years",
+      "title": "同じ中分類の中で小分類を変えた事業所の数",
+      "href": "/ranking/business-conversion-minor-industry-establishments-3years",
+      "published": false
+    },
+    {
       "id": "ranking:business-cooperative-dissolution-registration-count",
       "kind": "ranking",
       "key": "business-cooperative-dissolution-registration-count",
@@ -5898,6 +6722,14 @@
       "published": true
     },
     {
+      "id": "ranking:business-machinery-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-capital-equipment-ratio",
+      "title": "業務用機械製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/business-machinery-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:business-machinery-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "business-machinery-manufacturing-capital-investment",
@@ -5930,6 +6762,38 @@
       "published": true
     },
     {
+      "id": "ranking:business-machinery-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-establishments-30-299-employees",
+      "title": "業務用機械製造業の事業所数",
+      "href": "/ranking/business-machinery-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-establishments-300-plus-employees",
+      "title": "業務用機械製造業の事業所数",
+      "href": "/ranking/business-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-gross-value-added",
+      "title": "業務用機械製造業の粗付加価値額",
+      "href": "/ranking/business-machinery-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-other-revenue",
+      "title": "業務用機械製造業のその他収入額",
+      "href": "/ranking/business-machinery-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:business-machinery-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "business-machinery-manufacturing-raw-material-cost",
@@ -5946,12 +6810,52 @@
       "published": true
     },
     {
+      "id": "ranking:business-machinery-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-shipment-amount-per-employee",
+      "title": "業務用機械製造業の従業者1人当たり出荷額",
+      "href": "/ranking/business-machinery-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-shipment-location-quotient",
+      "title": "業務用機械製造業の出荷額の特化係数",
+      "href": "/ranking/business-machinery-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める業務用機械製造業の割合",
+      "href": "/ranking/business-machinery-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-tangible-fixed-assets",
+      "title": "業務用機械製造業の有形固定資産額",
+      "href": "/ranking/business-machinery-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:business-machinery-manufacturing-value-added",
       "kind": "ranking",
       "key": "business-machinery-manufacturing-value-added",
       "title": "業務用機械製造業の付加価値額",
       "href": "/ranking/business-machinery-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-value-added-per-employee",
+      "title": "業務用機械製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/business-machinery-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:business-obstruction-suspect-received-count",
@@ -6047,6 +6951,54 @@
       "key": "business-type-changed-establishment-count",
       "title": "事業の内容を変えた事業所の数",
       "href": "/ranking/business-type-changed-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-unchanged-establishment-employees-2years-to-2001",
+      "kind": "ranking",
+      "key": "business-unchanged-establishment-employees-2years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所で働く人の数",
+      "href": "/ranking/business-unchanged-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:business-unchanged-establishment-employees-3years",
+      "kind": "ranking",
+      "key": "business-unchanged-establishment-employees-3years",
+      "title": "事業の中身を変えずに続いた事業所で働く人の数",
+      "href": "/ranking/business-unchanged-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-unchanged-establishment-employees-5years-to-2001",
+      "kind": "ranking",
+      "key": "business-unchanged-establishment-employees-5years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所で働く人の数",
+      "href": "/ranking/business-unchanged-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:business-unchanged-establishments-2years-to-2001",
+      "kind": "ranking",
+      "key": "business-unchanged-establishments-2years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所の数",
+      "href": "/ranking/business-unchanged-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:business-unchanged-establishments-3years",
+      "kind": "ranking",
+      "key": "business-unchanged-establishments-3years",
+      "title": "事業の中身を変えずに続いた事業所の数",
+      "href": "/ranking/business-unchanged-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:business-unchanged-establishments-5years-to-2001",
+      "kind": "ranking",
+      "key": "business-unchanged-establishments-5years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所の数",
+      "href": "/ranking/business-unchanged-establishments-5years-to-2001",
       "published": false
     },
     {
@@ -6152,6 +7104,30 @@
       "title": "マッシュルームの作付面積",
       "href": "/ranking/button-mushroom-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:button-mushroom-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "button-mushroom-planted-area-second-municipality-share",
+      "title": "マッシュルームの作付面積に占める上位市町村の割合",
+      "href": "/ranking/button-mushroom-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:button-mushroom-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "button-mushroom-planted-area-third-municipality-share",
+      "title": "マッシュルームの作付面積に占める上位市町村の割合",
+      "href": "/ranking/button-mushroom-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:button-mushroom-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "button-mushroom-planted-area-top-municipality-share",
+      "title": "マッシュルームの作付面積に占める上位市町村の割合",
+      "href": "/ranking/button-mushroom-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:button-mushroom-shipment-volume",

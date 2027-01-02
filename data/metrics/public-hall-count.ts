@@ -11,7 +11,7 @@ export const publicHallCount: MetricConfig = {
     "kind": "estat",
     "statsDataId": "0003225287",
     "cdCat01": "010",
-    "displayName": "社会教育調査",
+    "displayName": "社会教育調査"
   },
   "supplementalSources": [
     {
@@ -26,14 +26,38 @@ export const publicHallCount: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079765"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003022667",
+        "cdCat01": "030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003022667"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた2008年度の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture",
+    "prefecture"
   ],
   "years": {
     "years": [
+      2008,
       2011,
       2015
     ]
@@ -41,29 +65,37 @@ export const publicHallCount: MetricConfig = {
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
+    "domain": {
+      "mode": "zero"
+    },
     "colorScheme": "interpolateOranges",
-    "colorSchemeType": "sequential",
-    domain: { mode: "zero" },
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
-    "decimalPlaces": 0,
+    "decimalPlaces": 0
   },
   "calculation": {
     "isCalculated": false,
     "normalizationOptions": [
       {
-        "denominator": { "kind": "population", "per": 100000 },
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
         "unit": "館/10万人",
-        "decimalPlaces": 1,
+        "decimalPlaces": 1
       },
       {
-        "denominator": { "kind": "area", "per": 100 },
+        "denominator": {
+          "kind": "area",
+          "per": 100
+        },
         "unit": "館/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
+        "decimalPlaces": 2
+      }
+    ]
   },
   "groupKey": "education-facility-count",
-  "isActive": true,
+  "isActive": true
 };

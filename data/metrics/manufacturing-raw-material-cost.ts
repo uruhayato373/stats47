@@ -5,7 +5,7 @@ export const manufacturingRawMaterialCost: MetricConfig = {
   "key": "manufacturing-raw-material-cost",
   "title": "製造業の原材料使用額",
   "description": "製造業の事業所が1年間に使った原材料、燃料、電力の費用と、外に出した加工の委託費などの合計額。",
-  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。",
+  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。市区町村の値は、2016年は経済センサス‐活動調査、ほかの年は工業統計調査の値。工業統計調査の年の市区町村は調査当時の区域で、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -396,6 +396,125 @@ export const manufacturingRawMaterialCost: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014159",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014159"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031587",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031587"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086651",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086651"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094938",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094938"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097908",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097908"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130747",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144102",
+        "cdCat01": "040000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
@@ -428,7 +547,7 @@ export const manufacturingRawMaterialCost: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

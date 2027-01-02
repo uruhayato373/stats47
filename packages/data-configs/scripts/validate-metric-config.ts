@@ -381,6 +381,8 @@ function main() {
     if (r.valueScale === null) continue;
     // 小数の比 (1.23) で載る表を ％ に直す 100 倍だけは、倍率が単位から一つに決まる
     if (r.valueScale === 100 && r.unit === "％") continue;
+    // 0.1％ 単位の整数 (149 = 14.9％) で載る表を ％ に直す 0.1 倍 (地方財政状況調査の公債費比率など。2027-01-02 に原表の値で確認)
+    if (r.valueScale === 0.1 && r.unit === "％") continue;
     if (moneyUnitExponent(r.unit) === null) {
       errors.push(
         `[value-scale] ${r.file}: valueScale は金額単位族専用 (unit="${r.unit}" は族外)`

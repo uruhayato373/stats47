@@ -5,7 +5,7 @@ export const educationBoardMeetingParticipants: MetricConfig = {
   "key": "education-board-meeting-participants",
   "title": "教育委員会の集会や行事の参加者数",
   "description": "教育委員会が主催・共催した諸集会の参加者数。",
-  "note": "都道府県と市町村の教育委員会が対象。調査の前年度1年間の実績。参加者数は延べ人数。",
+  "note": "都道府県と市町村の教育委員会が対象。調査の前年度1年間の実績。参加者数は延べ人数。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -41,7 +41,10 @@ export const educationBoardMeetingParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021800"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -60,7 +63,10 @@ export const educationBoardMeetingParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079780"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -79,7 +85,10 @@ export const educationBoardMeetingParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003101231"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -87,7 +96,8 @@ export const educationBoardMeetingParticipants: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -101,7 +111,7 @@ export const educationBoardMeetingParticipants: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -120,5 +130,12 @@ export const educationBoardMeetingParticipants: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366270",
+    "cdCat01": "020",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366270"
+  }
 };

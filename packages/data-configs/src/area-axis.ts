@@ -613,3 +613,49 @@ export function resolveSequentialMunicipalityAxis(
   });
   return byCode;
 }
+
+// ---------------------------------------------------------------------------
+// code-name: 名前の頭に県・市区町村のコードが付いた分類軸
+// ---------------------------------------------------------------------------
+
+/** 「【01100】札幌市」「01202 函館市」「01　　北海道」。2 桁は県、5 桁は市区町村。4 桁 (二次医療圏など) は地域にしない */
+const CODED_AREA_NAME = /^[【\[(（]?(\d+)[】\])）]?[\s　_]*(\D.*)$/;
+
+/**
+ * 名前の頭に全国地方公共団体コードが付いた分類軸 → 地域コード写像 (純関数)。
+ *
+ * 工業統計の市区町村編 (0003130818 の cat03) や医療施設調査の市区町村の表 (0003027866 の cat02。県・二次医療圏・
+ * 市区町村が 1 つの軸に並ぶ) は、地域が分類軸にあり、名前の頭のコードだけが地域を決める。
+ * コードをそのまま信じず、県は県名、市区町村は現行のマスタの名前と照らし、合わない行は地域にしない
+ * (合併で消えた市町村と、コードの意味が違う行を別の自治体の値として配信しないため)。
+ */
+export function resolveCodedAreaAxis(
+  members: readonly AreaAxisMember[],
+  cities: readonly MunicipalityMaster[],
+): { byCode: Map<string, string>; unresolved: AreaAxisMember[]; missingPrefectures: string[] } {
+  const prefectureByCode = new Map(PREFECTURES.map((p) => [p.code.slice(0, 2), p]));
+  const cityByCode = new Map(cities.map((c) => [c.cityCode, c]));
+  const byCode = new Map<string, string>();
+  const unresolved: AreaAxisMember[] = [];
+  const seen = new Set<string>();
+  for (const member of members) {
+    const found = CODED_AREA_NAME.exec(member.name.normalize("NFKC").trim());
+    if (!found) continue;
+    const [, code, rest] = found;
+    if (code.length !== 2 && code.length !== 5) continue;
+    const name = normalizeMunicipalityName(rest);
+    if (code.length === 2) {
+      const prefecture = prefectureByCode.get(code);
+      if (prefecture && (name === prefecture.name || name === prefecture.short)) { byCode.set(member.code, prefecture.code); seen.add(prefecture.code); }
+      else if (prefecture) unresolved.push(member);
+      continue;
+    }
+    const city = cityByCode.get(code);
+    if (!city) continue; // 合併で消えた市町村・郡の小計など、現行のマスタに無いコード
+    // マスタは「北海道 札幌市」、表は「札幌市」「爾志郡乙部町」「札幌市中央区」。末尾の自治体名で照らす
+    const masterName = normalizeMunicipalityName(city.cityName.slice(city.cityName.indexOf(" ") + 1));
+    if (name === masterName || name.endsWith(masterName) || masterName.endsWith(name)) byCode.set(member.code, code);
+    else unresolved.push(member);
+  }
+  return { byCode, unresolved, missingPrefectures: PREFECTURES.filter((p) => !seen.has(p.code)).map((p) => p.name) };
+}

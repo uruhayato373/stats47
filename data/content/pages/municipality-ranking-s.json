@@ -770,6 +770,30 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:settlement-prepayment-municipal",
+      "kind": "municipality-ranking",
+      "key": "settlement-prepayment-municipal",
+      "title": "繰上償還金の市区町村ランキング",
+      "href": "/municipalities/ranking/settlement-prepayment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:settlement-reserve-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "settlement-reserve-withdrawal-municipal",
+      "title": "積立金取崩し額の市区町村ランキング",
+      "href": "/municipalities/ranking/settlement-reserve-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:settlement-reserves-municipal",
+      "kind": "municipality-ranking",
+      "key": "settlement-reserves-municipal",
+      "title": "積立金の市区町村ランキング",
+      "href": "/municipalities/ranking/settlement-reserves-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:seven-or-more-person-household-ratio",
       "kind": "municipality-ranking",
       "key": "seven-or-more-person-household-ratio",
@@ -1338,6 +1362,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:single-year-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "single-year-balance-municipal",
+      "title": "単年度収支の市区町村ランキング",
+      "href": "/municipalities/ranking/single-year-balance-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:six-row-barley-harvest-volume",
       "kind": "municipality-ranking",
       "key": "six-row-barley-harvest-volume",
@@ -1498,6 +1530,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:social-education-staff",
+      "kind": "municipality-ranking",
+      "key": "social-education-staff",
+      "title": "社会教育関係職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-education-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-education-staff-full-time",
+      "kind": "municipality-ranking",
+      "key": "social-education-staff-full-time",
+      "title": "社会教育関係職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-education-staff-full-time",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:social-facility-residents",
       "kind": "municipality-ranking",
       "key": "social-facility-residents",
@@ -1520,6 +1568,94 @@
       "title": "健康保険組合など社会保険の団体の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/social-insurance-organization-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-concurrent-staff",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-concurrent-staff",
+      "title": "社会体育施設の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-count-by-location",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-count-by-location",
+      "title": "社会体育施設の数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-count-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-designated-manager-staff",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-designated-manager-staff",
+      "title": "社会体育施設の指定管理者の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-full-time-staff",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-full-time-staff",
+      "title": "社会体育施設の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-instruction-staff",
+      "title": "社会体育施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-meeting-count",
+      "title": "社会体育施設の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-meeting-participants",
+      "title": "社会体育施設の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-organization-count",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-organization-count",
+      "title": "社会体育施設の団体数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-organization-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-part-time-staff",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-part-time-staff",
+      "title": "社会体育施設の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-staff",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-staff",
+      "title": "社会体育施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:social-sports-facility-users",
+      "kind": "municipality-ranking",
+      "key": "social-sports-facility-users",
+      "title": "社会体育施設の利用者数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-sports-facility-users",
+      "published": false
     },
     {
       "id": "municipality-ranking:social-welfare-care-employee-count",
@@ -1810,6 +1946,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:special-work-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "special-work-allowance-admin-prefecture",
+      "title": "一般行政職 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/special-work-allowance-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:special-work-allowance-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "special-work-allowance-education-prefecture",
+      "title": "教育公務員（教員など） 特殊勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/special-work-allowance-education-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:specialist-construction-employee-count",
       "kind": "municipality-ranking",
       "key": "specialist-construction-employee-count",
@@ -1896,6 +2048,54 @@
       "title": "スポーツ用品の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/sporting-goods-retail-item-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:sports-facility-all-count",
+      "kind": "municipality-ranking",
+      "key": "sports-facility-all-count",
+      "title": "社会体育施設と民間体育施設の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-facility-all-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-facility-all-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "sports-facility-all-instruction-staff",
+      "title": "社会体育施設と民間体育施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-facility-all-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-facility-all-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "sports-facility-all-meeting-count",
+      "title": "社会体育施設と民間体育施設の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-facility-all-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-facility-all-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "sports-facility-all-meeting-participants",
+      "title": "社会体育施設と民間体育施設の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-facility-all-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-facility-all-staff",
+      "kind": "municipality-ranking",
+      "key": "sports-facility-all-staff",
+      "title": "社会体育施設と民間体育施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-facility-all-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-facility-all-users",
+      "kind": "municipality-ranking",
+      "key": "sports-facility-all-users",
+      "title": "社会体育施設と民間体育施設の利用者数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-facility-all-users",
+      "published": false
     },
     {
       "id": "municipality-ranking:sports-facility-business-employee-count",
@@ -2122,6 +2322,574 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:staff-salary-agri-forest-fish-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-agri-forest-fish-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-agri-forest-fish-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-agri-forest-fish-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-agri-forest-fish-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-agri-forest-fish-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-agriculture-forestry-fisheries-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-agriculture-forestry-fisheries-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-agriculture-forestry-fisheries-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-agriculture-forestry-fisheries-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-agriculture-forestry-fisheries-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-agriculture-forestry-fisheries-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-agriculture-forestry-fisheries-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-agriculture-forestry-fisheries-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-assembly-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-assembly-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-assembly-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-assembly-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-assembly-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-assembly-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-assembly-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-assembly-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-assembly-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-assembly-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-assembly-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-assembly-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-assembly-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-assembly-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-assembly-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-assembly-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-assembly-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-assembly-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-civil-works-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-civil-works-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-civil-works-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-civil-works-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-civil-works-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-civil-works-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-civil-works-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-civil-works-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-civil-works-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-civil-works-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-civil-works-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-civil-works-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-civil-works-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-civil-works-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-civil-works-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-civil-works-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-civil-works-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-civil-works-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-commerce-industry-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-commerce-industry-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-commerce-industry-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-commerce-industry-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-commerce-industry-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-commerce-industry-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-commerce-industry-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-commerce-industry-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-commerce-industry-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-commerce-industry-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-commerce-industry-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-commerce-industry-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-commerce-industry-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-commerce-industry-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-education-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-education-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-education-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-education-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-education-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-education-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-education-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-education-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-education-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-education-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-education-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-education-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-education-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-education-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-education-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-education-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-education-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-education-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-fire-service-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-fire-service-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-fire-service-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-fire-service-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-fire-service-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-fire-service-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-fire-service-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-fire-service-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-fire-service-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-fire-service-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-fire-service-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-fire-service-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-fire-service-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-fire-service-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-fire-service-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-fire-service-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-fire-service-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-fire-service-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-general-affairs-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-general-affairs-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-general-affairs-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-general-affairs-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-general-affairs-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-general-affairs-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-general-affairs-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-general-affairs-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-general-affairs-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-general-affairs-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-general-affairs-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-general-affairs-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-general-affairs-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-general-affairs-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-labor-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-labor-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-labor-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-labor-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-labor-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-labor-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-labor-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-labor-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-labor-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-labor-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-labor-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-labor-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-labor-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-labor-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-labor-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-labor-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-labor-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-labor-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-sanitation-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-sanitation-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-sanitation-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-sanitation-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-sanitation-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-sanitation-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-sanitation-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-sanitation-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-sanitation-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-sanitation-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-sanitation-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-sanitation-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-sanitation-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-sanitation-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-sanitation-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-sanitation-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-sanitation-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-sanitation-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-tax-administration-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-tax-administration-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-tax-administration-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-tax-administration-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-tax-administration-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-tax-administration-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-tax-administration-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-tax-administration-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-tax-administration-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-tax-administration-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-tax-administration-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-tax-administration-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-total-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-total-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-total-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-total-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-total-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-total-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-total-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-total-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-total-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-total-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-total-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-total-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-welfare-project-funded-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-welfare-project-funded-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-welfare-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-welfare-staff-salaries-branch-offices-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-welfare-staff-salaries-branch-offices-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-welfare-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-welfare-staff-salaries-facility-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-welfare-staff-salaries-facility-staff-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-welfare-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-welfare-staff-salaries-head-office-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-welfare-staff-salaries-head-office-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-welfare-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-welfare-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-welfare-staff-salaries-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-welfare-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:staff-salary-welfare-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "staff-salary-welfare-total-municipal",
+      "title": "職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/staff-salary-welfare-total-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:stair-handrail-dwelling-rate",
       "kind": "municipality-ranking",
       "key": "stair-handrail-dwelling-rate",
@@ -2186,12 +2954,36 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:standard-tax-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "standard-tax-revenue-municipal",
+      "title": "標準税収入額等の市区町村ランキング",
+      "href": "/municipalities/ranking/standard-tax-revenue-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:standing-timber-selling-forestry-entity-count",
       "kind": "municipality-ranking",
       "key": "standing-timber-selling-forestry-entity-count",
       "title": "立ち木のまま木を売った林業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/standing-timber-selling-forestry-entity-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:started-building-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "started-building-construction-cost",
+      "title": "着工建築物工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/started-building-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:started-building-floor-area",
+      "kind": "municipality-ranking",
+      "key": "started-building-floor-area",
+      "title": "着工建築物床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/started-building-floor-area",
+      "published": false
     },
     {
       "id": "municipality-ranking:started-building-floor-area-city",
@@ -2258,6 +3050,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:steel-frame-structure-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "steel-frame-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した鉄骨造の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-frame-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-frame-structure-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "steel-frame-structure-building-count-starts",
+      "title": "鉄骨造の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-frame-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-frame-structure-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "steel-frame-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した鉄骨造の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-frame-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-frame-structure-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "steel-frame-structure-building-floor-area-starts",
+      "title": "鉄骨造の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-frame-structure-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-frame-structure-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "steel-frame-structure-building-planned-construction-cost",
+      "title": "鉄骨造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-frame-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した鉄骨造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:steel-product-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "steel-product-wholesale-establishments",
@@ -2280,6 +3120,54 @@
       "title": "鉄鋼製品の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/steel-product-wholesale-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:steel-reinforced-concrete-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "steel-reinforced-concrete-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した鉄骨鉄筋コンクリート造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-reinforced-concrete-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-reinforced-concrete-structure-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "steel-reinforced-concrete-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した鉄骨鉄筋コンクリート造の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-reinforced-concrete-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-reinforced-concrete-structure-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "steel-reinforced-concrete-structure-building-count-starts",
+      "title": "鉄骨鉄筋コンクリート造の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-reinforced-concrete-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-reinforced-concrete-structure-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "steel-reinforced-concrete-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した鉄骨鉄筋コンクリート造の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-reinforced-concrete-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-reinforced-concrete-structure-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "steel-reinforced-concrete-structure-building-floor-area-starts",
+      "title": "鉄骨鉄筋コンクリート造の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-reinforced-concrete-structure-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-reinforced-concrete-structure-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "steel-reinforced-concrete-structure-building-planned-construction-cost",
+      "title": "鉄骨鉄筋コンクリート造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-reinforced-concrete-structure-building-planned-construction-cost",
+      "published": false
     },
     {
       "id": "municipality-ranking:step-free-indoor-dwelling-rate",
@@ -2720,6 +3608,134 @@
       "title": "測量会社で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/surveying-business-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-employees-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-employees-2years-to-2001",
+      "title": "2年間続いた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-employees-3years",
+      "title": "3年間続いた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-employees-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-employees-5years-to-2001",
+      "title": "5年間続いた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-employees-female-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-employees-female-3years",
+      "title": "3年間続いた事業所で働く女性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-employees-male-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-employees-male-3years",
+      "title": "3年間続いた事業所で働く男性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-previous-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-previous-employees-3years",
+      "title": "3年間続いた事業所で3年前に働いていた人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-previous-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-previous-employees-female-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-previous-employees-female-3years",
+      "title": "3年間続いた事業所で3年前に働いていた女性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-previous-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-previous-employees-male-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-previous-employees-male-3years",
+      "title": "3年間続いた事業所で3年前に働いていた男性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-previous-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-share-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-share-2years-to-2001",
+      "title": "2年間続いた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-share-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-share-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-share-3years",
+      "title": "3年間続いた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-share-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishment-share-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishment-share-5years-to-2001",
+      "title": "5年間続いた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishment-share-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishments-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishments-2years-to-2001",
+      "title": "2年間続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishments-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishments-3years",
+      "title": "3年間続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishments-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishments-5years-to-2001",
+      "title": "5年間続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishments-including-unknown-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishments-including-unknown-3years",
+      "title": "3年間続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishments-including-unknown-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surviving-private-establishments-previous-count-3years",
+      "kind": "municipality-ranking",
+      "key": "surviving-private-establishments-previous-count-3years",
+      "title": "3年間続いた事業所の3年前の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surviving-private-establishments-previous-count-3years",
+      "published": false
     },
     {
       "id": "municipality-ranking:sushi-shop-establishments",

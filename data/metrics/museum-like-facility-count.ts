@@ -15,7 +15,8 @@ export const museumLikeFacilityCount: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",
@@ -48,5 +49,31 @@ export const museumLikeFacilityCount: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
-  }
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003349095",
+    "cdCat01": "210",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003349095"
+  },
+  "note": "市区町村の値は施設がある場所で数える。政令指定都市は区ごとの値だけで、市全体の値は載らない。",
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003080078",
+        "cdCat01": "210",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003080078"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた2011年度の回の表から補う",
+      "entities": [
+        "city"
+      ]
+    }
+  ]
 };

@@ -5,7 +5,7 @@ export const womenEducationFacilityClassParticipants: MetricConfig = {
   "key": "women-education-facility-class-participants",
   "title": "女性教育施設の学級・講座の参加者数",
   "description": "女性教育施設が実施した学級・講座の参加者数。主催と共催の合計。",
-  "note": "女性教育施設が対象。調査の前年度1年間の実績。",
+  "note": "女性教育施設が対象。調査の前年度1年間の実績。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -43,7 +43,10 @@ export const womenEducationFacilityClassParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079990"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -63,7 +66,10 @@ export const womenEducationFacilityClassParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021033"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -71,7 +77,8 @@ export const womenEducationFacilityClassParticipants: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -84,7 +91,7 @@ export const womenEducationFacilityClassParticipants: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -103,5 +110,12 @@ export const womenEducationFacilityClassParticipants: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366029",
+    "cdCat01": "140",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366029"
+  }
 };

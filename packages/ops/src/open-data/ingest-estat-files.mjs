@@ -32,6 +32,7 @@ const { buildRecipe } = requireTs('../../../data-configs/src/recipe.ts', import.
 const { parseStatsValuesPayload } = requireTs('../../../stats-r2/src/schemas.ts', import.meta.url);
 
 const DOWNLOAD_CONCURRENCY = 4;
+const DOWNLOAD_ATTEMPTS = 4;
 const NAME_BY_CODE = new Map(PREFECTURES.map((p) => [p.prefCode, p.prefName]));
 const url = (id, kind = 0) => `https://www.e-stat.go.jp/stat-search/file-download?fileKind=${kind}&statInfId=${id}`;
 /** 浮動小数の誤差だけを落とす (12 桁の有効数字を残す) */
@@ -71,6 +72,21 @@ function neededFiles(ledgers) {
   return needed;
 }
 
+/** e-Stat は長い取得の途中で接続を切ることがある。通信の失敗と 5xx・429 だけ間を空けてやり直す */
+async function fetchFile(target) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const response = await fetch(target, { signal: AbortSignal.timeout(300000) });
+      if (response.ok) return Buffer.from(await response.arrayBuffer());
+      assert.ok(response.status >= 500 || response.status === 429, `HTTP ${response.status} ${target}`);
+      if (attempt === DOWNLOAD_ATTEMPTS) throw new Error(`HTTP ${response.status} ${target}`);
+    } catch (error) {
+      if (error instanceof assert.AssertionError || attempt === DOWNLOAD_ATTEMPTS) throw error;
+    }
+    await new Promise((resolve) => setTimeout(resolve, attempt * 5000));
+  }
+}
+
 export async function download(dir, ledgers) {
   fs.mkdirSync(dir, { recursive: true });
   const queue = [...neededFiles(ledgers)];
@@ -80,9 +96,7 @@ export async function download(dir, ledgers) {
       const [id, file] = next;
       const destination = path.join(dir, id);
       if (fs.existsSync(destination) && sha256(fs.readFileSync(destination)) === file.sha256) continue;
-      const response = await fetch(url(id, file.kind), { signal: AbortSignal.timeout(300000) });
-      assert.ok(response.ok, `HTTP ${response.status} ${url(id, file.kind)}`);
-      const buffer = Buffer.from(await response.arrayBuffer());
+      const buffer = await fetchFile(url(id, file.kind));
       assert.equal(sha256(buffer), file.sha256, `${id}: SHA-256 mismatch (the published file changed)`);
       fs.writeFileSync(destination, buffer);
     }

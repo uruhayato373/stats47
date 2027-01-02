@@ -58,6 +58,14 @@
       "published": true
     },
     {
+      "id": "ranking:ict-equipment-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-capital-equipment-ratio",
+      "title": "情報通信機械製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/ict-equipment-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:ict-equipment-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "ict-equipment-manufacturing-capital-investment",
@@ -90,6 +98,38 @@
       "published": true
     },
     {
+      "id": "ranking:ict-equipment-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-establishments-30-299-employees",
+      "title": "情報通信機械製造業の事業所数",
+      "href": "/ranking/ict-equipment-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-establishments-300-plus-employees",
+      "title": "情報通信機械製造業の事業所数",
+      "href": "/ranking/ict-equipment-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-gross-value-added",
+      "title": "情報通信機械製造業の粗付加価値額",
+      "href": "/ranking/ict-equipment-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-other-revenue",
+      "title": "情報通信機械製造業のその他収入額",
+      "href": "/ranking/ict-equipment-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:ict-equipment-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "ict-equipment-manufacturing-raw-material-cost",
@@ -106,12 +146,52 @@
       "published": true
     },
     {
+      "id": "ranking:ict-equipment-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-shipment-amount-per-employee",
+      "title": "情報通信機械製造業の従業者1人当たり出荷額",
+      "href": "/ranking/ict-equipment-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-shipment-location-quotient",
+      "title": "情報通信機械製造業の出荷額の特化係数",
+      "href": "/ranking/ict-equipment-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める情報通信機械製造業の割合",
+      "href": "/ranking/ict-equipment-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-tangible-fixed-assets",
+      "title": "情報通信機械製造業の有形固定資産額",
+      "href": "/ranking/ict-equipment-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:ict-equipment-manufacturing-value-added",
       "kind": "ranking",
       "key": "ict-equipment-manufacturing-value-added",
       "title": "情報通信機械製造業の付加価値額",
       "href": "/ranking/ict-equipment-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-value-added-per-employee",
+      "title": "情報通信機械製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/ict-equipment-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:ict-equipment-repair-sales",
@@ -128,6 +208,22 @@
       "title": "ICUの病床数",
       "href": "/ranking/icu-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:icu-hospital-count",
+      "kind": "ranking",
+      "key": "icu-hospital-count",
+      "title": "特定集中治療室（ICU）がある病院の数",
+      "href": "/ranking/icu-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:icu-patient-day-count",
+      "kind": "ranking",
+      "key": "icu-patient-day-count",
+      "title": "特定集中治療室（ICU）の患者の延べ数",
+      "href": "/ranking/icu-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:idiopathic-dilated-cardiomyopathy-recipient-count",
@@ -240,6 +336,22 @@
       "title": "廃油・廃酸の不法投棄の苦情件数",
       "href": "/ranking/illegal-dumping-complaints-waste-oil-acid-count",
       "published": true
+    },
+    {
+      "id": "ranking:imaging-3d-clinic-count",
+      "kind": "ranking",
+      "key": "imaging-3d-clinic-count",
+      "title": "3D画像処理をする診療所の数",
+      "href": "/ranking/imaging-3d-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:imaging-3d-hospital-count",
+      "kind": "ranking",
+      "key": "imaging-3d-hospital-count",
+      "title": "3D画像処理をする病院の数",
+      "href": "/ranking/imaging-3d-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:immigration-control-act-referral-count",
@@ -514,12 +626,36 @@
       "published": true
     },
     {
+      "id": "ranking:imrt-hospital-count",
+      "kind": "ranking",
+      "key": "imrt-hospital-count",
+      "title": "IMRT（強度変調照射）などの高精度の放射線治療をする病院の数",
+      "href": "/ranking/imrt-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:in-hospital-midwifery-rate-hospital",
       "kind": "ranking",
       "key": "in-hospital-midwifery-rate-hospital",
       "title": "分娩を扱う病院のうち院内助産がある割合",
       "href": "/ranking/in-hospital-midwifery-rate-hospital",
       "published": true
+    },
+    {
+      "id": "ranking:in-house-midwifery-clinic-count",
+      "kind": "ranking",
+      "key": "in-house-midwifery-clinic-count",
+      "title": "院内助産所がある診療所の数",
+      "href": "/ranking/in-house-midwifery-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:in-house-midwifery-hospital-count",
+      "kind": "ranking",
+      "key": "in-house-midwifery-hospital-count",
+      "title": "院内助産所がある病院の数",
+      "href": "/ranking/in-house-midwifery-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:in-law-relationship-termination-notification-count",
@@ -1240,6 +1376,14 @@
       "title": "工業地域面積",
       "href": "/ranking/industrial-district-area",
       "published": true
+    },
+    {
+      "id": "ranking:industrial-district-land-area",
+      "kind": "ranking",
+      "key": "industrial-district-land-area",
+      "title": "工業地区の面積",
+      "href": "/ranking/industrial-district-land-area",
+      "published": false
     },
     {
       "id": "ranking:industrial-district-retail-sales-share",
@@ -2778,12 +2922,52 @@
       "published": true
     },
     {
+      "id": "ranking:information-communication-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "information-communication-building-count-calendar-city",
+      "title": "1〜12月に着工した情報通信業用の建築物の棟数",
+      "href": "/ranking/information-communication-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:information-communication-building-count-starts",
+      "kind": "ranking",
+      "key": "information-communication-building-count-starts",
+      "title": "情報通信業用の建築物の着工棟数",
+      "href": "/ranking/information-communication-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:information-communication-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "information-communication-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した情報通信業用の建築物の床面積",
+      "href": "/ranking/information-communication-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:information-communication-building-floor-area-starts",
       "kind": "ranking",
       "key": "information-communication-building-floor-area-starts",
       "title": "情報通信業用の建築物の着工床面積",
       "href": "/ranking/information-communication-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:information-communication-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "information-communication-building-planned-construction-cost",
+      "title": "情報通信業用の建築物の工事費予定額",
+      "href": "/ranking/information-communication-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:information-communication-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "information-communication-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した情報通信業用の建築物の工事費予定額",
+      "href": "/ranking/information-communication-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:information-communication-coefficient",
@@ -5394,6 +5578,14 @@
       "published": true
     },
     {
+      "id": "ranking:iron-steel-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-capital-equipment-ratio",
+      "title": "鉄鋼業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/iron-steel-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:iron-steel-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "iron-steel-manufacturing-capital-investment",
@@ -5426,6 +5618,38 @@
       "published": true
     },
     {
+      "id": "ranking:iron-steel-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-establishments-30-299-employees",
+      "title": "鉄鋼業の事業所数",
+      "href": "/ranking/iron-steel-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-establishments-300-plus-employees",
+      "title": "鉄鋼業の事業所数",
+      "href": "/ranking/iron-steel-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-gross-value-added",
+      "title": "鉄鋼業の粗付加価値額",
+      "href": "/ranking/iron-steel-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-other-revenue",
+      "title": "鉄鋼業のその他収入額",
+      "href": "/ranking/iron-steel-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:iron-steel-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "iron-steel-manufacturing-raw-material-cost",
@@ -5442,12 +5666,52 @@
       "published": true
     },
     {
+      "id": "ranking:iron-steel-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-shipment-amount-per-employee",
+      "title": "鉄鋼業の従業者1人当たり出荷額",
+      "href": "/ranking/iron-steel-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-shipment-location-quotient",
+      "title": "鉄鋼業の出荷額の特化係数",
+      "href": "/ranking/iron-steel-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める鉄鋼業の割合",
+      "href": "/ranking/iron-steel-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-tangible-fixed-assets",
+      "title": "鉄鋼業の有形固定資産額",
+      "href": "/ranking/iron-steel-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:iron-steel-manufacturing-value-added",
       "kind": "ranking",
       "key": "iron-steel-manufacturing-value-added",
       "title": "鉄鋼業の付加価値額",
       "href": "/ranking/iron-steel-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-value-added-per-employee",
+      "title": "鉄鋼業の従業者1人当たり付加価値額",
+      "href": "/ranking/iron-steel-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:iron-steel-nitrogen-oxide-emissions",

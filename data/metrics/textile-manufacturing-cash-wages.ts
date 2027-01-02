@@ -4,8 +4,9 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const textileManufacturingCashWages: MetricConfig = {
   "key": "textile-manufacturing-cash-wages",
   "title": "繊維工業の現金給与総額",
+  "subtitle": "総数",
   "description": "繊維工業の事業所が1年間に従業者に支払った給与や賞与などの合計額。",
-  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。",
+  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。市区町村の値は従業者4人以上の事業所の値で、調査当時の区域のため、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -33,7 +34,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003432907"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -48,7 +52,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389992"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -63,7 +70,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003325921"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -77,7 +87,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144078"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -91,7 +104,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003127833"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -105,7 +121,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003097829"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -119,7 +138,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094710"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -133,7 +155,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085471"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -147,7 +172,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090052"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -167,7 +195,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389789"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
-      "valueScale": 0.01
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -181,7 +212,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389393"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -209,7 +243,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004012040"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -237,7 +274,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004048581"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -265,7 +305,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004028801"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -293,7 +336,10 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004069474"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -321,11 +367,100 @@ export const textileManufacturingCashWages: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004068336"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031587",
+        "cdCat01": "030000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031587"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086651",
+        "cdCat01": "030000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086651"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094938",
+        "cdCat01": "030000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094938"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130747",
+        "cdCat01": "030000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144102",
+        "cdCat01": "030000000",
+        "cdCat02": "11",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -352,7 +487,7 @@ export const textileManufacturingCashWages: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -371,5 +506,14 @@ export const textileManufacturingCashWages: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003097908",
+    "cdCat01": "030000000",
+    "cdCat02": "11",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003097908",
+    "valueScale": 0.01
+  }
 };

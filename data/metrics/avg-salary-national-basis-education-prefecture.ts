@@ -4,8 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const avgSalaryNationalBasisEducationPrefecture: MetricConfig = {
   "key": "avg-salary-national-basis-education-prefecture",
   "title": "国と同じ基準で比べた教育公務員の平均給与月額",
-  "description": "時間外勤務手当などを除き、国の給与と同じ範囲にそろえた都道府県の教育公務員の平均給与月額。",
-  "note": "各年4月1日時点の調査。",
+  "description": "時間外勤務手当などを除き、国家公務員の平均給与月額と同じ範囲にそろえた、地方公共団体の教育公務員の平均給与月額。",
+  "note": "各年4月1日時点の調査。原表は該当する職員がいない市区町村を0としている。職員が少ない一部の市区町村は秘匿されている。都道府県の順位は都道府県の職員、市区町村の順位は市区町村の職員の値。市区町村の値は2008年と2013年で、政令指定都市を含まない。",
   "unit": "円",
   "category": "administrativefinancial",
   "source": {
@@ -31,7 +31,27 @@ export const avgSalaryNationalBasisEducationPrefecture: MetricConfig = {
         "displayName": "地方公務員給与実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003131596"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003131560",
+        "cdTab": "570",
+        "cdCat01": "40",
+        "displayName": "地方公務員給与実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003131560"
+      },
+      "reason": "主出典の表に無い2008年を、同じ項目を同じ定義で載せた前の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "seriesEnd": {
@@ -39,7 +59,8 @@ export const avgSalaryNationalBasisEducationPrefecture: MetricConfig = {
     "reason": "e-Stat のデータベースの表は2013年の調査まで"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -51,7 +72,7 @@ export const avgSalaryNationalBasisEducationPrefecture: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -60,5 +81,14 @@ export const avgSalaryNationalBasisEducationPrefecture: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003132155",
+    "cdTab": "570",
+    "cdCat01": "40",
+    "zeroAsMissing": true,
+    "displayName": "地方公務員給与実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003132155"
+  }
 };

@@ -5,7 +5,7 @@ export const publicHallClassCount: MetricConfig = {
   "key": "public-hall-class-count",
   "title": "公民館の学級・講座数",
   "description": "公民館が開いた学級・講座の件数。",
-  "note": "公民館（公民館類似施設は含まない）が対象。調査の前年度1年間の実績。",
+  "note": "公民館（公民館類似施設は含まない）が対象。調査の前年度1年間の実績。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "件",
   "category": "educationsports",
   "source": {
@@ -29,7 +29,10 @@ export const publicHallClassCount: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021580"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -42,7 +45,10 @@ export const publicHallClassCount: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003103051"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -55,7 +61,10 @@ export const publicHallClassCount: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079758"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -63,7 +72,8 @@ export const publicHallClassCount: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -77,7 +87,7 @@ export const publicHallClassCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -96,5 +106,12 @@ export const publicHallClassCount: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366029",
+    "cdCat01": "070",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366029"
+  }
 };

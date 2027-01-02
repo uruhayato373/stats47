@@ -1,4 +1,5 @@
 import { ESTAT_AREA_TABLE_POLARITY } from "./polarity-estat-area-tables";
+import { ESTAT_DB_TABLE_POLARITY } from "./polarity-estat-db-tables";
 import { ESTAT_FILE_POLARITY } from "./polarity-estat-files";
 import { ESTAT_OLD_TABLE_POLARITY } from "./polarity-estat-old-tables";
 import { ESTAT_SURVEY_GAP_POLARITY } from "./polarity-estat-survey-gaps";
@@ -48,6 +49,7 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   // e-Stat の公開済み調査の漏れを補った指標 (2026-12-30)。1 ファイルを 1MiB 以下に保つため別のファイルに置く
   ...ESTAT_OLD_TABLE_POLARITY,
   ...ESTAT_FILE_POLARITY,
+  ...ESTAT_DB_TABLE_POLARITY,
   ...ESTAT_SURVEY_GAP_POLARITY,
   ...ESTAT_AREA_TABLE_POLARITY,
   ...SSDS_BREAKDOWN_POLARITY,

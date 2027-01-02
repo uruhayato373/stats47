@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const floodDamagedHouseBuildingCount: MetricConfig = {
   "key": "flood-damaged-house-building-count",
   "title": "水害の被災家屋の棟数",
+  "subtitle": "総数",
   "description": "水害で浸水や倒壊などの被害を受けた家屋の棟数。",
   "note": "1年間の洪水・内水・高潮・土砂災害などによる水害の合計。大きな水害があった県が上位になる。",
   "unit": "棟",

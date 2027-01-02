@@ -5,7 +5,7 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
   "key": "manufacturing-tangible-fixed-assets",
   "title": "製造業の有形固定資産額",
   "description": "製造業の事業所が年末に持っていた土地、建物、機械などの帳簿上の金額。",
-  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。従業者30人以上の事業所が対象。2016年からの金額は、前の年の年末の値。",
+  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。従業者30人以上の事業所が対象。2016年からの金額は、前の年の年末の値。市区町村の値は従業者4人以上の事業所の値で、調査当時の区域のため、その後の合併は反映していない。2013・2014年の市区町村の値は政令指定都市と東京特別区部だけ。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -33,7 +33,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003432910"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -48,7 +51,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389995"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -63,7 +69,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003325924"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -77,7 +86,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144094"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -91,7 +103,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003127835"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -105,7 +120,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003097845"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -119,7 +137,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094712"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -133,7 +154,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085432"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -147,7 +171,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090092"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -161,7 +188,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003092849"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -181,7 +211,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389796"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -195,7 +228,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389395"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -223,7 +259,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済センサス‐活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004012043"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -251,7 +290,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004048584"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -279,7 +321,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004028804"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -307,7 +352,10 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004069477"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -335,11 +383,117 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
         "displayName": "経済構造実態調査（製造業事業所調査）",
         "url": "https://www.e-stat.go.jp/dbview?sid=0004068339"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014159",
+        "cdCat01": "070000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014159"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031587",
+        "cdCat01": "070000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031587"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086651",
+        "cdCat01": "070000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086651"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094938",
+        "cdCat01": "070000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094938"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130747",
+        "cdCat01": "070000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130747"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144102",
+        "cdCat01": "070000000",
+        "cdCat02": "00",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144102"
+      },
+      "reason": "主出典の表に無い年の市区町村の値を、同じ項目を同じ定義で載せた別の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -367,7 +521,7 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -386,5 +540,14 @@ export const manufacturingTangibleFixedAssets: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003097908",
+    "cdCat01": "070000000",
+    "cdCat02": "00",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003097908",
+    "valueScale": 0.01
+  }
 };

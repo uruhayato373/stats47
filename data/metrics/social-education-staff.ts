@@ -16,7 +16,8 @@ export const socialEducationStaff: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",
@@ -47,7 +48,57 @@ export const socialEducationStaff: MetricConfig = {
         },
         "unit": "人/100km²",
         "decimalPlaces": 2
+      },
+      {
+        "type": "series",
+        "metric": "education-board-instruction-staff",
+        "label": "指導系職員"
+      },
+      {
+        "type": "series",
+        "metric": "prefectural-board-social-education-staff-concurrent",
+        "label": "都道府県の教育委員会（兼任）"
       }
     ]
-  }
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003348923",
+    "axisSum": {
+      "axis": "cat01",
+      "codes": [
+        "010",
+        "020",
+        "030"
+      ]
+    },
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003348923"
+  },
+  "note": "市区町村の値は市区町村の教育委員会の職員。",
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003080129",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "010",
+            "020",
+            "030"
+          ]
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003080129"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた2011年度の回の表から補う",
+      "entities": [
+        "city"
+      ]
+    }
+  ]
 };

@@ -1,0 +1,53 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const other2007ClassManufacturingEstablishmentCount: MetricConfig = {
+  "key": "other-2007-class-manufacturing-establishment-count",
+  "title": "その他の製造業の事業所数",
+  "subtitle": "2007年までの旧分類",
+  "description": "工業統計調査で、旧分類の産業中分類「その他の製造業」の事業所の数。",
+  "note": "2008年の日本標準産業分類の改定より前の区分による値で、2008年からの産業中分類とはそのまま比べられない。従業者4人以上の事業所の値。市区町村の値は調査当時の区域で、その後の合併は反映していない。",
+  "unit": "事業所",
+  "category": "miningindustry",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003014158",
+    "cdCat01": "010000000",
+    "cdCat02": "32",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003014158"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014159",
+    "cdCat01": "010000000",
+    "cdCat02": "32",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003014159"
+  },
+  "surveyId": "industrial-statistics",
+  "entities": [
+    "prefecture",
+    "city"
+  ],
+  "years": {
+    "years": [
+      2007
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

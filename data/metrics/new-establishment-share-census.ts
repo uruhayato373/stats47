@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const newEstablishmentShareCensus: MetricConfig = {
   "key": "new-establishment-share-census",
   "title": "新しくできた事業所の割合",
+  "subtitle": "総数",
   "description": "2014年の調査で確認した民営事業所のうち、2012年の調査の後に新しくできた事業所の割合。",
   "note": "経済センサスで2回の調査の間の約2年半の変化を見たもの。雇用保険の開業率とは対象も計算も違う。事業内容が分からない事業所は含まない。",
   "unit": "％",

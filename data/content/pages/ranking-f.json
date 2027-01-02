@@ -74,6 +74,14 @@
       "published": true
     },
     {
+      "id": "ranking:fabricated-metal-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-capital-equipment-ratio",
+      "title": "金属製品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/fabricated-metal-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:fabricated-metal-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "fabricated-metal-manufacturing-capital-investment",
@@ -106,6 +114,38 @@
       "published": true
     },
     {
+      "id": "ranking:fabricated-metal-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-establishments-30-299-employees",
+      "title": "金属製品製造業の事業所数",
+      "href": "/ranking/fabricated-metal-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "title": "金属製品製造業の事業所数",
+      "href": "/ranking/fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-gross-value-added",
+      "title": "金属製品製造業の粗付加価値額",
+      "href": "/ranking/fabricated-metal-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-other-revenue",
+      "title": "金属製品製造業のその他収入額",
+      "href": "/ranking/fabricated-metal-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:fabricated-metal-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "fabricated-metal-manufacturing-raw-material-cost",
@@ -122,12 +162,52 @@
       "published": true
     },
     {
+      "id": "ranking:fabricated-metal-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-shipment-amount-per-employee",
+      "title": "金属製品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/fabricated-metal-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-shipment-location-quotient",
+      "title": "金属製品製造業の出荷額の特化係数",
+      "href": "/ranking/fabricated-metal-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める金属製品製造業の割合",
+      "href": "/ranking/fabricated-metal-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-tangible-fixed-assets",
+      "title": "金属製品製造業の有形固定資産額",
+      "href": "/ranking/fabricated-metal-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:fabricated-metal-manufacturing-value-added",
       "kind": "ranking",
       "key": "fabricated-metal-manufacturing-value-added",
       "title": "金属製品製造業の付加価値額",
       "href": "/ranking/fabricated-metal-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:fabricated-metal-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "fabricated-metal-manufacturing-value-added-per-employee",
+      "title": "金属製品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/fabricated-metal-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:fabrics-yarn-group-consumption-expenditure",
@@ -248,6 +328,230 @@
       "title": "設備器具消費支出額",
       "href": "/ranking/facility-equipment-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-athletics-field-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-athletics-field-municipal",
+      "title": "陸上競技場の使用料",
+      "href": "/ranking/facility-fee-base-fee-athletics-field-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-baseball-stadium-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-baseball-stadium-municipal",
+      "title": "野球場の使用料",
+      "href": "/ranking/facility-fee-base-fee-baseball-stadium-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-childrens-hall-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-childrens-hall-municipal",
+      "title": "児童館の使用料",
+      "href": "/ranking/facility-fee-base-fee-childrens-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-civic-hall-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-civic-hall-municipal",
+      "title": "公会堂・市民会館の使用料",
+      "href": "/ranking/facility-fee-base-fee-civic-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-community-center-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-community-center-municipal",
+      "title": "公民館の使用料",
+      "href": "/ranking/facility-fee-base-fee-community-center-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-elderly-rest-house-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-elderly-rest-house-municipal",
+      "title": "老人憩の家の使用料",
+      "href": "/ranking/facility-fee-base-fee-elderly-rest-house-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-elderly-welfare-center-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-elderly-welfare-center-municipal",
+      "title": "老人福祉センターの使用料",
+      "href": "/ranking/facility-fee-base-fee-elderly-welfare-center-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-gymnasium-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-gymnasium-municipal",
+      "title": "体育館の使用料",
+      "href": "/ranking/facility-fee-base-fee-gymnasium-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-kindergarten-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-kindergarten-municipal",
+      "title": "幼稚園の使用料",
+      "href": "/ranking/facility-fee-base-fee-kindergarten-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-museum-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-museum-municipal",
+      "title": "博物館の使用料",
+      "href": "/ranking/facility-fee-base-fee-museum-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-night-soil-facility-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-night-soil-facility-municipal",
+      "title": "し尿処理施設の使用料",
+      "href": "/ranking/facility-fee-base-fee-night-soil-facility-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-nursery-average-nursery-fee-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-nursery-average-nursery-fee-municipal",
+      "title": "保育所の平均保育料",
+      "href": "/ranking/facility-fee-base-fee-nursery-average-nursery-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-nursery-fourth-tier-charge-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-nursery-fourth-tier-charge-municipal",
+      "title": "保育所の第4階層徴収金",
+      "href": "/ranking/facility-fee-base-fee-nursery-fourth-tier-charge-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-base-fee-public-housing-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-base-fee-public-housing-municipal",
+      "title": "公営住宅等の使用料",
+      "href": "/ranking/facility-fee-base-fee-public-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-athletics-field-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-athletics-field-municipal",
+      "title": "陸上競技場の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-athletics-field-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-baseball-stadium-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-baseball-stadium-municipal",
+      "title": "野球場の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-baseball-stadium-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-childrens-hall-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-childrens-hall-municipal",
+      "title": "児童館の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-childrens-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-civic-hall-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-civic-hall-municipal",
+      "title": "公会堂・市民会館の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-civic-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-community-center-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-community-center-municipal",
+      "title": "公民館の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-community-center-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-elderly-rest-house-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-elderly-rest-house-municipal",
+      "title": "老人憩の家の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-elderly-rest-house-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-elderly-welfare-center-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-elderly-welfare-center-municipal",
+      "title": "老人福祉センターの使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-elderly-welfare-center-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-gymnasium-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-gymnasium-municipal",
+      "title": "体育館の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-gymnasium-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-kindergarten-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-kindergarten-municipal",
+      "title": "幼稚園の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-kindergarten-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-museum-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-museum-municipal",
+      "title": "博物館の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-museum-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-night-soil-facility-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-night-soil-facility-municipal",
+      "title": "し尿処理施設の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-night-soil-facility-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-nursery-average-nursery-fee-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-nursery-average-nursery-fee-municipal",
+      "title": "保育所の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-nursery-average-nursery-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "title": "保育所の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:facility-fee-fee-revenue-total-public-housing-municipal",
+      "kind": "ranking",
+      "key": "facility-fee-fee-revenue-total-public-housing-municipal",
+      "title": "公営住宅等の使用料・手数料収入",
+      "href": "/ranking/facility-fee-fee-revenue-total-public-housing-municipal",
+      "published": false
     },
     {
       "id": "ranking:factor-income-from-outside-prefecture-nominal-h27",
@@ -5594,12 +5898,52 @@
       "published": true
     },
     {
+      "id": "ranking:finance-insurance-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "finance-insurance-building-count-calendar-city",
+      "title": "1〜12月に着工した金融業・保険業用の建築物の棟数",
+      "href": "/ranking/finance-insurance-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:finance-insurance-building-count-starts",
+      "kind": "ranking",
+      "key": "finance-insurance-building-count-starts",
+      "title": "金融業・保険業用の建築物の着工棟数",
+      "href": "/ranking/finance-insurance-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:finance-insurance-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "finance-insurance-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した金融業・保険業用の建築物の床面積",
+      "href": "/ranking/finance-insurance-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:finance-insurance-building-floor-area-starts",
       "kind": "ranking",
       "key": "finance-insurance-building-floor-area-starts",
       "title": "金融業・保険業用の建築物の着工床面積",
       "href": "/ranking/finance-insurance-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:finance-insurance-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "finance-insurance-building-planned-construction-cost",
+      "title": "金融業・保険業用の建築物の工事費予定額",
+      "href": "/ranking/finance-insurance-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:finance-insurance-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "finance-insurance-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した金融業・保険業用の建築物の工事費予定額",
+      "href": "/ranking/finance-insurance-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:finance-insurance-continuous-employment-years",
@@ -10450,12 +10794,36 @@
       "published": true
     },
     {
+      "id": "ranking:flood-above-floor-50-to-99cm-house-count",
+      "kind": "ranking",
+      "key": "flood-above-floor-50-to-99cm-house-count",
+      "title": "水害の被災家屋の棟数",
+      "href": "/ranking/flood-above-floor-50-to-99cm-house-count",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-above-floor-inundated-house-count",
+      "kind": "ranking",
+      "key": "flood-above-floor-inundated-house-count",
+      "title": "水害の被災家屋の棟数",
+      "href": "/ranking/flood-above-floor-inundated-house-count",
+      "published": false
+    },
+    {
       "id": "ranking:flood-above-floor-inundated-household-count",
       "kind": "ranking",
       "key": "flood-above-floor-inundated-household-count",
       "title": "水害で床上浸水した世帯の数",
       "href": "/ranking/flood-above-floor-inundated-household-count",
       "published": true
+    },
+    {
+      "id": "ranking:flood-above-floor-over-100cm-house-count",
+      "kind": "ranking",
+      "key": "flood-above-floor-over-100cm-house-count",
+      "title": "水害の被災家屋の棟数",
+      "href": "/ranking/flood-above-floor-over-100cm-house-count",
+      "published": false
     },
     {
       "id": "ranking:flood-above-floor-under-50cm-house-count",
@@ -10490,6 +10858,14 @@
       "published": true
     },
     {
+      "id": "ranking:flood-below-floor-inundated-house-count",
+      "kind": "ranking",
+      "key": "flood-below-floor-inundated-house-count",
+      "title": "水害の被災家屋の棟数",
+      "href": "/ranking/flood-below-floor-inundated-house-count",
+      "published": false
+    },
+    {
       "id": "ranking:flood-below-floor-inundated-household-count",
       "kind": "ranking",
       "key": "flood-below-floor-inundated-household-count",
@@ -10504,6 +10880,14 @@
       "title": "水害死傷者数（計）",
       "href": "/ranking/flood-casualties-total",
       "published": true
+    },
+    {
+      "id": "ranking:flood-damage-assets-and-interruption-loss",
+      "kind": "ranking",
+      "key": "flood-damage-assets-and-interruption-loss",
+      "title": "水害一般資産等被害額",
+      "href": "/ranking/flood-damage-assets-and-interruption-loss",
+      "published": false
     },
     {
       "id": "ranking:flood-damage-bridge",
@@ -10578,12 +10962,60 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-crops",
+      "kind": "ranking",
+      "key": "flood-damage-crops",
+      "title": "水害一般資産等被害額",
+      "href": "/ranking/flood-damage-crops",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-electric-utility",
       "kind": "ranking",
       "key": "flood-damage-electric-utility",
       "title": "水害による電力の被害額",
       "href": "/ranking/flood-damage-electric-utility",
       "published": true
+    },
+    {
+      "id": "ranking:flood-damage-electric-utility-interruption",
+      "kind": "ranking",
+      "key": "flood-damage-electric-utility-interruption",
+      "title": "水害による電力の被害額",
+      "href": "/ranking/flood-damage-electric-utility-interruption",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-electric-utility-property",
+      "kind": "ranking",
+      "key": "flood-damage-electric-utility-property",
+      "title": "水害による電力の被害額",
+      "href": "/ranking/flood-damage-electric-utility-property",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-gas-utility",
+      "kind": "ranking",
+      "key": "flood-damage-gas-utility",
+      "title": "水害によるガスの被害額",
+      "href": "/ranking/flood-damage-gas-utility",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-gas-utility-interruption",
+      "kind": "ranking",
+      "key": "flood-damage-gas-utility-interruption",
+      "title": "水害によるガスの被害額",
+      "href": "/ranking/flood-damage-gas-utility-interruption",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-gas-utility-property",
+      "kind": "ranking",
+      "key": "flood-damage-gas-utility-property",
+      "title": "水害によるガスの被害額",
+      "href": "/ranking/flood-damage-gas-utility-property",
+      "published": false
     },
     {
       "id": "ranking:flood-damage-general-assets",
@@ -10682,6 +11114,22 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-public-utility-interruption",
+      "kind": "ranking",
+      "key": "flood-damage-public-utility-interruption",
+      "title": "水害による公益事業の被害額",
+      "href": "/ranking/flood-damage-public-utility-interruption",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-public-utility-property",
+      "kind": "ranking",
+      "key": "flood-damage-public-utility-property",
+      "title": "水害による公益事業の被害額",
+      "href": "/ranking/flood-damage-public-utility-property",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-quasi-river",
       "kind": "ranking",
       "key": "flood-damage-quasi-river",
@@ -10746,6 +11194,30 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-telecom-utility",
+      "kind": "ranking",
+      "key": "flood-damage-telecom-utility",
+      "title": "水害による通信の被害額",
+      "href": "/ranking/flood-damage-telecom-utility",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-telecom-utility-interruption",
+      "kind": "ranking",
+      "key": "flood-damage-telecom-utility-interruption",
+      "title": "水害による通信の被害額",
+      "href": "/ranking/flood-damage-telecom-utility-interruption",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-telecom-utility-property",
+      "kind": "ranking",
+      "key": "flood-damage-telecom-utility-property",
+      "title": "水害による通信の被害額",
+      "href": "/ranking/flood-damage-telecom-utility-property",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-total",
       "kind": "ranking",
       "key": "flood-damage-total",
@@ -10762,12 +11234,44 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-transport-utility-interruption",
+      "kind": "ranking",
+      "key": "flood-damage-transport-utility-interruption",
+      "title": "水害による運輸の被害額",
+      "href": "/ranking/flood-damage-transport-utility-interruption",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-transport-utility-property",
+      "kind": "ranking",
+      "key": "flood-damage-transport-utility-property",
+      "title": "水害による運輸の被害額",
+      "href": "/ranking/flood-damage-transport-utility-property",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-water-supply-utility",
       "kind": "ranking",
       "key": "flood-damage-water-supply-utility",
       "title": "水害による水道の被害額",
       "href": "/ranking/flood-damage-water-supply-utility",
       "published": true
+    },
+    {
+      "id": "ranking:flood-damage-water-supply-utility-interruption",
+      "kind": "ranking",
+      "key": "flood-damage-water-supply-utility-interruption",
+      "title": "水害による水道の被害額",
+      "href": "/ranking/flood-damage-water-supply-utility-interruption",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-damage-water-supply-utility-property",
+      "kind": "ranking",
+      "key": "flood-damage-water-supply-utility-property",
+      "title": "水害による水道の被害額",
+      "href": "/ranking/flood-damage-water-supply-utility-property",
+      "published": false
     },
     {
       "id": "ranking:flood-damage-wholesale-retail-restaurant-assets",
@@ -10792,6 +11296,14 @@
       "title": "水害で被災した事業所で働く人の数",
       "href": "/ranking/flood-damaged-business-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:flood-damaged-farm-fishery-household-count",
+      "kind": "ranking",
+      "key": "flood-damaged-farm-fishery-household-count",
+      "title": "水害で被災した農家・漁家の数",
+      "href": "/ranking/flood-damaged-farm-fishery-household-count",
+      "published": false
     },
     {
       "id": "ranking:flood-damaged-house-building-count",
@@ -10832,6 +11344,30 @@
       "title": "水害死者数",
       "href": "/ranking/flood-deaths",
       "published": true
+    },
+    {
+      "id": "ranking:flood-destroyed-or-washed-away-house-count",
+      "kind": "ranking",
+      "key": "flood-destroyed-or-washed-away-house-count",
+      "title": "水害の被災家屋の棟数",
+      "href": "/ranking/flood-destroyed-or-washed-away-house-count",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-destroyed-or-washed-away-household-count",
+      "kind": "ranking",
+      "key": "flood-destroyed-or-washed-away-household-count",
+      "title": "水害で住まいが全壊・流失した世帯の数",
+      "href": "/ranking/flood-destroyed-or-washed-away-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-half-destroyed-house-count",
+      "kind": "ranking",
+      "key": "flood-half-destroyed-house-count",
+      "title": "水害の被災家屋の棟数",
+      "href": "/ranking/flood-half-destroyed-house-count",
+      "published": false
     },
     {
       "id": "ranking:flood-inundated-area",
@@ -11466,6 +12002,30 @@
       "published": true
     },
     {
+      "id": "ranking:flowering-nabana-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "flowering-nabana-planted-area-second-municipality-share",
+      "title": "花を食べるなばなの作付面積に占める上位市町村の割合",
+      "href": "/ranking/flowering-nabana-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:flowering-nabana-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "flowering-nabana-planted-area-third-municipality-share",
+      "title": "花を食べるなばなの作付面積に占める上位市町村の割合",
+      "href": "/ranking/flowering-nabana-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:flowering-nabana-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "flowering-nabana-planted-area-top-municipality-share",
+      "title": "花を食べるなばなの作付面積に占める上位市町村の割合",
+      "href": "/ranking/flowering-nabana-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:flowering-nabana-shipment-volume",
       "kind": "ranking",
       "key": "flowering-nabana-shipment-volume",
@@ -11826,6 +12386,14 @@
       "published": true
     },
     {
+      "id": "ranking:food-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "food-manufacturing-capital-equipment-ratio",
+      "title": "食料品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/food-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:food-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "food-manufacturing-capital-investment",
@@ -11842,12 +12410,28 @@
       "published": true
     },
     {
+      "id": "ranking:food-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "food-manufacturing-employee-count",
+      "title": "食料品製造業の従業者数",
+      "href": "/ranking/food-manufacturing-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:food-manufacturing-employees",
       "kind": "ranking",
       "key": "food-manufacturing-employees",
       "title": "食料品製造業の従業者数",
       "href": "/ranking/food-manufacturing-employees",
       "published": true
+    },
+    {
+      "id": "ranking:food-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "food-manufacturing-establishment-count",
+      "title": "食料品製造業の事業所数",
+      "href": "/ranking/food-manufacturing-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:food-manufacturing-establishments",
@@ -11858,12 +12442,44 @@
       "published": true
     },
     {
+      "id": "ranking:food-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "food-manufacturing-establishments-30-299-employees",
+      "title": "食料品製造業の事業所数",
+      "href": "/ranking/food-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:food-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "food-manufacturing-establishments-300-plus-employees",
+      "title": "食料品製造業の事業所数",
+      "href": "/ranking/food-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:food-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "food-manufacturing-gross-value-added",
+      "title": "食料品製造業の粗付加価値額",
+      "href": "/ranking/food-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:food-manufacturing-nitrogen-oxide-emissions",
       "kind": "ranking",
       "key": "food-manufacturing-nitrogen-oxide-emissions",
       "title": "食料品製造業から出る窒素酸化物の量",
       "href": "/ranking/food-manufacturing-nitrogen-oxide-emissions",
       "published": true
+    },
+    {
+      "id": "ranking:food-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "food-manufacturing-other-revenue",
+      "title": "食料品製造業のその他収入額",
+      "href": "/ranking/food-manufacturing-other-revenue",
+      "published": false
     },
     {
       "id": "ranking:food-manufacturing-raw-material-cost",
@@ -11880,6 +12496,38 @@
       "title": "食料品製造業の製造品出荷額等",
       "href": "/ranking/food-manufacturing-shipment-amount",
       "published": true
+    },
+    {
+      "id": "ranking:food-manufacturing-shipment-amount-industrial-statistics",
+      "kind": "ranking",
+      "key": "food-manufacturing-shipment-amount-industrial-statistics",
+      "title": "食料品製造業の出荷額",
+      "href": "/ranking/food-manufacturing-shipment-amount-industrial-statistics",
+      "published": false
+    },
+    {
+      "id": "ranking:food-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "food-manufacturing-shipment-amount-per-employee",
+      "title": "食料品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/food-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:food-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "food-manufacturing-shipment-location-quotient",
+      "title": "食料品製造業の出荷額の特化係数",
+      "href": "/ranking/food-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:food-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "food-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める食料品製造業の割合",
+      "href": "/ranking/food-manufacturing-shipment-share",
+      "published": false
     },
     {
       "id": "ranking:food-manufacturing-smoke-facility-count",
@@ -11906,12 +12554,28 @@
       "published": true
     },
     {
+      "id": "ranking:food-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "food-manufacturing-tangible-fixed-assets",
+      "title": "食料品製造業の有形固定資産額",
+      "href": "/ranking/food-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:food-manufacturing-value-added",
       "kind": "ranking",
       "key": "food-manufacturing-value-added",
       "title": "食料品製造業の付加価値額",
       "href": "/ranking/food-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:food-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "food-manufacturing-value-added-per-employee",
+      "title": "食料品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/food-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:food-manufacturing-worker-annual-income",
@@ -16322,6 +16986,414 @@
       "published": true
     },
     {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-agri-forest-fish-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-development-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-education-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-housing-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-tourism-transport-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-adjustment-by-purpose-welfare-labor-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-adjustment-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-agri-forest-fish-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-development-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-education-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-housing-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-other-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-tourism-transport-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-by-purpose-welfare-labor-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-loans-invest-equity-investment-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-loans-invest-equity-investment-municipal",
+      "title": "基金の運用による出資金",
+      "href": "/ranking/fund-lending-cur-year-loans-invest-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-agri-forest-fish-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-development-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-education-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-housing-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-other-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-tourism-transport-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-by-purpose-welfare-labor-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-cur-year-recovered-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-cur-year-recovered-equity-investment-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-cur-year-recovered-equity-investment-municipal",
+      "title": "基金の運用による出資金",
+      "href": "/ranking/fund-lending-cur-year-recovered-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-development-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-education-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-housing-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-other-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-tourism-transport-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-prev-year-end-balance-by-purpose-welfare-labor-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-prev-year-end-balance-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-year-end-balance-by-purpose-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-year-end-balance-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-year-end-balance-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-lending-year-end-balance-by-purpose-tourism-transport-municipal",
+      "kind": "ranking",
+      "key": "fund-lending-year-end-balance-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-lending-year-end-balance-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-current-year-adjustment-equity-investment-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-current-year-adjustment-equity-investment-municipal",
+      "title": "基金の運用による出資金",
+      "href": "/ranking/fund-operation-lending-current-year-adjustment-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-current-year-adjustment-loans-by-purpose-other-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-current-year-adjustment-loans-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-current-year-adjustment-loans-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-current-year-adjustment-loans-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-current-year-adjustment-loans-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-current-year-adjustment-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-current-year-loans-and-investment-loans-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-current-year-loans-and-investment-loans-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-current-year-loans-and-investment-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-current-year-recovered-principal-loans-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-current-year-recovered-principal-loans-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-current-year-recovered-principal-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-previous-year-end-balance-equity-investment-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-previous-year-end-balance-equity-investment-municipal",
+      "title": "基金の運用による出資金",
+      "href": "/ranking/fund-operation-lending-previous-year-end-balance-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-previous-year-end-balance-loans-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-previous-year-end-balance-loans-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-previous-year-end-balance-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-equity-investment-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-equity-investment-municipal",
+      "title": "基金の運用による出資金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-loans-by-purpose-development-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-loans-by-purpose-education-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-loans-by-purpose-housing-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-loans-by-purpose-other-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-loans-by-purpose-welfare-labor-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:fund-operation-lending-year-end-balance-loans-municipal",
+      "kind": "ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-municipal",
+      "title": "基金の運用による貸付金",
+      "href": "/ranking/fund-operation-lending-year-end-balance-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:funds-to-carry-forward-municipal",
+      "kind": "ranking",
+      "key": "funds-to-carry-forward-municipal",
+      "title": "翌年度に繰り越すべき財源",
+      "href": "/ranking/funds-to-carry-forward-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:funeral-business-establishments",
       "kind": "ranking",
       "key": "funeral-business-establishments",
@@ -16658,6 +17730,14 @@
       "published": true
     },
     {
+      "id": "ranking:furniture-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-capital-equipment-ratio",
+      "title": "家具・装備品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/furniture-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:furniture-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "furniture-manufacturing-capital-investment",
@@ -16690,6 +17770,38 @@
       "published": true
     },
     {
+      "id": "ranking:furniture-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-establishments-30-299-employees",
+      "title": "家具・装備品製造業の事業所数",
+      "href": "/ranking/furniture-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:furniture-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-establishments-300-plus-employees",
+      "title": "家具・装備品製造業の事業所数",
+      "href": "/ranking/furniture-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:furniture-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-gross-value-added",
+      "title": "家具・装備品製造業の粗付加価値額",
+      "href": "/ranking/furniture-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:furniture-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-other-revenue",
+      "title": "家具・装備品製造業のその他収入額",
+      "href": "/ranking/furniture-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:furniture-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "furniture-manufacturing-raw-material-cost",
@@ -16706,12 +17818,52 @@
       "published": true
     },
     {
+      "id": "ranking:furniture-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-shipment-amount-per-employee",
+      "title": "家具・装備品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/furniture-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:furniture-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-shipment-location-quotient",
+      "title": "家具・装備品製造業の出荷額の特化係数",
+      "href": "/ranking/furniture-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:furniture-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める家具・装備品製造業の割合",
+      "href": "/ranking/furniture-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:furniture-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-tangible-fixed-assets",
+      "title": "家具・装備品製造業の有形固定資産額",
+      "href": "/ranking/furniture-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:furniture-manufacturing-value-added",
       "kind": "ranking",
       "key": "furniture-manufacturing-value-added",
       "title": "家具・装備品製造業の付加価値額",
       "href": "/ranking/furniture-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:furniture-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "furniture-manufacturing-value-added-per-employee",
+      "title": "家具・装備品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/furniture-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:furniture-repair-workers",

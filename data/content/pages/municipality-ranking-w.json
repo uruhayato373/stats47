@@ -74,6 +74,70 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:waste-outsourcing-garbage-collection-fee-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-garbage-collection-fee-municipal",
+      "title": "ごみの収集の委託料の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-garbage-collection-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-garbage-collection-volume-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-garbage-collection-volume-municipal",
+      "title": "ごみの収集委託の年間総収集量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-garbage-collection-volume-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-garbage-processing-fee-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-garbage-processing-fee-municipal",
+      "title": "ごみの処理の委託料の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-garbage-processing-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-garbage-processing-volume-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-garbage-processing-volume-municipal",
+      "title": "ごみの処理委託の年間総処理量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-garbage-processing-volume-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-night-soil-collection-fee-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-night-soil-collection-fee-municipal",
+      "title": "し尿の収集の委託料の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-night-soil-collection-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-night-soil-collection-volume-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-night-soil-collection-volume-municipal",
+      "title": "し尿の収集委託の年間総収集量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-night-soil-collection-volume-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-night-soil-processing-fee-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-night-soil-processing-fee-municipal",
+      "title": "し尿の処理の委託料の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-night-soil-processing-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:waste-outsourcing-night-soil-processing-volume-municipal",
+      "kind": "municipality-ranking",
+      "key": "waste-outsourcing-night-soil-processing-volume-municipal",
+      "title": "し尿の処理委託の年間総処理量の市区町村ランキング",
+      "href": "/municipalities/ranking/waste-outsourcing-night-soil-processing-volume-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:waste-per-capita-per-day",
       "kind": "municipality-ranking",
       "key": "waste-per-capita-per-day",
@@ -226,6 +290,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:welfare-fund-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-invest-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-invest-income-invest-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-invest-income-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-invest-income-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-cost-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-count-invest-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-count-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-count-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-invest-income-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-invest-income-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-invest-income-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-invest-income-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-invest-income-home-welfare-promotion-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-invest-income-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-invest-income-incl-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-invest-income-incl-fund-transfers-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-invest-income-incl-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-invest-income-invest-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-invest-income-invest-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-invest-income-invest-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:welfare-fund-soft-project-invest-income-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "welfare-fund-soft-project-invest-income-volunteer-promotion-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/welfare-fund-soft-project-invest-income-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:welsh-onion-growing-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "welsh-onion-growing-farm-entity-count",
@@ -360,6 +504,54 @@
       "title": "事業所数（民営・卸売業）の市区町村ランキング",
       "href": "/municipalities/ranking/wholesale-private-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-building-count-calendar-city",
+      "title": "1〜12月に着工した卸売業・小売業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-building-count-starts",
+      "title": "卸売業・小売業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した卸売業・小売業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-building-floor-area-starts",
+      "title": "卸売業・小売業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-building-planned-construction-cost",
+      "title": "卸売業・小売業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wholesale-retail-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "wholesale-retail-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した卸売業・小売業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/wholesale-retail-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:wholesale-retail-employed-ratio",
@@ -866,6 +1058,102 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:women-education-facility-class-count",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-class-count",
+      "title": "女性教育施設の学級・講座の件数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-class-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-class-participants",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-class-participants",
+      "title": "女性教育施設の学級・講座の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-class-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-concurrent-staff",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-concurrent-staff",
+      "title": "女性教育施設の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-count",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-count",
+      "title": "女性教育施設数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-designated-manager-staff",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-designated-manager-staff",
+      "title": "女性教育施設の指定管理者の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-full-time-staff",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-full-time-staff",
+      "title": "女性教育施設の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-instruction-staff",
+      "title": "女性教育施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-meeting-count",
+      "title": "女性教育施設の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-meeting-participants",
+      "title": "女性教育施設の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-part-time-staff",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-part-time-staff",
+      "title": "女性教育施設の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-staff",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-staff",
+      "title": "女性教育施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:women-education-facility-users",
+      "kind": "municipality-ranking",
+      "key": "women-education-facility-users",
+      "title": "女性教育施設の利用者数の市区町村ランキング",
+      "href": "/municipalities/ranking/women-education-facility-users",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:womens-childrens-clothing-store-establishments",
       "kind": "municipality-ranking",
       "key": "womens-childrens-clothing-store-establishments",
@@ -1008,6 +1296,54 @@
       "title": "共同住宅のうち木造の割合の市区町村ランキング",
       "href": "/municipalities/ranking/wooden-share-of-apartment-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:wooden-structure-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "wooden-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した木造の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-structure-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "wooden-structure-building-count-starts",
+      "title": "木造の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-structure-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "wooden-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した木造の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-structure-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "wooden-structure-building-floor-area-starts",
+      "title": "木造の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-structure-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-structure-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "wooden-structure-building-planned-construction-cost",
+      "title": "木造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:wooden-structure-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "wooden-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した木造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/wooden-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:woodland-area",

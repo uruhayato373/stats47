@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const textileManufacturingValueAdded: MetricConfig = {
   "key": "textile-manufacturing-value-added",
   "title": "繊維工業の付加価値額",
+  "subtitle": "総数",
   "description": "経済構造実態調査の製造業事業所調査で、産業中分類「繊維工業」に当たる事業所 (糸、織物、ニット生地、衣服など) の1年間の付加価値額 (出荷額などから原材料費などを差し引いた金額。従業者29人以下の事業所は粗付加価値額) を都道府県ごとに合計した値。",
   "note": "各年の1年間の実績。2020年までは従業者4人以上の事業所、2021年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2020年から含まない。2019年までは主に工業統計調査、2011年・2015年・2020年は経済センサス‐活動調査の値。",
   "unit": "百万円",
@@ -350,7 +351,7 @@ export const textileManufacturingValueAdded: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
@@ -367,8 +368,12 @@ export const textileManufacturingValueAdded: MetricConfig = {
         },
         "unit": "百万円/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "textile-manufacturing-value-added-per-employee"
       }
     ]
   },
-  "isActive": true,
+  "isActive": true
 };

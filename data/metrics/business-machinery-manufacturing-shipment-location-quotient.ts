@@ -1,0 +1,121 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const businessMachineryManufacturingShipmentLocationQuotient: MetricConfig = {
+  "key": "business-machinery-manufacturing-shipment-location-quotient",
+  "title": "業務用機械製造業の出荷額の特化係数",
+  "description": "都道府県の製造業の出荷額に占める業務用機械製造業の割合を、全国の同じ割合で割った値。1より大きいと全国より比重が高い。",
+  "note": "従業者4人以上の事業所が対象。",
+  "unit": "倍",
+  "category": "miningindustry",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003145990",
+    "cdCat01": "040040000",
+    "cdCat02": "27",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003145990"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003131538",
+        "cdCat01": "040040000",
+        "cdCat02": "27",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003131538"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097942",
+        "cdCat01": "040040000",
+        "cdCat02": "27",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097942"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094951",
+        "cdCat01": "040040000",
+        "cdCat02": "27",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094951"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086672",
+        "cdCat01": "040040000",
+        "cdCat02": "27",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086672"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031588",
+        "cdCat01": "040040000",
+        "cdCat02": "27",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031588"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    }
+  ],
+  "surveyId": "industrial-statistics",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2009,
+      2010,
+      2012,
+      2013,
+      2014
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 3
+  },
+  "groupKey": "business-machinery-manufacturing-shipment-amount",
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

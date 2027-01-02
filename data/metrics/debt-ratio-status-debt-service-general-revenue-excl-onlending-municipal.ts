@@ -1,0 +1,42 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const debtRatioStatusDebtServiceGeneralRevenueExclOnlendingMunicipal: MetricConfig = {
+  "key": "debt-ratio-status-debt-service-general-revenue-excl-onlending-municipal",
+  "title": "公債費充当一般財源等額",
+  "subtitle": "市町村・繰上償還額と転貸債償還額の分を除く",
+  "description": "地方財政状況調査の「公債費比率等の状況」に載る市町村ごとの値で、原表の項目は「公債費充当一般財源等額(繰上償還額及び転貸債償還額に係る分を除く。)(ア)」です。",
+  "note": "各年度の当時の市町村の区域で集計した値です。合併した市町村は、合併の前後で値がつながりません。",
+  "unit": "千円",
+  "category": "administrativefinancial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003172963",
+    "cdTab": "113800",
+    "displayName": "地方財政状況調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003172963"
+  },
+  "surveyId": "local-finance",
+  "entities": [
+    "city"
+  ],
+  "years": {
+    "from": 1987,
+    "to": 2009
+  },
+  "yearFormat": "fiscal",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

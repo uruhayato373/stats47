@@ -15,7 +15,8 @@ export const communityCenterMeetingsHeld: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "fiscal",
@@ -48,5 +49,13 @@ export const communityCenterMeetingsHeld: MetricConfig = {
         "decimalPlaces": 2
       }
     ]
-  }
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366270",
+    "cdCat01": "070",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366270"
+  },
+  "note": "市区町村の値は政令指定都市だけ（仙台市を除く）。"
 };

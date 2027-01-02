@@ -4,6 +4,7 @@ import {
   hasExpectedCoverage,
   resolveAreaAxis,
   resolveBureauAxis,
+  resolveCodedAreaAxis,
   resolveCompoundAreaAxis,
   resolveSequentialMunicipalityAxis,
   selectRowGroup,
@@ -98,6 +99,8 @@ export async function fetchEstatAreaAxis(
   }
   const mapping = areaAxis.scheme === "seq-municipality"
     ? { byCode: resolveSequentialMunicipalityAxis(members, fetchCities()), unresolved: [], missingPrefectures: [] }
+    : areaAxis.scheme === "code-name"
+    ? resolveCodedAreaAxis(members, fetchCities())
     : resolveAreaAxis("rowGroup" in areaAxis && areaAxis.rowGroup ? selectRowGroup(members, areaAxis.rowGroup) : members, areaAxis.scheme);
 
   // time 軸が無い表は値に @time が付かないので、調査年をメタから補う。
@@ -108,7 +111,11 @@ export async function fetchEstatAreaAxis(
     );
   }
 
-  if (areaAxis.scheme !== "seq-municipality" && !hasExpectedCoverage(mapping.missingPrefectures, areaAxis.coverage)) {
+  // code-name は県の行を持たない表 (市区町村だけ) もある。1 件も解決できないときだけ止める
+  if (areaAxis.scheme === "code-name" && mapping.byCode.size === 0) {
+    throw new Error(`areaAxis (${areaAxis.axis}/code-name) が地域を 1 件も解決できません (statsDataId=${config.statsDataId})`);
+  }
+  if (areaAxis.scheme !== "seq-municipality" && areaAxis.scheme !== "code-name" && !hasExpectedCoverage(mapping.missingPrefectures, areaAxis.coverage)) {
     throw new Error(
       `areaAxis (${areaAxis.axis}/${areaAxis.scheme}) が ${mapping.byCode.size} 県しか解決できません。` +
         `未解決: ${mapping.missingPrefectures.slice(0, 5).join(",")}${mapping.missingPrefectures.length > 5 ? "…" : ""}` +

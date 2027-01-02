@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-30T08:30:00.662Z",
   "masterSurveyCount": 314,
   "ranking": {
-    "metrics": 22334,
-    "activeMetrics": 20718,
-    "applicableMetrics": 22055,
-    "activeApplicableMetrics": 20455,
+    "metrics": 24189,
+    "activeMetrics": 22573,
+    "applicableMetrics": 23910,
+    "activeApplicableMetrics": 22310,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 22055,
+    "resolved": 23910,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 20455,
+    "activeResolved": 22310,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -326,14 +326,14 @@
       "dv-consultation-report": 1,
       "economic-census-activity": 1434,
       "economic-census-basic": 687,
-      "economic-structure-survey": 116,
+      "economic-structure-survey": 117,
       "electricity-business-statistics": 3,
       "emergency-rescue-status": 12,
       "employment-insurance-annual-report": 15,
       "employment-structure-survey": 387,
       "employment-trends-survey": 34,
       "establishment-enterprise-census": 42,
-      "establishment-enterprise-census-survey": 10,
+      "establishment-enterprise-census-survey": 87,
       "factory-location-survey": 47,
       "family-register-statistics": 29,
       "farm-road-survey": 13,
@@ -348,7 +348,7 @@
       "fishery-cooperative-staff-survey": 54,
       "fishery-output-statistics": 58,
       "fixed-asset-tax-land-statistics": 12,
-      "flood-statistics": 57,
+      "flood-statistics": 81,
       "flower-tree-production-survey": 36,
       "food-poisoning-statistics": 16,
       "foreign-residents-statistics": 51,
@@ -374,12 +374,12 @@
       "household-survey": 85,
       "housing-finance-user-survey": 1,
       "housing-land-survey": 546,
-      "housing-starts-statistics": 135,
+      "housing-starts-statistics": 194,
       "human-rights-violation-statistics": 25,
       "immigration-control-statistics": 19,
       "inbound-consumption-survey": 27,
       "industrial-production-statistics": 10,
-      "industrial-statistics": 792,
+      "industrial-statistics": 1125,
       "industrial-waste-survey": 27,
       "information-communications-industry-survey": 15,
       "insurance-rate-org-statistics": 39,
@@ -415,7 +415,7 @@
       "meat-inspection-survey": 8,
       "medical-benefit-survey": 31,
       "medical-expenditure-trend": 16,
-      "medical-facility-survey": 490,
+      "medical-facility-survey": 1652,
       "milk-dairy-statistics": 24,
       "minimum-wage": 1,
       "mlit-ksj": 4,
@@ -473,7 +473,7 @@
       "public-works-disaster-statistics": 68,
       "regional-child-welfare-business-survey": 2,
       "regional-health-promotion-report": 103,
-      "regional-vegetable-production-survey": 92,
+      "regional-vegetable-production-survey": 224,
       "registration-statistics": 83,
       "religious-yearbook": 12,
       "resident-registry-migration-report": 69,
@@ -491,7 +491,7 @@
       "service-industry-dynamics-survey": 9,
       "sewerage-statistics": 6,
       "sixth-industry-survey": 114,
-      "social-education-survey": 486,
+      "social-education-survey": 553,
       "social-life-basic-survey": 615,
       "social-welfare-facility-survey": 151,
       "sole-proprietor-survey": 17,
@@ -10162,7 +10162,7 @@
     },
     {
       "surveyId": "economic-structure-survey",
-      "rankingCount": 116,
+      "rankingCount": 117,
       "themeKeys": [
         "manufacturing",
         "retail-commerce"
@@ -10404,7 +10404,7 @@
     },
     {
       "surveyId": "establishment-enterprise-census-survey",
-      "rankingCount": 10,
+      "rankingCount": 87,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -10579,7 +10579,7 @@
     },
     {
       "surveyId": "flood-statistics",
-      "rankingCount": 57,
+      "rankingCount": 81,
       "themeKeys": [
         "safety"
       ],
@@ -11308,7 +11308,7 @@
     },
     {
       "surveyId": "housing-starts-statistics",
-      "rankingCount": 135,
+      "rankingCount": 194,
       "themeKeys": [
         "construction-industry",
         "living-housing"
@@ -11389,7 +11389,7 @@
     },
     {
       "surveyId": "industrial-statistics",
-      "rankingCount": 792,
+      "rankingCount": 1125,
       "themeKeys": [
         "manufacturing"
       ],
@@ -13487,7 +13487,7 @@
     },
     {
       "surveyId": "medical-facility-survey",
-      "rankingCount": 490,
+      "rankingCount": 1652,
       "themeKeys": [
         "health-checkups",
         "healthcare"
@@ -15299,7 +15299,7 @@
     },
     {
       "surveyId": "regional-vegetable-production-survey",
-      "rankingCount": 92,
+      "rankingCount": 224,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -16556,7 +16556,7 @@
     },
     {
       "surveyId": "social-education-survey",
-      "rankingCount": 486,
+      "rankingCount": 553,
       "themeKeys": [
         "community-participation",
         "cultural-participation",

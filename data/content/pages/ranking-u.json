@@ -26,6 +26,30 @@
       "published": true
     },
     {
+      "id": "ranking:udo-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "udo-planted-area-second-municipality-share",
+      "title": "うどの作付面積に占める上位市町村の割合",
+      "href": "/ranking/udo-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:udo-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "udo-planted-area-third-municipality-share",
+      "title": "うどの作付面積に占める上位市町村の割合",
+      "href": "/ranking/udo-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:udo-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "udo-planted-area-top-municipality-share",
+      "title": "うどの作付面積に占める上位市町村の割合",
+      "href": "/ranking/udo-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:udon-dish-price",
       "kind": "ranking",
       "key": "udon-dish-price",
@@ -258,6 +282,54 @@
       "published": true
     },
     {
+      "id": "ranking:unclassified-use-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "unclassified-use-building-count-calendar-city",
+      "title": "1〜12月に着工した用途が分類されない建築物の棟数",
+      "href": "/ranking/unclassified-use-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-use-building-count-starts",
+      "kind": "ranking",
+      "key": "unclassified-use-building-count-starts",
+      "title": "用途が分類されない建築物の着工棟数",
+      "href": "/ranking/unclassified-use-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-use-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "unclassified-use-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した用途が分類されない建築物の床面積",
+      "href": "/ranking/unclassified-use-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-use-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "unclassified-use-building-floor-area-starts",
+      "title": "用途が分類されない建築物の着工床面積",
+      "href": "/ranking/unclassified-use-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-use-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "unclassified-use-building-planned-construction-cost",
+      "title": "用途が分類されない建築物の工事費予定額",
+      "href": "/ranking/unclassified-use-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:unclassified-use-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "unclassified-use-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した用途が分類されない建築物の工事費予定額",
+      "href": "/ranking/unclassified-use-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:undergraduate-female-student-share",
       "kind": "ranking",
       "key": "undergraduate-female-student-share",
@@ -450,12 +522,44 @@
       "published": false
     },
     {
+      "id": "ranking:unemployment-relief-absorbed-workers-municipal",
+      "kind": "ranking",
+      "key": "unemployment-relief-absorbed-workers-municipal",
+      "title": "失業対策事業で吸収した人数",
+      "href": "/ranking/unemployment-relief-absorbed-workers-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:unemployment-relief-expenditure-municipal-finance",
       "kind": "ranking",
       "key": "unemployment-relief-expenditure-municipal-finance",
       "title": "失業対策事業費",
       "href": "/ranking/unemployment-relief-expenditure-municipal-finance",
       "published": true
+    },
+    {
+      "id": "ranking:unemployment-relief-subsidized-unemployment-relief-administrative-cost-municipal",
+      "kind": "ranking",
+      "key": "unemployment-relief-subsidized-unemployment-relief-administrative-cost-municipal",
+      "title": "失業対策事業の補助事業費",
+      "href": "/ranking/unemployment-relief-subsidized-unemployment-relief-administrative-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-relief-subsidized-unemployment-relief-labor-cost-municipal",
+      "kind": "ranking",
+      "key": "unemployment-relief-subsidized-unemployment-relief-labor-cost-municipal",
+      "title": "失業対策事業の補助事業費",
+      "href": "/ranking/unemployment-relief-subsidized-unemployment-relief-labor-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-relief-subsidized-unemployment-relief-material-cost-municipal",
+      "kind": "ranking",
+      "key": "unemployment-relief-subsidized-unemployment-relief-material-cost-municipal",
+      "title": "失業対策事業の補助事業費",
+      "href": "/ranking/unemployment-relief-subsidized-unemployment-relief-material-cost-municipal",
+      "published": false
     },
     {
       "id": "ranking:uniform-workwear-manufacturing-industry-employee-count",
@@ -656,6 +760,214 @@
       "title": "ユニット家具を持つ世帯の割合",
       "href": "/ranking/unit-furniture-household-ownership-rate",
       "published": true
+    },
+    {
+      "id": "ranking:univ-hosp-capital-revenue-asset-sale-proceeds-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-revenue-asset-sale-proceeds-municipal",
+      "title": "公立大学附属病院事業会計の固定資産売却代金",
+      "href": "/ranking/univ-hosp-capital-revenue-asset-sale-proceeds-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-revenue-construction-contributions-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-revenue-construction-contributions-municipal",
+      "title": "公立大学附属病院事業会計の工事負担金",
+      "href": "/ranking/univ-hosp-capital-revenue-construction-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-revenue-from-other-accts-incl-investment-type-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-revenue-from-other-accts-incl-investment-type-municipal",
+      "title": "公立大学附属病院事業会計の出資金的繰入",
+      "href": "/ranking/univ-hosp-capital-revenue-from-other-accts-incl-investment-type-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-revenue-from-other-accts-incl-loan-type-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-revenue-from-other-accts-incl-loan-type-municipal",
+      "title": "公立大学附属病院事業会計の借入金的繰入",
+      "href": "/ranking/univ-hosp-capital-revenue-from-other-accts-incl-loan-type-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-revenue-from-other-accts-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-revenue-from-other-accts-municipal",
+      "title": "公立大学附属病院事業会計の他会計繰入金",
+      "href": "/ranking/univ-hosp-capital-revenue-from-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-revenue-national-subsidies-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-revenue-national-subsidies-municipal",
+      "title": "公立大学附属病院事業会計の国庫補助金",
+      "href": "/ranking/univ-hosp-capital-revenue-national-subsidies-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-spending-construction-incl-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-spending-construction-incl-staff-salaries-municipal",
+      "title": "公立大学附属病院事業会計の職員給与費",
+      "href": "/ranking/univ-hosp-capital-spending-construction-incl-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-spending-construction-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-spending-construction-municipal",
+      "title": "公立大学附属病院事業会計の建設改良費",
+      "href": "/ranking/univ-hosp-capital-spending-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-spending-redemption-incl-repay-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-spending-redemption-incl-repay-to-other-accts-municipal",
+      "title": "公立大学附属病院事業会計の他会計長期借入金返還金",
+      "href": "/ranking/univ-hosp-capital-spending-redemption-incl-repay-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-spending-redemption-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-spending-redemption-municipal",
+      "title": "公立大学附属病院事業会計の地方債償還金",
+      "href": "/ranking/univ-hosp-capital-spending-redemption-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-capital-spending-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-capital-spending-to-other-accts-municipal",
+      "title": "公立大学附属病院事業会計の他会計への繰出金",
+      "href": "/ranking/univ-hosp-capital-spending-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-medical-inpatient-revenue-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-medical-inpatient-revenue-municipal",
+      "title": "公立大学附属病院事業会計の入院収益",
+      "href": "/ranking/univ-hosp-operating-earnings-medical-inpatient-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-medical-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-medical-municipal",
+      "title": "公立大学附属病院事業会計の医業収益",
+      "href": "/ranking/univ-hosp-operating-earnings-medical-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-medical-other-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-medical-other-municipal",
+      "title": "公立大学附属病院事業会計の医業収益のその他",
+      "href": "/ranking/univ-hosp-operating-earnings-medical-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-medical-outpatient-revenue-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-medical-outpatient-revenue-municipal",
+      "title": "公立大学附属病院事業会計の外来収益",
+      "href": "/ranking/univ-hosp-operating-earnings-medical-outpatient-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-non-medical-from-other-accts-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-non-medical-from-other-accts-municipal",
+      "title": "公立大学附属病院事業会計の他会計繰入金",
+      "href": "/ranking/univ-hosp-operating-earnings-non-medical-from-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-non-medical-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-non-medical-municipal",
+      "title": "公立大学附属病院事業会計の医業外収益",
+      "href": "/ranking/univ-hosp-operating-earnings-non-medical-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-earnings-non-medical-other-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-earnings-non-medical-other-municipal",
+      "title": "公立大学附属病院事業会計の医業外収益のその他",
+      "href": "/ranking/univ-hosp-operating-earnings-non-medical-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-medical-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-medical-municipal",
+      "title": "公立大学附属病院事業会計の医業費用",
+      "href": "/ranking/univ-hosp-operating-expenses-medical-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-medical-other-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-medical-other-municipal",
+      "title": "公立大学附属病院事業会計の医業費用のその他",
+      "href": "/ranking/univ-hosp-operating-expenses-medical-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-medical-staff-salary-cost-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-medical-staff-salary-cost-municipal",
+      "title": "公立大学附属病院事業会計の職員給与費",
+      "href": "/ranking/univ-hosp-operating-expenses-medical-staff-salary-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-non-medical-interest-incl-temp-loan-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-non-medical-interest-incl-temp-loan-municipal",
+      "title": "公立大学附属病院事業会計の一時借入金利息",
+      "href": "/ranking/univ-hosp-operating-expenses-non-medical-interest-incl-temp-loan-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-non-medical-interest-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-non-medical-interest-municipal",
+      "title": "公立大学附属病院事業会計の支払利息",
+      "href": "/ranking/univ-hosp-operating-expenses-non-medical-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-non-medical-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-non-medical-municipal",
+      "title": "公立大学附属病院事業会計の医業外費用",
+      "href": "/ranking/univ-hosp-operating-expenses-non-medical-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-non-medical-other-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-non-medical-other-municipal",
+      "title": "公立大学附属病院事業会計の医業外費用のその他",
+      "href": "/ranking/univ-hosp-operating-expenses-non-medical-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:univ-hosp-operating-expenses-non-medical-to-other-accts-municipal",
+      "kind": "ranking",
+      "key": "univ-hosp-operating-expenses-non-medical-to-other-accts-municipal",
+      "title": "公立大学附属病院事業会計の他会計繰出金",
+      "href": "/ranking/univ-hosp-operating-expenses-non-medical-to-other-accts-municipal",
+      "published": false
     },
     {
       "id": "ranking:university-applicants-past-graduates-share",
@@ -944,6 +1256,118 @@
       "title": "男性の大学卒業者のうち家事手伝い・進路未定者数",
       "href": "/ranking/university-graduates-undecided-male",
       "published": true
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-adjusted-balance-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-adjusted-balance-municipal",
+      "title": "公立大学附属病院事業会計の収支再差引",
+      "href": "/ranking/university-hospital-account-balance-adjusted-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-carried-from-previous-year-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-carried-from-previous-year-municipal",
+      "title": "公立大学附属病院事業会計の前年度からの繰越金",
+      "href": "/ranking/university-hospital-account-balance-carried-from-previous-year-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-funds-to-carry-forward-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-funds-to-carry-forward-municipal",
+      "title": "公立大学附属病院事業会計の翌年度へ繰越すべき財源",
+      "href": "/ranking/university-hospital-account-balance-funds-to-carry-forward-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-nominal-balance-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-nominal-balance-municipal",
+      "title": "公立大学附属病院事業会計の形式収支",
+      "href": "/ranking/university-hospital-account-balance-nominal-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-prior-year-advance-appropriation-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-prior-year-advance-appropriation-municipal",
+      "title": "公立大学附属病院事業会計の前年度繰上充用金",
+      "href": "/ranking/university-hospital-account-balance-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-real-balance-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-real-balance-municipal",
+      "title": "公立大学附属病院事業会計の実質収支",
+      "href": "/ranking/university-hospital-account-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-balance-reserves-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-balance-reserves-municipal",
+      "title": "公立大学附属病院事業会計の積立金",
+      "href": "/ranking/university-hospital-account-balance-reserves-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-capital-budget-capital-revenue-local-bonds-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-capital-budget-capital-revenue-local-bonds-municipal",
+      "title": "公立大学附属病院事業会計の地方債",
+      "href": "/ranking/university-hospital-account-capital-budget-capital-revenue-local-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-capital-budget-capital-revenue-other-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-capital-budget-capital-revenue-other-municipal",
+      "title": "公立大学附属病院事業会計の資本的収入のその他",
+      "href": "/ranking/university-hospital-account-capital-budget-capital-revenue-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-capital-budget-capital-revenue-total-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-capital-budget-capital-revenue-total-municipal",
+      "title": "公立大学附属病院事業会計の資本的収入の合計",
+      "href": "/ranking/university-hospital-account-capital-budget-capital-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-capital-budget-capital-spending-other-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-capital-budget-capital-spending-other-municipal",
+      "title": "公立大学附属病院事業会計の資本的支出のその他",
+      "href": "/ranking/university-hospital-account-capital-budget-capital-spending-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-capital-budget-capital-spending-total-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-capital-budget-capital-spending-total-municipal",
+      "title": "公立大学附属病院事業会計の資本的支出の合計",
+      "href": "/ranking/university-hospital-account-capital-budget-capital-spending-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-operating-budget-total-earnings-total-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-operating-budget-total-earnings-total-municipal",
+      "title": "公立大学附属病院事業会計の総収益の合計",
+      "href": "/ranking/university-hospital-account-operating-budget-total-earnings-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:university-hospital-account-operating-budget-total-expenses-total-municipal",
+      "kind": "ranking",
+      "key": "university-hospital-account-operating-budget-total-expenses-total-municipal",
+      "title": "公立大学附属病院事業会計の総費用の合計",
+      "href": "/ranking/university-hospital-account-operating-budget-total-expenses-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:university-lecturer-assistant-professor-annual-income",
@@ -1418,6 +1842,22 @@
       "published": true
     },
     {
+      "id": "ranking:upper-gi-endoscopy-clinic-count",
+      "kind": "ranking",
+      "key": "upper-gi-endoscopy-clinic-count",
+      "title": "胃などの内視鏡検査をする診療所の数",
+      "href": "/ranking/upper-gi-endoscopy-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:upper-gi-endoscopy-hospital-count",
+      "kind": "ranking",
+      "key": "upper-gi-endoscopy-hospital-count",
+      "title": "胃などの内視鏡検査をする病院の数",
+      "href": "/ranking/upper-gi-endoscopy-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:upper-secondary-specialized-school-count",
       "kind": "ranking",
       "key": "upper-secondary-specialized-school-count",
@@ -1640,6 +2080,30 @@
       "title": "うるいの作付面積",
       "href": "/ranking/urui-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:urui-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "urui-planted-area-second-municipality-share",
+      "title": "うるいの作付面積に占める上位市町村の割合",
+      "href": "/ranking/urui-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:urui-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "urui-planted-area-third-municipality-share",
+      "title": "うるいの作付面積に占める上位市町村の割合",
+      "href": "/ranking/urui-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:urui-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "urui-planted-area-top-municipality-share",
+      "title": "うるいの作付面積に占める上位市町村の割合",
+      "href": "/ranking/urui-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:urui-shipment-volume",
@@ -2106,12 +2570,52 @@
       "published": true
     },
     {
+      "id": "ranking:utility-industry-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "utility-industry-building-count-calendar-city",
+      "title": "1〜12月に着工した電気・ガス・熱供給・水道業用の建築物の棟数",
+      "href": "/ranking/utility-industry-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:utility-industry-building-count-starts",
+      "kind": "ranking",
+      "key": "utility-industry-building-count-starts",
+      "title": "電気・ガス・熱供給・水道業用の建築物の着工棟数",
+      "href": "/ranking/utility-industry-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:utility-industry-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "utility-industry-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した電気・ガス・熱供給・水道業用の建築物の床面積",
+      "href": "/ranking/utility-industry-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:utility-industry-building-floor-area-starts",
       "kind": "ranking",
       "key": "utility-industry-building-floor-area-starts",
       "title": "電気・ガス・熱供給・水道業用の建築物の着工床面積",
       "href": "/ranking/utility-industry-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:utility-industry-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "utility-industry-building-planned-construction-cost",
+      "title": "電気・ガス・熱供給・水道業用の建築物の工事費予定額",
+      "href": "/ranking/utility-industry-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:utility-industry-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "utility-industry-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した電気・ガス・熱供給・水道業用の建築物の工事費予定額",
+      "href": "/ranking/utility-industry-building-planned-construction-cost-calendar-city",
+      "published": false
     }
   ]
 }

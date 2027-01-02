@@ -122,6 +122,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:education-board-class-count",
+      "kind": "municipality-ranking",
+      "key": "education-board-class-count",
+      "title": "教育委員会の学級・講座数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-board-class-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-board-class-participants",
+      "kind": "municipality-ranking",
+      "key": "education-board-class-participants",
+      "title": "教育委員会の学級・講座の受講者数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-board-class-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-board-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "education-board-instruction-staff",
+      "title": "教育委員会の社会教育関係の指導系職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-board-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-board-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "education-board-meeting-count",
+      "title": "教育委員会の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-board-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-board-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "education-board-meeting-participants",
+      "title": "教育委員会の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-board-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-board-part-time-social-education-staff",
+      "kind": "municipality-ranking",
+      "key": "education-board-part-time-social-education-staff",
+      "title": "教育委員会の社会教育関係の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-board-part-time-social-education-staff",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:education-cost-all-households",
       "kind": "municipality-ranking",
       "key": "education-cost-all-households",
@@ -176,6 +224,54 @@
       "title": "教育費の市区町村ランキング",
       "href": "/municipalities/ranking/education-expense-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:education-learning-support-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "education-learning-support-building-count-calendar-city",
+      "title": "1〜12月に着工した教育・学習支援業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-learning-support-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-learning-support-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "education-learning-support-building-count-starts",
+      "title": "教育・学習支援業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/education-learning-support-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-learning-support-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "education-learning-support-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した教育・学習支援業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/education-learning-support-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-learning-support-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "education-learning-support-building-floor-area-starts",
+      "title": "教育・学習支援業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/education-learning-support-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-learning-support-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "education-learning-support-building-planned-construction-cost",
+      "title": "教育・学習支援業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/education-learning-support-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:education-learning-support-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "education-learning-support-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した教育・学習支援業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/education-learning-support-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:education-learning-support-private-employees",
@@ -466,6 +562,286 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:elderly-health-account-balance-carryover-or-deferred-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-balance-carryover-or-deferred-municipal",
+      "title": "後期高齢者医療事業会計の繰越又は支払繰延等の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-balance-carryover-or-deferred-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-balance-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-balance-real-balance-municipal",
+      "title": "後期高齢者医療事業会計の実質収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-balance-rebalanced-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-balance-rebalanced-amount-municipal",
+      "title": "後期高齢者医療事業会計の再差引収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-balance-rebalanced-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-balance-revenue-expenditure-difference-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-balance-revenue-expenditure-difference-municipal",
+      "title": "後期高齢者医療事業会計の歳入歳出差引額の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-balance-revenue-expenditure-difference-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-balance-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-balance-transfers-out-municipal",
+      "title": "後期高齢者医療事業会計の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-balance-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-balance-unreceived-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-balance-unreceived-earmarked-sources-municipal",
+      "title": "後期高齢者医療事業会計のうち未収入特定財源の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-balance-unreceived-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-general-affairs-collection-cost-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-general-affairs-collection-cost-municipal",
+      "title": "後期高齢者医療事業会計の徴収費の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-general-affairs-collection-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-general-affairs-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-general-affairs-municipal",
+      "title": "後期高齢者医療事業会計の総務費の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-other-spending-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-other-spending-municipal",
+      "title": "後期高齢者医療事業会計のその他の支出の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-payments-to-wide-area-union-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-payments-to-wide-area-union-municipal",
+      "title": "後期高齢者医療事業会計の後期高齢者医療広域連合納付金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-payments-to-wide-area-union-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "title": "後期高齢者医療事業会計の前年度繰上充用金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-total-municipal",
+      "title": "後期高齢者医療事業会計の歳出合計の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-expenditure-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-expenditure-transfers-out-municipal",
+      "title": "後期高齢者医療事業会計の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "title": "後期高齢者医療事業会計の地方公務員共済組合等負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-other-municipal",
+      "title": "後期高齢者医療事業会計の人件費の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-retirement-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-retirement-pay-municipal",
+      "title": "後期高齢者医療事業会計の退職金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "後期高齢者医療事業会計の基本給の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-staff-salaries-municipal",
+      "title": "後期高齢者医療事業会計の職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "title": "後期高齢者医療事業会計のその他の手当の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "後期高齢者医療事業会計の臨時職員給与の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-personnel-total-municipal",
+      "title": "後期高齢者医療事業会計の人件費合計の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-reference-clerical-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-reference-clerical-staff-municipal",
+      "title": "後期高齢者医療事業会計の次年4月1日現在事務職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-reference-clerical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-reference-insured-persons-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-reference-insured-persons-municipal",
+      "title": "後期高齢者医療事業会計の次年3月31日被保険者数の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-reference-insured-persons-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-reference-temporary-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-reference-temporary-staff-municipal",
+      "title": "後期高齢者医療事業会計のうち臨時職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-reference-temporary-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-reference-wages-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-reference-wages-municipal",
+      "title": "後期高齢者医療事業会計の賃金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-revenue-carried-over-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-revenue-carried-over-municipal",
+      "title": "後期高齢者医療事業会計の繰越金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-revenue-elderly-health-premiums-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-revenue-elderly-health-premiums-municipal",
+      "title": "後期高齢者医療事業会計の後期高齢者医療保険料の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-revenue-elderly-health-premiums-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-revenue-other-income-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-revenue-other-income-municipal",
+      "title": "後期高齢者医療事業会計のその他の収入の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-revenue-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-revenue-total-municipal",
+      "title": "後期高齢者医療事業会計の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-account-revenue-transfers-in-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-account-revenue-transfers-in-municipal",
+      "title": "後期高齢者医療事業会計の繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-account-revenue-transfers-in-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-expenditure-general-admin-cost-incl-personnel-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-expenditure-general-admin-cost-incl-personnel-municipal",
+      "title": "後期高齢者医療事業会計の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-expenditure-general-admin-cost-incl-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-expenditure-general-admin-cost-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-expenditure-general-admin-cost-municipal",
+      "title": "後期高齢者医療事業会計の総務管理費の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-expenditure-general-admin-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-from-general-acct-incl-insurance-base-stabilization-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-from-general-acct-incl-insurance-base-stabilization-municipal",
+      "title": "後期高齢者医療事業会計の保険基盤安定繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-from-general-acct-incl-insurance-base-stabilization-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-from-general-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-from-general-acct-municipal",
+      "title": "後期高齢者医療事業会計の一般会計繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-from-general-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:elderly-health-revenue-premiums-incl-special-collection-municipal",
+      "kind": "municipality-ranking",
+      "key": "elderly-health-revenue-premiums-incl-special-collection-municipal",
+      "title": "後期高齢者医療事業会計の特別徴収保険料の市区町村ランキング",
+      "href": "/municipalities/ranking/elderly-health-revenue-premiums-incl-special-collection-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:elderly-home-count",
       "kind": "municipality-ranking",
       "key": "elderly-home-count",
@@ -754,6 +1130,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-cash-wages",
+      "title": "電気機械製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-employee-count",
+      "title": "電気機械製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-establishment-count",
+      "title": "電気機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-establishments-30-299-employees",
+      "title": "電気機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-establishments-300-plus-employees",
+      "title": "電気機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-gross-value-added",
+      "title": "電気機械製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-other-revenue",
+      "title": "電気機械製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-raw-material-cost",
+      "title": "電気機械製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-shipment-amount",
+      "title": "電気機械製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electrical-machinery-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "electrical-machinery-manufacturing-tangible-fixed-assets",
+      "title": "電気機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/electrical-machinery-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:electrical-work-employee-count",
       "kind": "municipality-ranking",
       "key": "electrical-work-employee-count",
@@ -848,6 +1304,86 @@
       "title": "電子デバイス製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/electronic-device-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-cash-wages",
+      "title": "電子部品製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-employee-count",
+      "title": "電子部品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-establishment-count",
+      "title": "電子部品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-establishments-30-299-employees",
+      "title": "電子部品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-establishments-300-plus-employees",
+      "title": "電子部品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-gross-value-added",
+      "title": "電子部品製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-other-revenue",
+      "title": "電子部品製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-raw-material-cost",
+      "title": "電子部品製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-shipment-amount",
+      "title": "電子部品製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:electronic-parts-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "electronic-parts-manufacturing-tangible-fixed-assets",
+      "title": "電子部品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/electronic-parts-manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:electronic-unit-component-manufacturing-employee-count",
@@ -1826,6 +2362,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:employees-private-establishment-enterprise-census",
+      "kind": "municipality-ranking",
+      "key": "employees-private-establishment-enterprise-census",
+      "title": "従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/employees-private-establishment-enterprise-census",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:employees-professional-scientific-technical",
       "kind": "municipality-ranking",
       "key": "employees-professional-scientific-technical",
@@ -2050,12 +2594,84 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:establishment-census-employee-density",
+      "kind": "municipality-ranking",
+      "key": "establishment-census-employee-density",
+      "title": "面積1平方キロ当たりの事業所の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-census-employee-density",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-census-employees-female",
+      "kind": "municipality-ranking",
+      "key": "establishment-census-employees-female",
+      "title": "事業所で働く女性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-census-employees-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-census-employees-male",
+      "kind": "municipality-ranking",
+      "key": "establishment-census-employees-male",
+      "title": "事業所で働く男性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-census-employees-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-count-change-5years",
+      "kind": "municipality-ranking",
+      "key": "establishment-count-change-5years",
+      "title": "事業所の数の増減の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-count-change-5years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-count-change-rate-5years",
+      "kind": "municipality-ranking",
+      "key": "establishment-count-change-rate-5years",
+      "title": "事業所の数の増え方の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-count-change-rate-5years",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:establishment-density",
       "kind": "municipality-ranking",
       "key": "establishment-density",
       "title": "面積1平方キロ当たりの事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/establishment-density",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:establishment-employee-change-5years",
+      "kind": "municipality-ranking",
+      "key": "establishment-employee-change-5years",
+      "title": "事業所で働く人の数の増減の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-employee-change-5years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-employee-change-rate-5years",
+      "kind": "municipality-ranking",
+      "key": "establishment-employee-change-rate-5years",
+      "title": "事業所で働く人の数の増え方の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-employee-change-rate-5years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-employee-share-of-prefecture",
+      "kind": "municipality-ranking",
+      "key": "establishment-employee-share-of-prefecture",
+      "title": "県内で事業所に働く人に占める市区町村の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-employee-share-of-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:establishment-share-of-prefecture",
+      "kind": "municipality-ranking",
+      "key": "establishment-share-of-prefecture",
+      "title": "県内の事業所に占める市区町村の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/establishment-share-of-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:establishments-accommodation-food-services",
@@ -2162,6 +2778,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:establishments-private-establishment-enterprise-census",
+      "kind": "municipality-ranking",
+      "key": "establishments-private-establishment-enterprise-census",
+      "title": "事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/establishments-private-establishment-enterprise-census",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:establishments-professional-scientific-technical",
       "kind": "municipality-ranking",
       "key": "establishments-professional-scientific-technical",
@@ -2218,6 +2842,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:exclusive-residential-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "exclusive-residential-building-count-calendar-city",
+      "title": "1〜12月に着工した居住専用住宅の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/exclusive-residential-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:exclusive-residential-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "exclusive-residential-building-count-starts",
+      "title": "居住専用住宅の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/exclusive-residential-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:exclusive-residential-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "exclusive-residential-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した居住専用住宅の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/exclusive-residential-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:exclusive-residential-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "exclusive-residential-building-floor-area-starts",
+      "title": "居住専用住宅の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/exclusive-residential-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:exclusive-residential-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "exclusive-residential-building-planned-construction-cost",
+      "title": "居住専用住宅の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/exclusive-residential-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:exclusive-residential-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "exclusive-residential-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した居住専用住宅の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/exclusive-residential-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:exclusive-residential-district-area",
       "kind": "municipality-ranking",
       "key": "exclusive-residential-district-area",
@@ -2239,6 +2911,326 @@
       "key": "expenditure-other-than-actual-worker-households",
       "title": "実支出以外の支出の市区町村ランキング",
       "href": "/municipalities/ranking/expenditure-other-than-actual-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-debt-service-bond-principal-and-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-debt-service-bond-principal-and-interest-municipal",
+      "title": "地方債の元利償還金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-debt-service-bond-principal-and-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-debt-service-temporary-borrowing-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-debt-service-temporary-borrowing-interest-municipal",
+      "title": "一時借入金の利子の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-debt-service-temporary-borrowing-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-livelihood-assistance-households-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-livelihood-assistance-households-municipal",
+      "title": "生活扶助を受けた世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-livelihood-assistance-households-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-livelihood-assistance-persons-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-livelihood-assistance-persons-municipal",
+      "title": "生活扶助を受けた人員の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-livelihood-assistance-persons-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-maintenance-recurring-elementary-junior-high-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-maintenance-recurring-elementary-junior-high-municipal",
+      "title": "経常的な維持補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-maintenance-recurring-elementary-junior-high-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-maintenance-recurring-maintenance-government-buildings-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-maintenance-recurring-maintenance-government-buildings-municipal",
+      "title": "経常的な維持補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-maintenance-recurring-maintenance-government-buildings-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-maintenance-recurring-maintenance-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-maintenance-recurring-maintenance-other-municipal",
+      "title": "経常的な維持補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-maintenance-recurring-maintenance-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-maintenance-recurring-maintenance-roads-and-bridges-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-maintenance-recurring-maintenance-roads-and-bridges-municipal",
+      "title": "経常的な維持補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-maintenance-recurring-maintenance-roads-and-bridges-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-maintenance-recurring-maintenance-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-maintenance-recurring-maintenance-total-municipal",
+      "title": "経常的な維持補修費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-maintenance-recurring-maintenance-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-public-assistance-payments-care-assistance-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-public-assistance-payments-care-assistance-municipal",
+      "title": "生活保護の扶助費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-public-assistance-payments-care-assistance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-public-assistance-payments-housing-assistance-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-public-assistance-payments-housing-assistance-municipal",
+      "title": "生活保護の扶助費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-public-assistance-payments-housing-assistance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-public-assistance-payments-livelihood-assistance-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-public-assistance-payments-livelihood-assistance-municipal",
+      "title": "生活保護の扶助費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-public-assistance-payments-livelihood-assistance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-public-assistance-payments-medical-assistance-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-public-assistance-payments-medical-assistance-municipal",
+      "title": "生活保護の扶助費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-public-assistance-payments-medical-assistance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-public-assistance-public-assistance-payments-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-public-assistance-public-assistance-payments-other-municipal",
+      "title": "生活保護の扶助費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-public-assistance-public-assistance-payments-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-public-assistance-public-assistance-payments-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-public-assistance-public-assistance-payments-total-municipal",
+      "title": "生活保護の扶助費の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-public-assistance-public-assistance-payments-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-agriculture-forestry-fisheries-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-agriculture-forestry-fisheries-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-agriculture-forestry-fisheries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-civil-works-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-civil-works-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-commerce-industry-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-commerce-industry-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-education-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-education-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-education-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-general-affairs-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-general-affairs-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-other-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-sanitation-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-sanitation-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-total-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-own-subsidies-welfare-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-own-subsidies-welfare-municipal",
+      "title": "市町村が単独で行う補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-own-subsidies-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-contributions-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-contributions-other-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-contributions-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-contributions-to-nat-and-pref-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-contributions-to-nat-and-pref-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-contributions-to-nat-and-pref-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-contributions-to-partial-assoc-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-contributions-to-partial-assoc-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-contributions-to-partial-assoc-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-contributions-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-contributions-total-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-contributions-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-spending-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-spending-other-municipal",
+      "title": "その他の補助費等の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-spending-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-spending-refunds-to-member-bodies-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-spending-refunds-to-member-bodies-municipal",
+      "title": "補助費等の加入団体への還付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-spending-refunds-to-member-bodies-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-spending-subsidy-grants-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-spending-subsidy-grants-municipal",
+      "title": "補助費等の補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-spending-subsidy-grants-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-recurring-spending-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-recurring-spending-total-municipal",
+      "title": "補助費等の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-recurring-spending-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-contributions-to-nat-and-pref-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-contributions-to-nat-and-pref-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-contributions-to-nat-and-pref-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-contributions-to-others-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-contributions-to-others-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-contributions-to-others-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-contributions-to-partial-assoc-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-contributions-to-partial-assoc-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-contributions-to-partial-assoc-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-contributions-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-contributions-total-municipal",
+      "title": "補助費等の負担金・寄附金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-contributions-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-spending-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-spending-other-municipal",
+      "title": "その他の補助費等の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-spending-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-spending-refunds-to-member-bodies-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-spending-refunds-to-member-bodies-municipal",
+      "title": "補助費等の加入団体への還付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-spending-refunds-to-member-bodies-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:expense-detail-subsidies-settled-spending-subsidy-grants-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "expense-detail-subsidies-settled-spending-subsidy-grants-total-municipal",
+      "title": "補助費等の補助交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/expense-detail-subsidies-settled-spending-subsidy-grants-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:extraordinary-fiscal-bond-limit-municipal",
+      "kind": "municipality-ranking",
+      "key": "extraordinary-fiscal-bond-limit-municipal",
+      "title": "臨時財政対策債発行可能額の市区町村ランキング",
+      "href": "/municipalities/ranking/extraordinary-fiscal-bond-limit-municipal",
       "published": false
     },
     {

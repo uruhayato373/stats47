@@ -5,7 +5,7 @@ export const generalMachineryRepairEmployeeCount: MetricConfig = {
   "key": "general-machinery-repair-employee-count",
   "title": "機械の修理業（電気機器を除く）の従業者数",
   "description": "産業小分類「機械修理業（電気機械器具を除く）」の民営事業所で働く人の数。",
-  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。働いている場所の都道府県で数える。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
+  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。働いている場所の都道府県で数える。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。市区町村の2006年以前の値は、調査時点の市区町村の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
   "unit": "人",
   "category": "commercial",
   "source": {
@@ -172,11 +172,33 @@ export const generalMachineryRepairEmployeeCount: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000041681",
+        "cdCat01": "584",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "001",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000041681"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
     "years": [
       2001,
@@ -194,7 +216,7 @@ export const generalMachineryRepairEmployeeCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

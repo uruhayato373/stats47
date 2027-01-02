@@ -13,39 +13,49 @@ export const manufacturingIndustryAddedValue: MetricConfig = {
     "statsDataId": "0000010103",
     "cdCat01": "C3402",
     "displayName": "社会・人口統計体系",
-    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
   "entities": [
-    "prefecture",
+    "prefecture"
   ],
   "years": {
     "from": 2000,
-    "to": 2024,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
-    "decimalPlaces": 0,
+    "decimalPlaces": 0
   },
   "calculation": {
     "isCalculated": false,
     "normalizationOptions": [
       {
-        "denominator": { "kind": "population", "per": 100000 },
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
         "unit": "百万円/10万人",
-        "decimalPlaces": 1,
+        "decimalPlaces": 1
       },
       {
-        "denominator": { "kind": "area", "per": 100 },
+        "denominator": {
+          "kind": "area",
+          "per": 100
+        },
         "unit": "百万円/100km²",
-        "decimalPlaces": 2,
+        "decimalPlaces": 2
       },
-    ],
+      {
+        "type": "series",
+        "metric": "manufacturing-value-added-per-employee"
+      }
+    ]
   },
-  "isActive": true,
+  "isActive": true
 };

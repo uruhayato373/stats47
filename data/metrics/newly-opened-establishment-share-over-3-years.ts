@@ -7,7 +7,7 @@ export const newlyOpenedEstablishmentShareOver3Years: MetricConfig = {
   "unit": "％",
   "category": "economy",
   "description": "1999年の民営の事業所のうち、1996年の調査の後に新しくできた事業所の割合。",
-  "note": "1996年10月から1999年7月までの約3年間の数で、1年当たりの割合ではない。",
+  "note": "1996年10月から1999年7月までの約3年間の数で、1年当たりの割合ではない。市区町村の値は調査時点の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
   "source": {
     "kind": "external",
     "fetcherKey": "manual",
@@ -38,7 +38,8 @@ export const newlyOpenedEstablishmentShareOver3Years: MetricConfig = {
     "reason": "事業所・企業統計調査でこの項目の県別の表を確かめられた最後の回が1999年"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 1999,
@@ -48,7 +49,7 @@ export const newlyOpenedEstablishmentShareOver3Years: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -58,5 +59,12 @@ export const newlyOpenedEstablishmentShareOver3Years: MetricConfig = {
     "isCalculated": false
   },
   "surveyId": "establishment-enterprise-census-survey",
-  "isActive": false
+  "isActive": false,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0000041273",
+    "cdCat01": "008",
+    "displayName": "事業所・企業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0000041273"
+  }
 };

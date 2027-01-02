@@ -962,10 +962,12 @@ export const DATASETS = [
   d("estat.ssds-year-format-decisions", "data/estat/ssds-year-format/decisions.json", "ledger", "data", "data", "SSDS の指標の年の区切り (暦年 / 年度) の判断。期間で決まらない調査の年の呼び方・定義ページの誤りの上書き・都道府県の指標と同じ定義だと確かめた市区町村の指標・判定できない指標の一覧 (理由付き・縮小専用)。検査は npm run estat:ssds-year-format:check", { schema: "data/estat/ssds-year-format/decisions.schema.json", refs: [
       { field: "undetermined[].key", to: "registry:metrics" },
     ] }),
-  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表の全件の採否。区分ごとの件数と理由、県か市区町村を比べられる最新の表への調査ごとの規則 (題の正規表現で対象の表番号を再生できる)、軸を確かめた表ごとの判断、ファイルだけで提供される調査の採否を持つ。同じ表を調べ直す前に引く。件数は npm run estat:tables が実物と照合する", { schema: "data/estat/table-decisions/decisions.schema.json", refs: [
-      { field: "tables[].metricKeys[]", to: "registry:metrics" },
-    ] }),
+  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表の全件の採否。区分ごとの件数と理由、県か市区町村を比べられる最新の表への調査ごとの規則 (題の正規表現で対象の表番号を再生できる)、ファイルだけで提供される調査の採否を持つ。同じ表を調べ直す前に引く。件数は npm run estat:tables が実物と照合する。表ごとの判断は estat.table-decision-tables", { schema: "data/estat/table-decisions/decisions.schema.json" }),
   d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
+  d("estat.table-decision-tables", "data/estat/table-decisions/tables.json", "ledger", "data", "data", "e-Stat の軸を確かめた表ごとの採否 (指標にした・公開中に同じ値がある・外した・まだ展開していない) と理由。同じ採否・同じ理由の表を 1 組にまとめて持つ。読み書きは packages/ops/src/estat/table-decision-rows.mjs", { schema: "data/estat/table-decisions/tables.schema.json", refs: [
+      { field: "groups[].metricKeys[]", to: "registry:metrics" },
+    ] }),
+  d("estat.table-decision-tables-schema", "data/estat/table-decisions/tables.schema.json", "schema", "data", "data", "上の表ごとの採否の JSON Schema"),
   d("estat.year-decisions", "data/estat/year-decisions/decisions.json", "ledger", "data", "data", "e-Stat の指標へ足さないと決めた年と理由、作らない題材、表が見つからない年、取り違えやすい表、まだ決めていない候補。過去の年を足す前に引く。指標が外した年を載せると npm run estat:year-decisions:check が止める", { schema: "data/estat/year-decisions/decisions.schema.json", refs: [
       { field: "pending[].metricKeys[]", to: "registry:metrics" },
     ] }),

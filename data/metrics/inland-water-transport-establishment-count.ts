@@ -5,7 +5,7 @@ export const inlandWaterTransportEstablishmentCount: MetricConfig = {
   "key": "inland-water-transport-establishment-count",
   "title": "港の中・川・湖の水運業の事業所数",
   "description": "産業小分類が「内陸水運業」の民営事業所の数。",
-  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
+  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。市区町村の2006年以前の値は、調査時点の市区町村の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
   "unit": "事業所",
   "category": "infrastructure",
   "source": {
@@ -224,6 +224,43 @@ export const inlandWaterTransportEstablishmentCount: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000041680",
+        "cdCat01": "291",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000041680"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003000564",
+        "cdCat02": "293",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003000564"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "denominator": "none",
@@ -251,7 +288,7 @@ export const inlandWaterTransportEstablishmentCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

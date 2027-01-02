@@ -4,8 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const isolatedSchoolAllowanceEducationPrefecture: MetricConfig = {
   "key": "isolated-school-allowance-education-prefecture",
   "title": "教育公務員（教員など） へき地手当",
-  "description": "へき地の学校に勤める職員に支給するへき地手当の、都道府県の教育公務員1人当たりの月額。",
-  "note": "支給の無い県は0。4月の支給額をその職種の職員全体で平均した額で、受け取っていない職員も含む。各年4月1日時点の調査。",
+  "description": "へき地の学校に勤める職員に支給するへき地手当の、地方公共団体の教育公務員1人当たりの月額。",
+  "note": "支給の無い団体は0。4月の支給額をその職種の職員全体で平均した額で、受け取っていない職員も含む。各年4月1日時点の調査。教育公務員がいない市区町村も0になっている。職員が少ない一部の市区町村は秘匿されている。都道府県の順位は都道府県の職員、市区町村の順位は市区町村の職員の値。市区町村の値は2008年と2013年で、政令指定都市を含まない。",
   "unit": "円",
   "category": "administrativefinancial",
   "source": {
@@ -31,7 +31,27 @@ export const isolatedSchoolAllowanceEducationPrefecture: MetricConfig = {
         "displayName": "地方公務員給与実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003131757"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003131741",
+        "cdTab": "320",
+        "cdCat01": "40",
+        "displayName": "地方公務員給与実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003131741"
+      },
+      "reason": "主出典の表に無い2008年を、同じ項目を同じ定義で載せた前の回の市区町村の表から補う",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "seriesEnd": {
@@ -39,7 +59,8 @@ export const isolatedSchoolAllowanceEducationPrefecture: MetricConfig = {
     "reason": "e-Stat のデータベースの表は2013年の調査まで"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -51,7 +72,7 @@ export const isolatedSchoolAllowanceEducationPrefecture: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -60,5 +81,13 @@ export const isolatedSchoolAllowanceEducationPrefecture: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003132239",
+    "cdTab": "320",
+    "cdCat01": "40",
+    "displayName": "地方公務員給与実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003132239"
+  }
 };

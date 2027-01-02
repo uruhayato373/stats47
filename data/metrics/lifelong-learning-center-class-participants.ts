@@ -5,7 +5,7 @@ export const lifelongLearningCenterClassParticipants: MetricConfig = {
   "key": "lifelong-learning-center-class-participants",
   "title": "生涯学習センターの学級・講座の受講者数",
   "description": "生涯学習センターの学級・講座を受けた人の数。",
-  "note": "生涯学習センターが対象。調査の前年度1年間の実績。",
+  "note": "生涯学習センターが対象。調査の前年度1年間の実績。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -31,7 +31,10 @@ export const lifelongLearningCenterClassParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003080088"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -45,7 +48,10 @@ export const lifelongLearningCenterClassParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021305"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -53,7 +59,8 @@ export const lifelongLearningCenterClassParticipants: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -66,7 +73,7 @@ export const lifelongLearningCenterClassParticipants: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -85,5 +92,12 @@ export const lifelongLearningCenterClassParticipants: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366029",
+    "cdCat01": "180",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366029"
+  }
 };

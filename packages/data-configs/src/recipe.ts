@@ -117,6 +117,7 @@ export interface RecipeOps {
   areaAxis?:
     | { axis: EstatCategoryAxis | "area"; scheme: "seq-pref" | "name"; coverage?: AreaCoverage; yearOffset?: number; rowGroup?: string }
     | { axis: EstatCategoryAxis; scheme: "seq-municipality" }
+    | { axis: EstatCategoryAxis; scheme: "code-name" }
     | { axis: EstatCategoryAxis | "area"; scheme: "bureau" }
     | { axis: EstatCategoryAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string; yearOffset?: number };
   /** 1 県 1 枚の表の束 (`EstatSource.areaTables`)。1 回のクエリでは全県の値が取れない */
@@ -287,7 +288,7 @@ function buildAreaAxisOp(areaAxis: NonNullable<EstatSource["areaAxis"]>): AreaAx
       ...(areaAxis.yearOffset ? { yearOffset: areaAxis.yearOffset } : {}),
     };
   }
-  if (areaAxis.scheme === "seq-municipality") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
+  if (areaAxis.scheme === "seq-municipality" || areaAxis.scheme === "code-name") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
   if (areaAxis.scheme === "bureau") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
   return {
     axis: areaAxis.axis,
@@ -334,7 +335,7 @@ function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined
       yearOffset: typeof value.yearOffset === "number" ? value.yearOffset : undefined,
     });
   }
-  if (scheme === "seq-municipality") return buildAreaAxisOp({ axis, scheme });
+  if (scheme === "seq-municipality" || scheme === "code-name") return buildAreaAxisOp({ axis, scheme });
   return undefined;
 }
 

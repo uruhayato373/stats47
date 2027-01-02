@@ -2466,6 +2466,22 @@
       "published": true
     },
     {
+      "id": "ranking:negative-pressure-room-hospital-count",
+      "kind": "ranking",
+      "key": "negative-pressure-room-hospital-count",
+      "title": "陰圧室がある病院の数",
+      "href": "/ranking/negative-pressure-room-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:negative-pressure-room-patient-day-count",
+      "kind": "ranking",
+      "key": "negative-pressure-room-patient-day-count",
+      "title": "陰圧室の患者の延べ数",
+      "href": "/ranking/negative-pressure-room-patient-day-count",
+      "published": false
+    },
+    {
       "id": "ranking:neighborhood-commercial-area-ratio",
       "kind": "ranking",
       "key": "neighborhood-commercial-area-ratio",
@@ -3890,6 +3906,86 @@
       "published": false
     },
     {
+      "id": "ranking:newly-opened-private-establishment-employees-2years-to-2001",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-employees-2years-to-2001",
+      "title": "新しくできた事業所で働く人の数",
+      "href": "/ranking/newly-opened-private-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishment-employees-3years",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-employees-3years",
+      "title": "新しくできた事業所で働く人の数",
+      "href": "/ranking/newly-opened-private-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishment-employees-5years-to-2001",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-employees-5years-to-2001",
+      "title": "新しくできた事業所で働く人の数",
+      "href": "/ranking/newly-opened-private-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishment-employees-female-3years",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-employees-female-3years",
+      "title": "新しくできた事業所で働く女性の数",
+      "href": "/ranking/newly-opened-private-establishment-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishment-employees-male-3years",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-employees-male-3years",
+      "title": "新しくできた事業所で働く男性の数",
+      "href": "/ranking/newly-opened-private-establishment-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishment-share-2years-to-2001",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-share-2years-to-2001",
+      "title": "新しくできた事業所の割合",
+      "href": "/ranking/newly-opened-private-establishment-share-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishment-share-5years-to-2001",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishment-share-5years-to-2001",
+      "title": "新しくできた事業所の割合",
+      "href": "/ranking/newly-opened-private-establishment-share-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishments-2years-to-2001",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishments-2years-to-2001",
+      "title": "新しくできた事業所の数",
+      "href": "/ranking/newly-opened-private-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishments-5years-to-2001",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishments-5years-to-2001",
+      "title": "新しくできた事業所の数",
+      "href": "/ranking/newly-opened-private-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:newly-opened-private-establishments-including-unknown-3years",
+      "kind": "ranking",
+      "key": "newly-opened-private-establishments-including-unknown-3years",
+      "title": "新しくできた事業所の数",
+      "href": "/ranking/newly-opened-private-establishments-including-unknown-3years",
+      "published": false
+    },
+    {
       "id": "ranking:newly-opened-share-accommodation-food-establishments",
       "kind": "ranking",
       "key": "newly-opened-share-accommodation-food-establishments",
@@ -4106,6 +4202,246 @@
       "published": true
     },
     {
+      "id": "ranking:next-year-settlement-municipal-share-admin-contrib-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-municipal-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-municipal-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-municipal-share-admin-contrib-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-municipal-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-municipal-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-municipal-share-medical-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-municipal-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-municipal-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-municipal-share-medical-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-municipal-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-municipal-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-municipal-share-total-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-municipal-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-municipal-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-municipal-share-total-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-municipal-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-municipal-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-national-share-admin-contrib-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-national-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-national-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-national-share-admin-contrib-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-national-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-national-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-national-share-medical-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-national-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-national-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-national-share-medical-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-national-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-national-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-national-share-total-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-national-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-national-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-national-share-total-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-national-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-national-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-payment-fund-share-admin-contrib-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-payment-fund-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-payment-fund-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-payment-fund-share-admin-contrib-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-payment-fund-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-payment-fund-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-payment-fund-share-medical-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-payment-fund-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-payment-fund-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-payment-fund-share-medical-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-payment-fund-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-payment-fund-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-payment-fund-share-total-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-payment-fund-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-payment-fund-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-payment-fund-share-total-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-payment-fund-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-payment-fund-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-prefectural-share-admin-contrib-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-prefectural-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-prefectural-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-prefectural-share-admin-contrib-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-prefectural-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-prefectural-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-prefectural-share-medical-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-prefectural-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-prefectural-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-prefectural-share-medical-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-prefectural-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-prefectural-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-prefectural-share-total-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-prefectural-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-prefectural-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-prefectural-share-total-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-prefectural-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-prefectural-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-total-admin-contrib-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-total-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-total-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-total-admin-contrib-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-total-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-total-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-total-medical-expense-share-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-total-medical-expense-share-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-total-medical-expense-share-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-total-medical-expense-share-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-total-medical-expense-share-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-total-medical-expense-share-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-total-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:next-year-settlement-total-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "next-year-settlement-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額",
+      "href": "/ranking/next-year-settlement-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:nhi-insured-persons",
       "kind": "ranking",
       "key": "nhi-insured-persons",
@@ -4178,12 +4514,460 @@
       "published": true
     },
     {
+      "id": "ranking:nicu-hospital-count",
+      "kind": "ranking",
+      "key": "nicu-hospital-count",
+      "title": "新生児の集中治療室（NICU）がある病院の数",
+      "href": "/ranking/nicu-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:nicu-patient-day-count",
+      "kind": "ranking",
+      "key": "nicu-patient-day-count",
+      "title": "新生児の集中治療室（NICU）の患者の延べ数",
+      "href": "/ranking/nicu-patient-day-count",
+      "published": false
+    },
+    {
       "id": "ranking:night-and-day-duty-allowance-admin-prefecture",
       "kind": "ranking",
       "key": "night-and-day-duty-allowance-admin-prefecture",
       "title": "一般行政職 宿日直手当",
       "href": "/ranking/night-and-day-duty-allowance-admin-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:night-emergency-clinic-count-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-clinic-count-1-2-days",
+      "title": "夜間の救急対応の状況別の診療所数",
+      "href": "/ranking/night-emergency-clinic-count-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-clinic-count-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-clinic-count-almost-daily",
+      "title": "夜間の救急対応の状況別の診療所数",
+      "href": "/ranking/night-emergency-clinic-count-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-clinic-count-none",
+      "kind": "ranking",
+      "key": "night-emergency-clinic-count-none",
+      "title": "夜間の救急対応の状況別の診療所数",
+      "href": "/ranking/night-emergency-clinic-count-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-clinic-count-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-clinic-count-rarely",
+      "title": "夜間の救急対応の状況別の診療所数",
+      "href": "/ranking/night-emergency-clinic-count-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-clinic-count-some-days",
+      "kind": "ranking",
+      "key": "night-emergency-clinic-count-some-days",
+      "title": "夜間の救急対応の状況別の診療所数",
+      "href": "/ranking/night-emergency-clinic-count-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-1-2-days",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-3-5-days",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-almost-daily",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-almost-daily-possible",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-almost-daily-possible",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-almost-daily-possible",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-none",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-none",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-rarely",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-dental-clinic-count-some-days",
+      "kind": "ranking",
+      "key": "night-emergency-dental-clinic-count-some-days",
+      "title": "夜間の救急対応の状況別の歯科診療所数",
+      "href": "/ranking/night-emergency-dental-clinic-count-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-internal-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-internal-1-2-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-internal-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-internal-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-internal-3-5-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-internal-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-internal-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-internal-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-internal-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-internal-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-internal-rarely",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-internal-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-neurosurgical-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-neurosurgical-1-2-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-neurosurgical-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-neurosurgical-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-neurosurgical-3-5-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-neurosurgical-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-neurosurgical-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-neurosurgical-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-neurosurgical-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-neurosurgical-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-neurosurgical-rarely",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-neurosurgical-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-obstetric-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-obstetric-1-2-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-obstetric-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-obstetric-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-obstetric-3-5-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-obstetric-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-obstetric-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-obstetric-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-obstetric-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-obstetric-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-obstetric-rarely",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-obstetric-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-pediatric-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-pediatric-1-2-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-pediatric-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-pediatric-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-pediatric-3-5-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-pediatric-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-pediatric-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-pediatric-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-pediatric-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-pediatric-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-pediatric-rarely",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-pediatric-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-surgical-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-surgical-1-2-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-surgical-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-surgical-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-surgical-3-5-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-surgical-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-surgical-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-surgical-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-surgical-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-surgical-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-surgical-rarely",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-surgical-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-trauma-1-2-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-trauma-1-2-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-trauma-1-2-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-trauma-3-5-days",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-trauma-3-5-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-trauma-3-5-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-trauma-almost-daily",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-trauma-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-trauma-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-emergency-hospital-count-trauma-rarely",
+      "kind": "ranking",
+      "key": "night-emergency-hospital-count-trauma-rarely",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-emergency-hospital-count-trauma-rarely",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-internal-almost-daily",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-internal-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-internal-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-internal-none",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-internal-none",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-internal-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-internal-some-days",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-internal-some-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-internal-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-neurosurgical-almost-daily",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-neurosurgical-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-neurosurgical-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-neurosurgical-none",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-neurosurgical-none",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-neurosurgical-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-neurosurgical-some-days",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-neurosurgical-some-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-neurosurgical-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-obstetric-almost-daily",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-obstetric-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-obstetric-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-obstetric-none",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-obstetric-none",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-obstetric-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-obstetric-some-days",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-obstetric-some-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-obstetric-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-pediatric-almost-daily",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-pediatric-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-pediatric-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-pediatric-none",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-pediatric-none",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-pediatric-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-pediatric-some-days",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-pediatric-some-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-pediatric-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-surgical-almost-daily",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-surgical-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-surgical-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-surgical-none",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-surgical-none",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-surgical-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-surgical-some-days",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-surgical-some-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-surgical-some-days",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-trauma-almost-daily",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-trauma-almost-daily",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-trauma-almost-daily",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-trauma-none",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-trauma-none",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-trauma-none",
+      "published": false
+    },
+    {
+      "id": "ranking:night-response-hospital-count-trauma-some-days",
+      "kind": "ranking",
+      "key": "night-response-hospital-count-trauma-some-days",
+      "title": "夜間の救急対応の状況別の病院数",
+      "href": "/ranking/night-response-hospital-count-trauma-some-days",
+      "published": false
     },
     {
       "id": "ranking:night-soil-collection-establishments",
@@ -4352,6 +5136,22 @@
       "title": "パソコンも携帯電話も使っていない人の割合",
       "href": "/ranking/no-ict-device-use-individual-rate",
       "published": true
+    },
+    {
+      "id": "ranking:no-in-house-midwifery-clinic-count",
+      "kind": "ranking",
+      "key": "no-in-house-midwifery-clinic-count",
+      "title": "院内助産所がない分娩取扱診療所の数",
+      "href": "/ranking/no-in-house-midwifery-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:no-in-house-midwifery-hospital-count",
+      "kind": "ranking",
+      "key": "no-in-house-midwifery-hospital-count",
+      "title": "院内助産所がない分娩取扱病院の数",
+      "href": "/ranking/no-in-house-midwifery-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:no-income-population-rate",
@@ -4672,6 +5472,14 @@
       "title": "非消費支出",
       "href": "/ranking/non-consumption-expenditure-worker-households-national-survey",
       "published": true
+    },
+    {
+      "id": "ranking:non-designated-emergency-hospital-count",
+      "kind": "ranking",
+      "key": "non-designated-emergency-hospital-count",
+      "title": "救急病院の告示を受けていない病院の数",
+      "href": "/ranking/non-designated-emergency-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:non-drinking-rate-20plus",
@@ -5466,6 +6274,14 @@
       "published": true
     },
     {
+      "id": "ranking:nonferrous-metal-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-capital-equipment-ratio",
+      "title": "非鉄金属製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/nonferrous-metal-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:nonferrous-metal-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "nonferrous-metal-manufacturing-capital-investment",
@@ -5498,6 +6314,38 @@
       "published": true
     },
     {
+      "id": "ranking:nonferrous-metal-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-establishments-30-299-employees",
+      "title": "非鉄金属製造業の事業所数",
+      "href": "/ranking/nonferrous-metal-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "title": "非鉄金属製造業の事業所数",
+      "href": "/ranking/nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-gross-value-added",
+      "title": "非鉄金属製造業の粗付加価値額",
+      "href": "/ranking/nonferrous-metal-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-other-revenue",
+      "title": "非鉄金属製造業のその他収入額",
+      "href": "/ranking/nonferrous-metal-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:nonferrous-metal-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "nonferrous-metal-manufacturing-raw-material-cost",
@@ -5514,12 +6362,52 @@
       "published": true
     },
     {
+      "id": "ranking:nonferrous-metal-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-shipment-amount-per-employee",
+      "title": "非鉄金属製造業の従業者1人当たり出荷額",
+      "href": "/ranking/nonferrous-metal-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-shipment-location-quotient",
+      "title": "非鉄金属製造業の出荷額の特化係数",
+      "href": "/ranking/nonferrous-metal-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める非鉄金属製造業の割合",
+      "href": "/ranking/nonferrous-metal-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-tangible-fixed-assets",
+      "title": "非鉄金属製造業の有形固定資産額",
+      "href": "/ranking/nonferrous-metal-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:nonferrous-metal-manufacturing-value-added",
       "kind": "ranking",
       "key": "nonferrous-metal-manufacturing-value-added",
       "title": "非鉄金属製造業の付加価値額",
       "href": "/ranking/nonferrous-metal-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:nonferrous-metal-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "nonferrous-metal-manufacturing-value-added-per-employee",
+      "title": "非鉄金属製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/nonferrous-metal-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:nonferrous-metal-nitrogen-oxide-emissions",

@@ -28,6 +28,7 @@ const positional = rest.filter((a, i) => !a.startsWith("--") && rest[i - 1] !== 
 const METRICS_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../../..", datasetDir("metrics.definitions"));
 const asArray = (x) => (x == null ? [] : Array.isArray(x) ? x : [x]);
 const text = (node) => (node && typeof node === "object" ? String(node.$ ?? "") : String(node ?? ""));
+const MAX_KEY_LENGTH = 80;
 const camel = (key) => key.split("-").map((p, i) => (i === 0 ? p : p.charAt(0).toUpperCase() + p.slice(1))).join("");
 
 /** spec の 1 件を MetricConfig にする。agent が書かなくてよい決まった部分だけを足す */
@@ -83,7 +84,8 @@ function usedIds() {
 /** 単位に当たる表。同じ調査・同じ区分の規則 (採否を問わず) を上から当て、最初に合った規則が持つ (match の無い規則は残り全部) */
 async function tablesOf(unit) {
   const rows = await listTables(unit.statCode);
-  const siblings = allRules().filter((u) => u.statCode === unit.statCode && u.section === unit.section);
+  const live = allRules().filter((u) => u.statCode === unit.statCode && u.section === unit.section);
+  const siblings = live.some((u) => u.id === unit.id) ? live : [...live, unit];
   const owner = (row) => siblings.find((u) => !u.match || new RegExp(u.match).test(`${row.sn} ${row.t}`));
   return rows.filter((row) => sectionOf(row) === unit.section && owner(row)?.id === unit.id);
 }
@@ -117,10 +119,17 @@ if (command === "worklist") {
   fs.writeFileSync(path.join(work, "units.json"), JSON.stringify(out, null, 1));
   console.log(`単位 ${out.length}・表 ${out.reduce((a, u) => a + u.tables, 0)} (公開中の指標が使っていない表 ${out.reduce((a, u) => a + u.unused, 0)})`);
 } else if (command === "tables") {
-  const unit = units().find((u) => u.id === positional[0]);
-  if (!unit) throw new Error(`pending の単位が無い: ${positional[0]}`);
+  // 単位の番号は台帳の規則の並び順なので、規則が増減するとずれる。worklist が書いた一覧の調査コードと題の条件で、いまの規則を引く
+  const listed = fs.existsSync(path.join(work, "units.json")) ? readJson(path.join(work, "units.json")).find((u) => u.id === positional[0]) : null;
+  const section = positional[0].split("-")[0];
+  // 表がすべて指標になった規則は台帳から消える。やり直しで引けるよう、そのときは一覧の条件をそのまま使う
+  const unit = listed
+    ? allRules().find((u) => u.section === section && u.statCode === listed.statCode && (u.match ?? null) === listed.match)
+      ?? { ...listed, id: positional[0], section, match: listed.match ?? undefined }
+    : units().find((u) => u.id === positional[0]);
+  if (!unit) throw new Error(`単位が無い: ${positional[0]}`);
   const used = usedIds();
-  console.log(`# ${unit.id} ${unit.statCode} ${unit.statName} match=${unit.match ?? "(残り全部)"}\n# 以前の理由: ${unit.reason}`);
+  console.log(`# ${positional[0]} ${unit.statCode} ${unit.statName} match=${unit.match ?? "(残り全部)"}\n# 以前の理由: ${unit.reason}`);
   for (const row of await tablesOf(unit)) console.log([used.has(row.id) ? "*" : " ", row.id, String(row.sd).slice(0, 6), row.sn, row.t].join("\t"));
 } else if (command === "meta") {
   for (const id of positional) {
@@ -144,6 +153,9 @@ if (command === "worklist") {
   });
   const keys = [...added, ...edited].map((c) => c.key);
   if (new Set(keys).size !== keys.length) throw new Error("spec の中でキーが重なっている");
+  // キーは URL と変数名になる。数字で始まると変数名にならず、長いと URL が読めない
+  const malformed = added.map((c) => c.key).filter((key) => !/^[a-z][a-z0-9-]*$/.test(key) || key.length > MAX_KEY_LENGTH);
+  if (malformed.length > 0) throw new Error(`キーは英小文字で始まる英小文字・数字・ハイフンで ${MAX_KEY_LENGTH} 字以内: ${malformed.join(", ")}`);
   const existing = added.map((c) => c.key).filter((key) => fs.existsSync(fileOf(key)));
   if (existing.length > 0) throw new Error(`既にあるキー (metrics でなく edits に書く): ${existing.join(", ")}`);
   if (command === "try") {

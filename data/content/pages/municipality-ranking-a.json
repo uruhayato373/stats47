@@ -98,6 +98,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:accommodation-food-service-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "accommodation-food-service-building-count-calendar-city",
+      "title": "1〜12月に着工した宿泊業・飲食サービス業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/accommodation-food-service-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:accommodation-food-service-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "accommodation-food-service-building-count-starts",
+      "title": "宿泊業・飲食サービス業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/accommodation-food-service-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:accommodation-food-service-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "accommodation-food-service-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した宿泊業・飲食サービス業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/accommodation-food-service-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:accommodation-food-service-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "accommodation-food-service-building-floor-area-starts",
+      "title": "宿泊業・飲食サービス業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/accommodation-food-service-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:accommodation-food-service-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "accommodation-food-service-building-planned-construction-cost",
+      "title": "宿泊業・飲食サービス業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/accommodation-food-service-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:accommodation-food-service-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "accommodation-food-service-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した宿泊業・飲食サービス業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/accommodation-food-service-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:accommodation-food-services-employed-ratio",
       "kind": "municipality-ranking",
       "key": "accommodation-food-services-employed-ratio",
@@ -410,6 +458,286 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-mutual-aid-money-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-mutual-aid-money-municipal",
+      "title": "農業共済事業会計の共済金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-mutual-aid-money-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-no-claim-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-no-claim-refund-municipal",
+      "title": "農業共済事業会計の無事戻金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-no-claim-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-other-municipal",
+      "title": "農業共済事業会計の共済勘定支出のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-premiums-and-technical-fees-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-premiums-and-technical-fees-municipal",
+      "title": "農業共済事業会計の保険料及び技術料の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-premiums-and-technical-fees-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-to-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-to-other-accts-municipal",
+      "title": "農業共済事業会計のその他の会計へのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-total-municipal",
+      "title": "農業共済事業会計の共済勘定支出の合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-transfers-out-municipal",
+      "title": "農業共済事業会計の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-mutual-aid-transfers-out-to-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-mutual-aid-transfers-out-to-ord-acct-municipal",
+      "title": "農業共済事業会計の普通会計へのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-mutual-aid-transfers-out-to-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-federation-payments-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-federation-payments-municipal",
+      "title": "農業共済事業会計の連合会支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-federation-payments-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-general-ops-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-general-ops-municipal",
+      "title": "農業共済事業会計の総務及び業務費の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-general-ops-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-general-ops-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-general-ops-other-municipal",
+      "title": "農業共済事業会計の総務及び業務費のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-general-ops-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-general-ops-personnel-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-general-ops-personnel-municipal",
+      "title": "農業共済事業会計の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-general-ops-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-other-municipal",
+      "title": "農業共済事業会計の業務勘定支出のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-to-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-to-other-accts-municipal",
+      "title": "農業共済事業会計のその他の会計へのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-total-municipal",
+      "title": "農業共済事業会計の業務勘定支出の合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-transfers-out-municipal",
+      "title": "農業共済事業会計の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-expenditure-operation-transfers-out-to-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-expenditure-operation-transfers-out-to-ord-acct-municipal",
+      "title": "農業共済事業会計の普通会計へのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-expenditure-operation-transfers-out-to-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-personnel-mutual-aid-association-contributions-municipal",
+      "title": "農業共済事業会計の地方公務員共済組合等負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-personnel-other-allowances-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-personnel-other-allowances-municipal",
+      "title": "農業共済事業会計のその他の手当の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-personnel-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "農業共済事業会計の臨時職員給与の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-federation-no-claim-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-federation-no-claim-refund-municipal",
+      "title": "農業共済事業会計の連合会無事戻金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-federation-no-claim-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-insurance-and-care-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-insurance-and-care-compensation-municipal",
+      "title": "農業共済事業会計の保険金及び診療補てん金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-insurance-and-care-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-other-municipal",
+      "title": "農業共済事業会計の共済勘定収入のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-premiums-and-grants-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-premiums-and-grants-municipal",
+      "title": "農業共済事業会計の共済掛金及び交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-premiums-and-grants-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-total-municipal",
+      "title": "農業共済事業会計の共済勘定収入の合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-transfers-in-from-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-transfers-in-from-ord-acct-municipal",
+      "title": "農業共済事業会計の普通会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-transfers-in-from-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-transfers-in-from-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-transfers-in-from-other-accts-municipal",
+      "title": "農業共済事業会計のその他の会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-transfers-in-from-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-mutual-aid-transfers-in-in-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-mutual-aid-transfers-in-in-municipal",
+      "title": "農業共済事業会計の繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-mutual-aid-transfers-in-in-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-revenue-levies-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-revenue-levies-municipal",
+      "title": "農業共済事業会計の賦課金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-revenue-levies-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-revenue-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-revenue-other-municipal",
+      "title": "農業共済事業会計の業務勘定収入のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-revenue-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-revenue-prefectural-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-revenue-prefectural-disbursements-municipal",
+      "title": "農業共済事業会計の都道府県支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-revenue-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-revenue-total-municipal",
+      "title": "農業共済事業会計の業務勘定収入の合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-transfers-in-from-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-transfers-in-from-ord-acct-municipal",
+      "title": "農業共済事業会計の普通会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-transfers-in-from-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-transfers-in-from-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-transfers-in-from-other-accts-municipal",
+      "title": "農業共済事業会計のその他の会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-transfers-in-from-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agri-mutual-aid-revenue-operation-transfers-in-in-municipal",
+      "kind": "municipality-ranking",
+      "key": "agri-mutual-aid-revenue-operation-transfers-in-in-municipal",
+      "title": "農業共済事業会計の繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/agri-mutual-aid-revenue-operation-transfers-in-in-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:agricultural-fishery-finance-employee-count",
       "kind": "municipality-ranking",
       "key": "agricultural-fishery-finance-employee-count",
@@ -456,6 +784,118 @@
       "title": "農業経営体数の市区町村ランキング",
       "href": "/municipalities/ranking/agricultural-management-entity-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-balance-adjusted-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-balance-adjusted-balance-municipal",
+      "title": "農業共済事業会計の再差引の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-balance-adjusted-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-balance-liability-reserve-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-balance-liability-reserve-municipal",
+      "title": "農業共済事業会計の責任準備金積立額の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-balance-liability-reserve-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-balance-payables-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-balance-payables-municipal",
+      "title": "農業共済事業会計の未払金の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-balance-payables-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-balance-payment-reserve-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-balance-payment-reserve-municipal",
+      "title": "農業共済事業会計の支払準備金積立額の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-balance-payment-reserve-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-balance-receivables-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-balance-receivables-municipal",
+      "title": "農業共済事業会計の未収金の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-balance-receivables-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-balance-revenue-expenditure-difference-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-balance-revenue-expenditure-difference-municipal",
+      "title": "農業共済事業会計の歳入歳出差引の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-balance-revenue-expenditure-difference-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-expenditure-expenditure-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-expenditure-expenditure-total-municipal",
+      "title": "農業共済事業会計の歳出合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-personnel-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-personnel-other-municipal",
+      "title": "農業共済事業会計の人件費の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-personnel-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-personnel-personnel-total-municipal",
+      "title": "農業共済事業会計の人件費合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-personnel-retirement-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-personnel-retirement-pay-municipal",
+      "title": "農業共済事業会計の退職金の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "農業共済事業会計の基本給の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-personnel-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-personnel-staff-salaries-municipal",
+      "title": "農業共済事業会計の職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-reference-wages-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-reference-wages-municipal",
+      "title": "農業共済事業会計の賃金の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agricultural-mutual-aid-account-revenue-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "agricultural-mutual-aid-account-revenue-revenue-total-municipal",
+      "title": "農業共済事業会計の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/agricultural-mutual-aid-account-revenue-revenue-total-municipal",
+      "published": false
     },
     {
       "id": "municipality-ranking:agricultural-output",
@@ -536,6 +976,54 @@
       "title": "売上金額（民営・農林漁業）の市区町村ランキング",
       "href": "/municipalities/ranking/agriculture-forestry-fisheries-private-sales",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:agriculture-forestry-fishery-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "agriculture-forestry-fishery-building-count-calendar-city",
+      "title": "1〜12月に着工した農林水産業の建物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/agriculture-forestry-fishery-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agriculture-forestry-fishery-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "agriculture-forestry-fishery-building-count-starts",
+      "title": "農林水産業の建物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/agriculture-forestry-fishery-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agriculture-forestry-fishery-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "agriculture-forestry-fishery-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した農林水産業の建物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/agriculture-forestry-fishery-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agriculture-forestry-fishery-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "agriculture-forestry-fishery-building-floor-area-starts",
+      "title": "農林水産業の建物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/agriculture-forestry-fishery-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agriculture-forestry-fishery-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "agriculture-forestry-fishery-building-planned-construction-cost",
+      "title": "農林水産業の建物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/agriculture-forestry-fishery-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:agriculture-forestry-fishery-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "agriculture-forestry-fishery-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した農林水産業の建物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/agriculture-forestry-fishery-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:agriculture-forestry-fishery-worker-average-age",
@@ -664,6 +1152,22 @@
       "title": "酒類製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/alcoholic-beverage-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:all-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "all-building-count-calendar-city",
+      "title": "1〜12月に着工した建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/all-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:all-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "all-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/all-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:amusement-game-hall-employee-count",
@@ -848,6 +1352,86 @@
       "title": "織物・衣服・身の回り品小売店数の市区町村ランキング",
       "href": "/municipalities/ranking/apparel-store-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-cash-wages",
+      "title": "衣服・その他の繊維製品製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-employee-count",
+      "title": "衣服・その他の繊維製品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-establishment-count",
+      "title": "衣服・その他の繊維製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-establishments-30-299-employees",
+      "title": "衣服・その他の繊維製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-establishments-300-plus-employees",
+      "title": "衣服・その他の繊維製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-gross-value-added",
+      "title": "衣服・その他の繊維製品製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-other-revenue",
+      "title": "衣服・その他の繊維製品製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-raw-material-cost",
+      "title": "衣服・その他の繊維製品製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-shipment-amount",
+      "title": "衣服・その他の繊維製品製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:apparel-textile-products-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "apparel-textile-products-manufacturing-tangible-fixed-assets",
+      "title": "衣服・その他の繊維製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/apparel-textile-products-manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:apple-farm-entity-count",
@@ -1312,6 +1896,150 @@
       "title": "一般世帯の平均人員の市区町村ランキング",
       "href": "/municipalities/ranking/average-persons-per-general-household",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:avg-age-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-age-admin-prefecture",
+      "title": "一般行政職 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-age-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-age-all-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-age-all-prefecture",
+      "title": "全職種の職員 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-age-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-age-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-age-education-prefecture",
+      "title": "教育公務員（教員など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-age-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-age-skilled-labor-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-age-skilled-labor-prefecture",
+      "title": "技能労務職員（用務員・運転手など） 平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-age-skilled-labor-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-allowance-admin-prefecture",
+      "title": "一般行政職 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-allowance-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-allowance-all-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-allowance-all-prefecture",
+      "title": "全職種の職員 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-allowance-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-allowance-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-allowance-education-prefecture",
+      "title": "教育公務員（教員など） 諸手当月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-allowance-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-base-salary-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-base-salary-admin-prefecture",
+      "title": "一般行政職 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-base-salary-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-base-salary-all-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-base-salary-all-prefecture",
+      "title": "全職種の職員 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-base-salary-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-base-salary-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-base-salary-education-prefecture",
+      "title": "教育公務員（教員など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-base-salary-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-base-salary-skilled-labor-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-base-salary-skilled-labor-prefecture",
+      "title": "技能労務職員（用務員・運転手など） 平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-base-salary-skilled-labor-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-admin-prefecture",
+      "title": "一般行政職 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-all-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-all-prefecture",
+      "title": "全職種 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-education-prefecture",
+      "title": "教育公務員 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-national-basis-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-national-basis-admin-prefecture",
+      "title": "国と同じ基準で比べた一般行政職の平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-national-basis-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-national-basis-all-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-national-basis-all-prefecture",
+      "title": "全職種の職員 平均給与月額（国比較ベース）の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-national-basis-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-national-basis-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-national-basis-education-prefecture",
+      "title": "国と同じ基準で比べた教育公務員の平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-national-basis-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:avg-salary-skilled-labor-prefecture",
+      "kind": "municipality-ranking",
+      "key": "avg-salary-skilled-labor-prefecture",
+      "title": "技能労務職員（用務員・運転手など） 平均給与月額の市区町村ランキング",
+      "href": "/municipalities/ranking/avg-salary-skilled-labor-prefecture",
+      "published": false
     }
   ]
 }

@@ -274,6 +274,382 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:care-service-account-balance-carryover-or-deferred-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-balance-carryover-or-deferred-municipal",
+      "title": "介護サービス事業勘定の繰越又は支払繰延等の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-balance-carryover-or-deferred-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-balance-carryover-unreceived-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-balance-carryover-unreceived-sources-municipal",
+      "title": "介護サービス事業勘定の繰越又は支払繰延等のうち未収入特定財源の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-balance-carryover-unreceived-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-balance-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-balance-real-balance-municipal",
+      "title": "介護サービス事業勘定の実質収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-balance-rebalanced-amount-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-balance-rebalanced-amount-municipal",
+      "title": "介護サービス事業勘定の再差引収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-balance-rebalanced-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-debt-service-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-debt-service-municipal",
+      "title": "介護サービス事業勘定の公債費の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-debt-service-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-debt-service-redemption-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-debt-service-redemption-municipal",
+      "title": "介護サービス事業勘定の元利償還金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-debt-service-redemption-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-expenditure-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-expenditure-total-municipal",
+      "title": "介護サービス事業勘定の歳出合計の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-facility-construction-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-facility-construction-municipal",
+      "title": "介護サービス事業勘定の施設整備費の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-facility-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-fund-reserves-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-fund-reserves-municipal",
+      "title": "介護サービス事業勘定の基金積立金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-fund-reserves-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-general-affairs-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-general-affairs-municipal",
+      "title": "介護サービス事業勘定の総務費の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-other-spending-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-other-spending-municipal",
+      "title": "介護サービス事業勘定のその他の支出の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-prior-year-advance-appropriation-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-prior-year-advance-appropriation-municipal",
+      "title": "介護サービス事業勘定の前年度繰上充用金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-service-operation-cost-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-service-operation-cost-municipal",
+      "title": "介護サービス事業勘定のサービス事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-service-operation-cost-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-expenditure-transfers-to-other-accounts-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-expenditure-transfers-to-other-accounts-municipal",
+      "title": "介護サービス事業勘定の他会計繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-expenditure-transfers-to-other-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-mutual-aid-association-contributions-municipal",
+      "title": "介護サービス事業勘定の地方公務員共済組合等負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-other-municipal",
+      "title": "介護サービス事業勘定の人件費の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-personnel-total-municipal",
+      "title": "介護サービス事業勘定の人件費合計の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-retirement-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-retirement-pay-municipal",
+      "title": "介護サービス事業勘定の退職金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-as-of-april-clerical-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-as-of-april-clerical-staff-municipal",
+      "title": "介護サービス事業勘定の事務職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-as-of-april-clerical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-as-of-april-staff-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-as-of-april-staff-total-municipal",
+      "title": "介護サービス事業勘定の職員数合計の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-as-of-april-staff-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-as-of-april-technical-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-as-of-april-technical-staff-municipal",
+      "title": "介護サービス事業勘定の技術職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-as-of-april-technical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-as-of-april-temporary-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-as-of-april-temporary-staff-municipal",
+      "title": "介護サービス事業勘定の臨時職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-as-of-april-temporary-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "介護サービス事業勘定の基本給の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-salaries-municipal",
+      "title": "介護サービス事業勘定の職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-salaries-other-allowances-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-salaries-other-allowances-municipal",
+      "title": "介護サービス事業勘定のその他の手当の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-salaries-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "介護サービス事業勘定の臨時職員給与の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-reference-wages-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-reference-wages-municipal",
+      "title": "介護サービス事業勘定の賃金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-carried-over-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-carried-over-municipal",
+      "title": "介護サービス事業勘定の繰越金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-donations-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-donations-municipal",
+      "title": "介護サービス事業勘定の寄付金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-donations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-fund-withdrawals-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-fund-withdrawals-municipal",
+      "title": "介護サービス事業勘定の基金繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-fund-withdrawals-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-local-bonds-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-local-bonds-municipal",
+      "title": "介護サービス事業勘定の地方債の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-local-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-national-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-national-disbursements-municipal",
+      "title": "介護サービス事業勘定の国庫支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-national-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-other-income-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-other-income-municipal",
+      "title": "介護サービス事業勘定のその他の収入の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-prefectural-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-prefectural-disbursements-municipal",
+      "title": "介護サービス事業勘定の都道府県支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-property-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-property-revenue-municipal",
+      "title": "介護サービス事業勘定の財産収入の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-property-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-revenue-total-municipal",
+      "title": "介護サービス事業勘定の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-service-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-service-revenue-municipal",
+      "title": "介護サービス事業勘定のサービス収入の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-service-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-shares-and-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-shares-and-contributions-municipal",
+      "title": "介護サービス事業勘定の分担金及び負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-shares-and-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-transfers-from-other-accounts-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-transfers-from-other-accounts-municipal",
+      "title": "介護サービス事業勘定の他会計繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-transfers-from-other-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-account-revenue-usage-fees-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-account-revenue-usage-fees-municipal",
+      "title": "介護サービス事業勘定の使用料及び手数料の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-account-revenue-usage-fees-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-expenditure-debt-service-temp-loan-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-expenditure-debt-service-temp-loan-interest-municipal",
+      "title": "介護サービス事業勘定の一時借入金利子の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-expenditure-debt-service-temp-loan-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-expenditure-to-other-accts-to-insurance-account-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-expenditure-to-other-accts-to-insurance-account-municipal",
+      "title": "介護サービス事業勘定の保険事業勘定に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-expenditure-to-other-accts-to-insurance-account-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-expenditure-to-other-accts-to-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-expenditure-to-other-accts-to-ord-acct-municipal",
+      "title": "介護サービス事業勘定の普通会計に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-expenditure-to-other-accts-to-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-expenditure-to-other-accts-to-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-expenditure-to-other-accts-to-other-accts-municipal",
+      "title": "介護サービス事業勘定のその他の会計に対するものの市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-expenditure-to-other-accts-to-other-accts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-revenue-from-other-accts-from-insurance-account-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-revenue-from-other-accts-from-insurance-account-municipal",
+      "title": "介護サービス事業勘定の保険事業勘定からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-revenue-from-other-accts-from-insurance-account-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-revenue-from-other-accts-from-ord-acct-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-revenue-from-other-accts-from-ord-acct-municipal",
+      "title": "介護サービス事業勘定の普通会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-revenue-from-other-accts-from-ord-acct-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:care-service-revenue-from-other-accts-from-other-accts-municipal",
+      "kind": "municipality-ranking",
+      "key": "care-service-revenue-from-other-accts-from-other-accts-municipal",
+      "title": "介護サービス事業勘定のその他の会計からのものの市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-revenue-from-other-accts-from-other-accts-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:care-service-worker-count",
       "kind": "municipality-ranking",
       "key": "care-service-worker-count",
@@ -410,6 +786,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-cash-wages",
+      "title": "窯業・土石製品製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-employee-count",
+      "title": "窯業・土石製品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-establishment-count",
+      "title": "窯業・土石製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-establishments-30-299-employees",
+      "title": "窯業・土石製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-establishments-300-plus-employees",
+      "title": "窯業・土石製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-gross-value-added",
+      "title": "窯業・土石製品製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-other-revenue",
+      "title": "窯業・土石製品製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-raw-material-cost",
+      "title": "窯業・土石製品製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-shipment-amount",
+      "title": "窯業・土石製品製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-stone-clay-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "ceramic-stone-clay-manufacturing-tangible-fixed-assets",
+      "title": "窯業・土石製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-stone-clay-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:cereal-barley-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "cereal-barley-farm-entity-count",
@@ -472,6 +928,86 @@
       "title": "化学繊維を扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/chemical-fiber-wholesale-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-cash-wages",
+      "title": "化学工業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-employee-count",
+      "title": "化学工業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-establishment-count",
+      "title": "化学工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-establishments-30-299-employees",
+      "title": "化学工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-establishments-300-plus-employees",
+      "title": "化学工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-gross-value-added",
+      "title": "化学工業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-other-revenue",
+      "title": "化学工業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-raw-material-cost",
+      "title": "化学工業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-shipment-amount",
+      "title": "化学工業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "chemical-manufacturing-tangible-fixed-assets",
+      "title": "化学工業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:chemical-product-wholesale-establishments",
@@ -898,6 +1434,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:closed-establishment-count-over-3-years",
+      "kind": "municipality-ranking",
+      "key": "closed-establishment-count-over-3-years",
+      "title": "約3年間になくなった事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-establishment-count-over-3-years",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:closed-establishment-ratio-accommodation-food-2021",
       "kind": "municipality-ranking",
       "key": "closed-establishment-ratio-accommodation-food-2021",
@@ -944,6 +1488,94 @@
       "title": "卸売業・小売業の廃業した事業所の割合の市区町村ランキング",
       "href": "/municipalities/ranking/closed-establishment-ratio-wholesale-retail-2021",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:closed-establishment-share-over-3-years",
+      "kind": "municipality-ranking",
+      "key": "closed-establishment-share-over-3-years",
+      "title": "約3年間になくなった事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-establishment-share-over-3-years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-employees-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-employees-2years-to-2001",
+      "title": "なくなった事業所で働いていた人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-employees-3years",
+      "title": "なくなった事業所で働いていた人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-employees-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-employees-5years-to-2001",
+      "title": "なくなった事業所で働いていた人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-employees-female-3years",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-employees-female-3years",
+      "title": "なくなった事業所で働いていた女性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-employees-male-3years",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-employees-male-3years",
+      "title": "なくなった事業所で働いていた男性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-share-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-share-2years-to-2001",
+      "title": "なくなった事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-share-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishment-share-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishment-share-5years-to-2001",
+      "title": "なくなった事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishment-share-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishments-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishments-2years-to-2001",
+      "title": "なくなった事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishments-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishments-5years-to-2001",
+      "title": "なくなった事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:closed-private-establishments-including-unknown-3years",
+      "kind": "municipality-ranking",
+      "key": "closed-private-establishments-including-unknown-3years",
+      "title": "なくなった事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/closed-private-establishments-including-unknown-3years",
+      "published": false
     },
     {
       "id": "municipality-ranking:clothing-footwear-expenditure-all-households",
@@ -1162,6 +1794,134 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:community-center-like-facility-class-count",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-class-count",
+      "title": "公民館類似施設の学級・講座数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-class-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-class-participants",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-class-participants",
+      "title": "公民館類似施設の学級・講座の受講者数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-class-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-concurrent-staff",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-concurrent-staff",
+      "title": "公民館類似施設の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-count",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-count",
+      "title": "公民館類似施設数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-designated-manager-staff",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-designated-manager-staff",
+      "title": "公民館類似施設の指定管理者の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-instruction-staff",
+      "title": "公民館類似施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-meeting-participants",
+      "title": "公民館類似施設諸集会実施参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-meetings-held",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-meetings-held",
+      "title": "公民館類似施設諸集会実施件数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-meetings-held",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-part-time-staff",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-part-time-staff",
+      "title": "公民館類似施設の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-staff",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-staff",
+      "title": "公民館類似施設の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-staff-full-time",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-staff-full-time",
+      "title": "公民館類似施設職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-staff-full-time",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-like-facility-users",
+      "kind": "municipality-ranking",
+      "key": "community-center-like-facility-users",
+      "title": "公民館類似施設の延べ利用者数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-like-facility-users",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "community-center-meeting-participants",
+      "title": "公民館諸集会実施参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-meetings-held",
+      "kind": "municipality-ranking",
+      "key": "community-center-meetings-held",
+      "title": "公民館諸集会実施件数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-meetings-held",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-staff",
+      "kind": "municipality-ranking",
+      "key": "community-center-staff",
+      "title": "公民館職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-center-staff-full-time",
+      "kind": "municipality-ranking",
+      "key": "community-center-staff-full-time",
+      "title": "公民館職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-center-staff-full-time",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:community-farming-buckwheat-sales-share",
       "kind": "municipality-ranking",
       "key": "community-farming-buckwheat-sales-share",
@@ -1296,6 +2056,318 @@
       "title": "公民館や集会所まで500m未満の世帯の割合の市区町村ランキング",
       "href": "/municipalities/ranking/community-hall-within-500m-household-ratio",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-community-welfare-fund-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-community-welfare-fund-home-welfare-promotion-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-community-welfare-fund-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-community-welfare-fund-of-which-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-community-welfare-fund-of-which-fund-transfers-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-community-welfare-fund-of-which-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-community-welfare-fund-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-community-welfare-fund-other-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-community-welfare-fund-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-community-welfare-fund-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-community-welfare-fund-volunteer-promotion-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-community-welfare-fund-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-community-welfare-fund-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-community-welfare-fund-year-end-balance-municipal",
+      "title": "地域福祉基金の額の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-community-welfare-fund-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-investment-income-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-investment-income-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-investment-income-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-investment-income-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-investment-income-home-welfare-promotion-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-investment-income-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-investment-income-of-which-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-investment-income-of-which-fund-transfers-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-investment-income-of-which-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-investment-income-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-investment-income-other-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-investment-income-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-investment-income-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-investment-income-volunteer-promotion-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-investment-income-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-investment-income-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-investment-income-year-end-balance-municipal",
+      "title": "地域福祉基金の運用益の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-investment-income-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-home-welfare-promotion-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-investment-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-investment-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-investment-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-of-which-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-of-which-fund-transfers-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-of-which-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-other-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-volunteer-promotion-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-cost-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-cost-year-end-balance-municipal",
+      "title": "地域福祉基金を使う事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-cost-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-home-welfare-promotion-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-investment-income-incl-withdrawal-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-investment-income-incl-withdrawal-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-investment-income-incl-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-of-which-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-of-which-fund-transfers-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-of-which-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-other-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-volunteer-promotion-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-project-count-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-project-count-year-end-balance-municipal",
+      "title": "地域福祉基金を使う事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-project-count-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-cost-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-cost-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-cost-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-cost-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-cost-home-welfare-promotion-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-cost-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-cost-of-which-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-cost-of-which-fund-transfers-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-cost-of-which-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-cost-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-cost-other-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-cost-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-cost-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-cost-volunteer-promotion-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-cost-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-cost-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-cost-year-end-balance-municipal",
+      "title": "地域福祉基金を使うソフト事業の事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-cost-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-count-health-and-purpose-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-count-health-and-purpose-promotion-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-count-health-and-purpose-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-count-home-welfare-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-count-home-welfare-promotion-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-count-home-welfare-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-count-of-which-fund-transfers-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-count-of-which-fund-transfers-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-count-of-which-fund-transfers-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-count-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-count-other-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-count-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-count-volunteer-promotion-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-count-volunteer-promotion-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-count-volunteer-promotion-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-count-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-count-year-end-balance-municipal",
+      "title": "地域福祉基金を使うソフト事業の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-count-year-end-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-investment-income-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-investment-income-other-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-investment-income-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-welfare-fund-soft-project-investment-income-year-end-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "community-welfare-fund-soft-project-investment-income-year-end-balance-municipal",
+      "title": "地域福祉基金の運用益のソフト事業分の市区町村ランキング",
+      "href": "/municipalities/ranking/community-welfare-fund-soft-project-investment-income-year-end-balance-municipal",
+      "published": false
     },
     {
       "id": "municipality-ranking:commute-60min-plus-main-household-ratio",
@@ -1610,6 +2682,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:commuting-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "commuting-allowance-admin-prefecture",
+      "title": "一般行政職 通勤手当の市区町村ランキング",
+      "href": "/municipalities/ranking/commuting-allowance-admin-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:compact-digital-camera-price",
       "kind": "municipality-ranking",
       "key": "compact-digital-camera-price",
@@ -1714,6 +2794,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:compulsory-education-teacher-special-allowance",
+      "kind": "municipality-ranking",
+      "key": "compulsory-education-teacher-special-allowance",
+      "title": "教育公務員（教員など） 義務教育等教員特別手当の市区町村ランキング",
+      "href": "/municipalities/ranking/compulsory-education-teacher-special-allowance",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:computer-equipment-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "computer-equipment-manufacturing-employee-count",
@@ -1728,6 +2816,54 @@
       "title": "コンピュータと周辺機器の製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/computer-equipment-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:concrete-block-structure-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "concrete-block-structure-building-count-calendar-city",
+      "title": "1〜12月に着工したコンクリートブロック造の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/concrete-block-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:concrete-block-structure-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "concrete-block-structure-building-count-starts",
+      "title": "コンクリートブロック造の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/concrete-block-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:concrete-block-structure-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "concrete-block-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工したコンクリートブロック造の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/concrete-block-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:concrete-block-structure-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "concrete-block-structure-building-floor-area-starts",
+      "title": "コンクリートブロック造の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/concrete-block-structure-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:concrete-block-structure-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "concrete-block-structure-building-planned-construction-cost",
+      "title": "コンクリートブロック造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/concrete-block-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:concrete-block-structure-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "concrete-block-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工したコンクリートブロック造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/concrete-block-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:confectionery-bakery-store-establishments",
@@ -2456,6 +3592,86 @@
       "title": "1経営体当たりの経営耕地面積の市区町村ランキング",
       "href": "/municipalities/ranking/cultivated-land-per-farm-entity",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:culture-hall-class-count",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-class-count",
+      "title": "文化会館（劇場・音楽堂等）の学級・講座の件数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-class-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-class-participants",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-class-participants",
+      "title": "文化会館（劇場・音楽堂等）の学級・講座の受講者数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-class-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-concurrent-staff",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-concurrent-staff",
+      "title": "文化会館（劇場・音楽堂等）の兼任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-designated-manager-staff",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-designated-manager-staff",
+      "title": "文化会館（劇場・音楽堂等）の指定管理者の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-full-time-staff",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-full-time-staff",
+      "title": "文化会館（劇場・音楽堂等）の専任職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-instruction-staff",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-instruction-staff",
+      "title": "文化会館（劇場・音楽堂等）の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-meeting-count",
+      "title": "文化会館（劇場・音楽堂等）の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-meeting-participants",
+      "title": "文化会館（劇場・音楽堂等）の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-part-time-staff",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-part-time-staff",
+      "title": "文化会館（劇場・音楽堂等）の非常勤職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:culture-hall-staff",
+      "kind": "municipality-ranking",
+      "key": "culture-hall-staff",
+      "title": "文化会館（劇場・音楽堂等）の職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/culture-hall-staff",
+      "published": false
     },
     {
       "id": "municipality-ranking:culture-recreation-cost-all-households",

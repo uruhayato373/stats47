@@ -226,6 +226,390 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:old-age-health-account-balance-carryover-or-deferred-medical-costs-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-balance-carryover-or-deferred-medical-costs-municipal",
+      "title": "老人保健医療事業会計の医療諸費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-balance-carryover-or-deferred-medical-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-balance-carryover-or-deferred-other-costs-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-balance-carryover-or-deferred-other-costs-municipal",
+      "title": "老人保健医療事業会計のその他の経費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-balance-carryover-or-deferred-other-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-balance-next-year-settlement-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-balance-next-year-settlement-settlement-grant-municipal",
+      "title": "老人保健医療事業会計の精算交付額の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-balance-next-year-settlement-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-balance-next-year-settlement-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-balance-next-year-settlement-settlement-refund-municipal",
+      "title": "老人保健医療事業会計の精算還付額の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-balance-next-year-settlement-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-balance-real-balance-after-settlement-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-balance-real-balance-after-settlement-municipal",
+      "title": "老人保健医療事業会計の実質収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-balance-real-balance-after-settlement-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-balance-real-balance-before-settlement-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-balance-real-balance-before-settlement-municipal",
+      "title": "老人保健医療事業会計の実質収支額の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-balance-real-balance-before-settlement-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-expenditure-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-expenditure-total-municipal",
+      "title": "老人保健医療事業会計の歳出合計の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-general-affairs-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-general-affairs-municipal",
+      "title": "老人保健医療事業会計の総務費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-general-affairs-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-general-affairs-other-municipal",
+      "title": "老人保健医療事業会計の総務費のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-general-affairs-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-general-affairs-personnel-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-general-affairs-personnel-municipal",
+      "title": "老人保健医療事業会計の人件費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-general-affairs-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-medical-costs-elderly-home-nursing-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-elderly-home-nursing-municipal",
+      "title": "老人保健医療事業会計の老人訪問看護療養費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-medical-costs-elderly-home-nursing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-medical-costs-medical-benefits-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-medical-benefits-municipal",
+      "title": "老人保健医療事業会計の医療給付費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-medical-costs-medical-benefits-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-medical-costs-medical-expenses-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-medical-expenses-municipal",
+      "title": "老人保健医療事業会計の医療費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-medical-costs-medical-expenses-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-medical-costs-medical-payments-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-medical-payments-municipal",
+      "title": "老人保健医療事業会計の医療支給費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-medical-costs-medical-payments-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-medical-costs-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-municipal",
+      "title": "老人保健医療事業会計の医療諸費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-medical-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-medical-costs-review-payment-fees-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-review-payment-fees-municipal",
+      "title": "老人保健医療事業会計の審査支払手数料の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-medical-costs-review-payment-fees-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-other-spending-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-other-spending-municipal",
+      "title": "老人保健医療事業会計のその他の支出の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "title": "老人保健医療事業会計の前年度繰上充用金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-expenditure-transfers-out-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-expenditure-transfers-out-municipal",
+      "title": "老人保健医療事業会計の繰出金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "title": "老人保健医療事業会計の地方公務員共済組合等負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-other-municipal",
+      "title": "老人保健医療事業会計の人件費の状況のその他の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-personnel-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-personnel-total-municipal",
+      "title": "老人保健医療事業会計の人件費合計の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-retirement-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-retirement-pay-municipal",
+      "title": "老人保健医療事業会計の退職金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "老人保健医療事業会計の基本給の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-staff-salaries-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-municipal",
+      "title": "老人保健医療事業会計の職員給の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "title": "老人保健医療事業会計のその他の手当の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "老人保健医療事業会計の臨時職員給与の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-reference-april-salary-payment-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-reference-april-salary-payment-municipal",
+      "title": "老人保健医療事業会計の4月分給料支給額の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-reference-april-salary-payment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-reference-clerical-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-reference-clerical-staff-municipal",
+      "title": "老人保健医療事業会計の次年度4月1日現在事務職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-reference-clerical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-reference-temporary-staff-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-reference-temporary-staff-municipal",
+      "title": "老人保健医療事業会計のうち臨時職員数の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-reference-temporary-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-reference-wages-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-reference-wages-municipal",
+      "title": "老人保健医療事業会計の賃金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-carried-over-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-carried-over-municipal",
+      "title": "老人保健医療事業会計の繰越金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-national-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-national-disbursements-municipal",
+      "title": "老人保健医療事業会計の国庫支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-national-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-other-income-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-other-income-municipal",
+      "title": "老人保健医療事業会計のその他の収入の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-payment-fund-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-payment-fund-grant-municipal",
+      "title": "老人保健医療事業会計の支払基金交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-payment-fund-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-prefectural-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-prefectural-disbursements-municipal",
+      "title": "老人保健医療事業会計の都道府県支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-revenue-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-revenue-total-municipal",
+      "title": "老人保健医療事業会計の歳入合計の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-transfers-from-other-accounts-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-transfers-from-other-accounts-municipal",
+      "title": "老人保健医療事業会計の他会計繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-transfers-from-other-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-account-revenue-transfers-from-other-accounts-others-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-account-revenue-transfers-from-other-accounts-others-municipal",
+      "title": "老人保健医療事業会計のその他のものの市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-account-revenue-transfers-from-other-accounts-others-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-expenditure-medical-benefits-incl-inpatient-meals-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-expenditure-medical-benefits-incl-inpatient-meals-municipal",
+      "title": "老人保健医療事業会計の入院時食事療養費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-expenditure-medical-benefits-incl-inpatient-meals-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-expenditure-medical-benefits-incl-patient-transport-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-expenditure-medical-benefits-incl-patient-transport-municipal",
+      "title": "老人保健医療事業会計の移送費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-expenditure-medical-benefits-incl-patient-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-expenditure-medical-costs-elderly-health-facility-costs-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-expenditure-medical-costs-elderly-health-facility-costs-municipal",
+      "title": "老人保健医療事業会計の老人保健施設療養費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-expenditure-medical-costs-elderly-health-facility-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-expenditure-medical-costs-specified-medical-costs-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-expenditure-medical-costs-specified-medical-costs-municipal",
+      "title": "老人保健医療事業会計の特定療養費の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-expenditure-medical-costs-specified-medical-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-revenue-from-other-accts-for-medical-expenses-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-revenue-from-other-accts-for-medical-expenses-municipal",
+      "title": "老人保健医療事業会計の医療費に係るものの市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-revenue-from-other-accts-for-medical-expenses-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-revenue-from-other-accts-others-for-personnel-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-revenue-from-other-accts-others-for-personnel-municipal",
+      "title": "老人保健医療事業会計の人件費に係る分の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-revenue-from-other-accts-others-for-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-revenue-from-other-accts-others-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-revenue-from-other-accts-others-other-municipal",
+      "title": "老人保健医療事業会計のその他のものその他の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-revenue-from-other-accts-others-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-revenue-payment-fund-grant-medical-expense-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-revenue-payment-fund-grant-medical-expense-grant-municipal",
+      "title": "老人保健医療事業会計の医療費交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-revenue-payment-fund-grant-medical-expense-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:old-age-health-revenue-payment-fund-grant-review-payment-fee-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "old-age-health-revenue-payment-fund-grant-review-payment-fee-grant-municipal",
+      "title": "老人保健医療事業会計の審査支払手数料交付金の市区町村ランキング",
+      "href": "/municipalities/ranking/old-age-health-revenue-payment-fund-grant-review-payment-fee-grant-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:one-price-store-employee-count",
       "kind": "municipality-ranking",
       "key": "one-price-store-employee-count",
@@ -594,6 +978,78 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:other-2007-class-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-cash-wages",
+      "title": "その他の製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-employee-count",
+      "title": "その他の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-establishment-count",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-establishments-30-299-employees",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-gross-value-added",
+      "title": "その他の製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-other-revenue",
+      "title": "その他の製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-raw-material-cost",
+      "title": "その他の製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-shipment-amount",
+      "title": "その他の製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-2007-class-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "other-2007-class-manufacturing-tangible-fixed-assets",
+      "title": "その他の製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-2007-class-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-building-type-dwellings",
       "kind": "municipality-ranking",
       "key": "other-building-type-dwellings",
@@ -706,6 +1162,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:other-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-cash-wages",
+      "title": "その他の製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-employee-count",
+      "title": "その他の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-establishment-count",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-establishments-30-299-employees",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-establishments-300-plus-employees",
+      "title": "その他の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-gross-value-added",
+      "title": "その他の製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-other-revenue",
+      "title": "その他の製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-raw-material-cost",
+      "title": "その他の製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-shipment-amount",
+      "title": "その他の製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "other-manufacturing-tangible-fixed-assets",
+      "title": "その他の製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-member-employment-income-worker-households",
       "kind": "municipality-ranking",
       "key": "other-member-employment-income-worker-households",
@@ -786,6 +1322,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:other-service-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "other-service-building-count-calendar-city",
+      "title": "1〜12月に着工したその他のサービス業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-service-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-service-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "other-service-building-count-starts",
+      "title": "その他のサービス業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-service-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-service-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "other-service-building-floor-area-calendar-city",
+      "title": "1〜12月に着工したその他のサービス業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-service-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-service-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "other-service-building-floor-area-starts",
+      "title": "その他のサービス業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-service-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-service-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "other-service-building-planned-construction-cost",
+      "title": "その他のサービス業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-service-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-service-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "other-service-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工したその他のサービス業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-service-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-services-employed-ratio",
       "kind": "municipality-ranking",
       "key": "other-services-employed-ratio",
@@ -832,6 +1416,54 @@
       "title": "その他の社会福祉施設等数の市区町村ランキング",
       "href": "/municipalities/ranking/other-social-welfare-facility-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:other-structure-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "other-structure-building-count-calendar-city",
+      "title": "1〜12月に着工したその他の構造の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-structure-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "other-structure-building-count-starts",
+      "title": "その他の構造の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-structure-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "other-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工したその他の構造の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-structure-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "other-structure-building-floor-area-starts",
+      "title": "その他の構造の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-structure-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-structure-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "other-structure-building-planned-construction-cost",
+      "title": "その他の構造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-structure-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "other-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工したその他の構造の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:other-structure-dwellings",
@@ -904,6 +1536,14 @@
       "title": "外勤の事務員の人数の市区町村ランキング",
       "href": "/municipalities/ranking/outside-duty-clerk-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:overtime-pay-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "overtime-pay-admin-prefecture",
+      "title": "一般行政職 時間外勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/overtime-pay-admin-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:own-source-revenue-municipal",

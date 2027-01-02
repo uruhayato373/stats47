@@ -64,6 +64,102 @@
       "title": "15歳未満人口割合の市区町村ランキング",
       "href": "/municipalities/ranking/young-population-ratio",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-class-count-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-class-count-by-location",
+      "title": "青少年教育施設の学級・講座の件数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-class-count-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-class-participants-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-class-participants-by-location",
+      "title": "青少年教育施設の学級・講座の受講者数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-class-participants-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-concurrent-staff-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-concurrent-staff-by-location",
+      "title": "青少年教育施設の兼任職員数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-concurrent-staff-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-count-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-count-by-location",
+      "title": "青少年教育施設の数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-count-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-designated-manager-staff-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-designated-manager-staff-by-location",
+      "title": "青少年教育施設の指定管理者の職員数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-designated-manager-staff-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-full-time-staff-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-full-time-staff-by-location",
+      "title": "青少年教育施設の専任職員数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-full-time-staff-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-instruction-staff-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-instruction-staff-by-location",
+      "title": "青少年教育施設の職員数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-instruction-staff-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-meeting-count",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-meeting-count",
+      "title": "青少年教育施設の集会や行事の開催件数の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-meeting-participants",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-meeting-participants",
+      "title": "青少年教育施設の集会や行事の参加者数の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-part-time-staff-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-part-time-staff-by-location",
+      "title": "青少年教育施設の非常勤職員数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-part-time-staff-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-staff-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-staff-by-location",
+      "title": "青少年教育施設の職員数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-staff-by-location",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:youth-education-facility-users-by-location",
+      "kind": "municipality-ranking",
+      "key": "youth-education-facility-users-by-location",
+      "title": "青少年教育施設の利用者数（所在地別）の市区町村ランキング",
+      "href": "/municipalities/ranking/youth-education-facility-users-by-location",
+      "published": false
     }
   ]
 }

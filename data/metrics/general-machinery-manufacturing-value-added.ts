@@ -350,7 +350,7 @@ export const generalMachineryManufacturingValueAdded: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
@@ -367,8 +367,12 @@ export const generalMachineryManufacturingValueAdded: MetricConfig = {
         },
         "unit": "百万円/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "general-machinery-manufacturing-value-added-per-employee"
       }
     ]
   },
-  "isActive": true,
+  "isActive": true
 };

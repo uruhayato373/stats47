@@ -1381,7 +1381,8 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "flood-damage-general-assets",
         "title": "水害一般資産等被害額",
-        "readerLabel": "水害一般資産等被害額"
+        "readerLabel": "水害一般資産等被害額",
+        "subtitle": "総数"
       }
     ]
   },

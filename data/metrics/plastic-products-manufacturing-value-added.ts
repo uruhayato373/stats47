@@ -364,7 +364,7 @@ export const plasticProductsManufacturingValueAdded: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
@@ -381,8 +381,12 @@ export const plasticProductsManufacturingValueAdded: MetricConfig = {
         },
         "unit": "百万円/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "plastic-products-manufacturing-value-added-per-employee"
       }
     ]
   },
-  "isActive": true,
+  "isActive": true
 };

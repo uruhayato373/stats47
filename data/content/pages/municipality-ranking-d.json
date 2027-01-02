@@ -242,6 +242,750 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:debt-obligation-by-purpose-future-planned-spending-other-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-obligation-by-purpose-future-planned-spending-other-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-obligation-by-purpose-future-planned-spending-other-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-obligation-by-purpose-future-planned-spending-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-obligation-by-purpose-future-planned-spending-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-obligation-by-purpose-future-planned-spending-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-obligation-by-purpose-future-planned-spending-schools-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-obligation-by-purpose-future-planned-spending-schools-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-obligation-by-purpose-future-planned-spending-schools-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-obligation-by-purpose-future-planned-spending-total-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-obligation-by-purpose-future-planned-spending-total-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-obligation-by-purpose-future-planned-spending-total-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-obligation-by-purpose-future-planned-spending-total-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-obligation-by-purpose-future-planned-spending-total-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-obligation-by-purpose-future-planned-spending-total-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-agri-forest-fish-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-agri-forest-fish-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-agri-forest-fish-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-other-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-other-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-other-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-public-housing-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-public-housing-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-public-housing-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-roads-and-streets-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-roads-and-streets-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-roads-and-streets-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-schools-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-schools-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-schools-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-land-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-land-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-land-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-other-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-social-welfare-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-social-welfare-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-social-welfare-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-building-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-building-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-building-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-guarantee-or-loss-compensation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-guarantee-or-loss-compensation-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-guarantee-or-loss-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-manufacturing-contract-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-manufacturing-contract-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-manufacturing-contract-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-other-effective-incl-corp-land-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-other-effective-incl-corp-land-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-other-effective-incl-corp-land-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-other-effective-obligations-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-other-effective-obligations-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-other-effective-obligations-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-other-property-purchase-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-other-property-purchase-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-other-property-purchase-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-planned-total-recalculated-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-planned-total-recalculated-total-municipal",
+      "title": "債務負担行為の翌年度以降の支出予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-planned-total-recalculated-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-current-gen-rev-five-ministry-pact-set-since-heisei14-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-current-gen-rev-five-ministry-pact-set-since-heisei14-municipal",
+      "title": "五省協定などの債務負担行為への支出の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-current-gen-rev-five-ministry-pact-set-since-heisei14-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-current-gen-rev-quasi-debt-excl-interest-subsidy-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-current-gen-rev-quasi-debt-excl-interest-subsidy-principal-municipal",
+      "title": "公債費に準ずる債務負担行為への支出の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-current-gen-rev-quasi-debt-excl-interest-subsidy-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-current-gen-rev-quasi-debt-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-current-gen-rev-quasi-debt-total-municipal",
+      "title": "公債費に準ずる債務負担行為への支出の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-current-gen-rev-quasi-debt-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-bond-restriction-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-bond-restriction-ratio-municipal",
+      "title": "起債制限比率の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-bond-restriction-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-bullet-bond-annual-equivalent-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-bullet-bond-annual-equivalent-municipal",
+      "title": "満期一括償還地方債の年度割相当額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-bullet-bond-annual-equivalent-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-care-service-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-care-service-real-balance-municipal",
+      "title": "介護サービス事業の実質収支の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-care-service-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-contributions-for-association-bonds-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-contributions-for-association-bonds-municipal",
+      "title": "一部事務組合等の地方債に充てた補助金・負担金の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-contributions-for-association-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-current-spending-general-revenue-pfi-debt-obligation-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-current-spending-general-revenue-pfi-debt-obligation-municipal",
+      "title": "PFI事業の債務負担行為への支出の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-current-spending-general-revenue-pfi-debt-obligation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-debt-service-general-revenue-excl-bullet-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-debt-service-general-revenue-excl-bullet-municipal",
+      "title": "公債費充当一般財源等額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-debt-service-general-revenue-excl-bullet-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-debt-service-general-revenue-excl-enterprise-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-debt-service-general-revenue-excl-enterprise-municipal",
+      "title": "公債費充当一般財源等額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-debt-service-general-revenue-excl-enterprise-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-debt-service-general-revenue-excl-onlending-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-debt-service-general-revenue-excl-onlending-municipal",
+      "title": "公債費充当一般財源等額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-debt-service-general-revenue-excl-onlending-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-debt-service-general-revenue-excl-quasi-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-debt-service-general-revenue-excl-quasi-municipal",
+      "title": "公債費充当一般財源等額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-debt-service-general-revenue-excl-quasi-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-debt-service-in-demand-project-adjustment-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-debt-service-in-demand-project-adjustment-municipal",
+      "title": "基準財政需要額に算入された公債費の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-debt-service-in-demand-project-adjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-debt-service-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-debt-service-ratio-municipal",
+      "title": "公債費比率の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-debt-service-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-deficit-bond-permission-threshold-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-deficit-bond-permission-threshold-municipal",
+      "title": "赤字により起債許可団体となる額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-deficit-bond-permission-threshold-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-disaster-recovery-in-demand-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-disaster-recovery-in-demand-municipal",
+      "title": "基準財政需要額に算入された災害復旧費等の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-disaster-recovery-in-demand-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-disaster-recovery-quasi-redemption-in-demand-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-disaster-recovery-quasi-redemption-in-demand-municipal",
+      "title": "基準財政需要額に算入された災害復旧費等の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-disaster-recovery-quasi-redemption-in-demand-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-ordinary-allocation-tax-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-ordinary-allocation-tax-municipal",
+      "title": "普通交付税額の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-ordinary-allocation-tax-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-parking-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-parking-real-balance-municipal",
+      "title": "駐車場整備事業の実質収支の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-parking-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-profit-business-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-profit-business-real-balance-municipal",
+      "title": "収益事業の実質収支の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-profit-business-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-quasi-debt-service-in-demand-project-adjustment-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-quasi-debt-service-in-demand-project-adjustment-municipal",
+      "title": "基準財政需要額に算入された公債費に準ずる支出の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-quasi-debt-service-in-demand-project-adjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-quasi-redemption-in-demand-density-adjustment-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-quasi-redemption-in-demand-density-adjustment-municipal",
+      "title": "基準財政需要額に算入された準元利償還金の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-quasi-redemption-in-demand-density-adjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-quasi-redemption-in-demand-project-adjustment-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-quasi-redemption-in-demand-project-adjustment-municipal",
+      "title": "基準財政需要額に算入された公債費の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-quasi-redemption-in-demand-project-adjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-real-balance-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-real-balance-total-municipal",
+      "title": "実質収支の合計の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-real-balance-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-redemption-in-demand-density-adjustment-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-redemption-in-demand-density-adjustment-municipal",
+      "title": "基準財政需要額に算入された元利償還金の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-redemption-in-demand-density-adjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-toll-road-real-balance-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-toll-road-real-balance-municipal",
+      "title": "有料道路事業の実質収支の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-toll-road-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-transfers-for-enterprise-bond-redemption-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-transfers-for-enterprise-bond-redemption-municipal",
+      "title": "公営企業債の償還に充てた繰入金の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-transfers-for-enterprise-bond-redemption-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-ward-counted-debt-service-act-article-five-four-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-ward-counted-debt-service-act-article-five-four-municipal",
+      "title": "算入公債費の額（総務大臣が定める額）の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-ward-counted-debt-service-act-article-five-four-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-status-ward-counted-debt-service-order-article-twelve-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-status-ward-counted-debt-service-order-article-twelve-municipal",
+      "title": "算入公債費の額（総務大臣が定める額）の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-status-ward-counted-debt-service-order-article-twelve-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:debt-ratio-temp-loan-ord-acct-total-temp-loan-interest-apr-to-may-municipal",
+      "kind": "municipality-ranking",
+      "key": "debt-ratio-temp-loan-ord-acct-total-temp-loan-interest-apr-to-may-municipal",
+      "title": "一時借入金の利子の市区町村ランキング",
+      "href": "/municipalities/ranking/debt-ratio-temp-loan-ord-acct-total-temp-loan-interest-apr-to-may-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:debt-service-by-nature-municipal",
       "kind": "municipality-ranking",
       "key": "debt-service-by-nature-municipal",
@@ -458,6 +1202,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:dependent-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "dependent-allowance-admin-prefecture",
+      "title": "一般行政職 扶養手当の市区町村ランキング",
+      "href": "/municipalities/ranking/dependent-allowance-admin-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:deposit-withdrawals-worker-households",
       "kind": "municipality-ranking",
       "key": "deposit-withdrawals-worker-households",
@@ -496,6 +1248,22 @@
       "title": "デザイン業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/design-service-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:designated-city-deputy-mayor-salary",
+      "kind": "municipality-ranking",
+      "key": "designated-city-deputy-mayor-salary",
+      "title": "政令指定都市の副市長の平均給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/designated-city-deputy-mayor-salary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:designated-city-mayor-salary",
+      "kind": "municipality-ranking",
+      "key": "designated-city-mayor-salary",
+      "title": "政令指定都市の市長の給料月額の市区町村ランキング",
+      "href": "/municipalities/ranking/designated-city-mayor-salary",
+      "published": false
     },
     {
       "id": "municipality-ranking:desktop-pc-household-ownership-rate",
@@ -714,6 +1482,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:diligence-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "diligence-allowance-admin-prefecture",
+      "title": "一般行政職 勤勉手当の市区町村ランキング",
+      "href": "/municipalities/ranking/diligence-allowance-admin-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:dining-table-set-household-ownership-rate",
       "kind": "municipality-ranking",
       "key": "dining-table-set-household-ownership-rate",
@@ -754,12 +1530,60 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:disaster-recovery-own-own-implementation-municipal",
+      "kind": "municipality-ranking",
+      "key": "disaster-recovery-own-own-implementation-municipal",
+      "title": "災害復旧事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/disaster-recovery-own-own-implementation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:disaster-recovery-own-subsidies-municipal",
+      "kind": "municipality-ranking",
+      "key": "disaster-recovery-own-subsidies-municipal",
+      "title": "災害復旧事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/disaster-recovery-own-subsidies-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:disaster-recovery-project-expense-municipal",
       "kind": "municipality-ranking",
       "key": "disaster-recovery-project-expense-municipal",
       "title": "災害復旧事業費の市区町村ランキング",
       "href": "/municipalities/ranking/disaster-recovery-project-expense-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:disaster-recovery-project-own-projects-disaster-recovery-projects-municipal",
+      "kind": "municipality-ranking",
+      "key": "disaster-recovery-project-own-projects-disaster-recovery-projects-municipal",
+      "title": "災害復旧事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/disaster-recovery-project-own-projects-disaster-recovery-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:disaster-recovery-subsidized-municipal",
+      "kind": "municipality-ranking",
+      "key": "disaster-recovery-subsidized-municipal",
+      "title": "災害復旧事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/disaster-recovery-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:disaster-recovery-subsidized-own-implementation-municipal",
+      "kind": "municipality-ranking",
+      "key": "disaster-recovery-subsidized-own-implementation-municipal",
+      "title": "災害復旧事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/disaster-recovery-subsidized-own-implementation-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:disaster-recovery-subsidized-subsidies-municipal",
+      "kind": "municipality-ranking",
+      "key": "disaster-recovery-subsidized-subsidies-municipal",
+      "title": "災害復旧事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/disaster-recovery-subsidized-subsidies-municipal",
+      "published": false
     },
     {
       "id": "municipality-ranking:disaster-relief-expense-municipal",
@@ -1176,6 +2000,54 @@
       "title": "寄附金の市区町村ランキング",
       "href": "/municipalities/ranking/donations-received-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:dormitory-residence-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "dormitory-residence-building-count-calendar-city",
+      "title": "1〜12月に着工した寮・寄宿舎の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/dormitory-residence-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dormitory-residence-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "dormitory-residence-building-count-starts",
+      "title": "寮・寄宿舎の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/dormitory-residence-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dormitory-residence-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "dormitory-residence-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した寮・寄宿舎の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/dormitory-residence-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dormitory-residence-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "dormitory-residence-building-planned-construction-cost",
+      "title": "寮・寄宿舎の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/dormitory-residence-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dormitory-residence-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "dormitory-residence-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した寮・寄宿舎の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/dormitory-residence-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:dormitory-residence-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "dormitory-residence-floor-area-starts",
+      "title": "寮・寄宿舎の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/dormitory-residence-floor-area-starts",
+      "published": false
     },
     {
       "id": "municipality-ranking:dormitory-student-residents",

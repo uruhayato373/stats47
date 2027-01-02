@@ -1,0 +1,45 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const businessConversionMajorIndustryEmployees3years: MetricConfig = {
+  "key": "business-conversion-major-industry-employees-3years",
+  "title": "別の大きな業種に移った事業所で働く人の数",
+  "description": "3年間続いて産業大分類が変わった民営事業所の従業者数。",
+  "unit": "人",
+  "category": "economy",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0000040855",
+    "cdCat01": "001",
+    "cdCat02": "022",
+    "displayName": "事業所・企業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0000040855"
+  },
+  "surveyId": "establishment-enterprise-census-survey",
+  "entities": [
+    "prefecture",
+    "city"
+  ],
+  "years": {
+    "years": [
+      1994
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "subtitle": "民営・産業大分類の間の転換",
+  "note": "民営の事業所が対象。3年前の前回の調査と比べた値。調査の方法が違う2009年以降の経済センサスの値とは、そのまま比べられない。市区町村は調査時点の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

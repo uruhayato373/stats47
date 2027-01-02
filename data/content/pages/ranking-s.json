@@ -2066,6 +2066,22 @@
       "published": true
     },
     {
+      "id": "ranking:scintigraphy-clinic-count",
+      "kind": "ranking",
+      "key": "scintigraphy-clinic-count",
+      "title": "RI検査（シンチグラム）をする診療所の数",
+      "href": "/ranking/scintigraphy-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:scintigraphy-hospital-count",
+      "kind": "ranking",
+      "key": "scintigraphy-hospital-count",
+      "title": "RI検査（シンチグラム）をする病院の数",
+      "href": "/ranking/scintigraphy-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:scissors-price",
       "kind": "ranking",
       "key": "scissors-price",
@@ -2416,6 +2432,14 @@
       "title": "船員保険船舶所有者数",
       "href": "/ranking/seamen-insurance-unemployment-shipowner-count",
       "published": true
+    },
+    {
+      "id": "ranking:seasonal-clinic-count",
+      "kind": "ranking",
+      "key": "seasonal-clinic-count",
+      "title": "特定の期間だけ開く診療所の数",
+      "href": "/ranking/seasonal-clinic-count",
+      "published": false
     },
     {
       "id": "ranking:seasonal-workers-rate",
@@ -3826,6 +3850,22 @@
       "published": true
     },
     {
+      "id": "ranking:senile-dementia-care-ward-bed-count",
+      "kind": "ranking",
+      "key": "senile-dementia-care-ward-bed-count",
+      "title": "高齢者の認知症の療養病棟の病床数",
+      "href": "/ranking/senile-dementia-care-ward-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:senile-dementia-care-ward-hospital-count",
+      "kind": "ranking",
+      "key": "senile-dementia-care-ward-hospital-count",
+      "title": "高齢者の認知症の療養病棟がある病院の数",
+      "href": "/ranking/senile-dementia-care-ward-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:senility-death-count",
       "kind": "ranking",
       "key": "senility-death-count",
@@ -4687,6 +4727,30 @@
       "key": "setoka-citrus-harvest-volume",
       "title": "せとか(かんきつ)の収穫量",
       "href": "/ranking/setoka-citrus-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:settlement-prepayment-municipal",
+      "kind": "ranking",
+      "key": "settlement-prepayment-municipal",
+      "title": "繰上償還金",
+      "href": "/ranking/settlement-prepayment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:settlement-reserve-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "settlement-reserve-withdrawal-municipal",
+      "title": "積立金取崩し額",
+      "href": "/ranking/settlement-reserve-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:settlement-reserves-municipal",
+      "kind": "ranking",
+      "key": "settlement-reserves-municipal",
+      "title": "積立金",
+      "href": "/ranking/settlement-reserves-municipal",
       "published": false
     },
     {
@@ -5722,6 +5786,30 @@
       "published": true
     },
     {
+      "id": "ranking:shiso-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "shiso-planted-area-second-municipality-share",
+      "title": "しその作付面積に占める上位市町村の割合",
+      "href": "/ranking/shiso-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:shiso-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "shiso-planted-area-third-municipality-share",
+      "title": "しその作付面積に占める上位市町村の割合",
+      "href": "/ranking/shiso-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:shiso-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "shiso-planted-area-top-municipality-share",
+      "title": "しその作付面積に占める上位市町村の割合",
+      "href": "/ranking/shiso-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:shiso-shipment-volume",
       "kind": "ranking",
       "key": "shiso-shipment-volume",
@@ -6546,6 +6634,1150 @@
       "published": true
     },
     {
+      "id": "ranking:single-department-clinic-after-hours-count-all",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-all",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-all",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-allergy",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-allergy",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-anal-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-anal-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-anesthesiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-anesthesiology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-breast-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-breast-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-breast-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-cardiovascular-medicine",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-cardiovascular-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-cardiovascular-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-cardiovascular-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-cosmetic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-cosmetic-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-cosmetic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-dermatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-dermatology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-diabetes-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-diabetes-medicine",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-diabetes-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-gastroenterological-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-gastroenterology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-gastroenterology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-gynecology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-hematology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-hematology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-hematology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-internal-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-internal-medicine",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-nephrology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-nephrology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-neurology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-neurology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-neurology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-neurosurgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-neurosurgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-obstetrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-obstetrics",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-obstetrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-obstetrics-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-obstetrics-gynecology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-obstetrics-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-ophthalmology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-ophthalmology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-orthopedics",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-orthopedics",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-otolaryngology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-otolaryngology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-pediatric-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-pediatric-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-pediatric-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-pediatrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-pediatrics",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-plastic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-plastic-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-psychiatry",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-psychiatry",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-psychosomatic-medicine",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-radiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-radiology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-rehabilitation",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-rehabilitation",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-respiratory-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-respiratory-medicine",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-rheumatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-rheumatology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-surgery",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-after-hours-count-urology",
+      "kind": "ranking",
+      "key": "single-department-clinic-after-hours-count-urology",
+      "title": "診療科が1つの診療所の診療時間外の患者数",
+      "href": "/ranking/single-department-clinic-after-hours-count-urology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-all",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-all",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-all",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-allergy",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-allergy",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-anal-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-anal-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-anesthesiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-anesthesiology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-breast-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-breast-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-breast-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-cardiovascular-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-cardiovascular-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-cardiovascular-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-cardiovascular-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-clinical-laboratory",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-clinical-laboratory",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-clinical-laboratory",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-cosmetic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-cosmetic-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-cosmetic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-dermatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-dermatology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-diabetes-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-diabetes-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-diabetes-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-emergency-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-emergency-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-emergency-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-gastroenterological-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-gastroenterology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-gastroenterology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-gynecology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-hematology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-hematology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-hematology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-infectious-disease-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-infectious-disease-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-infectious-disease-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-internal-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-internal-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-nephrology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-nephrology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-neurology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-neurology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-neurology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-neurosurgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-neurosurgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-obstetrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-obstetrics",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-obstetrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-obstetrics-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-obstetrics-gynecology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-obstetrics-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-ophthalmology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-ophthalmology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-orthopedics",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-orthopedics",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-otolaryngology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-otolaryngology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-pathology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-pathology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-pathology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-pediatric-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-pediatric-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-pediatric-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-pediatrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-pediatrics",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-plastic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-plastic-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-psychiatry",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-psychiatry",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-psychosomatic-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-radiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-radiology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-rehabilitation",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-rehabilitation",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-respiratory-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-respiratory-medicine",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-respiratory-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-respiratory-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-respiratory-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-rheumatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-rheumatology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-surgery",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-first-visit-count-urology",
+      "kind": "ranking",
+      "key": "single-department-clinic-first-visit-count-urology",
+      "title": "診療科が1つの診療所の初診患者数",
+      "href": "/ranking/single-department-clinic-first-visit-count-urology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-all",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-all",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-all",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-allergy",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-allergy",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-anal-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-anal-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-anesthesiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-anesthesiology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-breast-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-breast-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-breast-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-cardiovascular-medicine",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-cardiovascular-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-cardiovascular-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-cardiovascular-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-dermatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-dermatology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-diabetes-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-diabetes-medicine",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-diabetes-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-gastroenterological-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-gastroenterology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-gastroenterology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-gynecology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-internal-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-internal-medicine",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-nephrology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-nephrology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-neurosurgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-neurosurgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-obstetrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-obstetrics",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-obstetrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-obstetrics-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-obstetrics-gynecology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-obstetrics-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-ophthalmology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-ophthalmology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-orthopedics",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-orthopedics",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-otolaryngology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-otolaryngology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-pediatric-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-pediatric-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-pediatric-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-pediatrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-pediatrics",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-plastic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-plastic-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-psychiatry",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-psychiatry",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-psychosomatic-medicine",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-radiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-radiology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-rehabilitation",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-rehabilitation",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-respiratory-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-respiratory-medicine",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-rheumatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-rheumatology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-surgery",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-under-3-count-urology",
+      "kind": "ranking",
+      "key": "single-department-clinic-under-3-count-urology",
+      "title": "診療科が1つの診療所の3歳未満の患者数",
+      "href": "/ranking/single-department-clinic-under-3-count-urology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-all",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-all",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-all",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-allergy",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-allergy",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-allergy",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-anal-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-anal-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-anal-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-anesthesiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-anesthesiology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-anesthesiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-breast-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-breast-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-breast-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-cardiovascular-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-cardiovascular-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-cardiovascular-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-cardiovascular-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-cardiovascular-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-cardiovascular-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-clinical-laboratory",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-clinical-laboratory",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-clinical-laboratory",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-cosmetic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-cosmetic-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-cosmetic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-dermatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-dermatology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-dermatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-diabetes-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-diabetes-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-diabetes-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-emergency-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-emergency-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-emergency-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-gastroenterological-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-gastroenterological-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-gastroenterological-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-gastroenterology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-gastroenterology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-gastroenterology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-gynecology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-hematology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-hematology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-hematology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-infectious-disease-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-infectious-disease-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-infectious-disease-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-internal-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-internal-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-internal-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-nephrology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-nephrology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-nephrology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-neurology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-neurology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-neurology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-neurosurgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-neurosurgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-neurosurgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-obstetrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-obstetrics",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-obstetrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-obstetrics-gynecology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-obstetrics-gynecology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-obstetrics-gynecology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-ophthalmology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-ophthalmology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-ophthalmology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-orthopedics",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-orthopedics",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-orthopedics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-otolaryngology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-otolaryngology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-otolaryngology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-pathology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-pathology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-pathology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-pediatric-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-pediatric-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-pediatric-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-pediatrics",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-pediatrics",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-pediatrics",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-plastic-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-plastic-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-plastic-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-psychiatry",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-psychiatry",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-psychiatry",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-psychosomatic-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-psychosomatic-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-psychosomatic-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-radiology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-radiology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-radiology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-rehabilitation",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-rehabilitation",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-rehabilitation",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-respiratory-medicine",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-respiratory-medicine",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-respiratory-medicine",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-respiratory-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-respiratory-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-respiratory-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-rheumatology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-rheumatology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-rheumatology",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-surgery",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-surgery",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:single-department-clinic-visit-count-urology",
+      "kind": "ranking",
+      "key": "single-department-clinic-visit-count-urology",
+      "title": "診療科が1つの診療所の外来患者の延べ数",
+      "href": "/ranking/single-department-clinic-visit-count-urology",
+      "published": false
+    },
+    {
       "id": "ranking:single-elderly-60plus-households-mainly-agricultural-income",
       "kind": "ranking",
       "key": "single-elderly-60plus-households-mainly-agricultural-income",
@@ -7216,6 +8448,14 @@
       "title": "ゆとりある広さに住む65歳未満の単身世帯の割合",
       "href": "/ranking/single-under-65-spacious-housing-share",
       "published": true
+    },
+    {
+      "id": "ranking:single-year-balance-municipal",
+      "kind": "ranking",
+      "key": "single-year-balance-municipal",
+      "title": "単年度収支",
+      "href": "/ranking/single-year-balance-municipal",
+      "published": false
     },
     {
       "id": "ranking:single-year-balance-prefecture",
@@ -8346,6 +9586,30 @@
       "published": true
     },
     {
+      "id": "ranking:snap-pea-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "snap-pea-planted-area-second-municipality-share",
+      "title": "スナップえんどうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/snap-pea-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:snap-pea-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "snap-pea-planted-area-third-municipality-share",
+      "title": "スナップえんどうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/snap-pea-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:snap-pea-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "snap-pea-planted-area-top-municipality-share",
+      "title": "スナップえんどうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/snap-pea-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:snap-pea-shipment-volume",
       "kind": "ranking",
       "key": "snap-pea-shipment-volume",
@@ -8784,6 +10048,94 @@
       "title": "社会体育施設数",
       "href": "/ranking/social-sports-facility",
       "published": true
+    },
+    {
+      "id": "ranking:social-sports-facility-concurrent-staff",
+      "kind": "ranking",
+      "key": "social-sports-facility-concurrent-staff",
+      "title": "社会体育施設の兼任職員数",
+      "href": "/ranking/social-sports-facility-concurrent-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-count-by-location",
+      "kind": "ranking",
+      "key": "social-sports-facility-count-by-location",
+      "title": "社会体育施設の数（所在地別）",
+      "href": "/ranking/social-sports-facility-count-by-location",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-designated-manager-staff",
+      "kind": "ranking",
+      "key": "social-sports-facility-designated-manager-staff",
+      "title": "社会体育施設の指定管理者の職員数",
+      "href": "/ranking/social-sports-facility-designated-manager-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-full-time-staff",
+      "kind": "ranking",
+      "key": "social-sports-facility-full-time-staff",
+      "title": "社会体育施設の専任職員数",
+      "href": "/ranking/social-sports-facility-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-instruction-staff",
+      "kind": "ranking",
+      "key": "social-sports-facility-instruction-staff",
+      "title": "社会体育施設の職員数",
+      "href": "/ranking/social-sports-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-meeting-count",
+      "kind": "ranking",
+      "key": "social-sports-facility-meeting-count",
+      "title": "社会体育施設の集会や行事の開催件数",
+      "href": "/ranking/social-sports-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-meeting-participants",
+      "kind": "ranking",
+      "key": "social-sports-facility-meeting-participants",
+      "title": "社会体育施設の集会や行事の参加者数",
+      "href": "/ranking/social-sports-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-organization-count",
+      "kind": "ranking",
+      "key": "social-sports-facility-organization-count",
+      "title": "社会体育施設の団体数",
+      "href": "/ranking/social-sports-facility-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-part-time-staff",
+      "kind": "ranking",
+      "key": "social-sports-facility-part-time-staff",
+      "title": "社会体育施設の非常勤職員数",
+      "href": "/ranking/social-sports-facility-part-time-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-staff",
+      "kind": "ranking",
+      "key": "social-sports-facility-staff",
+      "title": "社会体育施設の職員数",
+      "href": "/ranking/social-sports-facility-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:social-sports-facility-users",
+      "kind": "ranking",
+      "key": "social-sports-facility-users",
+      "title": "社会体育施設の利用者数",
+      "href": "/ranking/social-sports-facility-users",
+      "published": false
     },
     {
       "id": "ranking:social-sports-staff",
@@ -11018,6 +12370,22 @@
       "published": true
     },
     {
+      "id": "ranking:spect-clinic-count",
+      "kind": "ranking",
+      "key": "spect-clinic-count",
+      "title": "SPECT検査をする診療所の数",
+      "href": "/ranking/spect-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:spect-hospital-count",
+      "kind": "ranking",
+      "key": "spect-hospital-count",
+      "title": "SPECT検査をする病院の数",
+      "href": "/ranking/spect-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:speed-sprayer-count-on-farms",
       "kind": "ranking",
       "key": "speed-sprayer-count-on-farms",
@@ -11448,6 +12816,54 @@
       "title": "スポーツドリンクの価格",
       "href": "/ranking/sports-drink-price",
       "published": true
+    },
+    {
+      "id": "ranking:sports-facility-all-count",
+      "kind": "ranking",
+      "key": "sports-facility-all-count",
+      "title": "社会体育施設と民間体育施設の数",
+      "href": "/ranking/sports-facility-all-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-facility-all-instruction-staff",
+      "kind": "ranking",
+      "key": "sports-facility-all-instruction-staff",
+      "title": "社会体育施設と民間体育施設の職員数",
+      "href": "/ranking/sports-facility-all-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-facility-all-meeting-count",
+      "kind": "ranking",
+      "key": "sports-facility-all-meeting-count",
+      "title": "社会体育施設と民間体育施設の集会や行事の開催件数",
+      "href": "/ranking/sports-facility-all-meeting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-facility-all-meeting-participants",
+      "kind": "ranking",
+      "key": "sports-facility-all-meeting-participants",
+      "title": "社会体育施設と民間体育施設の集会や行事の参加者数",
+      "href": "/ranking/sports-facility-all-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-facility-all-staff",
+      "kind": "ranking",
+      "key": "sports-facility-all-staff",
+      "title": "社会体育施設と民間体育施設の職員数",
+      "href": "/ranking/sports-facility-all-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:sports-facility-all-users",
+      "kind": "ranking",
+      "key": "sports-facility-all-users",
+      "title": "社会体育施設と民間体育施設の利用者数",
+      "href": "/ranking/sports-facility-all-users",
+      "published": false
     },
     {
       "id": "ranking:sports-facility-business-employee-count",
@@ -12602,12 +14018,60 @@
       "published": true
     },
     {
+      "id": "ranking:staff-salary-agri-forest-fish-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-agri-forest-fish-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-agri-forest-fish-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-agri-forest-fish-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-agri-forest-fish-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-agri-forest-fish-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:staff-salary-agriculture",
       "kind": "ranking",
       "key": "staff-salary-agriculture",
       "title": "農林水産部門の職員給",
       "href": "/ranking/staff-salary-agriculture",
       "published": true
+    },
+    {
+      "id": "ranking:staff-salary-agriculture-forestry-fisheries-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-agriculture-forestry-fisheries-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-agriculture-forestry-fisheries-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-agriculture-forestry-fisheries-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-agriculture-forestry-fisheries-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-agriculture-forestry-fisheries-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-agriculture-forestry-fisheries-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-agriculture-forestry-fisheries-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-agriculture-forestry-fisheries-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:staff-salary-assembly",
@@ -12618,12 +14082,108 @@
       "published": true
     },
     {
+      "id": "ranking:staff-salary-assembly-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-assembly-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-assembly-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-assembly-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-assembly-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-assembly-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-assembly-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-assembly-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-assembly-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-assembly-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-assembly-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-assembly-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-assembly-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-assembly-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-assembly-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-assembly-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-assembly-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-assembly-total-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:staff-salary-civil-works",
       "kind": "ranking",
       "key": "staff-salary-civil-works",
       "title": "土木部門の職員給",
       "href": "/ranking/staff-salary-civil-works",
       "published": true
+    },
+    {
+      "id": "ranking:staff-salary-civil-works-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-civil-works-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-civil-works-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-civil-works-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-civil-works-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-civil-works-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-civil-works-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-civil-works-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-civil-works-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-civil-works-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-civil-works-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-civil-works-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-civil-works-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-civil-works-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-civil-works-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-civil-works-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-civil-works-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-civil-works-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:staff-salary-commerce",
@@ -12634,12 +14194,156 @@
       "published": true
     },
     {
+      "id": "ranking:staff-salary-commerce-industry-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-commerce-industry-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-commerce-industry-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-commerce-industry-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-commerce-industry-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-commerce-industry-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-commerce-industry-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-commerce-industry-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-commerce-industry-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-commerce-industry-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-commerce-industry-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-commerce-industry-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-commerce-industry-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-commerce-industry-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-commerce-industry-total-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:staff-salary-education",
       "kind": "ranking",
       "key": "staff-salary-education",
       "title": "教育部門の職員給",
       "href": "/ranking/staff-salary-education",
       "published": true
+    },
+    {
+      "id": "ranking:staff-salary-education-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-education-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-education-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-education-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-education-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-education-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-education-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-education-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-education-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-education-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-education-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-education-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-education-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-education-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-education-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-education-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-education-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-education-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-fire-service-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-fire-service-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-fire-service-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-fire-service-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-fire-service-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-fire-service-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-fire-service-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-fire-service-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-fire-service-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-fire-service-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-fire-service-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-fire-service-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-fire-service-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-fire-service-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-fire-service-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-fire-service-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-fire-service-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-fire-service-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:staff-salary-general-affairs",
@@ -12650,12 +14354,108 @@
       "published": true
     },
     {
+      "id": "ranking:staff-salary-general-affairs-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-general-affairs-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-general-affairs-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-general-affairs-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-general-affairs-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-general-affairs-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-general-affairs-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-general-affairs-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-general-affairs-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-general-affairs-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-general-affairs-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-general-affairs-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-general-affairs-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-general-affairs-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-general-affairs-total-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:staff-salary-labor",
       "kind": "ranking",
       "key": "staff-salary-labor",
       "title": "労働部門の職員給",
       "href": "/ranking/staff-salary-labor",
       "published": true
+    },
+    {
+      "id": "ranking:staff-salary-labor-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-labor-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-labor-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-labor-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-labor-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-labor-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-labor-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-labor-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-labor-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-labor-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-labor-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-labor-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-labor-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-labor-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-labor-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-labor-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-labor-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-labor-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:staff-salary-police",
@@ -12674,12 +14474,116 @@
       "published": true
     },
     {
+      "id": "ranking:staff-salary-sanitation-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-sanitation-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-sanitation-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-sanitation-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-sanitation-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-sanitation-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-sanitation-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-sanitation-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-sanitation-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-sanitation-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-sanitation-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-sanitation-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-sanitation-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-sanitation-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-sanitation-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-sanitation-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-sanitation-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-sanitation-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-tax-administration-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-tax-administration-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-tax-administration-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-tax-administration-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-tax-administration-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-tax-administration-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-tax-administration-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-tax-administration-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-tax-administration-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-tax-administration-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-tax-administration-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-tax-administration-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-tax-administration-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-tax-administration-total-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:staff-salary-taxation",
       "kind": "ranking",
       "key": "staff-salary-taxation",
       "title": "税務部門の職員給",
       "href": "/ranking/staff-salary-taxation",
       "published": true
+    },
+    {
+      "id": "ranking:staff-salary-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:staff-salary-total-prefecture",
@@ -12690,12 +14594,92 @@
       "published": true
     },
     {
+      "id": "ranking:staff-salary-total-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-total-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-total-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-total-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-total-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-total-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-total-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-total-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-total-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-total-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-total-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-total-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:staff-salary-welfare",
       "kind": "ranking",
       "key": "staff-salary-welfare",
       "title": "福祉部門の職員給",
       "href": "/ranking/staff-salary-welfare",
       "published": true
+    },
+    {
+      "id": "ranking:staff-salary-welfare-project-funded-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-welfare-project-funded-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-welfare-project-funded-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-welfare-staff-salaries-branch-offices-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-welfare-staff-salaries-branch-offices-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-welfare-staff-salaries-branch-offices-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-welfare-staff-salaries-facility-staff-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-welfare-staff-salaries-facility-staff-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-welfare-staff-salaries-facility-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-welfare-staff-salaries-head-office-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-welfare-staff-salaries-head-office-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-welfare-staff-salaries-head-office-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-welfare-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-welfare-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-welfare-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:staff-salary-welfare-total-municipal",
+      "kind": "ranking",
+      "key": "staff-salary-welfare-total-municipal",
+      "title": "職員給",
+      "href": "/ranking/staff-salary-welfare-total-municipal",
+      "published": false
     },
     {
       "id": "ranking:staff-single-assignment-allowance-prefecture",
@@ -12896,6 +14880,14 @@
       "title": "災害復旧の国の負担率を決める標準税収入額",
       "href": "/ranking/standard-tax-revenue-for-disaster-subsidy",
       "published": true
+    },
+    {
+      "id": "ranking:standard-tax-revenue-municipal",
+      "kind": "ranking",
+      "key": "standard-tax-revenue-municipal",
+      "title": "標準税収入額等",
+      "href": "/ranking/standard-tax-revenue-municipal",
+      "published": false
     },
     {
       "id": "ranking:standard-tax-revenue-prefecture",
@@ -13410,12 +15402,52 @@
       "published": true
     },
     {
+      "id": "ranking:steel-frame-structure-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "steel-frame-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した鉄骨造の建築物の棟数",
+      "href": "/ranking/steel-frame-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:steel-frame-structure-building-count-starts",
+      "kind": "ranking",
+      "key": "steel-frame-structure-building-count-starts",
+      "title": "鉄骨造の建築物の着工棟数",
+      "href": "/ranking/steel-frame-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:steel-frame-structure-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "steel-frame-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した鉄骨造の建築物の床面積",
+      "href": "/ranking/steel-frame-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:steel-frame-structure-building-floor-area-starts",
       "kind": "ranking",
       "key": "steel-frame-structure-building-floor-area-starts",
       "title": "鉄骨造の建築物の着工床面積",
       "href": "/ranking/steel-frame-structure-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:steel-frame-structure-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "steel-frame-structure-building-planned-construction-cost",
+      "title": "鉄骨造の建築物の工事費予定額",
+      "href": "/ranking/steel-frame-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した鉄骨造の建築物の工事費予定額",
+      "href": "/ranking/steel-frame-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:steel-frame-works-contractor-completed-construction",
@@ -13482,12 +15514,52 @@
       "published": true
     },
     {
+      "id": "ranking:steel-reinforced-concrete-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "steel-reinforced-concrete-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した鉄骨鉄筋コンクリート造の建築物の工事費予定額",
+      "href": "/ranking/steel-reinforced-concrete-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:steel-reinforced-concrete-structure-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "steel-reinforced-concrete-structure-building-count-calendar-city",
+      "title": "1〜12月に着工した鉄骨鉄筋コンクリート造の建築物の棟数",
+      "href": "/ranking/steel-reinforced-concrete-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:steel-reinforced-concrete-structure-building-count-starts",
+      "kind": "ranking",
+      "key": "steel-reinforced-concrete-structure-building-count-starts",
+      "title": "鉄骨鉄筋コンクリート造の建築物の着工棟数",
+      "href": "/ranking/steel-reinforced-concrete-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:steel-reinforced-concrete-structure-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "steel-reinforced-concrete-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した鉄骨鉄筋コンクリート造の建築物の床面積",
+      "href": "/ranking/steel-reinforced-concrete-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:steel-reinforced-concrete-structure-building-floor-area-starts",
       "kind": "ranking",
       "key": "steel-reinforced-concrete-structure-building-floor-area-starts",
       "title": "鉄骨鉄筋コンクリート造の建築物の着工床面積",
       "href": "/ranking/steel-reinforced-concrete-structure-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:steel-reinforced-concrete-structure-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "steel-reinforced-concrete-structure-building-planned-construction-cost",
+      "title": "鉄骨鉄筋コンクリート造の建築物の工事費予定額",
+      "href": "/ranking/steel-reinforced-concrete-structure-building-planned-construction-cost",
+      "published": false
     },
     {
       "id": "ranking:steel-scrap-wholesale-establishments",
@@ -13648,6 +15720,22 @@
       "title": "ステレオの価格",
       "href": "/ranking/stereo-system-price",
       "published": true
+    },
+    {
+      "id": "ranking:sterile-room-hospital-count",
+      "kind": "ranking",
+      "key": "sterile-room-hospital-count",
+      "title": "無菌治療室がある病院の数",
+      "href": "/ranking/sterile-room-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sterile-room-patient-day-count",
+      "kind": "ranking",
+      "key": "sterile-room-patient-day-count",
+      "title": "無菌治療室の患者の延べ数",
+      "href": "/ranking/sterile-room-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:sterile-treatment-room-bed-count",
@@ -14184,6 +16272,22 @@
       "title": "脳卒中の集中治療室（SCU）の病床数",
       "href": "/ranking/stroke-care-unit-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:stroke-care-unit-hospital-count",
+      "kind": "ranking",
+      "key": "stroke-care-unit-hospital-count",
+      "title": "脳卒中の集中治療室（SCU）がある病院の数",
+      "href": "/ranking/stroke-care-unit-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:stroke-care-unit-patient-day-count",
+      "kind": "ranking",
+      "key": "stroke-care-unit-patient-day-count",
+      "title": "脳卒中の集中治療室（SCU）の患者の延べ数",
+      "href": "/ranking/stroke-care-unit-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:stroke-under-treatment-person-count",
@@ -15472,6 +17576,134 @@
       "title": "測量会社で働く人の数",
       "href": "/ranking/surveying-business-workers",
       "published": true
+    },
+    {
+      "id": "ranking:surviving-private-establishment-employees-2years-to-2001",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-employees-2years-to-2001",
+      "title": "2年間続いた事業所で働く人の数",
+      "href": "/ranking/surviving-private-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-employees-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-employees-3years",
+      "title": "3年間続いた事業所で働く人の数",
+      "href": "/ranking/surviving-private-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-employees-5years-to-2001",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-employees-5years-to-2001",
+      "title": "5年間続いた事業所で働く人の数",
+      "href": "/ranking/surviving-private-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-employees-female-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-employees-female-3years",
+      "title": "3年間続いた事業所で働く女性の数",
+      "href": "/ranking/surviving-private-establishment-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-employees-male-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-employees-male-3years",
+      "title": "3年間続いた事業所で働く男性の数",
+      "href": "/ranking/surviving-private-establishment-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-previous-employees-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-previous-employees-3years",
+      "title": "3年間続いた事業所で3年前に働いていた人の数",
+      "href": "/ranking/surviving-private-establishment-previous-employees-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-previous-employees-female-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-previous-employees-female-3years",
+      "title": "3年間続いた事業所で3年前に働いていた女性の数",
+      "href": "/ranking/surviving-private-establishment-previous-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-previous-employees-male-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-previous-employees-male-3years",
+      "title": "3年間続いた事業所で3年前に働いていた男性の数",
+      "href": "/ranking/surviving-private-establishment-previous-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-share-2years-to-2001",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-share-2years-to-2001",
+      "title": "2年間続いた事業所の割合",
+      "href": "/ranking/surviving-private-establishment-share-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-share-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-share-3years",
+      "title": "3年間続いた事業所の割合",
+      "href": "/ranking/surviving-private-establishment-share-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishment-share-5years-to-2001",
+      "kind": "ranking",
+      "key": "surviving-private-establishment-share-5years-to-2001",
+      "title": "5年間続いた事業所の割合",
+      "href": "/ranking/surviving-private-establishment-share-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishments-2years-to-2001",
+      "kind": "ranking",
+      "key": "surviving-private-establishments-2years-to-2001",
+      "title": "2年間続いた事業所の数",
+      "href": "/ranking/surviving-private-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishments-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishments-3years",
+      "title": "3年間続いた事業所の数",
+      "href": "/ranking/surviving-private-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishments-5years-to-2001",
+      "kind": "ranking",
+      "key": "surviving-private-establishments-5years-to-2001",
+      "title": "5年間続いた事業所の数",
+      "href": "/ranking/surviving-private-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishments-including-unknown-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishments-including-unknown-3years",
+      "title": "3年間続いた事業所の数",
+      "href": "/ranking/surviving-private-establishments-including-unknown-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:surviving-private-establishments-previous-count-3years",
+      "kind": "ranking",
+      "key": "surviving-private-establishments-previous-count-3years",
+      "title": "3年間続いた事業所の3年前の数",
+      "href": "/ranking/surviving-private-establishments-previous-count-3years",
+      "published": false
     },
     {
       "id": "ranking:sushi-bento-manufacturing-industry-employee-count",

@@ -364,7 +364,7 @@ export const lumberWoodManufacturingValueAdded: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
@@ -381,8 +381,12 @@ export const lumberWoodManufacturingValueAdded: MetricConfig = {
         },
         "unit": "百万円/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "lumber-wood-manufacturing-value-added-per-employee"
       }
     ]
   },
-  "isActive": true,
+  "isActive": true
 };

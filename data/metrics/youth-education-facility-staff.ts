@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const youthEducationFacilityStaff: MetricConfig = {
   "key": "youth-education-facility-staff",
   "title": "青少年教育施設の職員数",
+  "subtitle": "都道府県別の集計表",
   "description": "青少年教育施設で働く職員の人数。専任・兼任・非常勤・指定管理者の合計。",
   "note": "青少年教育施設（少年自然の家・青年の家など）が対象。調査年の10月1日現在の状況。",
   "unit": "人",

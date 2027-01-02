@@ -5,7 +5,7 @@ export const lifelongLearningCenterMeetingParticipants: MetricConfig = {
   "key": "lifelong-learning-center-meeting-participants",
   "title": "生涯学習センターの集会や行事の参加者数",
   "description": "生涯学習センターが主催・共催した諸集会の参加者数。",
-  "note": "生涯学習センターが対象。調査の前年度1年間の実績。",
+  "note": "生涯学習センターが対象。調査の前年度1年間の実績。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -41,7 +41,10 @@ export const lifelongLearningCenterMeetingParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003080087"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -64,7 +67,10 @@ export const lifelongLearningCenterMeetingParticipants: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021303"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -72,7 +78,8 @@ export const lifelongLearningCenterMeetingParticipants: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -85,7 +92,7 @@ export const lifelongLearningCenterMeetingParticipants: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -104,5 +111,12 @@ export const lifelongLearningCenterMeetingParticipants: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366270",
+    "cdCat01": "320",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366270"
+  }
 };

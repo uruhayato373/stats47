@@ -5,7 +5,7 @@ export const communityCenterLikeFacilityUsers: MetricConfig = {
   "key": "community-center-like-facility-users",
   "title": "公民館類似施設の延べ利用者数",
   "description": "公民館類似施設を利用した人の延べ人数。団体利用と個人利用の合計。",
-  "note": "公民館類似施設（条例で置く公民館に似た施設）が対象。調査の前年度1年間の実績。",
+  "note": "公民館類似施設（条例で置く公民館に似た施設）が対象。調査の前年度1年間の実績。市区町村の値は政令指定都市だけ（仙台市を除く）。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -41,7 +41,10 @@ export const communityCenterLikeFacilityUsers: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021643"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -61,7 +64,10 @@ export const communityCenterLikeFacilityUsers: MetricConfig = {
         "displayName": "社会教育調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003079828"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -69,7 +75,8 @@ export const communityCenterLikeFacilityUsers: MetricConfig = {
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -82,7 +89,7 @@ export const communityCenterLikeFacilityUsers: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -101,5 +108,12 @@ export const communityCenterLikeFacilityUsers: MetricConfig = {
       }
     ]
   },
-  "isActive": true
+  "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003366271",
+    "cdCat01": "180",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003366271"
+  }
 };

@@ -10,7 +10,6 @@
     "rules",
     "oldRules",
     "smallArea",
-    "tables",
     "files"
   ],
   "additionalProperties": false,
@@ -304,79 +303,6 @@
           "reason": {
             "type": "string",
             "minLength": 1
-          },
-          "kind": {
-            "enum": [
-              "different-definition",
-              "value-error",
-              "no-value"
-            ],
-            "description": "外してよい理由はこの3つだけ。different-definition = 定義が違い、ほかの年や指標とつなげられない / value-error = 原表の値が誤っている / no-value = 県の値も市区町村の値も無い"
-          }
-        },
-        "allOf": [
-          {
-            "if": {
-              "properties": {
-                "decision": {
-                  "const": "excluded"
-                }
-              },
-              "required": [
-                "decision"
-              ]
-            },
-            "then": {
-              "required": [
-                "kind"
-              ]
-            },
-            "else": {
-              "not": {
-                "required": [
-                  "kind"
-                ]
-              }
-            }
-          }
-        ]
-      }
-    },
-    "tables": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": [
-          "statsDataId",
-          "decision",
-          "reason"
-        ],
-        "additionalProperties": false,
-        "properties": {
-          "statsDataId": {
-            "type": "string",
-            "pattern": "^\\d{10}$"
-          },
-          "decision": {
-            "enum": [
-              "implemented",
-              "covered",
-              "excluded",
-              "pending"
-            ],
-            "description": "implemented = 指標にした / covered = 公開中の指標に同じ値がある / excluded = 定義が違う・値が誤り・値が無いのどれか (kind 必須) / pending = まだ展開していない"
-          },
-          "reason": {
-            "type": "string",
-            "minLength": 1
-          },
-          "metricKeys": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "uniqueItems": true,
-            "minItems": 1
           },
           "kind": {
             "enum": [

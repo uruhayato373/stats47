@@ -7,7 +7,7 @@ export const businessTypeChangedEstablishmentCount: MetricConfig = {
   "unit": "事業所",
   "category": "economy",
   "description": "1999年と2001年のどちらの調査でも営業していた民営の事業所のうち、その間に主な事業の産業の分類が変わった事業所の数。",
-  "note": "主な事業が別の産業の分類に移った事業所を数える。",
+  "note": "主な事業が別の産業の分類に移った事業所を数える。市区町村の値は、事業内容が分からない事業所を除いた特別集計による。調査時点の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
   "source": {
     "kind": "external",
     "fetcherKey": "manual",
@@ -38,7 +38,8 @@ export const businessTypeChangedEstablishmentCount: MetricConfig = {
     "reason": "事業所・企業統計調査でこの項目の県別の表を確かめられた最後の回が2001年"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2001,
@@ -48,7 +49,7 @@ export const businessTypeChangedEstablishmentCount: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -58,5 +59,12 @@ export const businessTypeChangedEstablishmentCount: MetricConfig = {
     "isCalculated": false
   },
   "surveyId": "establishment-enterprise-census-survey",
-  "isActive": false
+  "isActive": false,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0000041613",
+    "cdCat01": "006",
+    "displayName": "事業所・企業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0000041613"
+  }
 };

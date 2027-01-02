@@ -83,7 +83,7 @@ export const governorMayorOfficeMeetingParticipants: MetricConfig = {
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolatePurples",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,
@@ -99,6 +99,11 @@ export const governorMayorOfficeMeetingParticipants: MetricConfig = {
         },
         "unit": "人/10万人",
         "decimalPlaces": 1
+      },
+      {
+        "type": "series",
+        "metric": "governor-mayor-office-meeting-participants-including-cosponsored",
+        "label": "主催と共催"
       }
     ]
   },

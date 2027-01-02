@@ -354,6 +354,14 @@
       "published": true
     },
     {
+      "id": "ranking:gamma-knife-cyber-knife-hospital-count",
+      "kind": "ranking",
+      "key": "gamma-knife-cyber-knife-hospital-count",
+      "title": "ガンマナイフやサイバーナイフがある病院の数",
+      "href": "/ranking/gamma-knife-cyber-knife-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:ganne-chestnut-cultivated-area",
       "kind": "ranking",
       "key": "ganne-chestnut-cultivated-area",
@@ -1042,6 +1050,14 @@
       "published": true
     },
     {
+      "id": "ranking:general-care-clinic-count",
+      "kind": "ranking",
+      "key": "general-care-clinic-count",
+      "title": "ふだんの診療をする診療所の数",
+      "href": "/ranking/general-care-clinic-count",
+      "published": false
+    },
+    {
       "id": "ranking:general-clerk-count",
       "kind": "ranking",
       "key": "general-clerk-count",
@@ -1128,6 +1144,38 @@
       "title": "診療科目別一般診療所数",
       "href": "/ranking/general-clinic-count-bronchoesophagology",
       "published": true
+    },
+    {
+      "id": "ranking:general-clinic-count-by-department-dentistry",
+      "kind": "ranking",
+      "key": "general-clinic-count-by-department-dentistry",
+      "title": "診療科目ごとの一般診療所数",
+      "href": "/ranking/general-clinic-count-by-department-dentistry",
+      "published": false
+    },
+    {
+      "id": "ranking:general-clinic-count-by-department-oral-surgery",
+      "kind": "ranking",
+      "key": "general-clinic-count-by-department-oral-surgery",
+      "title": "診療科目ごとの一般診療所数",
+      "href": "/ranking/general-clinic-count-by-department-oral-surgery",
+      "published": false
+    },
+    {
+      "id": "ranking:general-clinic-count-by-department-orthodontics",
+      "kind": "ranking",
+      "key": "general-clinic-count-by-department-orthodontics",
+      "title": "診療科目ごとの一般診療所数",
+      "href": "/ranking/general-clinic-count-by-department-orthodontics",
+      "published": false
+    },
+    {
+      "id": "ranking:general-clinic-count-by-department-pediatric-dentistry",
+      "kind": "ranking",
+      "key": "general-clinic-count-by-department-pediatric-dentistry",
+      "title": "診療科目ごとの一般診療所数",
+      "href": "/ranking/general-clinic-count-by-department-pediatric-dentistry",
+      "published": false
     },
     {
       "id": "ranking:general-clinic-count-cardiology",
@@ -2498,12 +2546,148 @@
       "published": true
     },
     {
+      "id": "ranking:general-machinery-2007-class-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-capital-equipment-ratio",
+      "title": "一般機械器具製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-cash-wages",
+      "title": "一般機械器具製造業の現金給与総額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-employee-count",
+      "title": "一般機械器具製造業の従業者数",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-establishment-count",
+      "title": "一般機械器具製造業の事業所数",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-establishments-30-299-employees",
+      "title": "一般機械器具製造業の事業所数",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-establishments-300-plus-employees",
+      "title": "一般機械器具製造業の事業所数",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-gross-value-added",
+      "title": "一般機械器具製造業の粗付加価値額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-other-revenue",
+      "title": "一般機械器具製造業のその他収入額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-raw-material-cost",
+      "title": "一般機械器具製造業の原材料使用額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-shipment-amount",
+      "title": "一般機械器具製造業の出荷額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-shipment-amount-per-employee",
+      "title": "一般機械器具製造業の従業者1人当たり出荷額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-shipment-location-quotient",
+      "title": "一般機械器具製造業の出荷額の特化係数",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める一般機械器具製造業の割合",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-tangible-fixed-assets",
+      "title": "一般機械器具製造業の有形固定資産額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-value-added",
+      "title": "一般機械器具製造業の付加価値額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-2007-class-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "general-machinery-2007-class-manufacturing-value-added-per-employee",
+      "title": "一般機械器具製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/general-machinery-2007-class-manufacturing-value-added-per-employee",
+      "published": false
+    },
+    {
       "id": "ranking:general-machinery-assembler-count",
       "kind": "ranking",
       "key": "general-machinery-assembler-count",
       "title": "産業機械などの組み立ての仕事をする人の人数",
       "href": "/ranking/general-machinery-assembler-count",
       "published": true
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-capital-equipment-ratio",
+      "title": "はん用機械製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/general-machinery-manufacturing-capital-equipment-ratio",
+      "published": false
     },
     {
       "id": "ranking:general-machinery-manufacturing-capital-investment",
@@ -2538,6 +2722,38 @@
       "published": true
     },
     {
+      "id": "ranking:general-machinery-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-establishments-30-299-employees",
+      "title": "はん用機械製造業の事業所数",
+      "href": "/ranking/general-machinery-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-establishments-300-plus-employees",
+      "title": "はん用機械製造業の事業所数",
+      "href": "/ranking/general-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-gross-value-added",
+      "title": "はん用機械製造業の粗付加価値額",
+      "href": "/ranking/general-machinery-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-other-revenue",
+      "title": "はん用機械製造業のその他収入額",
+      "href": "/ranking/general-machinery-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:general-machinery-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "general-machinery-manufacturing-raw-material-cost",
@@ -2554,12 +2770,52 @@
       "published": true
     },
     {
+      "id": "ranking:general-machinery-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-shipment-amount-per-employee",
+      "title": "はん用機械製造業の従業者1人当たり出荷額",
+      "href": "/ranking/general-machinery-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-shipment-location-quotient",
+      "title": "はん用機械製造業の出荷額の特化係数",
+      "href": "/ranking/general-machinery-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占めるはん用機械製造業の割合",
+      "href": "/ranking/general-machinery-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-tangible-fixed-assets",
+      "title": "はん用機械製造業の有形固定資産額",
+      "href": "/ranking/general-machinery-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:general-machinery-manufacturing-value-added",
       "kind": "ranking",
       "key": "general-machinery-manufacturing-value-added",
       "title": "はん用機械製造業の付加価値額",
       "href": "/ranking/general-machinery-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:general-machinery-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "general-machinery-manufacturing-value-added-per-employee",
+      "title": "はん用機械製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/general-machinery-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:general-machinery-repair-employee-count",
@@ -4258,6 +4514,862 @@
       "published": false
     },
     {
+      "id": "ranking:goods-services-detail-entertainment-expense-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-agriculture-expense-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-assembly-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-civil-works-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-commerce-industry-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-education-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-fire-service-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-general-affairs-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-labor-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-of-which-recurring-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-sanitation-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-settled-amount-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-entertainment-expense-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-entertainment-expense-welfare-municipal",
+      "title": "物件費の交際費",
+      "href": "/ranking/goods-services-detail-entertainment-expense-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-agriculture-expense-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-assembly-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-civil-works-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-commerce-industry-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-education-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-fire-service-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-general-affairs-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-labor-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-of-which-recurring-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-sanitation-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-settled-amount-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-equipment-purchase-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-equipment-purchase-welfare-municipal",
+      "title": "物件費の備品購入費",
+      "href": "/ranking/goods-services-detail-equipment-purchase-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-agriculture-expense-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-assembly-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-civil-works-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-commerce-industry-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-education-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-fire-service-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-general-affairs-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-labor-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-of-which-recurring-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-sanitation-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-settled-amount-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-other-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-other-welfare-municipal",
+      "title": "物件費のその他の支出",
+      "href": "/ranking/goods-services-detail-other-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-agriculture-expense-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-assembly-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-civil-works-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-commerce-industry-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-education-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-fire-service-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-general-affairs-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-labor-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-of-which-recurring-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-sanitation-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-settled-amount-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-outsourcing-fee-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-outsourcing-fee-welfare-municipal",
+      "title": "物件費の委託料",
+      "href": "/ranking/goods-services-detail-outsourcing-fee-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-agriculture-expense-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-assembly-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-civil-works-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-commerce-industry-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-education-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-fire-service-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-general-affairs-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-labor-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-of-which-recurring-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-sanitation-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-settled-amount-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-services-expense-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-services-expense-welfare-municipal",
+      "title": "物件費の役務費",
+      "href": "/ranking/goods-services-detail-services-expense-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-agriculture-expense-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-assembly-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-civil-works-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-commerce-industry-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-education-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-fire-service-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-general-affairs-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-labor-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-of-which-recurring-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-sanitation-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-settled-amount-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-supplies-expense-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-supplies-expense-welfare-municipal",
+      "title": "物件費の需用費",
+      "href": "/ranking/goods-services-detail-supplies-expense-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-agriculture-expense-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-assembly-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-civil-works-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-commerce-industry-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-education-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-fire-service-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-general-affairs-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-labor-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-of-which-recurring-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-sanitation-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-total-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-total-welfare-municipal",
+      "title": "物件費",
+      "href": "/ranking/goods-services-detail-total-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-agriculture-expense-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-assembly-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-civil-works-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-commerce-industry-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-education-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-fire-service-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-general-affairs-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-labor-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-of-which-recurring-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-sanitation-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-settled-amount-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-travel-expense-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-travel-expense-welfare-municipal",
+      "title": "物件費の旅費",
+      "href": "/ranking/goods-services-detail-travel-expense-welfare-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-agriculture-expense-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-agriculture-expense-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-agriculture-expense-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-assembly-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-assembly-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-assembly-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-civil-works-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-civil-works-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-civil-works-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-commerce-industry-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-commerce-industry-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-education-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-education-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-education-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-fire-service-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-fire-service-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-fire-service-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-general-affairs-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-labor-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-labor-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-of-which-recurring-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-of-which-recurring-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-of-which-recurring-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-sanitation-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-sanitation-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-sanitation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-settled-amount-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-settled-amount-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-settled-amount-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:goods-services-detail-wages-welfare-municipal",
+      "kind": "ranking",
+      "key": "goods-services-detail-wages-welfare-municipal",
+      "title": "物件費の賃金",
+      "href": "/ranking/goods-services-detail-wages-welfare-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:goods-services-expense-municipal",
       "kind": "ranking",
       "key": "goods-services-expense-municipal",
@@ -4458,12 +5570,28 @@
       "published": true
     },
     {
+      "id": "ranking:governor-mayor-office-meeting-count-including-cosponsored",
+      "kind": "ranking",
+      "key": "governor-mayor-office-meeting-count-including-cosponsored",
+      "title": "知事や市町村長の部局の集会や行事の開催件数",
+      "href": "/ranking/governor-mayor-office-meeting-count-including-cosponsored",
+      "published": false
+    },
+    {
       "id": "ranking:governor-mayor-office-meeting-participants",
       "kind": "ranking",
       "key": "governor-mayor-office-meeting-participants",
       "title": "知事や市町村長の部局が主催する集会や行事の参加者数",
       "href": "/ranking/governor-mayor-office-meeting-participants",
       "published": true
+    },
+    {
+      "id": "ranking:governor-mayor-office-meeting-participants-including-cosponsored",
+      "kind": "ranking",
+      "key": "governor-mayor-office-meeting-participants-including-cosponsored",
+      "title": "知事や市町村長の部局の集会や行事の参加者数",
+      "href": "/ranking/governor-mayor-office-meeting-participants-including-cosponsored",
+      "published": false
     },
     {
       "id": "ranking:governor-mayor-office-sports-class-count",
@@ -5208,6 +6336,30 @@
       "title": "グリーンピースの作付面積",
       "href": "/ranking/green-pea-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:green-pea-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "green-pea-planted-area-second-municipality-share",
+      "title": "実えんどうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/green-pea-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:green-pea-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "green-pea-planted-area-third-municipality-share",
+      "title": "実えんどうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/green-pea-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:green-pea-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "green-pea-planted-area-top-municipality-share",
+      "title": "実えんどうの作付面積に占める上位市町村の割合",
+      "href": "/ranking/green-pea-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:green-pea-shipment-volume",
@@ -6896,6 +8048,22 @@
       "title": "新生児の回復治療室（GCU）の病床数",
       "href": "/ranking/growing-care-unit-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:growing-care-unit-hospital-count",
+      "kind": "ranking",
+      "key": "growing-care-unit-hospital-count",
+      "title": "新生児の治療回復室（GCU）がある病院の数",
+      "href": "/ranking/growing-care-unit-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:growing-care-unit-patient-day-count",
+      "kind": "ranking",
+      "key": "growing-care-unit-patient-day-count",
+      "title": "新生児の治療回復室（GCU）の患者の延べ数",
+      "href": "/ranking/growing-care-unit-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:guard-fence-installation-expenditure-prefecture",

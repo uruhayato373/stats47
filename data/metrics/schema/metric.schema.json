@@ -374,6 +374,33 @@
                   "properties": {
                     "axis": {
                       "enum": [
+                        "cat01",
+                        "cat02",
+                        "cat03",
+                        "cat04",
+                        "cat05",
+                        "cat06",
+                        "cat07",
+                        "cat08",
+                        "cat09"
+                      ]
+                    },
+                    "scheme": {
+                      "type": "string",
+                      "const": "code-name"
+                    }
+                  },
+                  "required": [
+                    "axis",
+                    "scheme"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "axis": {
+                      "enum": [
                         "area",
                         "cat01",
                         "cat02",
@@ -909,6 +936,33 @@
               "properties": {
                 "axis": {
                   "enum": [
+                    "cat01",
+                    "cat02",
+                    "cat03",
+                    "cat04",
+                    "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09"
+                  ]
+                },
+                "scheme": {
+                  "type": "string",
+                  "const": "code-name"
+                }
+              },
+              "required": [
+                "axis",
+                "scheme"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "axis": {
+                  "enum": [
                     "area",
                     "cat01",
                     "cat02",
@@ -1161,6 +1215,33 @@
                           "scheme": {
                             "type": "string",
                             "const": "seq-municipality"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05",
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
+                            ]
+                          },
+                          "scheme": {
+                            "type": "string",
+                            "const": "code-name"
                           }
                         },
                         "required": [

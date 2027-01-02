@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const hospitalPetPatientCount: MetricConfig = {
   "key": "hospital-pet-patient-count",
   "title": "病院でPET検査を受けた患者数",
+  "subtitle": "PET-CTを含む",
   "description": "病院でPET検査（PET-CTを含む）を受けた患者の数。",
   "note": "病院の所在地で数える。9月の1か月間の患者数。",
   "unit": "人",

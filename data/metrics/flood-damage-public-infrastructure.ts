@@ -33,19 +33,28 @@ export const floodDamagePublicInfrastructure: MetricConfig = {
       }
     },
     "displayName": "水害統計調査",
-    "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html",
+    "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html"
   },
   "supplementalSources": [
     {
-      "years": [2007, 2011, 2012, 2013, 2014],
+      "years": [
+        2007,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0003155647",
         "cdCat01": "1900",
         "displayName": "水害統計調査",
-        "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html",
+        "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/suigaitoukei/index.html"
       },
       "reason": "2014年以前は e-Stat データベース（statsDataId 0003155647）の値をそのまま公開している。2015年以降は国土交通省の公表 Excel（表-2）から取り込む (2026-12-14)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -62,13 +71,17 @@ export const floodDamagePublicInfrastructure: MetricConfig = {
         "displayName": "水害統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003155647"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
   ],
   "surveyId": "flood-statistics",
-  "note": "2014年以前は e-Stat データベース、2015年以降は国土交通省の公表 Excel（表-2）の値。2014年以前は該当する値のない県が値なし（空欄）、2015年以降は 0 と公表されている。年は暦年。",
+  "note": "2014年以前は e-Stat データベース、2015年以降は国土交通省の公表 Excel（表-2）の値。2014年以前は該当する値のない県が値なし（空欄）、2015年以降は 0 と公表されている。年は暦年。市区町村の値は2006〜2014年だけ。",
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "from": 2006,
@@ -77,29 +90,46 @@ export const floodDamagePublicInfrastructure: MetricConfig = {
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
+    "domain": {
+      "mode": "zero"
+    },
     "colorScheme": "interpolateReds",
-    "colorSchemeType": "sequential",
-    domain: { mode: "zero" },
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 0.01,
     "decimalPlaces": 1,
-    "displayUnit": "億円",
+    "displayUnit": "億円"
   },
   "calculation": {
     "isCalculated": false,
     "normalizationOptions": [
       {
-        "denominator": { "kind": "population", "per": 100000 },
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
         "unit": "百万円/10万人",
-        "decimalPlaces": 1,
+        "decimalPlaces": 1
       },
       {
-        "denominator": { "kind": "area", "per": 100 },
+        "denominator": {
+          "kind": "area",
+          "per": 100
+        },
         "unit": "百万円/100km²",
-        "decimalPlaces": 2,
-      },
-    ],
+        "decimalPlaces": 2
+      }
+    ]
   },
   "isActive": true,
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003155664",
+    "cdTab": "0130",
+    "cdCat01": "2200",
+    "valueScale": 0.001,
+    "displayName": "水害統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003155664"
+  }
 };

@@ -106,6 +106,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:basic-fiscal-demand-municipal",
+      "kind": "municipality-ranking",
+      "key": "basic-fiscal-demand-municipal",
+      "title": "基準財政需要額の市区町村ランキング",
+      "href": "/municipalities/ranking/basic-fiscal-demand-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:basic-fiscal-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "basic-fiscal-revenue-municipal",
+      "title": "基準財政収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/basic-fiscal-revenue-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:basic-materials-machinery-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "basic-materials-machinery-manufacturing-employee-count",
@@ -322,6 +338,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-cash-wages",
+      "title": "飲料・たばこ・飼料製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-employee-count",
+      "title": "飲料・たばこ・飼料製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishment-count",
+      "title": "飲料・たばこ・飼料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
+      "title": "飲料・たばこ・飼料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "title": "飲料・たばこ・飼料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-gross-value-added",
+      "title": "飲料・たばこ・飼料製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-other-revenue",
+      "title": "飲料・たばこ・飼料製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-raw-material-cost",
+      "title": "飲料・たばこ・飼料製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-shipment-amount",
+      "title": "飲料・たばこ・飼料製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:beverage-tobacco-feed-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "beverage-tobacco-feed-manufacturing-tangible-fixed-assets",
+      "title": "飲料・たばこ・飼料製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/beverage-tobacco-feed-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:beverages-excluding-milk-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "beverages-excluding-milk-retail-item-sales",
@@ -496,6 +592,558 @@
       "title": "ボイラ・原動機製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/boiler-engine-manufacturing-establishment-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-current-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-current-redemption-funding-earmarked-sources-municipal",
+      "title": "地方債の元利償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-current-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-current-redemption-interest-municipal",
+      "title": "地方債の元利償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-current-redemption-principal-municipal",
+      "title": "地方債の元利償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-current-redemption-redemption-funding-general-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-current-redemption-redemption-funding-general-revenue-municipal",
+      "title": "地方債の元利償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-current-redemption-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-current-redemption-total-municipal",
+      "title": "地方債の元利償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-i-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-i-current-redemption-interest-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-i-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-i-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-i-current-redemption-principal-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-i-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-i-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-i-current-redemption-total-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-i-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-i-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-i-redemption-funding-earmarked-sources-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-i-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-i-redemption-funding-general-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-i-redemption-funding-general-revenue-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引I）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-i-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-j-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-j-current-redemption-interest-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-j-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-j-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-j-current-redemption-principal-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-j-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-j-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-j-current-redemption-total-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-j-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-j-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-j-redemption-funding-earmarked-sources-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-j-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-difference-j-redemption-funding-general-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-difference-j-redemption-funding-general-revenue-municipal",
+      "title": "繰上償還分などを除いた元利償還額（差引J）の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-difference-j-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-enterprise-bond-redemption-current-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-current-principal-municipal",
+      "title": "公営企業債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-enterprise-bond-redemption-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-enterprise-bond-redemption-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-current-redemption-interest-municipal",
+      "title": "公営企業債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-enterprise-bond-redemption-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-enterprise-bond-redemption-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-current-redemption-total-municipal",
+      "title": "公営企業債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-enterprise-bond-redemption-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-enterprise-bond-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-funding-earmarked-sources-municipal",
+      "title": "公営企業債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-enterprise-bond-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-enterprise-bond-redemption-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-enterprise-bond-redemption-funding-gen-rev-municipal",
+      "title": "公営企業債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-enterprise-bond-redemption-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-onlending-bond-redemption-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-current-redemption-interest-municipal",
+      "title": "転貸債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-onlending-bond-redemption-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-onlending-bond-redemption-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-current-redemption-principal-municipal",
+      "title": "転貸債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-onlending-bond-redemption-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-onlending-bond-redemption-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-current-redemption-total-municipal",
+      "title": "転貸債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-onlending-bond-redemption-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-onlending-bond-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-funding-earmarked-sources-municipal",
+      "title": "転貸債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-onlending-bond-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-onlending-bond-redemption-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-onlending-bond-redemption-funding-gen-rev-municipal",
+      "title": "転貸債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-onlending-bond-redemption-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-enterprise-bonds-current-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-current-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-enterprise-bonds-current-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-enterprise-bonds-current-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-current-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-enterprise-bonds-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-enterprise-bonds-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-enterprise-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-enterprise-bonds-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-enterprise-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-enterprise-bonds-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-enterprise-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-enterprise-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-land-preacq-bonds-current-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-current-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-land-preacq-bonds-current-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-land-preacq-bonds-current-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-current-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-land-preacq-bonds-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-land-preacq-bonds-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-land-preacq-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-land-preacq-bonds-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-land-preacq-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-land-preacq-bonds-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-land-preacq-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-land-preacq-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-onlending-bonds-current-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-current-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-onlending-bonds-current-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-onlending-bonds-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-onlending-bonds-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-onlending-bonds-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-onlending-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-onlending-bonds-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-onlending-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-onlending-bonds-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-onlending-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-onlending-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-other-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-other-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-other-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-other-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-other-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-other-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-other-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-other-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-other-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-other-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-other-redemption-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-other-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-other-redemption-funding-general-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-other-redemption-funding-general-revenue-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-other-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-quasi-bonds-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-quasi-bonds-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-quasi-bonds-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-quasi-bonds-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-quasi-bonds-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-quasi-bonds-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-quasi-bonds-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-quasi-bonds-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-quasi-bonds-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-quasi-bonds-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-quasi-bonds-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-total-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-total-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-total-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-total-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-total-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-total-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-total-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-total-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-total-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-total-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-total-redemption-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-total-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-total-redemption-funding-general-revenue-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-total-redemption-funding-general-revenue-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-total-redemption-funding-general-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-voluntary-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-voluntary-current-redemption-interest-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-voluntary-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-voluntary-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-voluntary-current-redemption-principal-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-voluntary-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-voluntary-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-voluntary-current-redemption-total-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-voluntary-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-voluntary-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-voluntary-funding-earmarked-sources-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-voluntary-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-prepayment-voluntary-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-prepayment-voluntary-funding-gen-rev-municipal",
+      "title": "地方債の繰上償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-prepayment-voluntary-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-quasi-bond-redemption-current-redemption-interest-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-current-redemption-interest-municipal",
+      "title": "準公債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-quasi-bond-redemption-current-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-quasi-bond-redemption-current-redemption-principal-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-current-redemption-principal-municipal",
+      "title": "準公債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-quasi-bond-redemption-current-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-quasi-bond-redemption-current-redemption-total-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-current-redemption-total-municipal",
+      "title": "準公債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-quasi-bond-redemption-current-redemption-total-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-quasi-bond-redemption-funding-earmarked-sources-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-funding-earmarked-sources-municipal",
+      "title": "準公債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-quasi-bond-redemption-funding-earmarked-sources-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bond-prepayment-quasi-bond-redemption-funding-gen-rev-municipal",
+      "kind": "municipality-ranking",
+      "key": "bond-prepayment-quasi-bond-redemption-funding-gen-rev-municipal",
+      "title": "準公債の償還額の市区町村ランキング",
+      "href": "/municipalities/ranking/bond-prepayment-quasi-bond-redemption-funding-gen-rev-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bonus-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "bonus-admin-prefecture",
+      "title": "一般行政職 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/bonus-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bonus-all-prefecture",
+      "kind": "municipality-ranking",
+      "key": "bonus-all-prefecture",
+      "title": "全職種の職員 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/bonus-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bonus-education-prefecture",
+      "kind": "municipality-ranking",
+      "key": "bonus-education-prefecture",
+      "title": "教育公務員（教員など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/bonus-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:bonus-skilled-labor-prefecture",
+      "kind": "municipality-ranking",
+      "key": "bonus-skilled-labor-prefecture",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）の市区町村ランキング",
+      "href": "/municipalities/ranking/bonus-skilled-labor-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:book-magazine-publishing-employee-count",
@@ -930,6 +1578,94 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:business-conversion-establishment-employees-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-establishment-employees-2years-to-2001",
+      "title": "事業の中身を変えた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-establishment-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-establishment-employees-3years",
+      "title": "事業の中身を変えた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-establishment-employees-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-establishment-employees-5years-to-2001",
+      "title": "事業の中身を変えた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-establishments-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-establishments-3years",
+      "title": "事業の中身を変えた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-establishments-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-establishments-5years-to-2001",
+      "title": "事業の中身を変えた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-major-industry-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-major-industry-employees-3years",
+      "title": "別の大きな業種に移った事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-major-industry-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-major-industry-establishments-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-major-industry-establishments-3years",
+      "title": "別の大きな業種に移った事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-major-industry-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-middle-industry-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-middle-industry-employees-3years",
+      "title": "中分類を変えた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-middle-industry-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-middle-industry-establishments-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-middle-industry-establishments-3years",
+      "title": "同じ大分類の中で中分類を変えた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-middle-industry-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-minor-industry-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-minor-industry-employees-3years",
+      "title": "小分類を変えた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-minor-industry-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-conversion-minor-industry-establishments-3years",
+      "kind": "municipality-ranking",
+      "key": "business-conversion-minor-industry-establishments-3years",
+      "title": "同じ中分類の中で小分類を変えた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-conversion-minor-industry-establishments-3years",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:business-cooperative-employee-count",
       "kind": "municipality-ranking",
       "key": "business-cooperative-employee-count",
@@ -952,6 +1688,86 @@
       "title": "経営・金融・保険の専門職の人数の市区町村ランキング",
       "href": "/municipalities/ranking/business-finance-professional-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-cash-wages",
+      "title": "業務用機械製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-employee-count",
+      "title": "業務用機械製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-establishment-count",
+      "title": "業務用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-establishments-30-299-employees",
+      "title": "業務用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-establishments-300-plus-employees",
+      "title": "業務用機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-gross-value-added",
+      "title": "業務用機械製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-other-revenue",
+      "title": "業務用機械製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-raw-material-cost",
+      "title": "業務用機械製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-shipment-amount",
+      "title": "業務用機械製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-machinery-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "business-machinery-manufacturing-tangible-fixed-assets",
+      "title": "業務用機械製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/business-machinery-manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:business-sales-representative-count",
@@ -991,6 +1807,62 @@
       "key": "business-sideline-income-worker-households",
       "title": "事業・内職収入の市区町村ランキング",
       "href": "/municipalities/ranking/business-sideline-income-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-type-changed-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "business-type-changed-establishment-count",
+      "title": "事業の内容を変えた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-type-changed-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-unchanged-establishment-employees-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-unchanged-establishment-employees-2years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-unchanged-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-unchanged-establishment-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "business-unchanged-establishment-employees-3years",
+      "title": "事業の中身を変えずに続いた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-unchanged-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-unchanged-establishment-employees-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-unchanged-establishment-employees-5years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-unchanged-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-unchanged-establishments-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-unchanged-establishments-2years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-unchanged-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-unchanged-establishments-3years",
+      "kind": "municipality-ranking",
+      "key": "business-unchanged-establishments-3years",
+      "title": "事業の中身を変えずに続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-unchanged-establishments-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:business-unchanged-establishments-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "business-unchanged-establishments-5years-to-2001",
+      "title": "事業の中身を変えずに続いた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/business-unchanged-establishments-5years-to-2001",
       "published": false
     },
     {

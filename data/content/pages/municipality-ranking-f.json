@@ -2,6 +2,310 @@
   "version": 1,
   "pages": [
     {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-cash-wages",
+      "title": "金属製品製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-employee-count",
+      "title": "金属製品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-establishment-count",
+      "title": "金属製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-establishments-30-299-employees",
+      "title": "金属製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "title": "金属製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-gross-value-added",
+      "title": "金属製品製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-other-revenue",
+      "title": "金属製品製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-raw-material-cost",
+      "title": "金属製品製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-shipment-amount",
+      "title": "金属製品製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fabricated-metal-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "fabricated-metal-manufacturing-tangible-fixed-assets",
+      "title": "金属製品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/fabricated-metal-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-athletics-field-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-athletics-field-municipal",
+      "title": "陸上競技場の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-athletics-field-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-baseball-stadium-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-baseball-stadium-municipal",
+      "title": "野球場の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-baseball-stadium-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-childrens-hall-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-childrens-hall-municipal",
+      "title": "児童館の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-childrens-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-civic-hall-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-civic-hall-municipal",
+      "title": "公会堂・市民会館の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-civic-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-community-center-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-community-center-municipal",
+      "title": "公民館の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-community-center-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-elderly-rest-house-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-elderly-rest-house-municipal",
+      "title": "老人憩の家の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-elderly-rest-house-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-elderly-welfare-center-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-elderly-welfare-center-municipal",
+      "title": "老人福祉センターの使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-elderly-welfare-center-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-gymnasium-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-gymnasium-municipal",
+      "title": "体育館の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-gymnasium-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-kindergarten-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-kindergarten-municipal",
+      "title": "幼稚園の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-kindergarten-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-museum-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-museum-municipal",
+      "title": "博物館の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-museum-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-night-soil-facility-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-night-soil-facility-municipal",
+      "title": "し尿処理施設の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-night-soil-facility-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-nursery-average-nursery-fee-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-nursery-average-nursery-fee-municipal",
+      "title": "保育所の平均保育料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-nursery-average-nursery-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-nursery-fourth-tier-charge-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-nursery-fourth-tier-charge-municipal",
+      "title": "保育所の第4階層徴収金の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-nursery-fourth-tier-charge-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-base-fee-public-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-base-fee-public-housing-municipal",
+      "title": "公営住宅等の使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-base-fee-public-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-athletics-field-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-athletics-field-municipal",
+      "title": "陸上競技場の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-athletics-field-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-baseball-stadium-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-baseball-stadium-municipal",
+      "title": "野球場の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-baseball-stadium-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-childrens-hall-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-childrens-hall-municipal",
+      "title": "児童館の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-childrens-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-civic-hall-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-civic-hall-municipal",
+      "title": "公会堂・市民会館の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-civic-hall-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-community-center-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-community-center-municipal",
+      "title": "公民館の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-community-center-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-elderly-rest-house-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-elderly-rest-house-municipal",
+      "title": "老人憩の家の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-elderly-rest-house-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-elderly-welfare-center-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-elderly-welfare-center-municipal",
+      "title": "老人福祉センターの使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-elderly-welfare-center-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-gymnasium-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-gymnasium-municipal",
+      "title": "体育館の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-gymnasium-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-kindergarten-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-kindergarten-municipal",
+      "title": "幼稚園の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-kindergarten-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-museum-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-museum-municipal",
+      "title": "博物館の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-museum-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-night-soil-facility-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-night-soil-facility-municipal",
+      "title": "し尿処理施設の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-night-soil-facility-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-nursery-average-nursery-fee-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-nursery-average-nursery-fee-municipal",
+      "title": "保育所の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-nursery-average-nursery-fee-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "title": "保育所の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-nursery-fourth-tier-charge-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:facility-fee-fee-revenue-total-public-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "facility-fee-fee-revenue-total-public-housing-municipal",
+      "title": "公営住宅等の使用料・手数料収入の市区町村ランキング",
+      "href": "/municipalities/ranking/facility-fee-fee-revenue-total-public-housing-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:family-workers",
       "kind": "municipality-ranking",
       "key": "family-workers",
@@ -938,6 +1242,54 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:finance-insurance-building-count-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "finance-insurance-building-count-calendar-city",
+      "title": "1〜12月に着工した金融業・保険業用の建築物の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/finance-insurance-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:finance-insurance-building-count-starts",
+      "kind": "municipality-ranking",
+      "key": "finance-insurance-building-count-starts",
+      "title": "金融業・保険業用の建築物の着工棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/finance-insurance-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:finance-insurance-building-floor-area-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "finance-insurance-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した金融業・保険業用の建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/finance-insurance-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:finance-insurance-building-floor-area-starts",
+      "kind": "municipality-ranking",
+      "key": "finance-insurance-building-floor-area-starts",
+      "title": "金融業・保険業用の建築物の着工床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/finance-insurance-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:finance-insurance-building-planned-construction-cost",
+      "kind": "municipality-ranking",
+      "key": "finance-insurance-building-planned-construction-cost",
+      "title": "金融業・保険業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/finance-insurance-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:finance-insurance-building-planned-construction-cost-calendar-city",
+      "kind": "municipality-ranking",
+      "key": "finance-insurance-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した金融業・保険業用の建築物の工事費予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/finance-insurance-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:finance-insurance-employed-ratio",
       "kind": "municipality-ranking",
       "key": "finance-insurance-employed-ratio",
@@ -1234,12 +1586,36 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:flood-above-floor-50-to-99cm-house-count",
+      "kind": "municipality-ranking",
+      "key": "flood-above-floor-50-to-99cm-house-count",
+      "title": "水害の被災家屋の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-above-floor-50-to-99cm-house-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-above-floor-inundated-house-count",
+      "kind": "municipality-ranking",
+      "key": "flood-above-floor-inundated-house-count",
+      "title": "水害の被災家屋の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-above-floor-inundated-house-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:flood-above-floor-inundated-household-count",
       "kind": "municipality-ranking",
       "key": "flood-above-floor-inundated-household-count",
       "title": "水害で床上浸水した世帯の数の市区町村ランキング",
       "href": "/municipalities/ranking/flood-above-floor-inundated-household-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:flood-above-floor-over-100cm-house-count",
+      "kind": "municipality-ranking",
+      "key": "flood-above-floor-over-100cm-house-count",
+      "title": "水害の被災家屋の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-above-floor-over-100cm-house-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:flood-above-floor-under-50cm-house-count",
@@ -1250,12 +1626,68 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:flood-below-floor-inundated-house-count",
+      "kind": "municipality-ranking",
+      "key": "flood-below-floor-inundated-house-count",
+      "title": "水害の被災家屋の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-below-floor-inundated-house-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:flood-below-floor-inundated-household-count",
       "kind": "municipality-ranking",
       "key": "flood-below-floor-inundated-household-count",
       "title": "水害で床下浸水した世帯の数の市区町村ランキング",
       "href": "/municipalities/ranking/flood-below-floor-inundated-household-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:flood-damage-assets-and-interruption-loss",
+      "kind": "municipality-ranking",
+      "key": "flood-damage-assets-and-interruption-loss",
+      "title": "水害一般資産等被害額の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damage-assets-and-interruption-loss",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-damage-crops",
+      "kind": "municipality-ranking",
+      "key": "flood-damage-crops",
+      "title": "水害一般資産等被害額の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damage-crops",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-damage-general-assets",
+      "kind": "municipality-ranking",
+      "key": "flood-damage-general-assets",
+      "title": "水害一般資産等被害額の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damage-general-assets",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-damage-public-infrastructure",
+      "kind": "municipality-ranking",
+      "key": "flood-damage-public-infrastructure",
+      "title": "水害公共土木施設被害額の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damage-public-infrastructure",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-damage-public-utilities",
+      "kind": "municipality-ranking",
+      "key": "flood-damage-public-utilities",
+      "title": "水害による公益事業の被害額の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damage-public-utilities",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-damage-total",
+      "kind": "municipality-ranking",
+      "key": "flood-damage-total",
+      "title": "水害被害額合計の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damage-total",
+      "published": false
     },
     {
       "id": "municipality-ranking:flood-damaged-business-establishment-count",
@@ -1274,12 +1706,44 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:flood-damaged-farm-fishery-household-count",
+      "kind": "municipality-ranking",
+      "key": "flood-damaged-farm-fishery-household-count",
+      "title": "水害で被災した農家・漁家の数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-damaged-farm-fishery-household-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:flood-damaged-house-building-count",
       "kind": "municipality-ranking",
       "key": "flood-damaged-house-building-count",
       "title": "水害の被災家屋の棟数の市区町村ランキング",
       "href": "/municipalities/ranking/flood-damaged-house-building-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:flood-destroyed-or-washed-away-house-count",
+      "kind": "municipality-ranking",
+      "key": "flood-destroyed-or-washed-away-house-count",
+      "title": "水害の被災家屋の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-destroyed-or-washed-away-house-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-destroyed-or-washed-away-household-count",
+      "kind": "municipality-ranking",
+      "key": "flood-destroyed-or-washed-away-household-count",
+      "title": "水害で住まいが全壊・流失した世帯の数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-destroyed-or-washed-away-household-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:flood-half-destroyed-house-count",
+      "kind": "municipality-ranking",
+      "key": "flood-half-destroyed-house-count",
+      "title": "水害の被災家屋の棟数の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-half-destroyed-house-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:flood-inundated-area",
@@ -1512,6 +1976,86 @@
       "title": "食料費（二人以上の世帯のうち勤労者世帯）の市区町村ランキング",
       "href": "/municipalities/ranking/food-expenditure-worker-households-national-survey",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-cash-wages",
+      "title": "食料品製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-employee-count",
+      "title": "食料品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-establishment-count",
+      "title": "食料品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-establishments-30-299-employees",
+      "title": "食料品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-establishments-300-plus-employees",
+      "title": "食料品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-gross-value-added",
+      "title": "食料品製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-other-revenue",
+      "title": "食料品製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-raw-material-cost",
+      "title": "食料品製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-shipment-amount-industrial-statistics",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-shipment-amount-industrial-statistics",
+      "title": "食料品製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-shipment-amount-industrial-statistics",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "food-manufacturing-tangible-fixed-assets",
+      "title": "食料品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:food-retail-employee-count",
@@ -2330,6 +2874,414 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-agri-forest-fish-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-commerce-industry-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-development-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-education-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-tourism-transport-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-adjustment-by-purpose-welfare-labor-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-adjustment-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-adjustment-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-agri-forest-fish-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-commerce-industry-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-development-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-education-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-tourism-transport-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-by-purpose-welfare-labor-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-loans-invest-equity-investment-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-loans-invest-equity-investment-municipal",
+      "title": "基金の運用による出資金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-loans-invest-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-agri-forest-fish-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-commerce-industry-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-development-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-education-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-tourism-transport-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-by-purpose-welfare-labor-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-cur-year-recovered-equity-investment-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-cur-year-recovered-equity-investment-municipal",
+      "title": "基金の運用による出資金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-cur-year-recovered-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-commerce-industry-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-development-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-education-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-tourism-transport-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-prev-year-end-balance-by-purpose-welfare-labor-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-prev-year-end-balance-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-prev-year-end-balance-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-year-end-balance-by-purpose-agri-forest-fish-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-year-end-balance-by-purpose-commerce-industry-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-year-end-balance-by-purpose-commerce-industry-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-year-end-balance-by-purpose-commerce-industry-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-lending-year-end-balance-by-purpose-tourism-transport-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-lending-year-end-balance-by-purpose-tourism-transport-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-lending-year-end-balance-by-purpose-tourism-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-current-year-adjustment-equity-investment-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-current-year-adjustment-equity-investment-municipal",
+      "title": "基金の運用による出資金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-current-year-adjustment-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-current-year-adjustment-loans-by-purpose-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-current-year-adjustment-loans-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-current-year-adjustment-loans-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-current-year-adjustment-loans-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-current-year-adjustment-loans-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-current-year-adjustment-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-current-year-loans-and-investment-loans-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-current-year-loans-and-investment-loans-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-current-year-loans-and-investment-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-current-year-recovered-principal-loans-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-current-year-recovered-principal-loans-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-current-year-recovered-principal-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-previous-year-end-balance-equity-investment-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-previous-year-end-balance-equity-investment-municipal",
+      "title": "基金の運用による出資金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-previous-year-end-balance-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-previous-year-end-balance-loans-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-previous-year-end-balance-loans-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-previous-year-end-balance-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-equity-investment-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-equity-investment-municipal",
+      "title": "基金の運用による出資金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-equity-investment-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-loans-by-purpose-development-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-development-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-development-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-loans-by-purpose-education-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-education-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-education-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-loans-by-purpose-housing-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-housing-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-housing-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-loans-by-purpose-other-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-other-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-other-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-loans-by-purpose-welfare-labor-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-by-purpose-welfare-labor-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-loans-by-purpose-welfare-labor-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fund-operation-lending-year-end-balance-loans-municipal",
+      "kind": "municipality-ranking",
+      "key": "fund-operation-lending-year-end-balance-loans-municipal",
+      "title": "基金の運用による貸付金の市区町村ランキング",
+      "href": "/municipalities/ranking/fund-operation-lending-year-end-balance-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:funds-to-carry-forward-municipal",
+      "kind": "municipality-ranking",
+      "key": "funds-to-carry-forward-municipal",
+      "title": "翌年度に繰り越すべき財源の市区町村ランキング",
+      "href": "/municipalities/ranking/funds-to-carry-forward-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:funeral-business-establishments",
       "kind": "municipality-ranking",
       "key": "funeral-business-establishments",
@@ -2464,6 +3416,86 @@
       "title": "家具の製造所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-maker-workers",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-cash-wages",
+      "title": "家具・装備品製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-employee-count",
+      "title": "家具・装備品製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-establishment-count",
+      "title": "家具・装備品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-establishments-30-299-employees",
+      "title": "家具・装備品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-establishments-300-plus-employees",
+      "title": "家具・装備品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-gross-value-added",
+      "title": "家具・装備品製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-other-revenue",
+      "title": "家具・装備品製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-raw-material-cost",
+      "title": "家具・装備品製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-shipment-amount",
+      "title": "家具・装備品製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "furniture-manufacturing-tangible-fixed-assets",
+      "title": "家具・装備品製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-manufacturing-tangible-fixed-assets",
+      "published": false
     },
     {
       "id": "municipality-ranking:furniture-retail-goods-seller-count",

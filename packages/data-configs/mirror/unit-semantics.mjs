@@ -152,6 +152,7 @@ const BASE_UNITS = [
   ["組合", "count"],
   ["法人", "count"],
   ["団体", "count"],
+  ["委員会", "count"],
   ["事業場", "count"],
   ["店舗", "count"],
   ["地区", "count"],
@@ -221,6 +222,7 @@ const BASE_UNITS = [
   ["分", "duration"],
   ["日", "duration"],
   ["年", "duration"],
+  ["か月", "duration"],
   ["歳", "age"],
   // NFKC は「℃」を「°C」(2 文字) に分解する。正規化後の形で持つ
   // (元の 1 文字で書くとカタログ側が一致しない。2026-08-12 にテストで検出)

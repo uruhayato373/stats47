@@ -1114,6 +1114,30 @@
       "published": true
     },
     {
+      "id": "ranking:okra-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "okra-planted-area-second-municipality-share",
+      "title": "オクラの作付面積に占める上位市町村の割合",
+      "href": "/ranking/okra-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:okra-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "okra-planted-area-third-municipality-share",
+      "title": "オクラの作付面積に占める上位市町村の割合",
+      "href": "/ranking/okra-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:okra-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "okra-planted-area-top-municipality-share",
+      "title": "オクラの作付面積に占める上位市町村の割合",
+      "href": "/ranking/okra-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:okra-shipment-volume",
       "kind": "ranking",
       "key": "okra-shipment-volume",
@@ -1127,6 +1151,390 @@
       "key": "okusankichi-japanese-pear-cultivated-area",
       "title": "晩三吉(日本なし)の栽培面積",
       "href": "/ranking/okusankichi-japanese-pear-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-balance-carryover-or-deferred-medical-costs-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-balance-carryover-or-deferred-medical-costs-municipal",
+      "title": "老人保健医療事業会計の医療諸費",
+      "href": "/ranking/old-age-health-account-balance-carryover-or-deferred-medical-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-balance-carryover-or-deferred-other-costs-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-balance-carryover-or-deferred-other-costs-municipal",
+      "title": "老人保健医療事業会計のその他の経費",
+      "href": "/ranking/old-age-health-account-balance-carryover-or-deferred-other-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-balance-next-year-settlement-settlement-grant-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-balance-next-year-settlement-settlement-grant-municipal",
+      "title": "老人保健医療事業会計の精算交付額",
+      "href": "/ranking/old-age-health-account-balance-next-year-settlement-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-balance-next-year-settlement-settlement-refund-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-balance-next-year-settlement-settlement-refund-municipal",
+      "title": "老人保健医療事業会計の精算還付額",
+      "href": "/ranking/old-age-health-account-balance-next-year-settlement-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-balance-real-balance-after-settlement-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-balance-real-balance-after-settlement-municipal",
+      "title": "老人保健医療事業会計の実質収支額",
+      "href": "/ranking/old-age-health-account-balance-real-balance-after-settlement-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-balance-real-balance-before-settlement-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-balance-real-balance-before-settlement-municipal",
+      "title": "老人保健医療事業会計の実質収支額",
+      "href": "/ranking/old-age-health-account-balance-real-balance-before-settlement-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-expenditure-total-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-expenditure-total-municipal",
+      "title": "老人保健医療事業会計の歳出合計",
+      "href": "/ranking/old-age-health-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-general-affairs-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-general-affairs-municipal",
+      "title": "老人保健医療事業会計の総務費",
+      "href": "/ranking/old-age-health-account-expenditure-general-affairs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-general-affairs-other-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-general-affairs-other-municipal",
+      "title": "老人保健医療事業会計の総務費のその他",
+      "href": "/ranking/old-age-health-account-expenditure-general-affairs-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-general-affairs-personnel-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-general-affairs-personnel-municipal",
+      "title": "老人保健医療事業会計の人件費",
+      "href": "/ranking/old-age-health-account-expenditure-general-affairs-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-medical-costs-elderly-home-nursing-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-elderly-home-nursing-municipal",
+      "title": "老人保健医療事業会計の老人訪問看護療養費",
+      "href": "/ranking/old-age-health-account-expenditure-medical-costs-elderly-home-nursing-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-medical-costs-medical-benefits-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-medical-benefits-municipal",
+      "title": "老人保健医療事業会計の医療給付費",
+      "href": "/ranking/old-age-health-account-expenditure-medical-costs-medical-benefits-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-medical-costs-medical-expenses-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-medical-expenses-municipal",
+      "title": "老人保健医療事業会計の医療費",
+      "href": "/ranking/old-age-health-account-expenditure-medical-costs-medical-expenses-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-medical-costs-medical-payments-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-medical-payments-municipal",
+      "title": "老人保健医療事業会計の医療支給費",
+      "href": "/ranking/old-age-health-account-expenditure-medical-costs-medical-payments-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-medical-costs-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-municipal",
+      "title": "老人保健医療事業会計の医療諸費",
+      "href": "/ranking/old-age-health-account-expenditure-medical-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-medical-costs-review-payment-fees-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-medical-costs-review-payment-fees-municipal",
+      "title": "老人保健医療事業会計の審査支払手数料",
+      "href": "/ranking/old-age-health-account-expenditure-medical-costs-review-payment-fees-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-other-spending-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-other-spending-municipal",
+      "title": "老人保健医療事業会計のその他の支出",
+      "href": "/ranking/old-age-health-account-expenditure-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "title": "老人保健医療事業会計の前年度繰上充用金",
+      "href": "/ranking/old-age-health-account-expenditure-prior-year-advance-appropriation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-expenditure-transfers-out-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-expenditure-transfers-out-municipal",
+      "title": "老人保健医療事業会計の繰出金",
+      "href": "/ranking/old-age-health-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "title": "老人保健医療事業会計の地方公務員共済組合等負担金",
+      "href": "/ranking/old-age-health-account-personnel-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-other-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-other-municipal",
+      "title": "老人保健医療事業会計の人件費の状況のその他",
+      "href": "/ranking/old-age-health-account-personnel-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-personnel-total-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-personnel-total-municipal",
+      "title": "老人保健医療事業会計の人件費合計",
+      "href": "/ranking/old-age-health-account-personnel-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-retirement-pay-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-retirement-pay-municipal",
+      "title": "老人保健医療事業会計の退職金",
+      "href": "/ranking/old-age-health-account-personnel-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "title": "老人保健医療事業会計の基本給",
+      "href": "/ranking/old-age-health-account-personnel-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-municipal",
+      "title": "老人保健医療事業会計の職員給",
+      "href": "/ranking/old-age-health-account-personnel-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "title": "老人保健医療事業会計のその他の手当",
+      "href": "/ranking/old-age-health-account-personnel-staff-salaries-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "title": "老人保健医療事業会計の臨時職員給与",
+      "href": "/ranking/old-age-health-account-personnel-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-reference-april-salary-payment-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-reference-april-salary-payment-municipal",
+      "title": "老人保健医療事業会計の4月分給料支給額",
+      "href": "/ranking/old-age-health-account-reference-april-salary-payment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-reference-clerical-staff-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-reference-clerical-staff-municipal",
+      "title": "老人保健医療事業会計の次年度4月1日現在事務職員数",
+      "href": "/ranking/old-age-health-account-reference-clerical-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-reference-temporary-staff-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-reference-temporary-staff-municipal",
+      "title": "老人保健医療事業会計のうち臨時職員数",
+      "href": "/ranking/old-age-health-account-reference-temporary-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-reference-wages-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-reference-wages-municipal",
+      "title": "老人保健医療事業会計の賃金",
+      "href": "/ranking/old-age-health-account-reference-wages-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-carried-over-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-carried-over-municipal",
+      "title": "老人保健医療事業会計の繰越金",
+      "href": "/ranking/old-age-health-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-national-disbursements-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-national-disbursements-municipal",
+      "title": "老人保健医療事業会計の国庫支出金",
+      "href": "/ranking/old-age-health-account-revenue-national-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-other-income-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-other-income-municipal",
+      "title": "老人保健医療事業会計のその他の収入",
+      "href": "/ranking/old-age-health-account-revenue-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-payment-fund-grant-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-payment-fund-grant-municipal",
+      "title": "老人保健医療事業会計の支払基金交付金",
+      "href": "/ranking/old-age-health-account-revenue-payment-fund-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-prefectural-disbursements-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-prefectural-disbursements-municipal",
+      "title": "老人保健医療事業会計の都道府県支出金",
+      "href": "/ranking/old-age-health-account-revenue-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-revenue-total-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-revenue-total-municipal",
+      "title": "老人保健医療事業会計の歳入合計",
+      "href": "/ranking/old-age-health-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-transfers-from-other-accounts-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-transfers-from-other-accounts-municipal",
+      "title": "老人保健医療事業会計の他会計繰入金",
+      "href": "/ranking/old-age-health-account-revenue-transfers-from-other-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-account-revenue-transfers-from-other-accounts-others-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-account-revenue-transfers-from-other-accounts-others-municipal",
+      "title": "老人保健医療事業会計のその他のもの",
+      "href": "/ranking/old-age-health-account-revenue-transfers-from-other-accounts-others-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-expenditure-medical-benefits-incl-inpatient-meals-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-expenditure-medical-benefits-incl-inpatient-meals-municipal",
+      "title": "老人保健医療事業会計の入院時食事療養費",
+      "href": "/ranking/old-age-health-expenditure-medical-benefits-incl-inpatient-meals-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-expenditure-medical-benefits-incl-patient-transport-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-expenditure-medical-benefits-incl-patient-transport-municipal",
+      "title": "老人保健医療事業会計の移送費",
+      "href": "/ranking/old-age-health-expenditure-medical-benefits-incl-patient-transport-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-expenditure-medical-costs-elderly-health-facility-costs-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-expenditure-medical-costs-elderly-health-facility-costs-municipal",
+      "title": "老人保健医療事業会計の老人保健施設療養費",
+      "href": "/ranking/old-age-health-expenditure-medical-costs-elderly-health-facility-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-expenditure-medical-costs-specified-medical-costs-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-expenditure-medical-costs-specified-medical-costs-municipal",
+      "title": "老人保健医療事業会計の特定療養費",
+      "href": "/ranking/old-age-health-expenditure-medical-costs-specified-medical-costs-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-revenue-from-other-accts-for-medical-expenses-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-revenue-from-other-accts-for-medical-expenses-municipal",
+      "title": "老人保健医療事業会計の医療費に係るもの",
+      "href": "/ranking/old-age-health-revenue-from-other-accts-for-medical-expenses-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-revenue-from-other-accts-others-for-personnel-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-revenue-from-other-accts-others-for-personnel-municipal",
+      "title": "老人保健医療事業会計の人件費に係る分",
+      "href": "/ranking/old-age-health-revenue-from-other-accts-others-for-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-revenue-from-other-accts-others-other-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-revenue-from-other-accts-others-other-municipal",
+      "title": "老人保健医療事業会計のその他のものその他",
+      "href": "/ranking/old-age-health-revenue-from-other-accts-others-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-revenue-payment-fund-grant-medical-expense-grant-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-revenue-payment-fund-grant-medical-expense-grant-municipal",
+      "title": "老人保健医療事業会計の医療費交付金",
+      "href": "/ranking/old-age-health-revenue-payment-fund-grant-medical-expense-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:old-age-health-revenue-payment-fund-grant-review-payment-fee-grant-municipal",
+      "kind": "ranking",
+      "key": "old-age-health-revenue-payment-fund-grant-review-payment-fee-grant-municipal",
+      "title": "老人保健医療事業会計の審査支払手数料交付金",
+      "href": "/ranking/old-age-health-revenue-payment-fund-grant-review-payment-fee-grant-municipal",
       "published": false
     },
     {
@@ -2570,6 +2978,134 @@
       "published": true
     },
     {
+      "id": "ranking:other-2007-class-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-capital-equipment-ratio",
+      "title": "その他の製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/other-2007-class-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-cash-wages",
+      "title": "その他の製造業の現金給与総額",
+      "href": "/ranking/other-2007-class-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-employee-count",
+      "title": "その他の製造業の従業者数",
+      "href": "/ranking/other-2007-class-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-establishment-count",
+      "title": "その他の製造業の事業所数",
+      "href": "/ranking/other-2007-class-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-establishments-30-299-employees",
+      "title": "その他の製造業の事業所数",
+      "href": "/ranking/other-2007-class-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-establishments-300-plus-employees",
+      "title": "その他の製造業の事業所数",
+      "href": "/ranking/other-2007-class-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-gross-value-added",
+      "title": "その他の製造業の粗付加価値額",
+      "href": "/ranking/other-2007-class-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-other-revenue",
+      "title": "その他の製造業のその他収入額",
+      "href": "/ranking/other-2007-class-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-raw-material-cost",
+      "title": "その他の製造業の原材料使用額",
+      "href": "/ranking/other-2007-class-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-shipment-amount",
+      "title": "その他の製造業の出荷額",
+      "href": "/ranking/other-2007-class-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-shipment-amount-per-employee",
+      "title": "その他の製造業の従業者1人当たり出荷額",
+      "href": "/ranking/other-2007-class-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-shipment-location-quotient",
+      "title": "その他の製造業の出荷額の特化係数",
+      "href": "/ranking/other-2007-class-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占めるその他の製造業の割合",
+      "href": "/ranking/other-2007-class-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-tangible-fixed-assets",
+      "title": "その他の製造業の有形固定資産額",
+      "href": "/ranking/other-2007-class-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-value-added",
+      "title": "その他の製造業の付加価値額",
+      "href": "/ranking/other-2007-class-manufacturing-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:other-2007-class-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "other-2007-class-manufacturing-value-added-per-employee",
+      "title": "その他の製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/other-2007-class-manufacturing-value-added-per-employee",
+      "published": false
+    },
+    {
       "id": "ranking:other-admission-game-consumption-expenditure",
       "kind": "ranking",
       "key": "other-admission-game-consumption-expenditure",
@@ -2928,6 +3464,22 @@
       "title": "稲・麦・大豆・そば・なたね以外の作物の作付面積",
       "href": "/ranking/other-crops-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:other-ct-clinic-count",
+      "kind": "ranking",
+      "key": "other-ct-clinic-count",
+      "title": "マルチスライス以外のCT検査をする診療所の数",
+      "href": "/ranking/other-ct-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:other-ct-hospital-count",
+      "kind": "ranking",
+      "key": "other-ct-hospital-count",
+      "title": "マルチスライス以外のCT検査をする病院の数",
+      "href": "/ranking/other-ct-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:other-culture-lesson-consumption-expenditure",
@@ -3448,6 +4000,134 @@
       "title": "食料品・化学・金属・機械以外の製造業用の建築物の着工床面積",
       "href": "/ranking/other-manufacturing-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:other-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "other-manufacturing-capital-equipment-ratio",
+      "title": "その他の製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/other-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "other-manufacturing-cash-wages",
+      "title": "その他の製造業の現金給与総額",
+      "href": "/ranking/other-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "other-manufacturing-employee-count",
+      "title": "その他の製造業の従業者数",
+      "href": "/ranking/other-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "other-manufacturing-establishment-count",
+      "title": "その他の製造業の事業所数",
+      "href": "/ranking/other-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "other-manufacturing-establishments-30-299-employees",
+      "title": "その他の製造業の事業所数",
+      "href": "/ranking/other-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "other-manufacturing-establishments-300-plus-employees",
+      "title": "その他の製造業の事業所数",
+      "href": "/ranking/other-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "other-manufacturing-gross-value-added",
+      "title": "その他の製造業の粗付加価値額",
+      "href": "/ranking/other-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "other-manufacturing-other-revenue",
+      "title": "その他の製造業のその他収入額",
+      "href": "/ranking/other-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "other-manufacturing-raw-material-cost",
+      "title": "その他の製造業の原材料使用額",
+      "href": "/ranking/other-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "other-manufacturing-shipment-amount",
+      "title": "その他の製造業の出荷額",
+      "href": "/ranking/other-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "other-manufacturing-shipment-amount-per-employee",
+      "title": "その他の製造業の従業者1人当たり出荷額",
+      "href": "/ranking/other-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "other-manufacturing-shipment-location-quotient",
+      "title": "その他の製造業の出荷額の特化係数",
+      "href": "/ranking/other-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "other-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占めるその他の製造業の割合",
+      "href": "/ranking/other-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "other-manufacturing-tangible-fixed-assets",
+      "title": "その他の製造業の有形固定資産額",
+      "href": "/ranking/other-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "other-manufacturing-value-added",
+      "title": "その他の製造業の付加価値額",
+      "href": "/ranking/other-manufacturing-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:other-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "other-manufacturing-value-added-per-employee",
+      "title": "その他の製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/other-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:other-meat-consumption-expenditure",
@@ -4002,6 +4682,54 @@
       "published": true
     },
     {
+      "id": "ranking:other-service-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "other-service-building-count-calendar-city",
+      "title": "1〜12月に着工したその他のサービス業用の建築物の棟数",
+      "href": "/ranking/other-service-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:other-service-building-count-starts",
+      "kind": "ranking",
+      "key": "other-service-building-count-starts",
+      "title": "その他のサービス業用の建築物の着工棟数",
+      "href": "/ranking/other-service-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:other-service-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "other-service-building-floor-area-calendar-city",
+      "title": "1〜12月に着工したその他のサービス業用の建築物の床面積",
+      "href": "/ranking/other-service-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:other-service-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "other-service-building-floor-area-starts",
+      "title": "その他のサービス業用の建築物の着工床面積",
+      "href": "/ranking/other-service-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:other-service-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "other-service-building-planned-construction-cost",
+      "title": "その他のサービス業用の建築物の工事費予定額",
+      "href": "/ranking/other-service-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:other-service-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "other-service-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工したその他のサービス業用の建築物の工事費予定額",
+      "href": "/ranking/other-service-building-planned-construction-cost-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:other-services-corporation-land-area",
       "kind": "ranking",
       "key": "other-services-corporation-land-area",
@@ -4144,6 +4872,54 @@
       "title": "他の文房具消費支出額",
       "href": "/ranking/other-stationery-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:other-structure-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "other-structure-building-count-calendar-city",
+      "title": "1〜12月に着工したその他の構造の建築物の棟数",
+      "href": "/ranking/other-structure-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:other-structure-building-count-starts",
+      "kind": "ranking",
+      "key": "other-structure-building-count-starts",
+      "title": "その他の構造の建築物の着工棟数",
+      "href": "/ranking/other-structure-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:other-structure-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "other-structure-building-floor-area-calendar-city",
+      "title": "1〜12月に着工したその他の構造の建築物の床面積",
+      "href": "/ranking/other-structure-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:other-structure-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "other-structure-building-floor-area-starts",
+      "title": "その他の構造の建築物の着工床面積",
+      "href": "/ranking/other-structure-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:other-structure-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "other-structure-building-planned-construction-cost",
+      "title": "その他の構造の建築物の工事費予定額",
+      "href": "/ranking/other-structure-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:other-structure-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "other-structure-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工したその他の構造の建築物の工事費予定額",
+      "href": "/ranking/other-structure-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:other-structure-dwellings",
@@ -4624,6 +5400,22 @@
       "title": "外来で抗がん剤治療を受けるための病床数",
       "href": "/ranking/outpatient-chemotherapy-room-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:outpatient-chemotherapy-room-hospital-count",
+      "kind": "ranking",
+      "key": "outpatient-chemotherapy-room-hospital-count",
+      "title": "外来化学療法室がある病院の数",
+      "href": "/ranking/outpatient-chemotherapy-room-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:outpatient-chemotherapy-room-patient-day-count",
+      "kind": "ranking",
+      "key": "outpatient-chemotherapy-room-patient-day-count",
+      "title": "外来化学療法室の患者の延べ数",
+      "href": "/ranking/outpatient-chemotherapy-room-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:outpatient-count",

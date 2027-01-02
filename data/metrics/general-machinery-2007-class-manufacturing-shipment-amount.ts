@@ -1,0 +1,55 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const generalMachinery2007ClassManufacturingShipmentAmount: MetricConfig = {
+  "key": "general-machinery-2007-class-manufacturing-shipment-amount",
+  "title": "一般機械器具製造業の出荷額",
+  "subtitle": "2007年までの旧分類",
+  "description": "旧分類の産業中分類「一般機械器具製造業」の事業所の1年間の製造品出荷額等 (製品の出荷額に加工賃収入などを加えた金額)。",
+  "note": "2008年の日本標準産業分類の改定より前の区分による値で、2008年からの産業中分類とはそのまま比べられない。従業者4人以上の事業所の値。市区町村の値は調査当時の区域で、その後の合併は反映していない。",
+  "unit": "百万円",
+  "category": "miningindustry",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003014158",
+    "cdCat01": "050000000",
+    "cdCat02": "26",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003014158",
+    "valueScale": 0.01
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003014159",
+    "cdCat01": "050000000",
+    "cdCat02": "26",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003014159",
+    "valueScale": 0.01
+  },
+  "surveyId": "industrial-statistics",
+  "entities": [
+    "prefecture",
+    "city"
+  ],
+  "years": {
+    "years": [
+      2007
+    ]
+  },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "denominator": "none",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential"
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

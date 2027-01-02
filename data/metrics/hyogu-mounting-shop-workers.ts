@@ -5,7 +5,7 @@ export const hyoguMountingShopWorkers: MetricConfig = {
   "key": "hyogu-mounting-shop-workers",
   "title": "ふすま・掛け軸などの表具店で働く人の数",
   "description": "経済センサス‐活動調査で、主な事業が「表具業」の民営事業所で働く人の数。",
-  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
+  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。市区町村の2006年以前の値は、調査時点の市区町村の区域で数えた値で、その後に合併した市区町村は合併前の区域。",
   "unit": "人",
   "category": "commercial",
   "source": {
@@ -21,15 +21,19 @@ export const hyoguMountingShopWorkers: MetricConfig = {
   "surveyId": "economic-census-activity",
   "supplementalSources": [
     {
-      "years": [1999],
+      "years": [
+        1999
+      ],
       "source": {
         "kind": "retained-published",
         "ingest": "estat-files",
         "displayName": "総務省統計局「事業所・企業統計調査」",
-        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200551"
       },
-      "entities": ["prefecture"],
-      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る",
+      "entities": [
+        "prefecture"
+      ],
+      "reason": "この年は e-Stat に表計算ファイルでしか無い。estat-files の取り込みが台帳 estat.file-metrics のファイルから作る"
     },
     {
       "years": [
@@ -173,17 +177,87 @@ export const hyoguMountingShopWorkers: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000041486",
+        "cdCat01": "394",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "001",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000041486"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000041681",
+        "cdCat01": "586",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "001",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000041681"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003000564",
+        "cdCat02": "588",
+        "cdCat01": "001",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003000564"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される (県の値が一致することを確認)",
+      "entities": [
+        "city"
+      ]
     }
   ],
-  "entities": ["prefecture", "city"],
+  "entities": [
+    "prefecture",
+    "city"
+  ],
   "years": {
-    "years": [1999, 2001, 2004, 2006, 2009, 2012, 2014, 2016, 2021]
+    "years": [
+      1999,
+      2001,
+      2004,
+      2006,
+      2009,
+      2012,
+      2014,
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",
-    "colorSchemeType": "sequential",
+    "colorSchemeType": "sequential"
   },
   "display": {
     "conversionFactor": 1,

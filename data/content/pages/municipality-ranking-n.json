@@ -1170,6 +1170,102 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:newly-opened-establishment-count-over-3-years",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-establishment-count-over-3-years",
+      "title": "約3年間に新しくできた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-establishment-count-over-3-years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-establishment-share-over-3-years",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-establishment-share-over-3-years",
+      "title": "約3年間に新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-establishment-share-over-3-years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-employees-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-employees-2years-to-2001",
+      "title": "新しくできた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-employees-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-employees-3years",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-employees-3years",
+      "title": "新しくできた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-employees-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-employees-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-employees-5years-to-2001",
+      "title": "新しくできた事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-employees-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-employees-female-3years",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-employees-female-3years",
+      "title": "新しくできた事業所で働く女性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-employees-female-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-employees-male-3years",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-employees-male-3years",
+      "title": "新しくできた事業所で働く男性の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-employees-male-3years",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-share-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-share-2years-to-2001",
+      "title": "新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-share-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishment-share-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishment-share-5years-to-2001",
+      "title": "新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishment-share-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishments-2years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishments-2years-to-2001",
+      "title": "新しくできた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishments-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishments-5years-to-2001",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishments-5years-to-2001",
+      "title": "新しくできた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishments-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-private-establishments-including-unknown-3years",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-private-establishments-including-unknown-3years",
+      "title": "新しくできた事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-private-establishments-including-unknown-3years",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:newly-opened-share-accommodation-food-establishments",
       "kind": "municipality-ranking",
       "key": "newly-opened-share-accommodation-food-establishments",
@@ -1306,6 +1402,246 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:next-year-settlement-municipal-share-admin-contrib-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-municipal-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-municipal-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-municipal-share-admin-contrib-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-municipal-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-municipal-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-municipal-share-medical-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-municipal-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-municipal-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-municipal-share-medical-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-municipal-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-municipal-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-municipal-share-total-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-municipal-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-municipal-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-municipal-share-total-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-municipal-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-municipal-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-national-share-admin-contrib-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-national-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-national-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-national-share-admin-contrib-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-national-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-national-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-national-share-medical-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-national-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-national-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-national-share-medical-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-national-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-national-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-national-share-total-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-national-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-national-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-national-share-total-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-national-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-national-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-payment-fund-share-admin-contrib-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-payment-fund-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-payment-fund-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-payment-fund-share-admin-contrib-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-payment-fund-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-payment-fund-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-payment-fund-share-medical-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-payment-fund-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-payment-fund-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-payment-fund-share-medical-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-payment-fund-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-payment-fund-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-payment-fund-share-total-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-payment-fund-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-payment-fund-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-payment-fund-share-total-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-payment-fund-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-payment-fund-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-prefectural-share-admin-contrib-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-prefectural-share-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-prefectural-share-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-prefectural-share-admin-contrib-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-prefectural-share-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-prefectural-share-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-prefectural-share-medical-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-prefectural-share-medical-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-prefectural-share-medical-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-prefectural-share-medical-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-prefectural-share-medical-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-prefectural-share-medical-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-prefectural-share-total-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-prefectural-share-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-prefectural-share-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-prefectural-share-total-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-prefectural-share-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-prefectural-share-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-total-admin-contrib-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-total-admin-contrib-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-total-admin-contrib-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-total-admin-contrib-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-total-admin-contrib-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-total-admin-contrib-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-total-medical-expense-share-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-total-medical-expense-share-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-total-medical-expense-share-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-total-medical-expense-share-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-total-medical-expense-share-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-total-medical-expense-share-settlement-refund-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-total-settlement-grant-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-total-settlement-grant-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-total-settlement-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:next-year-settlement-total-settlement-refund-municipal",
+      "kind": "municipality-ranking",
+      "key": "next-year-settlement-total-settlement-refund-municipal",
+      "title": "翌年度の負担金等の精算予定額の市区町村ランキング",
+      "href": "/municipalities/ranking/next-year-settlement-total-settlement-refund-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nhi-insured-persons",
       "kind": "municipality-ranking",
       "key": "nhi-insured-persons",
@@ -1314,12 +1650,28 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:night-and-day-duty-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "night-and-day-duty-allowance-admin-prefecture",
+      "title": "一般行政職 宿日直手当の市区町村ランキング",
+      "href": "/municipalities/ranking/night-and-day-duty-allowance-admin-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:night-soil-treatment-volume",
       "kind": "municipality-ranking",
       "key": "night-soil-treatment-volume",
       "title": "し尿処理量の市区町村ランキング",
       "href": "/municipalities/ranking/night-soil-treatment-volume",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:night-work-allowance-admin-prefecture",
+      "kind": "municipality-ranking",
+      "key": "night-work-allowance-admin-prefecture",
+      "title": "一般行政職 夜間勤務手当の市区町村ランキング",
+      "href": "/municipalities/ranking/night-work-allowance-admin-prefecture",
+      "published": false
     },
     {
       "id": "municipality-ranking:no-road-access-dwelling-rate",
@@ -1610,6 +1962,86 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-cash-wages",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-cash-wages",
+      "title": "非鉄金属製造業の現金給与総額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-employee-count",
+      "title": "非鉄金属製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-establishment-count",
+      "title": "非鉄金属製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-establishments-30-299-employees",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-establishments-30-299-employees",
+      "title": "非鉄金属製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "title": "非鉄金属製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-gross-value-added",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-gross-value-added",
+      "title": "非鉄金属製造業の粗付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-other-revenue",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-other-revenue",
+      "title": "非鉄金属製造業のその他収入額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-raw-material-cost",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-raw-material-cost",
+      "title": "非鉄金属製造業の原材料使用額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-shipment-amount",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-shipment-amount",
+      "title": "非鉄金属製造業の出荷額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-manufacturing-tangible-fixed-assets",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-manufacturing-tangible-fixed-assets",
+      "title": "非鉄金属製造業の有形固定資産額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nonferrous-metal-wholesale-establishments",
       "kind": "municipality-ranking",
       "key": "nonferrous-metal-wholesale-establishments",
@@ -1752,6 +2184,14 @@
       "title": "商業従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/number-of-commercial-employees-wholesale-retail",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-constructed-buildings",
+      "kind": "municipality-ranking",
+      "key": "number-of-constructed-buildings",
+      "title": "着工建築物数の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-constructed-buildings",
+      "published": false
     },
     {
       "id": "municipality-ranking:number-of-establishments-agriculture-forestry",

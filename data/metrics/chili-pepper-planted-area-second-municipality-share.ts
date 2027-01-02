@@ -1,0 +1,91 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const chiliPepperPlantedAreaSecondMunicipalityShare: MetricConfig = {
+  "key": "chili-pepper-planted-area-second-municipality-share",
+  "title": "辛いとうがらしの作付面積に占める上位市町村の割合",
+  "subtitle": "県内2位の市町村",
+  "description": "地域特産野菜生産状況調査で、県内の辛いとうがらしの作付面積のうち、作付面積が2番目に多い市町村が占める割合。",
+  "note": "市町村の名前は県ごとに違う。県内の割合であり、作付面積の大きさは表さない。市町村の割合が公表された県だけが順位に入る（年により26〜28県）。同じ割合の市町村が複数ある県は、1市町村分の割合を載せ、次の順位が空くことがある（合計を載せた県もある）。2018年は、同じ割合の市町村が複数ある県の一部で、それらを合わせた割合を載せている。2012年の表は割合の基準を書いていないが、2014年以降の作付面積の割合とつながるため同じ扱いにしている。",
+  "unit": "%",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0001874447",
+    "cdCat02": "004",
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "地域特産野菜生産状況調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0001874447"
+  },
+  "surveyId": "regional-vegetable-production-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2012,
+      2014,
+      2016,
+      2018
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential"
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003321042",
+        "cdCat01": "004",
+        "displayName": "地域特産野菜生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003321042"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366153",
+        "cdCat01": "004",
+        "displayName": "地域特産野菜生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366153"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366238",
+        "cdCat01": "004",
+        "displayName": "地域特産野菜生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366238"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う"
+    }
+  ],
+  "denominator": "none",
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

@@ -157,6 +157,8 @@ export interface EstatSource {
    *   (`CompoundNameAreaAxis`)。県と市区町村の両方を名前の地域コードで解決する。
    * - `seq-municipality`: 市町村名だけを地域コード順に並べた表用 (作物統計の市町村別データ)。並び順と名前で
    *   マスタと 1 対 1 に照合し、1 件でもずれれば fail する。県の行を持たないので `entities` は city だけ。
+   * - `code-name`: 名前の頭に県 (2 桁)・市区町村 (5 桁) のコードが付いた表用 (工業統計の市区町村編の「【01100】札幌市」、
+   *   医療施設調査の「01202 函館市」)。県は県名、市区町村は現行のマスタの名前と照らし、合わない行と二次医療圏などは地域にしない。
    * - `bureau`: 法務局・地方法務局 (登記・戸籍・人権) と地方検察庁 (検察統計) の管区の表用。管区は県と 1 対 1 で、
    *   北海道だけが札幌・函館・旭川・釧路の 4 つに分かれるので足して 1 県にする。**件数だけに使う** (率や平均は足せない)。
    */
@@ -185,6 +187,7 @@ export interface EstatSource {
         rowGroup?: string;
       }
     | { axis: EstatCategoryAxis; scheme: 'seq-municipality' }
+    | { axis: EstatCategoryAxis; scheme: 'code-name' }
     | { axis: EstatCategoryAxis | 'area'; scheme: 'bureau' }
     | CompoundNameAreaAxis;
   /**

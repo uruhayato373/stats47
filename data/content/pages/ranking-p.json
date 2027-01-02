@@ -522,6 +522,30 @@
       "published": true
     },
     {
+      "id": "ranking:pak-choi-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "pak-choi-planted-area-second-municipality-share",
+      "title": "パクチョイの作付面積に占める上位市町村の割合",
+      "href": "/ranking/pak-choi-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pak-choi-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "pak-choi-planted-area-third-municipality-share",
+      "title": "パクチョイの作付面積に占める上位市町村の割合",
+      "href": "/ranking/pak-choi-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pak-choi-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "pak-choi-planted-area-top-municipality-share",
+      "title": "パクチョイの作付面積に占める上位市町村の割合",
+      "href": "/ranking/pak-choi-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:pallet-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "pallet-manufacturing-industry-employee-count",
@@ -554,6 +578,14 @@
       "published": true
     },
     {
+      "id": "ranking:palliative-care-team-new-patient-count",
+      "kind": "ranking",
+      "key": "palliative-care-team-new-patient-count",
+      "title": "緩和ケアチームに新しく依頼された患者数",
+      "href": "/ranking/palliative-care-team-new-patient-count",
+      "published": false
+    },
+    {
       "id": "ranking:palliative-care-team-patient-count",
       "kind": "ranking",
       "key": "palliative-care-team-patient-count",
@@ -568,6 +600,22 @@
       "title": "緩和ケア病棟の病床数",
       "href": "/ranking/palliative-care-ward-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:palliative-care-ward-hospital-count",
+      "kind": "ranking",
+      "key": "palliative-care-ward-hospital-count",
+      "title": "緩和ケア病棟がある病院の数",
+      "href": "/ranking/palliative-care-ward-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:palliative-care-ward-patient-day-count",
+      "kind": "ranking",
+      "key": "palliative-care-ward-patient-day-count",
+      "title": "緩和ケア病棟の患者の延べ数",
+      "href": "/ranking/palliative-care-ward-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:palpitation-symptom-person-count",
@@ -842,6 +890,30 @@
       "published": true
     },
     {
+      "id": "ranking:paprika-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "paprika-planted-area-second-municipality-share",
+      "title": "パプリカの作付面積に占める上位市町村の割合",
+      "href": "/ranking/paprika-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:paprika-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "paprika-planted-area-third-municipality-share",
+      "title": "パプリカの作付面積に占める上位市町村の割合",
+      "href": "/ranking/paprika-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:paprika-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "paprika-planted-area-top-municipality-share",
+      "title": "パプリカの作付面積に占める上位市町村の割合",
+      "href": "/ranking/paprika-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:paprika-shipment-volume",
       "kind": "ranking",
       "key": "paprika-shipment-volume",
@@ -1048,6 +1120,30 @@
       "title": "パセリの作付面積",
       "href": "/ranking/parsley-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:parsley-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "parsley-planted-area-second-municipality-share",
+      "title": "パセリの作付面積に占める上位市町村の割合",
+      "href": "/ranking/parsley-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:parsley-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "parsley-planted-area-third-municipality-share",
+      "title": "パセリの作付面積に占める上位市町村の割合",
+      "href": "/ranking/parsley-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:parsley-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "parsley-planted-area-top-municipality-share",
+      "title": "パセリの作付面積に占める上位市町村の割合",
+      "href": "/ranking/parsley-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:parsley-shipment-volume",
@@ -3410,6 +3506,478 @@
       "published": true
     },
     {
+      "id": "ranking:personnel-detail-accident-comp-disaster-fund-contributions-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-accident-comp-disaster-fund-contributions-municipal",
+      "title": "地方公務員災害補償基金負担金",
+      "href": "/ranking/personnel-detail-accident-comp-disaster-fund-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-accident-compensation-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-accident-compensation-municipal",
+      "title": "災害補償費",
+      "href": "/ranking/personnel-detail-accident-compensation-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-accident-compensation-other-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-accident-compensation-other-municipal",
+      "title": "人件費",
+      "href": "/ranking/personnel-detail-accident-compensation-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-assembly-member-pay-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-assembly-member-pay-municipal",
+      "title": "議員報酬等",
+      "href": "/ranking/personnel-detail-assembly-member-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-committee-member-pay-administrative-commissioners-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-committee-member-pay-administrative-commissioners-municipal",
+      "title": "行政委員分",
+      "href": "/ranking/personnel-detail-committee-member-pay-administrative-commissioners-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-committee-member-pay-advisory-bodies-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-committee-member-pay-advisory-bodies-municipal",
+      "title": "附属機関分",
+      "href": "/ranking/personnel-detail-committee-member-pay-advisory-bodies-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-committee-member-pay-fire-corps-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-committee-member-pay-fire-corps-municipal",
+      "title": "消防団員分",
+      "href": "/ranking/personnel-detail-committee-member-pay-fire-corps-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-committee-member-pay-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-committee-member-pay-municipal",
+      "title": "委員等報酬",
+      "href": "/ranking/personnel-detail-committee-member-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-committee-member-pay-other-part-time-staff-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-committee-member-pay-other-part-time-staff-municipal",
+      "title": "その他非常勤職員",
+      "href": "/ranking/personnel-detail-committee-member-pay-other-part-time-staff-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-committee-member-pay-school-doctors-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-committee-member-pay-school-doctors-municipal",
+      "title": "学校医等分",
+      "href": "/ranking/personnel-detail-committee-member-pay-school-doctors-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-mutual-aid-association-contributions-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-mutual-aid-association-contributions-municipal",
+      "title": "地方公務員共済組合等負担金",
+      "href": "/ranking/personnel-detail-mutual-aid-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-agricultural-extension-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-agricultural-extension-allowance-municipal",
+      "title": "農林漁業普及指導手当",
+      "href": "/ranking/personnel-detail-other-allowances-agricultural-extension-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-holiday-work-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-holiday-work-allowance-municipal",
+      "title": "休日勤務手当",
+      "href": "/ranking/personnel-detail-other-allowances-holiday-work-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-manager-special-duty-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-manager-special-duty-allowance-municipal",
+      "title": "管理職員特別勤務手当",
+      "href": "/ranking/personnel-detail-other-allowances-manager-special-duty-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-special-duty-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-special-duty-allowance-municipal",
+      "title": "特殊勤務手当",
+      "href": "/ranking/personnel-detail-other-allowances-special-duty-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-starting-salary-adjustment-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-starting-salary-adjustment-municipal",
+      "title": "初任給調整手当",
+      "href": "/ranking/personnel-detail-other-allowances-starting-salary-adjustment-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-teacher-special-duty-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-teacher-special-duty-allowance-municipal",
+      "title": "義務教育等教員特別勤務手当",
+      "href": "/ranking/personnel-detail-other-allowances-teacher-special-duty-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-allowances-unaccompanied-posting-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-allowances-unaccompanied-posting-allowance-municipal",
+      "title": "単身赴任手当",
+      "href": "/ranking/personnel-detail-other-allowances-unaccompanied-posting-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-other-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-other-municipal",
+      "title": "人件費",
+      "href": "/ranking/personnel-detail-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-pensions-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-pensions-municipal",
+      "title": "恩給及び退職年金",
+      "href": "/ranking/personnel-detail-pensions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-funded-personnel-total-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-funded-personnel-total-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-funded-personnel-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-funded-personnel-total-own-projects-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-funded-personnel-total-own-projects-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-funded-personnel-total-own-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-funded-personnel-total-subsidized-projects-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-funded-personnel-total-subsidized-projects-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-funded-personnel-total-subsidized-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-staff-disaster-recovery-own-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-staff-disaster-recovery-own-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-staff-disaster-recovery-own-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-staff-disaster-recovery-subsidized-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-staff-disaster-recovery-subsidized-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-staff-disaster-recovery-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-staff-ordinary-construction-own-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-staff-ordinary-construction-own-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-staff-ordinary-construction-own-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-staff-ordinary-construction-subsidized-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-staff-ordinary-construction-subsidized-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-staff-ordinary-construction-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-staff-unemployment-relief-own-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-staff-unemployment-relief-own-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-staff-unemployment-relief-own-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-project-staff-unemployment-relief-subsidized-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-project-staff-unemployment-relief-subsidized-municipal",
+      "title": "事業費で支払う職員の人件費",
+      "href": "/ranking/personnel-detail-project-staff-unemployment-relief-subsidized-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-restated-retirement-allowance-other-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-restated-retirement-allowance-other-municipal",
+      "title": "人件費",
+      "href": "/ranking/personnel-detail-restated-retirement-allowance-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-restated-retirement-allowance-special-positions-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-restated-retirement-allowance-special-positions-municipal",
+      "title": "特別職分",
+      "href": "/ranking/personnel-detail-restated-retirement-allowance-special-positions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-restated-top-officials-salary-other-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-restated-top-officials-salary-other-municipal",
+      "title": "人件費",
+      "href": "/ranking/personnel-detail-restated-top-officials-salary-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-restated-top-officials-salary-salary-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-restated-top-officials-salary-salary-municipal",
+      "title": "市町村長などの給料",
+      "href": "/ranking/personnel-detail-restated-top-officials-salary-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-retirement-pay-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-retirement-pay-municipal",
+      "title": "退職金",
+      "href": "/ranking/personnel-detail-retirement-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-retirement-pay-retirement-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-retirement-pay-retirement-allowance-municipal",
+      "title": "退職手当",
+      "href": "/ranking/personnel-detail-retirement-pay-retirement-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-retirement-pay-retirement-association-contributions-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-retirement-pay-retirement-association-contributions-municipal",
+      "title": "退職手当組合負担金",
+      "href": "/ranking/personnel-detail-retirement-pay-retirement-association-contributions-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-child-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-child-allowance-municipal",
+      "title": "職員に係る児童手当",
+      "href": "/ranking/personnel-detail-staff-child-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-child-benefits-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-child-benefits-municipal",
+      "title": "職員に係る児童手当及び子ども手当",
+      "href": "/ranking/personnel-detail-staff-child-benefits-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-mutual-society-subsidy-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-mutual-society-subsidy-municipal",
+      "title": "職員互助会補助金",
+      "href": "/ranking/personnel-detail-staff-mutual-society-subsidy-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-basic-salary-adjustment-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-basic-salary-adjustment-allowance-municipal",
+      "title": "調整手当",
+      "href": "/ranking/personnel-detail-staff-salaries-basic-salary-adjustment-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-basic-salary-dependent-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-basic-salary-dependent-allowance-municipal",
+      "title": "扶養手当",
+      "href": "/ranking/personnel-detail-staff-salaries-basic-salary-dependent-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-basic-salary-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-basic-salary-municipal",
+      "title": "職員の基本給",
+      "href": "/ranking/personnel-detail-staff-salaries-basic-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-basic-salary-regional-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-basic-salary-regional-allowance-municipal",
+      "title": "地域手当",
+      "href": "/ranking/personnel-detail-staff-salaries-basic-salary-regional-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-basic-salary-salary-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-basic-salary-salary-municipal",
+      "title": "職員の給料",
+      "href": "/ranking/personnel-detail-staff-salaries-basic-salary-salary-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-municipal",
+      "title": "職員給",
+      "href": "/ranking/personnel-detail-staff-salaries-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-bonus-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-bonus-allowance-municipal",
+      "title": "期末勤勉手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-bonus-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-child-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-child-allowance-municipal",
+      "title": "児童手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-child-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-cold-region-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-cold-region-allowance-municipal",
+      "title": "寒冷地手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-cold-region-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-commuting-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-commuting-allowance-municipal",
+      "title": "通勤手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-commuting-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-housing-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-housing-allowance-municipal",
+      "title": "住居手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-housing-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-manager-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-manager-allowance-municipal",
+      "title": "管理職手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-manager-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-municipal",
+      "title": "その他の手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-night-duty-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-night-duty-allowance-municipal",
+      "title": "宿日直手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-night-duty-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-night-work-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-night-work-allowance-municipal",
+      "title": "夜間勤務手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-night-work-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-other-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-other-municipal",
+      "title": "人件費",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-overtime-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-overtime-allowance-municipal",
+      "title": "時間外勤務手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-overtime-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-other-allowances-remote-post-allowance-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-other-allowances-remote-post-allowance-municipal",
+      "title": "特地勤務手当",
+      "href": "/ranking/personnel-detail-staff-salaries-other-allowances-remote-post-allowance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-staff-salaries-temporary-staff-pay-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-staff-salaries-temporary-staff-pay-municipal",
+      "title": "臨時職員給与",
+      "href": "/ranking/personnel-detail-staff-salaries-temporary-staff-pay-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:personnel-detail-top-officials-salary-municipal",
+      "kind": "ranking",
+      "key": "personnel-detail-top-officials-salary-municipal",
+      "title": "市町村長等特別職の給与",
+      "href": "/ranking/personnel-detail-top-officials-salary-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:personnel-expenditure-ratio-pref-finance",
       "kind": "ranking",
       "key": "personnel-expenditure-ratio-pref-finance",
@@ -3482,6 +4050,22 @@
       "published": true
     },
     {
+      "id": "ranking:pet-ct-clinic-count",
+      "kind": "ranking",
+      "key": "pet-ct-clinic-count",
+      "title": "PET-CT検査をする診療所の数",
+      "href": "/ranking/pet-ct-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pet-ct-hospital-count",
+      "kind": "ranking",
+      "key": "pet-ct-hospital-count",
+      "title": "PET-CT検査をする病院の数",
+      "href": "/ranking/pet-ct-hospital-count",
+      "published": false
+    },
+    {
       "id": "ranking:pet-food-consumption-expenditure",
       "kind": "ranking",
       "key": "pet-food-consumption-expenditure",
@@ -3496,6 +4080,22 @@
       "title": "ペットを売る店の数",
       "href": "/ranking/pet-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "ranking:pet-standalone-clinic-count",
+      "kind": "ranking",
+      "key": "pet-standalone-clinic-count",
+      "title": "PET検査（PET-CTを除く）をする診療所の数",
+      "href": "/ranking/pet-standalone-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pet-standalone-hospital-count",
+      "kind": "ranking",
+      "key": "pet-standalone-hospital-count",
+      "title": "PET検査（PET-CTを除く）をする病院の数",
+      "href": "/ranking/pet-standalone-hospital-count",
+      "published": false
     },
     {
       "id": "ranking:pet-store-establishments",
@@ -3554,6 +4154,14 @@
       "published": true
     },
     {
+      "id": "ranking:petroleum-coal-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-capital-equipment-ratio",
+      "title": "石油・石炭製品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/petroleum-coal-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:petroleum-coal-manufacturing-cash-wages",
       "kind": "ranking",
       "key": "petroleum-coal-manufacturing-cash-wages",
@@ -3578,6 +4186,38 @@
       "published": true
     },
     {
+      "id": "ranking:petroleum-coal-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-establishments-30-299-employees",
+      "title": "石油・石炭製品製造業の事業所数",
+      "href": "/ranking/petroleum-coal-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-establishments-300-plus-employees",
+      "title": "石油・石炭製品製造業の事業所数",
+      "href": "/ranking/petroleum-coal-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-gross-value-added",
+      "title": "石油・石炭製品製造業の粗付加価値額",
+      "href": "/ranking/petroleum-coal-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-other-revenue",
+      "title": "石油・石炭製品製造業のその他収入額",
+      "href": "/ranking/petroleum-coal-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:petroleum-coal-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "petroleum-coal-manufacturing-raw-material-cost",
@@ -3594,12 +4234,52 @@
       "published": true
     },
     {
+      "id": "ranking:petroleum-coal-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-shipment-amount-per-employee",
+      "title": "石油・石炭製品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/petroleum-coal-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-shipment-location-quotient",
+      "title": "石油・石炭製品製造業の出荷額の特化係数",
+      "href": "/ranking/petroleum-coal-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める石油・石炭製品製造業の割合",
+      "href": "/ranking/petroleum-coal-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-tangible-fixed-assets",
+      "title": "石油・石炭製品製造業の有形固定資産額",
+      "href": "/ranking/petroleum-coal-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:petroleum-coal-manufacturing-value-added",
       "kind": "ranking",
       "key": "petroleum-coal-manufacturing-value-added",
       "title": "石油・石炭製品製造業の付加価値額",
       "href": "/ranking/petroleum-coal-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-value-added-per-employee",
+      "title": "石油・石炭製品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/petroleum-coal-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:petroleum-coal-products-smoke-facility-count",
@@ -4618,12 +5298,60 @@
       "published": true
     },
     {
+      "id": "ranking:pickling-greens-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-greens-planted-area-second-municipality-share",
+      "title": "漬け菜の作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-greens-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-greens-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-greens-planted-area-third-municipality-share",
+      "title": "漬け菜の作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-greens-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-greens-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-greens-planted-area-top-municipality-share",
+      "title": "漬け菜の作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-greens-planted-area-top-municipality-share",
+      "published": false
+    },
+    {
       "id": "ranking:pickling-greens-shipment-volume",
       "kind": "ranking",
       "key": "pickling-greens-shipment-volume",
       "title": "漬け菜の出荷量",
       "href": "/ranking/pickling-greens-shipment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:pickling-greens-with-komatsuna-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-greens-with-komatsuna-planted-area-second-municipality-share",
+      "title": "漬け菜（こまつなを含む）の作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-greens-with-komatsuna-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-greens-with-komatsuna-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-greens-with-komatsuna-planted-area-third-municipality-share",
+      "title": "漬け菜（こまつなを含む）の作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-greens-with-komatsuna-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-greens-with-komatsuna-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-greens-with-komatsuna-planted-area-top-municipality-share",
+      "title": "漬け菜（こまつなを含む）の作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-greens-with-komatsuna-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:pickling-melon-harvest-volume",
@@ -4640,6 +5368,30 @@
       "title": "しろうりの作付面積",
       "href": "/ranking/pickling-melon-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:pickling-melon-planted-area-second-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-melon-planted-area-second-municipality-share",
+      "title": "しろうりの作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-melon-planted-area-second-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-melon-planted-area-third-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-melon-planted-area-third-municipality-share",
+      "title": "しろうりの作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-melon-planted-area-third-municipality-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-melon-planted-area-top-municipality-share",
+      "kind": "ranking",
+      "key": "pickling-melon-planted-area-top-municipality-share",
+      "title": "しろうりの作付面積に占める上位市町村の割合",
+      "href": "/ranking/pickling-melon-planted-area-top-municipality-share",
+      "published": false
     },
     {
       "id": "ranking:pickling-melon-shipment-volume",
@@ -4672,6 +5424,30 @@
       "title": "すりの認知件数",
       "href": "/ranking/pickpocketing-recognized-count",
       "published": true
+    },
+    {
+      "id": "ranking:picu-bed-count",
+      "kind": "ranking",
+      "key": "picu-bed-count",
+      "title": "小児の集中治療室（PICU）の病床数",
+      "href": "/ranking/picu-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:picu-hospital-count",
+      "kind": "ranking",
+      "key": "picu-hospital-count",
+      "title": "小児の集中治療室（PICU）がある病院の数",
+      "href": "/ranking/picu-hospital-count",
+      "published": false
+    },
+    {
+      "id": "ranking:picu-patient-day-count",
+      "kind": "ranking",
+      "key": "picu-patient-day-count",
+      "title": "小児の集中治療室（PICU）の患者の延べ数",
+      "href": "/ranking/picu-patient-day-count",
+      "published": false
     },
     {
       "id": "ranking:pig-agricultural-output-value",
@@ -5226,6 +6002,14 @@
       "published": true
     },
     {
+      "id": "ranking:plastic-products-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-capital-equipment-ratio",
+      "title": "プラスチック製品製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/plastic-products-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:plastic-products-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "plastic-products-manufacturing-capital-investment",
@@ -5258,6 +6042,38 @@
       "published": true
     },
     {
+      "id": "ranking:plastic-products-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-establishments-30-299-employees",
+      "title": "プラスチック製品製造業の事業所数",
+      "href": "/ranking/plastic-products-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-establishments-300-plus-employees",
+      "title": "プラスチック製品製造業の事業所数",
+      "href": "/ranking/plastic-products-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-gross-value-added",
+      "title": "プラスチック製品製造業の粗付加価値額",
+      "href": "/ranking/plastic-products-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-other-revenue",
+      "title": "プラスチック製品製造業のその他収入額",
+      "href": "/ranking/plastic-products-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:plastic-products-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "plastic-products-manufacturing-raw-material-cost",
@@ -5274,12 +6090,52 @@
       "published": true
     },
     {
+      "id": "ranking:plastic-products-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-shipment-amount-per-employee",
+      "title": "プラスチック製品製造業の従業者1人当たり出荷額",
+      "href": "/ranking/plastic-products-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-shipment-location-quotient",
+      "title": "プラスチック製品製造業の出荷額の特化係数",
+      "href": "/ranking/plastic-products-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占めるプラスチック製品製造業の割合",
+      "href": "/ranking/plastic-products-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-tangible-fixed-assets",
+      "title": "プラスチック製品製造業の有形固定資産額",
+      "href": "/ranking/plastic-products-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:plastic-products-manufacturing-value-added",
       "kind": "ranking",
       "key": "plastic-products-manufacturing-value-added",
       "title": "プラスチック製品製造業の付加価値額",
       "href": "/ranking/plastic-products-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-value-added-per-employee",
+      "title": "プラスチック製品製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/plastic-products-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:plastic-profile-extrusion-manufacturing-industry-employee-count",
@@ -9698,6 +10554,134 @@
       "published": true
     },
     {
+      "id": "ranking:precision-machinery-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-capital-equipment-ratio",
+      "title": "精密機械器具製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/precision-machinery-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-cash-wages",
+      "title": "精密機械器具製造業の現金給与総額",
+      "href": "/ranking/precision-machinery-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-employee-count",
+      "title": "精密機械器具製造業の従業者数",
+      "href": "/ranking/precision-machinery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-establishment-count",
+      "title": "精密機械器具製造業の事業所数",
+      "href": "/ranking/precision-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-establishments-30-299-employees",
+      "title": "精密機械器具製造業の事業所数",
+      "href": "/ranking/precision-machinery-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-establishments-300-plus-employees",
+      "title": "精密機械器具製造業の事業所数",
+      "href": "/ranking/precision-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-gross-value-added",
+      "title": "精密機械器具製造業の粗付加価値額",
+      "href": "/ranking/precision-machinery-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-other-revenue",
+      "title": "精密機械器具製造業のその他収入額",
+      "href": "/ranking/precision-machinery-manufacturing-other-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-raw-material-cost",
+      "title": "精密機械器具製造業の原材料使用額",
+      "href": "/ranking/precision-machinery-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-shipment-amount",
+      "title": "精密機械器具製造業の出荷額",
+      "href": "/ranking/precision-machinery-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-shipment-amount-per-employee",
+      "title": "精密機械器具製造業の従業者1人当たり出荷額",
+      "href": "/ranking/precision-machinery-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-shipment-location-quotient",
+      "title": "精密機械器具製造業の出荷額の特化係数",
+      "href": "/ranking/precision-machinery-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める精密機械器具製造業の割合",
+      "href": "/ranking/precision-machinery-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-tangible-fixed-assets",
+      "title": "精密機械器具製造業の有形固定資産額",
+      "href": "/ranking/precision-machinery-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-value-added",
+      "title": "精密機械器具製造業の付加価値額",
+      "href": "/ranking/precision-machinery-manufacturing-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:precision-machinery-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "precision-machinery-manufacturing-value-added-per-employee",
+      "title": "精密機械器具製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/precision-machinery-manufacturing-value-added-per-employee",
+      "published": false
+    },
+    {
       "id": "ranking:precision-machinery-repair-sales",
       "kind": "ranking",
       "key": "precision-machinery-repair-sales",
@@ -10072,6 +11056,30 @@
       "title": "都道府県の教育委員会の指導主事の数",
       "href": "/ranking/prefectural-board-of-education-teacher-consultants",
       "published": true
+    },
+    {
+      "id": "ranking:prefectural-board-social-education-staff-concurrent",
+      "kind": "ranking",
+      "key": "prefectural-board-social-education-staff-concurrent",
+      "title": "都道府県教育委員会の社会教育関係の兼任職員数",
+      "href": "/ranking/prefectural-board-social-education-staff-concurrent",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-board-social-education-staff-full-time",
+      "kind": "ranking",
+      "key": "prefectural-board-social-education-staff-full-time",
+      "title": "都道府県教育委員会の社会教育関係の専任職員数",
+      "href": "/ranking/prefectural-board-social-education-staff-full-time",
+      "published": false
+    },
+    {
+      "id": "ranking:prefectural-board-social-education-staff-part-time",
+      "kind": "ranking",
+      "key": "prefectural-board-social-education-staff-part-time",
+      "title": "都道府県教育委員会の社会教育関係の非常勤職員数",
+      "href": "/ranking/prefectural-board-social-education-staff-part-time",
+      "published": false
     },
     {
       "id": "ranking:prefectural-capital-over-50km-population-share",
@@ -11402,6 +12410,14 @@
       "published": true
     },
     {
+      "id": "ranking:printing-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "printing-manufacturing-capital-equipment-ratio",
+      "title": "印刷業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/printing-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:printing-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "printing-manufacturing-capital-investment",
@@ -11434,6 +12450,38 @@
       "published": true
     },
     {
+      "id": "ranking:printing-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "printing-manufacturing-establishments-30-299-employees",
+      "title": "印刷業の事業所数",
+      "href": "/ranking/printing-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "printing-manufacturing-establishments-300-plus-employees",
+      "title": "印刷業の事業所数",
+      "href": "/ranking/printing-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "printing-manufacturing-gross-value-added",
+      "title": "印刷業の粗付加価値額",
+      "href": "/ranking/printing-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "printing-manufacturing-other-revenue",
+      "title": "印刷業のその他収入額",
+      "href": "/ranking/printing-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:printing-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "printing-manufacturing-raw-material-cost",
@@ -11450,12 +12498,52 @@
       "published": true
     },
     {
+      "id": "ranking:printing-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "printing-manufacturing-shipment-amount-per-employee",
+      "title": "印刷業の従業者1人当たり出荷額",
+      "href": "/ranking/printing-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "printing-manufacturing-shipment-location-quotient",
+      "title": "印刷業の出荷額の特化係数",
+      "href": "/ranking/printing-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "printing-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める印刷業の割合",
+      "href": "/ranking/printing-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "printing-manufacturing-tangible-fixed-assets",
+      "title": "印刷業の有形固定資産額",
+      "href": "/ranking/printing-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:printing-manufacturing-value-added",
       "kind": "ranking",
       "key": "printing-manufacturing-value-added",
       "title": "印刷業の付加価値額",
       "href": "/ranking/printing-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:printing-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "printing-manufacturing-value-added-per-employee",
+      "title": "印刷業の従業者1人当たり付加価値額",
+      "href": "/ranking/printing-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:printing-product-inspector-count",
@@ -11690,6 +12778,54 @@
       "published": true
     },
     {
+      "id": "ranking:private-employee-change-count-2years-to-2001",
+      "kind": "ranking",
+      "key": "private-employee-change-count-2years-to-2001",
+      "title": "民営の事業所で働く人の数の増減",
+      "href": "/ranking/private-employee-change-count-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-employee-change-count-3years",
+      "kind": "ranking",
+      "key": "private-employee-change-count-3years",
+      "title": "民営の事業所で働く人の数の増減",
+      "href": "/ranking/private-employee-change-count-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:private-employee-change-count-5years-to-2001",
+      "kind": "ranking",
+      "key": "private-employee-change-count-5years-to-2001",
+      "title": "民営の事業所で働く人の数の増減",
+      "href": "/ranking/private-employee-change-count-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-employee-change-rate-2years-to-2001",
+      "kind": "ranking",
+      "key": "private-employee-change-rate-2years-to-2001",
+      "title": "民営の事業所で働く人の数の増え方",
+      "href": "/ranking/private-employee-change-rate-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-employee-change-rate-3years",
+      "kind": "ranking",
+      "key": "private-employee-change-rate-3years",
+      "title": "民営の事業所で働く人の数の増え方",
+      "href": "/ranking/private-employee-change-rate-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:private-employee-change-rate-5years-to-2001",
+      "kind": "ranking",
+      "key": "private-employee-change-rate-5years-to-2001",
+      "title": "民営の事業所で働く人の数の増え方",
+      "href": "/ranking/private-employee-change-rate-5years-to-2001",
+      "published": false
+    },
+    {
       "id": "ranking:private-employees",
       "kind": "ranking",
       "key": "private-employees",
@@ -11770,6 +12906,86 @@
       "published": true
     },
     {
+      "id": "ranking:private-establishment-change-count-2years-to-2001",
+      "kind": "ranking",
+      "key": "private-establishment-change-count-2years-to-2001",
+      "title": "民営の事業所の数の増減",
+      "href": "/ranking/private-establishment-change-count-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-count-3years",
+      "kind": "ranking",
+      "key": "private-establishment-change-count-3years",
+      "title": "民営の事業所の数の増減",
+      "href": "/ranking/private-establishment-change-count-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-count-5years-to-2001",
+      "kind": "ranking",
+      "key": "private-establishment-change-count-5years-to-2001",
+      "title": "民営の事業所の数の増減",
+      "href": "/ranking/private-establishment-change-count-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-count-including-unknown-3years",
+      "kind": "ranking",
+      "key": "private-establishment-change-count-including-unknown-3years",
+      "title": "民営の事業所の数の増減",
+      "href": "/ranking/private-establishment-change-count-including-unknown-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-rate-2years-to-2001",
+      "kind": "ranking",
+      "key": "private-establishment-change-rate-2years-to-2001",
+      "title": "民営の事業所の数の増え方",
+      "href": "/ranking/private-establishment-change-rate-2years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-rate-3years",
+      "kind": "ranking",
+      "key": "private-establishment-change-rate-3years",
+      "title": "民営の事業所の数の増え方",
+      "href": "/ranking/private-establishment-change-rate-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-rate-5years-to-2001",
+      "kind": "ranking",
+      "key": "private-establishment-change-rate-5years-to-2001",
+      "title": "民営の事業所の数の増え方",
+      "href": "/ranking/private-establishment-change-rate-5years-to-2001",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-change-rate-including-unknown-3years",
+      "kind": "ranking",
+      "key": "private-establishment-change-rate-including-unknown-3years",
+      "title": "民営の事業所の数の増え方",
+      "href": "/ranking/private-establishment-change-rate-including-unknown-3years",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-employees-female",
+      "kind": "ranking",
+      "key": "private-establishment-employees-female",
+      "title": "民営の事業所で働く女性の数",
+      "href": "/ranking/private-establishment-employees-female",
+      "published": false
+    },
+    {
+      "id": "ranking:private-establishment-employees-male",
+      "kind": "ranking",
+      "key": "private-establishment-employees-male",
+      "title": "民営の事業所で働く男性の数",
+      "href": "/ranking/private-establishment-employees-male",
+      "published": false
+    },
+    {
       "id": "ranking:private-establishment-net-value-added",
       "kind": "ranking",
       "key": "private-establishment-net-value-added",
@@ -11800,6 +13016,14 @@
       "title": "事業所数",
       "href": "/ranking/private-establishments-corporate",
       "published": true
+    },
+    {
+      "id": "ranking:private-establishments-including-unknown-business",
+      "kind": "ranking",
+      "key": "private-establishments-including-unknown-business",
+      "title": "事業内容が分からない所も含めた民営事業所の数",
+      "href": "/ranking/private-establishments-including-unknown-business",
+      "published": false
     },
     {
       "id": "ranking:private-establishments-individual",
@@ -12882,6 +14106,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-sports-facility-concurrent-staff",
+      "kind": "ranking",
+      "key": "private-sports-facility-concurrent-staff",
+      "title": "民間体育施設の兼任職員数",
+      "href": "/ranking/private-sports-facility-concurrent-staff",
+      "published": false
+    },
+    {
       "id": "ranking:private-sports-facility-consultation-count",
       "kind": "ranking",
       "key": "private-sports-facility-consultation-count",
@@ -12896,6 +14128,22 @@
       "title": "民間スポーツ施設のスポーツテスト会の件数",
       "href": "/ranking/private-sports-facility-fitness-test-count",
       "published": true
+    },
+    {
+      "id": "ranking:private-sports-facility-full-time-staff",
+      "kind": "ranking",
+      "key": "private-sports-facility-full-time-staff",
+      "title": "民間体育施設の専任職員数",
+      "href": "/ranking/private-sports-facility-full-time-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:private-sports-facility-instruction-staff",
+      "kind": "ranking",
+      "key": "private-sports-facility-instruction-staff",
+      "title": "民間体育施設の職員数",
+      "href": "/ranking/private-sports-facility-instruction-staff",
+      "published": false
     },
     {
       "id": "ranking:private-sports-facility-leader-training-count",
@@ -12922,12 +14170,36 @@
       "published": true
     },
     {
+      "id": "ranking:private-sports-facility-meeting-count",
+      "kind": "ranking",
+      "key": "private-sports-facility-meeting-count",
+      "title": "民間体育施設の教室や大会などの開催件数",
+      "href": "/ranking/private-sports-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:private-sports-facility-organization-count",
+      "kind": "ranking",
+      "key": "private-sports-facility-organization-count",
+      "title": "民間体育施設の団体数",
+      "href": "/ranking/private-sports-facility-organization-count",
+      "published": false
+    },
+    {
       "id": "ranking:private-sports-facility-own-publication-information-rate",
       "kind": "ranking",
       "key": "private-sports-facility-own-publication-information-rate",
       "title": "機関誌やパンフレットで情報を出す民間スポーツ施設の割合",
       "href": "/ranking/private-sports-facility-own-publication-information-rate",
       "published": true
+    },
+    {
+      "id": "ranking:private-sports-facility-part-time-staff",
+      "kind": "ranking",
+      "key": "private-sports-facility-part-time-staff",
+      "title": "民間体育施設の非常勤職員数",
+      "href": "/ranking/private-sports-facility-part-time-staff",
+      "published": false
     },
     {
       "id": "ranking:private-sports-facility-public-newsletter-information-rate",
@@ -12954,12 +14226,28 @@
       "published": true
     },
     {
+      "id": "ranking:private-sports-facility-staff",
+      "kind": "ranking",
+      "key": "private-sports-facility-staff",
+      "title": "民間体育施設の職員数",
+      "href": "/ranking/private-sports-facility-staff",
+      "published": false
+    },
+    {
       "id": "ranking:private-sports-facility-tournament-count",
       "kind": "ranking",
       "key": "private-sports-facility-tournament-count",
       "title": "民間スポーツ施設のスポーツ大会の件数",
       "href": "/ranking/private-sports-facility-tournament-count",
       "published": true
+    },
+    {
+      "id": "ranking:private-sports-facility-users",
+      "kind": "ranking",
+      "key": "private-sports-facility-users",
+      "title": "民間体育施設の利用者数",
+      "href": "/ranking/private-sports-facility-users",
+      "published": false
     },
     {
       "id": "ranking:private-sports-facility-volunteers",
@@ -13482,6 +14770,14 @@
       "published": true
     },
     {
+      "id": "ranking:production-machinery-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-capital-equipment-ratio",
+      "title": "生産用機械製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/production-machinery-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:production-machinery-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "production-machinery-manufacturing-capital-investment",
@@ -13514,6 +14810,38 @@
       "published": true
     },
     {
+      "id": "ranking:production-machinery-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-establishments-30-299-employees",
+      "title": "生産用機械製造業の事業所数",
+      "href": "/ranking/production-machinery-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-establishments-300-plus-employees",
+      "title": "生産用機械製造業の事業所数",
+      "href": "/ranking/production-machinery-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-gross-value-added",
+      "title": "生産用機械製造業の粗付加価値額",
+      "href": "/ranking/production-machinery-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-other-revenue",
+      "title": "生産用機械製造業のその他収入額",
+      "href": "/ranking/production-machinery-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:production-machinery-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "production-machinery-manufacturing-raw-material-cost",
@@ -13530,12 +14858,52 @@
       "published": true
     },
     {
+      "id": "ranking:production-machinery-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-shipment-amount-per-employee",
+      "title": "生産用機械製造業の従業者1人当たり出荷額",
+      "href": "/ranking/production-machinery-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-shipment-location-quotient",
+      "title": "生産用機械製造業の出荷額の特化係数",
+      "href": "/ranking/production-machinery-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める生産用機械製造業の割合",
+      "href": "/ranking/production-machinery-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-tangible-fixed-assets",
+      "title": "生産用機械製造業の有形固定資産額",
+      "href": "/ranking/production-machinery-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:production-machinery-manufacturing-value-added",
       "kind": "ranking",
       "key": "production-machinery-manufacturing-value-added",
       "title": "生産用機械製造業の付加価値額",
       "href": "/ranking/production-machinery-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-value-added-per-employee",
+      "title": "生産用機械製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/production-machinery-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:production-process-laborers-upto2005",
@@ -13978,12 +15346,372 @@
       "published": true
     },
     {
+      "id": "ranking:property-ward-balance-funds-to-carry-forward-municipal",
+      "kind": "ranking",
+      "key": "property-ward-balance-funds-to-carry-forward-municipal",
+      "title": "財産区の翌年度に繰越すべき財源",
+      "href": "/ranking/property-ward-balance-funds-to-carry-forward-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-balance-real-balance-municipal",
+      "kind": "ranking",
+      "key": "property-ward-balance-real-balance-municipal",
+      "title": "財産区の実質収支-",
+      "href": "/ranking/property-ward-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-balance-revenue-minus-spending-municipal",
+      "kind": "ranking",
+      "key": "property-ward-balance-revenue-minus-spending-municipal",
+      "title": "財産区の収入支出差引額",
+      "href": "/ranking/property-ward-balance-revenue-minus-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-balance-total-revenue-municipal",
+      "kind": "ranking",
+      "key": "property-ward-balance-total-revenue-municipal",
+      "title": "財産区の収入総額",
+      "href": "/ranking/property-ward-balance-total-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-balance-total-spending-municipal",
+      "kind": "ranking",
+      "key": "property-ward-balance-total-spending-municipal",
+      "title": "財産区の支出総額",
+      "href": "/ranking/property-ward-balance-total-spending-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:property-ward-forest-area",
       "kind": "ranking",
       "key": "property-ward-forest-area",
       "title": "財産区が持つ森林の面積",
       "href": "/ranking/property-ward-forest-area",
       "published": true
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-all-in-own-accounts-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-all-in-own-accounts-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-all-in-own-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-in-municipal-general-account-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-in-municipal-general-account-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-in-municipal-general-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-in-municipal-special-account-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-in-municipal-special-account-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-in-municipal-special-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-no-accounts-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-no-accounts-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-no-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-split-accounting-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-split-accounting-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-split-accounting-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-total-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-total-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-property-ward-count-total-of-which-covered-in-accounts-municipal",
+      "kind": "ranking",
+      "key": "property-ward-property-ward-count-total-of-which-covered-in-accounts-municipal",
+      "title": "財産区の数",
+      "href": "/ranking/property-ward-property-ward-count-total-of-which-covered-in-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-other-income-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-other-income-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-other-income-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-prefectural-disbursements-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-prefectural-disbursements-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-prefectural-disbursements-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-property-revenue-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-property-revenue-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-property-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-property-revenue-profit-sharing-grant-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-property-revenue-profit-sharing-grant-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-property-revenue-profit-sharing-grant-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-property-revenue-property-sale-revenue-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-property-revenue-property-sale-revenue-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-property-revenue-property-sale-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-transfers-in-from-municipality-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-transfers-in-from-municipality-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-transfers-in-from-municipality-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-transfers-in-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-transfers-in-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-transfers-in-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-breakdown-transfers-in-reserve-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-breakdown-transfers-in-reserve-withdrawal-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-breakdown-transfers-in-reserve-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-revenue-property-revenue-property-operation-revenue-municipal",
+      "kind": "ranking",
+      "key": "property-ward-revenue-property-revenue-property-operation-revenue-municipal",
+      "title": "財産区の収入",
+      "href": "/ranking/property-ward-revenue-property-revenue-property-operation-revenue-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-general-affairs-incl-assembly-other-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-general-affairs-incl-assembly-other-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-general-affairs-incl-assembly-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-general-affairs-incl-assembly-total-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-general-affairs-incl-assembly-total-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-general-affairs-incl-assembly-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-other-spending-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-other-spending-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-other-spending-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-property-expense-forest-other-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-property-expense-forest-other-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-property-expense-forest-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-property-expense-forest-total-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-property-expense-forest-total-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-property-expense-forest-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-property-expense-other-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-property-expense-other-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-property-expense-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-property-expense-other-total-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-property-expense-other-total-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-property-expense-other-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-reserves-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-reserves-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-reserves-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-breakdown-subsidies-to-residents-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-breakdown-subsidies-to-residents-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-breakdown-subsidies-to-residents-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-general-affairs-incl-assembly-construction-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-general-affairs-incl-assembly-construction-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-general-affairs-incl-assembly-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-general-affairs-incl-assembly-goods-services-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-general-affairs-incl-assembly-goods-services-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-general-affairs-incl-assembly-goods-services-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-general-affairs-incl-assembly-personnel-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-general-affairs-incl-assembly-personnel-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-general-affairs-incl-assembly-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-municipal-finance-contrib-construction-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-municipal-finance-contrib-construction-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-municipal-finance-contrib-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-municipal-finance-contrib-goods-services-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-municipal-finance-contrib-goods-services-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-municipal-finance-contrib-goods-services-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-municipal-finance-contrib-other-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-municipal-finance-contrib-other-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-municipal-finance-contrib-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-municipal-finance-contrib-total-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-municipal-finance-contrib-total-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-municipal-finance-contrib-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-property-expense-forest-construction-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-property-expense-forest-construction-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-property-expense-forest-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-property-expense-forest-goods-services-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-property-expense-forest-goods-services-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-property-expense-forest-goods-services-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-property-expense-other-construction-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-property-expense-other-construction-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-property-expense-other-construction-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-property-expense-other-goods-services-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-property-expense-other-goods-services-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-property-expense-other-goods-services-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-total-construction-projects-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-total-construction-projects-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-total-construction-projects-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-total-goods-and-services-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-total-goods-and-services-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-total-goods-and-services-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-total-other-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-total-other-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-total-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:property-ward-spending-total-personnel-municipal",
+      "kind": "ranking",
+      "key": "property-ward-spending-total-personnel-municipal",
+      "title": "財産区の支出",
+      "href": "/ranking/property-ward-spending-total-personnel-municipal",
+      "published": false
     },
     {
       "id": "ranking:prosecution-disposition-over-6-months-rate",
@@ -15386,6 +17114,70 @@
       "published": true
     },
     {
+      "id": "ranking:public-hall-and-similar-facility-class-count",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-class-count",
+      "title": "公民館と公民館類似施設の学級・講座の件数",
+      "href": "/ranking/public-hall-and-similar-facility-class-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-class-participants",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-class-participants",
+      "title": "公民館と公民館類似施設の学級・講座の受講者数",
+      "href": "/ranking/public-hall-and-similar-facility-class-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-count",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-count",
+      "title": "公民館と公民館類似施設の数",
+      "href": "/ranking/public-hall-and-similar-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-instruction-staff",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-instruction-staff",
+      "title": "公民館と公民館類似施設の職員数",
+      "href": "/ranking/public-hall-and-similar-facility-instruction-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-meeting-count",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-meeting-count",
+      "title": "公民館と公民館類似施設の集会や行事の開催件数",
+      "href": "/ranking/public-hall-and-similar-facility-meeting-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-meeting-participants",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-meeting-participants",
+      "title": "公民館と公民館類似施設の集会や行事の参加者数",
+      "href": "/ranking/public-hall-and-similar-facility-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-staff",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-staff",
+      "title": "公民館と公民館類似施設の職員数",
+      "href": "/ranking/public-hall-and-similar-facility-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:public-hall-and-similar-facility-users",
+      "kind": "ranking",
+      "key": "public-hall-and-similar-facility-users",
+      "title": "公民館と公民館類似施設の利用者数",
+      "href": "/ranking/public-hall-and-similar-facility-users",
+      "published": false
+    },
+    {
       "id": "ranking:public-hall-audiovisual-room-rate",
       "kind": "ranking",
       "key": "public-hall-audiovisual-room-rate",
@@ -15512,6 +17304,14 @@
       "title": "コンピュータを置く公民館の割合",
       "href": "/ranking/public-hall-computer-rate",
       "published": true
+    },
+    {
+      "id": "ranking:public-hall-concurrent-staff",
+      "kind": "ranking",
+      "key": "public-hall-concurrent-staff",
+      "title": "公民館の兼任職員数",
+      "href": "/ranking/public-hall-concurrent-staff",
+      "published": false
     },
     {
       "id": "ranking:public-hall-consultation-room-rate",
@@ -16994,6 +18794,262 @@
       "published": true
     },
     {
+      "id": "ranking:public-pawnshop-account-balance-adjusted-balance-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-balance-adjusted-balance-municipal",
+      "title": "公益質屋事業会計の収支",
+      "href": "/ranking/public-pawnshop-account-balance-adjusted-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-balance-funds-to-carry-forward-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-balance-funds-to-carry-forward-municipal",
+      "title": "公益質屋事業会計の収支",
+      "href": "/ranking/public-pawnshop-account-balance-funds-to-carry-forward-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-balance-real-balance-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-balance-real-balance-municipal",
+      "title": "公益質屋事業会計の収支",
+      "href": "/ranking/public-pawnshop-account-balance-real-balance-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-expenditure-total-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-expenditure-total-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-expenditure-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-goods-and-services-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-goods-and-services-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-goods-and-services-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-loans-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-loans-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-other-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-other-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-personnel-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-personnel-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-personnel-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-redemption-interest-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-redemption-interest-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-redemption-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-redemption-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-redemption-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-redemption-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-redemption-principal-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-redemption-principal-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-redemption-principal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-transfers-out-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-transfers-out-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-transfers-out-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-transfers-out-to-funds-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-transfers-out-to-funds-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-transfers-out-to-funds-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-transfers-out-to-ordinary-account-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-transfers-out-to-ordinary-account-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-transfers-out-to-ordinary-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-expenditure-transfers-out-to-other-accounts-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-expenditure-transfers-out-to-other-accounts-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-account-expenditure-transfers-out-to-other-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-fund-operation-loan-recovery-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-fund-operation-loan-recovery-municipal",
+      "title": "公益質屋事業会計の基金の運用によるもの",
+      "href": "/ranking/public-pawnshop-account-fund-operation-loan-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-fund-operation-loans-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-fund-operation-loans-municipal",
+      "title": "公益質屋事業会計の基金の運用によるもの",
+      "href": "/ranking/public-pawnshop-account-fund-operation-loans-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-pawnshop-count-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-pawnshop-count-municipal",
+      "title": "公益質屋の数",
+      "href": "/ranking/public-pawnshop-account-pawnshop-count-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-pawnshop-count-of-which-fund-run-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-pawnshop-count-of-which-fund-run-municipal",
+      "title": "公益質屋の数",
+      "href": "/ranking/public-pawnshop-account-pawnshop-count-of-which-fund-run-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-carried-over-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-carried-over-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-carried-over-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-local-bonds-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-local-bonds-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-local-bonds-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-operating-income-loan-interest-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-operating-income-loan-interest-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-operating-income-loan-interest-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-operating-income-loan-recovery-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-operating-income-loan-recovery-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-operating-income-loan-recovery-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-operating-income-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-operating-income-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-operating-income-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-operating-income-other-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-operating-income-other-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-operating-income-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-other-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-other-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-other-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-revenue-total-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-revenue-total-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-revenue-total-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-transfers-in-from-fund-withdrawal-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-transfers-in-from-fund-withdrawal-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-transfers-in-from-fund-withdrawal-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-transfers-in-from-ordinary-account-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-transfers-in-from-ordinary-account-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-transfers-in-from-ordinary-account-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-transfers-in-from-other-accounts-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-transfers-in-from-other-accounts-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-transfers-in-from-other-accounts-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-account-revenue-transfers-in-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-account-revenue-transfers-in-municipal",
+      "title": "公益質屋事業会計の歳入",
+      "href": "/ranking/public-pawnshop-account-revenue-transfers-in-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:public-pawnshop-expenditure-redemption-temp-loan-interest-municipal",
+      "kind": "ranking",
+      "key": "public-pawnshop-expenditure-redemption-temp-loan-interest-municipal",
+      "title": "公益質屋事業会計の歳出",
+      "href": "/ranking/public-pawnshop-expenditure-redemption-temp-loan-interest-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:public-pension-category2-insured-count",
       "kind": "ranking",
       "key": "public-pension-category2-insured-count",
@@ -17370,12 +19426,52 @@
       "published": false
     },
     {
+      "id": "ranking:public-service-building-count-calendar-city",
+      "kind": "ranking",
+      "key": "public-service-building-count-calendar-city",
+      "title": "1〜12月に着工した公務用の建築物の棟数",
+      "href": "/ranking/public-service-building-count-calendar-city",
+      "published": false
+    },
+    {
+      "id": "ranking:public-service-building-count-starts",
+      "kind": "ranking",
+      "key": "public-service-building-count-starts",
+      "title": "公務用の建築物の着工棟数",
+      "href": "/ranking/public-service-building-count-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:public-service-building-floor-area-calendar-city",
+      "kind": "ranking",
+      "key": "public-service-building-floor-area-calendar-city",
+      "title": "1〜12月に着工した公務用の建築物の床面積",
+      "href": "/ranking/public-service-building-floor-area-calendar-city",
+      "published": false
+    },
+    {
       "id": "ranking:public-service-building-floor-area-starts",
       "kind": "ranking",
       "key": "public-service-building-floor-area-starts",
       "title": "公務用の建築物の着工床面積",
       "href": "/ranking/public-service-building-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:public-service-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "public-service-building-planned-construction-cost",
+      "title": "公務用の建築物の工事費予定額",
+      "href": "/ranking/public-service-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:public-service-building-planned-construction-cost-calendar-city",
+      "kind": "ranking",
+      "key": "public-service-building-planned-construction-cost-calendar-city",
+      "title": "1〜12月に着工した公務用の建築物の工事費予定額",
+      "href": "/ranking/public-service-building-planned-construction-cost-calendar-city",
+      "published": false
     },
     {
       "id": "ranking:public-service-education-use-building-floor-area-starts",
@@ -18010,6 +20106,14 @@
       "published": true
     },
     {
+      "id": "ranking:pulp-paper-manufacturing-capital-equipment-ratio",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-capital-equipment-ratio",
+      "title": "紙・パルプ製造業の従業者1人当たり有形固定資産額",
+      "href": "/ranking/pulp-paper-manufacturing-capital-equipment-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:pulp-paper-manufacturing-capital-investment",
       "kind": "ranking",
       "key": "pulp-paper-manufacturing-capital-investment",
@@ -18042,6 +20146,38 @@
       "published": true
     },
     {
+      "id": "ranking:pulp-paper-manufacturing-establishments-30-299-employees",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-establishments-30-299-employees",
+      "title": "紙・パルプ製造業の事業所数",
+      "href": "/ranking/pulp-paper-manufacturing-establishments-30-299-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-establishments-300-plus-employees",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-establishments-300-plus-employees",
+      "title": "紙・パルプ製造業の事業所数",
+      "href": "/ranking/pulp-paper-manufacturing-establishments-300-plus-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-gross-value-added",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-gross-value-added",
+      "title": "紙・パルプ製造業の粗付加価値額",
+      "href": "/ranking/pulp-paper-manufacturing-gross-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-other-revenue",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-other-revenue",
+      "title": "紙・パルプ製造業のその他収入額",
+      "href": "/ranking/pulp-paper-manufacturing-other-revenue",
+      "published": false
+    },
+    {
       "id": "ranking:pulp-paper-manufacturing-raw-material-cost",
       "kind": "ranking",
       "key": "pulp-paper-manufacturing-raw-material-cost",
@@ -18058,12 +20194,52 @@
       "published": true
     },
     {
+      "id": "ranking:pulp-paper-manufacturing-shipment-amount-per-employee",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-shipment-amount-per-employee",
+      "title": "紙・パルプ製造業の従業者1人当たり出荷額",
+      "href": "/ranking/pulp-paper-manufacturing-shipment-amount-per-employee",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-shipment-location-quotient",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-shipment-location-quotient",
+      "title": "紙・パルプ製造業の出荷額の特化係数",
+      "href": "/ranking/pulp-paper-manufacturing-shipment-location-quotient",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-shipment-share",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-shipment-share",
+      "title": "製造業の出荷額に占める紙・パルプ製造業の割合",
+      "href": "/ranking/pulp-paper-manufacturing-shipment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-tangible-fixed-assets",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-tangible-fixed-assets",
+      "title": "紙・パルプ製造業の有形固定資産額",
+      "href": "/ranking/pulp-paper-manufacturing-tangible-fixed-assets",
+      "published": false
+    },
+    {
       "id": "ranking:pulp-paper-manufacturing-value-added",
       "kind": "ranking",
       "key": "pulp-paper-manufacturing-value-added",
       "title": "紙・パルプ製造業の付加価値額",
       "href": "/ranking/pulp-paper-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-value-added-per-employee",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-value-added-per-employee",
+      "title": "紙・パルプ製造業の従業者1人当たり付加価値額",
+      "href": "/ranking/pulp-paper-manufacturing-value-added-per-employee",
+      "published": false
     },
     {
       "id": "ranking:pulp-paper-nitrogen-oxide-emissions",
