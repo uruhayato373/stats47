@@ -2,6 +2,8 @@ import { GEO_SOURCE_PAGES } from '@stats47/data-configs/geo';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
 import { describe, expect, it } from 'vitest';
 
+import { invalidDatasetDescriptions } from '@/lib/structured-data/dataset';
+
 import { buildPointKml, pointExportIssue } from '../geo-point-kml';
 import { approvedAssets, datasetJson, itemIndexIssue, pointExportFor } from '../geo-source-publication';
 
@@ -27,6 +29,7 @@ describe('GIS原典ページとKMLの配布条件', () => {
       const json = JSON.parse(datasetJson(entry,page,'https://stats47.jp')!);
       expect(json.identifier).toBe(entry.dataId + '-' + entry.latestVersion);
       expect(json.distribution).toBeUndefined();
+      expect(invalidDatasetDescriptions(json), entry.dataId).toEqual([]);
       expect(Boolean(pointExportFor(entry,page))).toBe(page.rollout.kml === 'viewport');
     }
   });

@@ -93,6 +93,9 @@ export function datasetJson(meta: GisDatasetMeta, content: GeoSourcePageContent,
     description: [content.summary, content.period, content.coverage, content.limitations].join(' '),
     creator: { '@type': 'Organization', name: 'stats47', url: origin },
     isBasedOn: { '@type': 'Dataset', name: '国土数値情報（' + meta.name + '）',
+      // 入れ子の Dataset にも 50 字以上の description が要る (invalidDatasetDescriptions)
+      description: `国土交通省が国土数値情報として公開する「${meta.name}」の原典データ（原典版 ${content.version}）です。${content.period}` +
+        'stats47では、この原典の位置・形状と属性を地図で確認できる形式に変換して掲載しています。',
       creator: { '@type': 'Organization', name: '国土交通省' }, url: meta.sourcePageUrl,
       ...(content.rollout.rights==='verified-cc' ? {license:'https://creativecommons.org/licenses/by/4.0/'} :
         content.rollout.rights==='verified-legacy' ? {license:'https://nlftp.mlit.go.jp/ksj/other/agreement_02.html'} : {}) },

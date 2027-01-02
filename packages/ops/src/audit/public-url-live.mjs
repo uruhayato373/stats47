@@ -45,6 +45,11 @@ const NOT_FOUND_TITLE = /(見つかりません|ページが存在しません|n
 
 const flatten = (node) => (Array.isArray(node) ? node.flatMap(flatten) : node?.["@graph"] ? flatten(node["@graph"]) : node ? [node] : []);
 
+/** 出典 (isBasedOn) などに入れ子で書いた Dataset。GSC は入れ子の説明の抜けもエラーに数える (GSC-DATASET-NESTED-SCHEMA-01)。 */
+const nestedDatasets = (node) =>
+  Object.values(node ?? {}).flat().filter((child) => child && typeof child === "object")
+    .flatMap((child) => [...([child["@type"]].flat().includes("Dataset") ? [child] : []), ...nestedDatasets(child)]);
+
 /** 構造化データの、ページの中身と食い違っている点。必須項目の全検査ではなく、参照先が壊れると困る項目だけを見る。 */
 function structuredDataProblems(blocks, { canonical, text }) {
   const problems = [];
@@ -58,6 +63,7 @@ function structuredDataProblems(blocks, { canonical, text }) {
       if (!type) problems.push("構造化データに @type が無い");
       if (type === "Dataset") {
         if (!node.name || !node.description) problems.push("Dataset に名前か説明が無い");
+        if (nestedDatasets(node).some((child) => !child.name || !child.description)) problems.push("入れ子の Dataset に名前か説明が無い");
         if (canonical && node.url && node.url !== canonical) problems.push(`Dataset の url が正規 URL と違う (${node.url})`);
       }
       if (type === "BreadcrumbList") {
